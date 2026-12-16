@@ -1,206 +1,960 @@
 # Criaturas de Somundar
 
 SOURCE_ID: CREATURE-CORPUS
-REVISION: 3
-FECHA_ACTUALIZACION: 2026-11-15
+REVISION: 14
+FECHA_ACTUALIZACION: 2026-12-16
 TIPO: contenedor de fuentes completas con revisiones aceptadas del autor
 FUENTES: CANON-CREATURES
 
-Referencia completa de especie. Para un individuo comprobar forma y aprendizaje al momento narrativo. El directorio de las 163 fichas sólo localiza: abrir la descripción y tablas relevantes. Las fórmulas abreviadas no sustituyen CANON-MECHANICS. Ver SOURCE-ISSUES ISS-005 e ISS-010.
+Referencia completa de especie. Para un individuo comprobar forma y aprendizaje al momento narrativo. El directorio de las 182 fichas sólo localiza: abrir la descripción y tablas relevantes. Las fórmulas abreviadas no sustituyen CANON-MECHANICS. Ver SOURCE-ISSUES ISS-005 e ISS-010.
 
-Los bloques entre INICIO_FUENTE y FIN_FUENTE contienen las fuentes completas. La importación r1 identifica su procedencia; REVISION_ACTIVA r3 incorpora los cambios explícitos registrados en CANON-DECISIONS. La metadata y la navegación permanecen fuera del cuerpo de cada fuente. El contenido ajeno a esos cambios se conserva; la autoridad pertenece a cada especialista y a sus secciones.
+Los bloques entre INICIO_FUENTE y FIN_FUENTE contienen las fuentes completas. La importación r1 identifica su procedencia; REVISION_ACTIVA r14 incorpora los cambios explícitos registrados en CANON-DECISIONS. La metadata y la navegación permanecen fuera del cuerpo de cada fuente. El contenido ajeno a esos cambios se conserva; la autoridad pertenece a cada especialista y a sus secciones.
 
 ## Fuente CANON-CREATURES
 
 SOURCE_ID: CANON-CREATURES
 REVISION_IMPORTACION: r1
-REVISION_ACTIVA: r3
-CAMBIOS_APLICADOS: DEC-001, DEC-003, DEC-005, DEC-010
+REVISION_ACTIVA: r14
+CAMBIOS_APLICADOS: DEC-001, DEC-003, DEC-005, DEC-010, DEC-013, DEC-014, DEC-015, DEC-016, DEC-017, DEC-018, DEC-019, DEC-020, DEC-021, DEC-022, DEC-023, DEC-024
 NOMBRE_FISICO_OBSERVADO: ficha_completa_de_criaturas(6).md
 TIPO: Fuente normativa especializada
 AUTORIDAD: Especies, anatomía, formas, desarrollo y aprendizaje; no estado individual narrado
-ALCANCE: 163 fichas de especie y criterios generales
-RELACION_DE_VERSION: Sin revisión interna numerada. Fórmulas y alcance: ISS-005 e ISS-010. Revisión activa r3: añadida la línea 153–155 Néspira → Deinarach → Aracnoir (DEC-010) y renumeradas las fichas posteriores; resto de r2 conservado. Véase CANON-DECISIONS.
+ALCANCE: 182 fichas de especie y criterios generales
+RELACION_DE_VERSION: Ficha 164 Chronoboros añadida íntegra desde ficha_completa_de_criaturas.md; referencia reservada de Gremorak derivada de personajes.md y Somundar.md. Fichas 1–163 y numeración conservadas. Actualización 14/12/2026 (DEC-015): fichas 123–125 Gelarín, Gelarion y Gelápagos; tipo derivado Hielo y despertar especial. DEC-016: Inmunidad de Hielo a Saturado y rareza de Corazón Glacial. DEC-017: nuevas fichas 98–100 Kairil, Kairomar y Kairathor; renumeración de las antiguas 98–164 a 101–167; vuelo de Pelnir y Zularem; precisión de la facultad de Gremorak. Actualización DEC-018: nuevas criaturas, contrapartes y dependencias según nuevas_criaturas.md; propuestas pendientes en ISS-016. DEC-019: renumeración y localizadores actualizados; sin cambios de parámetros. DEC-020: integración de Capacidades del Vínculo (revisión 18). DEC-021: cuatro espacios humanos, ausencia de tipo en las formas menores y referencia de Amplitud según dominio. DEC-022: progresión lineal, perfiles explícitos y repertorio de Amra. DEC-023: tres especializaciones completas obligatorias, cuatro perfiles confirmados y ocho pendientes (ISS-018). DEC-024: cierre de ISS-018; 18 perfiles NV70 definitivos.
+NOMBRE_ACTUALIZACION_OBSERVADO: nuevas_criaturas.md
 
 ### Navegación local de CANON-CREATURES
 
-Índice de encabezados, no resumen ni segunda autoridad. Líneas relativas al cuerpo de esta fuente en su **revisión activa r3**, tomando como línea 1 el primer encabezado del cuerpo tras INICIO_FUENTE. No son líneas del contenedor. La importación r1 permanece como procedencia; los cambios aceptados se registran en CANON-DECISIONS.
+Índice de encabezados del cuerpo íntegro en **revisión activa r14**. Línea 1 = primera línea de contenido del cuerpo tras INICIO_FUENTE (sin las líneas en blanco iniciales). No son líneas del contenedor. Los encabezados sólo localizan; consultar el pasaje original.
 
-| Línea de la fuente r3 | Ruta / encabezado literal |
+| Línea de la fuente r14 | Ruta / encabezado literal |
 |---:|---|
 | 1 | Guía completa de criaturas de Somundar |
 | 17 | Guía completa de criaturas de Somundar > Formas, transfiguración y vida en libertad |
 | 25 | Guía completa de criaturas de Somundar > Objetos integrados y relación metafísica |
 | 31 | Guía completa de criaturas de Somundar > Tipos, problemas de estado e inmunidades |
-| 59 | Guía completa de criaturas de Somundar > Criterio de descripción morfológica |
-| 65 | Guía completa de criaturas de Somundar > Estadísticas y Nivel de Vínculo |
-| 91 | Guía completa de criaturas de Somundar > Daño y Vitalidad |
-| 103 | Guía completa de criaturas de Somundar > Criterios de distribución de técnicas |
-| 125 | Guía completa de criaturas de Somundar > 1. Brasal |
-| 169 | Guía completa de criaturas de Somundar > 2. Dracendra |
-| 224 | Guía completa de criaturas de Somundar > 3. Valdrakar |
-| 310 | Guía completa de criaturas de Somundar > 4. Neril |
-| 357 | Guía completa de criaturas de Somundar > 5. Talassar |
-| 409 | Guía completa de criaturas de Somundar > 6. Maraviel |
-| 481 | Guía completa de criaturas de Somundar > 7. Velarc |
-| 528 | Guía completa de criaturas de Somundar > 8. Varemar |
-| 581 | Guía completa de criaturas de Somundar > 9. Vercosalvi |
-| 659 | Guía completa de criaturas de Somundar > 10. Gorim |
-| 704 | Guía completa de criaturas de Somundar > 11. Targor |
-| 761 | Guía completa de criaturas de Somundar > 12. Numegor |
-| 839 | Guía completa de criaturas de Somundar > 13. Nimburu |
-| 883 | Guía completa de criaturas de Somundar > 14. Nimbaro |
-| 937 | Guía completa de criaturas de Somundar > 15. Nimburai |
-| 1011 | Guía completa de criaturas de Somundar > 16. Zairu |
-| 1054 | Guía completa de criaturas de Somundar > 17. Keraul |
-| 1109 | Guía completa de criaturas de Somundar > 18. Nerakous |
-| 1180 | Guía completa de criaturas de Somundar > 19. Nulem |
-| 1228 | Guía completa de criaturas de Somundar > 20. Aureon |
-| 1285 | Guía completa de criaturas de Somundar > 21. Archelia |
-| 1369 | Guía completa de criaturas de Somundar > 22. Umbrín |
-| 1414 | Guía completa de criaturas de Somundar > 23. Noctargo |
-| 1470 | Guía completa de criaturas de Somundar > 24. Umbrafen |
-| 1542 | Guía completa de criaturas de Somundar > 25. Broncian |
-| 1585 | Guía completa de criaturas de Somundar > 26. Vetamur |
-| 1645 | Guía completa de criaturas de Somundar > 27. Pirarín |
-| 1684 | Guía completa de criaturas de Somundar > 28. Faresban |
-| 1738 | Guía completa de criaturas de Somundar > 29. Fényrax |
-| 1799 | Guía completa de criaturas de Somundar > 30. Bráscajo |
-| 1837 | Guía completa de criaturas de Somundar > 31. Cervolasto |
-| 1894 | Guía completa de criaturas de Somundar > 32. Cauzarzas |
-| 1935 | Guía completa de criaturas de Somundar > 33. Zarpiroza |
-| 1989 | Guía completa de criaturas de Somundar > 34. Florain |
-| 2034 | Guía completa de criaturas de Somundar > 35. Solandra |
-| 2103 | Guía completa de criaturas de Somundar > 36. Pantarin |
-| 2143 | Guía completa de criaturas de Somundar > 37. Darnalo |
-| 2199 | Guía completa de criaturas de Somundar > 38. Juncel |
-| 2244 | Guía completa de criaturas de Somundar > 39. Batrioma |
-| 2304 | Guía completa de criaturas de Somundar > 40. Brumel |
-| 2344 | Guía completa de criaturas de Somundar > 41. Belusamunda |
-| 2401 | Guía completa de criaturas de Somundar > 42. Linganui |
-| 2441 | Guía completa de criaturas de Somundar > 43. Fulguilla |
-| 2490 | Guía completa de criaturas de Somundar > 44. Murlín |
-| 2533 | Guía completa de criaturas de Somundar > 45. Abisalia |
-| 2595 | Guía completa de criaturas de Somundar > 46. Naugrima |
-| 2666 | Guía completa de criaturas de Somundar > 47. Zeropid |
-| 2706 | Guía completa de criaturas de Somundar > 48. Musgarma |
-| 2763 | Guía completa de criaturas de Somundar > 49. Nipto |
-| 2806 | Guía completa de criaturas de Somundar > 50. Palmatagma |
-| 2862 | Guía completa de criaturas de Somundar > 51. Ofelito |
-| 2905 | Guía completa de criaturas de Somundar > 52. Litófis |
-| 2961 | Guía completa de criaturas de Somundar > 53. Zercual |
-| 3000 | Guía completa de criaturas de Somundar > 54. Luminax |
-| 3056 | Guía completa de criaturas de Somundar > 55. Nairen |
-| 3100 | Guía completa de criaturas de Somundar > 56. Valeduno |
-| 3156 | Guía completa de criaturas de Somundar > 57. Brelatadire |
-| 3223 | Guía completa de criaturas de Somundar > 58. Álverin |
-| 3259 | Guía completa de criaturas de Somundar > 59. Torvalán |
-| 3309 | Guía completa de criaturas de Somundar > 60. Lenipon |
-| 3346 | Guía completa de criaturas de Somundar > 61. Verdálula |
-| 3399 | Guía completa de criaturas de Somundar > 62. Cirrín |
-| 3441 | Guía completa de criaturas de Somundar > 63. Zanolah |
-| 3498 | Guía completa de criaturas de Somundar > 64. Curmin |
-| 3540 | Guía completa de criaturas de Somundar > 65. Noctivelo |
-| 3600 | Guía completa de criaturas de Somundar > 66. Eosmis |
-| 3642 | Guía completa de criaturas de Somundar > 67. Brumarina |
-| 3697 | Guía completa de criaturas de Somundar > 68. Tempestral |
-| 3757 | Guía completa de criaturas de Somundar > 69. Fulmus |
-| 3796 | Guía completa de criaturas de Somundar > 70. Centelox |
-| 3847 | Guía completa de criaturas de Somundar > 71. Pardochis |
-| 3885 | Guía completa de criaturas de Somundar > 72. Fulgurom |
-| 3943 | Guía completa de criaturas de Somundar > 73. Fulgocerno |
-| 3981 | Guía completa de criaturas de Somundar > 74. Voltacerno |
-| 4032 | Guía completa de criaturas de Somundar > 75. Brontocerno |
-| 4098 | Guía completa de criaturas de Somundar > 76. Zulpin |
-| 4135 | Guía completa de criaturas de Somundar > 77. Valdoroi |
-| 4190 | Guía completa de criaturas de Somundar > 78. Noxilo |
-| 4237 | Guía completa de criaturas de Somundar > 79. Bramentor |
-| 4305 | Guía completa de criaturas de Somundar > 80. Brotalí |
-| 4342 | Guía completa de criaturas de Somundar > 81. Rizabal |
-| 4399 | Guía completa de criaturas de Somundar > 82. Camalín |
-| 4441 | Guía completa de criaturas de Somundar > 83. Camabara |
-| 4504 | Guía completa de criaturas de Somundar > 84. Sonderir |
-| 4544 | Guía completa de criaturas de Somundar > 85. Nerponterre |
-| 4604 | Guía completa de criaturas de Somundar > 86. Dalgoni |
-| 4648 | Guía completa de criaturas de Somundar > 87. Copolusa |
-| 4707 | Guía completa de criaturas de Somundar > 88. Velaflora |
-| 4773 | Guía completa de criaturas de Somundar > 89. Rolfel |
-| 4818 | Guía completa de criaturas de Somundar > 90. Flarosol |
-| 4882 | Guía completa de criaturas de Somundar > 91. Lucilo |
-| 4924 | Guía completa de criaturas de Somundar > 92. Heliacris |
-| 4982 | Guía completa de criaturas de Somundar > 93. Irisela |
-| 5021 | Guía completa de criaturas de Somundar > 94. Halaria |
-| 5076 | Guía completa de criaturas de Somundar > 95. Cornelín |
-| 5121 | Guía completa de criaturas de Somundar > 96. Unisylva |
-| 5182 | Guía completa de criaturas de Somundar > 97. Silvakeros |
-| 5253 | Guía completa de criaturas de Somundar > 98. Pelnir |
-| 5297 | Guía completa de criaturas de Somundar > 99. Zularem |
-| 5359 | Guía completa de criaturas de Somundar > 100. Vitrel |
-| 5410 | Guía completa de criaturas de Somundar > 101. Talifano |
-| 5485 | Guía completa de criaturas de Somundar > 102. Murrín |
-| 5525 | Guía completa de criaturas de Somundar > 103. Palutra |
-| 5583 | Guía completa de criaturas de Somundar > 104. Grotín |
-| 5622 | Guía completa de criaturas de Somundar > 105. Corvexan |
-| 5676 | Guía completa de criaturas de Somundar > 106. Gremorak |
-| 5751 | Guía completa de criaturas de Somundar > 107. Velín |
-| 5792 | Guía completa de criaturas de Somundar > 108. Lacumbra |
-| 5847 | Guía completa de criaturas de Somundar > 109. Nilloh |
-| 5887 | Guía completa de criaturas de Somundar > 110. Cinthera |
-| 5943 | Guía completa de criaturas de Somundar > 111. Mícora |
-| 5983 | Guía completa de criaturas de Somundar > 112. Somícor |
-| 6035 | Guía completa de criaturas de Somundar > 113. Holómicor |
-| 6097 | Guía completa de criaturas de Somundar > 114. Melín |
-| 6140 | Guía completa de criaturas de Somundar > 115. Barramel |
-| 6190 | Guía completa de criaturas de Somundar > 116. Megalés |
-| 6255 | Guía completa de criaturas de Somundar > 117. Calánima |
-| 6295 | Guía completa de criaturas de Somundar > 118. Calignis |
-| 6350 | Guía completa de criaturas de Somundar > 119. Ascuil |
-| 6393 | Guía completa de criaturas de Somundar > 120. Aurascuil |
-| 6453 | Guía completa de criaturas de Somundar > 121. Bural |
-| 6499 | Guía completa de criaturas de Somundar > 122. Leucauro |
-| 6555 | Guía completa de criaturas de Somundar > 123. Lorican |
-| 6598 | Guía completa de criaturas de Somundar > 124. Curxola |
-| 6655 | Guía completa de criaturas de Somundar > 125. Cerreali |
-| 6720 | Guía completa de criaturas de Somundar > 126. Lurigan |
-| 6765 | Guía completa de criaturas de Somundar > 127. Pelaskos |
-| 6814 | Guía completa de criaturas de Somundar > 128. Pelagón |
-| 6875 | Guía completa de criaturas de Somundar > 129. Prunel |
-| 6917 | Guía completa de criaturas de Somundar > 130. Ignar |
-| 6963 | Guía completa de criaturas de Somundar > 131. Riftari |
-| 7014 | Guía completa de criaturas de Somundar > 132. Gútula |
-| 7058 | Guía completa de criaturas de Somundar > 133. Náyara |
-| 7105 | Guía completa de criaturas de Somundar > 134. Undaria |
-| 7159 | Guía completa de criaturas de Somundar > 135. Artelar |
-| 7202 | Guía completa de criaturas de Somundar > 136. Litharra |
-| 7248 | Guía completa de criaturas de Somundar > 137. Tamegona |
-| 7305 | Guía completa de criaturas de Somundar > 138. Filsin |
-| 7346 | Guía completa de criaturas de Somundar > 139. Foceri |
-| 7392 | Guía completa de criaturas de Somundar > 140. Anemarca |
-| 7449 | Guía completa de criaturas de Somundar > 141. Cistra |
-| 7496 | Guía completa de criaturas de Somundar > 142. Raigral |
-| 7549 | Guía completa de criaturas de Somundar > 143. Vajrakar |
-| 7617 | Guía completa de criaturas de Somundar > 144. Talíade |
-| 7660 | Guía completa de criaturas de Somundar > 145. Dariad |
-| 7709 | Guía completa de criaturas de Somundar > 146. Mairahda |
-| 7763 | Guía completa de criaturas de Somundar > 147. Aelio |
-| 7806 | Guía completa de criaturas de Somundar > 148. Lefaries |
-| 7854 | Guía completa de criaturas de Somundar > 149. Parohim |
-| 7911 | Guía completa de criaturas de Somundar > 150. Sargot |
-| 7959 | Guía completa de criaturas de Somundar > 151. Sedopan |
-| 8012 | Guía completa de criaturas de Somundar > 152. Amra |
-| 8070 | Guía completa de criaturas de Somundar > 153. Néspira |
-| 8115 | Guía completa de criaturas de Somundar > 154. Deinarach |
-| 8178 | Guía completa de criaturas de Somundar > 155. Aracnoir |
-| 8255 | Guía completa de criaturas de Somundar > 156. Nirdih |
-| 8300 | Guía completa de criaturas de Somundar > 157. Karydha |
-| 8353 | Guía completa de criaturas de Somundar > 158. Lernyra |
-| 8420 | Guía completa de criaturas de Somundar > 159. Telnice |
-| 8468 | Guía completa de criaturas de Somundar > 160. Astrapí |
-| 8521 | Guía completa de criaturas de Somundar > 161. Keraulí |
-| 8581 | Guía completa de criaturas de Somundar > 162. Photerion |
-| 8654 | Guía completa de criaturas de Somundar > 163. Skoterion |
+| 62 | Guía completa de criaturas de Somundar > Criterio de descripción morfológica |
+| 68 | Guía completa de criaturas de Somundar > Estadísticas y Nivel de Vínculo |
+| 94 | Guía completa de criaturas de Somundar > Daño y Vitalidad |
+| 106 | Guía completa de criaturas de Somundar > Criterios de distribución de técnicas |
+| 130 | Guía completa de criaturas de Somundar > Contrapartes naturales y condición preprimordial (DEC-018) |
+| 149 | Guía completa de criaturas de Somundar > Orden del bestiario |
+| 163 | Guía completa de criaturas de Somundar > Capacidades del Vínculo |
+| 167 | Guía completa de criaturas de Somundar > 1. Brasal |
+| 185 | Guía completa de criaturas de Somundar > 1. Brasal > Capacidades del Vínculo |
+| 189 | Guía completa de criaturas de Somundar > 1. Brasal > Técnicas |
+| 191 | Guía completa de criaturas de Somundar > 1. Brasal > Técnicas > Aprende por nivel |
+| 209 | Guía completa de criaturas de Somundar > 1. Brasal > Técnicas > Aprende por entrenamiento |
+| 215 | Guía completa de criaturas de Somundar > 2. Dracendra |
+| 235 | Guía completa de criaturas de Somundar > 2. Dracendra > Capacidades del Vínculo |
+| 239 | Guía completa de criaturas de Somundar > 2. Dracendra > Técnicas |
+| 241 | Guía completa de criaturas de Somundar > 2. Dracendra > Técnicas > Aprende por nivel |
+| 264 | Guía completa de criaturas de Somundar > 2. Dracendra > Técnicas > Aprende por entrenamiento |
+| 274 | Guía completa de criaturas de Somundar > 3. Valdrakar |
+| 298 | Guía completa de criaturas de Somundar > 3. Valdrakar > Capacidades del Vínculo |
+| 312 | Guía completa de criaturas de Somundar > 3. Valdrakar > Técnicas |
+| 314 | Guía completa de criaturas de Somundar > 3. Valdrakar > Técnicas > Aprende por nivel |
+| 351 | Guía completa de criaturas de Somundar > 3. Valdrakar > Técnicas > Aprende por entrenamiento |
+| 376 | Guía completa de criaturas de Somundar > 4. Neril |
+| 394 | Guía completa de criaturas de Somundar > 4. Neril > Capacidades del Vínculo |
+| 398 | Guía completa de criaturas de Somundar > 4. Neril > Técnicas |
+| 400 | Guía completa de criaturas de Somundar > 4. Neril > Técnicas > Aprende por nivel |
+| 415 | Guía completa de criaturas de Somundar > 4. Neril > Técnicas > Aprende por entrenamiento |
+| 427 | Guía completa de criaturas de Somundar > 5. Talassar |
+| 445 | Guía completa de criaturas de Somundar > 5. Talassar > Capacidades del Vínculo |
+| 449 | Guía completa de criaturas de Somundar > 5. Talassar > Técnicas |
+| 451 | Guía completa de criaturas de Somundar > 5. Talassar > Técnicas > Aprende por nivel |
+| 470 | Guía completa de criaturas de Somundar > 5. Talassar > Técnicas > Aprende por entrenamiento |
+| 483 | Guía completa de criaturas de Somundar > 6. Maraviel |
+| 503 | Guía completa de criaturas de Somundar > 6. Maraviel > Capacidades del Vínculo |
+| 517 | Guía completa de criaturas de Somundar > 6. Maraviel > Técnicas |
+| 519 | Guía completa de criaturas de Somundar > 6. Maraviel > Técnicas > Aprende por nivel |
+| 545 | Guía completa de criaturas de Somundar > 6. Maraviel > Técnicas > Aprende por entrenamiento |
+| 571 | Guía completa de criaturas de Somundar > 7. Velarc |
+| 589 | Guía completa de criaturas de Somundar > 7. Velarc > Capacidades del Vínculo |
+| 593 | Guía completa de criaturas de Somundar > 7. Velarc > Técnicas |
+| 595 | Guía completa de criaturas de Somundar > 7. Velarc > Técnicas > Aprende por nivel |
+| 611 | Guía completa de criaturas de Somundar > 7. Velarc > Técnicas > Aprende por entrenamiento |
+| 622 | Guía completa de criaturas de Somundar > 8. Varemar |
+| 640 | Guía completa de criaturas de Somundar > 8. Varemar > Capacidades del Vínculo |
+| 644 | Guía completa de criaturas de Somundar > 8. Varemar > Técnicas |
+| 646 | Guía completa de criaturas de Somundar > 8. Varemar > Técnicas > Aprende por nivel |
+| 664 | Guía completa de criaturas de Somundar > 8. Varemar > Técnicas > Aprende por entrenamiento |
+| 679 | Guía completa de criaturas de Somundar > 9. Vercosalvi |
+| 699 | Guía completa de criaturas de Somundar > 9. Vercosalvi > Capacidades del Vínculo |
+| 713 | Guía completa de criaturas de Somundar > 9. Vercosalvi > Técnicas |
+| 715 | Guía completa de criaturas de Somundar > 9. Vercosalvi > Técnicas > Aprende por nivel |
+| 741 | Guía completa de criaturas de Somundar > 9. Vercosalvi > Técnicas > Aprende por entrenamiento |
+| 773 | Guía completa de criaturas de Somundar > 10. Gorim |
+| 791 | Guía completa de criaturas de Somundar > 10. Gorim > Capacidades del Vínculo |
+| 795 | Guía completa de criaturas de Somundar > 10. Gorim > Técnicas |
+| 797 | Guía completa de criaturas de Somundar > 10. Gorim > Técnicas > Aprende por nivel |
+| 810 | Guía completa de criaturas de Somundar > 10. Gorim > Técnicas > Aprende por entrenamiento |
+| 822 | Guía completa de criaturas de Somundar > 11. Targor |
+| 842 | Guía completa de criaturas de Somundar > 11. Targor > Capacidades del Vínculo |
+| 846 | Guía completa de criaturas de Somundar > 11. Targor > Técnicas |
+| 848 | Guía completa de criaturas de Somundar > 11. Targor > Técnicas > Aprende por nivel |
+| 868 | Guía completa de criaturas de Somundar > 11. Targor > Técnicas > Aprende por entrenamiento |
+| 883 | Guía completa de criaturas de Somundar > 12. Numegor |
+| 903 | Guía completa de criaturas de Somundar > 12. Numegor > Capacidades del Vínculo |
+| 917 | Guía completa de criaturas de Somundar > 12. Numegor > Técnicas |
+| 919 | Guía completa de criaturas de Somundar > 12. Numegor > Técnicas > Aprende por nivel |
+| 947 | Guía completa de criaturas de Somundar > 12. Numegor > Técnicas > Aprende por entrenamiento |
+| 977 | Guía completa de criaturas de Somundar > 13. Nimburu |
+| 995 | Guía completa de criaturas de Somundar > 13. Nimburu > Capacidades del Vínculo |
+| 999 | Guía completa de criaturas de Somundar > 13. Nimburu > Técnicas |
+| 1001 | Guía completa de criaturas de Somundar > 13. Nimburu > Técnicas > Aprende por nivel |
+| 1016 | Guía completa de criaturas de Somundar > 13. Nimburu > Técnicas > Aprende por entrenamiento |
+| 1025 | Guía completa de criaturas de Somundar > 14. Nimbaro |
+| 1043 | Guía completa de criaturas de Somundar > 14. Nimbaro > Capacidades del Vínculo |
+| 1047 | Guía completa de criaturas de Somundar > 14. Nimbaro > Técnicas |
+| 1049 | Guía completa de criaturas de Somundar > 14. Nimbaro > Técnicas > Aprende por nivel |
+| 1068 | Guía completa de criaturas de Somundar > 14. Nimbaro > Técnicas > Aprende por entrenamiento |
+| 1083 | Guía completa de criaturas de Somundar > 15. Nimburai |
+| 1103 | Guía completa de criaturas de Somundar > 15. Nimburai > Capacidades del Vínculo |
+| 1117 | Guía completa de criaturas de Somundar > 15. Nimburai > Técnicas |
+| 1119 | Guía completa de criaturas de Somundar > 15. Nimburai > Técnicas > Aprende por nivel |
+| 1145 | Guía completa de criaturas de Somundar > 15. Nimburai > Técnicas > Aprende por entrenamiento |
+| 1173 | Guía completa de criaturas de Somundar > 16. Zairu |
+| 1191 | Guía completa de criaturas de Somundar > 16. Zairu > Capacidades del Vínculo |
+| 1195 | Guía completa de criaturas de Somundar > 16. Zairu > Técnicas |
+| 1197 | Guía completa de criaturas de Somundar > 16. Zairu > Técnicas > Aprende por nivel |
+| 1212 | Guía completa de criaturas de Somundar > 16. Zairu > Técnicas > Aprende por entrenamiento |
+| 1220 | Guía completa de criaturas de Somundar > 17. Keraul |
+| 1238 | Guía completa de criaturas de Somundar > 17. Keraul > Capacidades del Vínculo |
+| 1242 | Guía completa de criaturas de Somundar > 17. Keraul > Técnicas |
+| 1244 | Guía completa de criaturas de Somundar > 17. Keraul > Técnicas > Aprende por nivel |
+| 1263 | Guía completa de criaturas de Somundar > 17. Keraul > Técnicas > Aprende por entrenamiento |
+| 1279 | Guía completa de criaturas de Somundar > 18. Nerakous |
+| 1299 | Guía completa de criaturas de Somundar > 18. Nerakous > Capacidades del Vínculo |
+| 1313 | Guía completa de criaturas de Somundar > 18. Nerakous > Técnicas |
+| 1315 | Guía completa de criaturas de Somundar > 18. Nerakous > Técnicas > Aprende por nivel |
+| 1342 | Guía completa de criaturas de Somundar > 18. Nerakous > Técnicas > Aprende por entrenamiento |
+| 1366 | Guía completa de criaturas de Somundar > 19. Nulem |
+| 1384 | Guía completa de criaturas de Somundar > 19. Nulem > Capacidades del Vínculo |
+| 1388 | Guía completa de criaturas de Somundar > 19. Nulem > Técnicas |
+| 1390 | Guía completa de criaturas de Somundar > 19. Nulem > Técnicas > Aprende por nivel |
+| 1405 | Guía completa de criaturas de Somundar > 19. Nulem > Técnicas > Aprende por entrenamiento |
+| 1418 | Guía completa de criaturas de Somundar > 20. Aureon |
+| 1436 | Guía completa de criaturas de Somundar > 20. Aureon > Capacidades del Vínculo |
+| 1440 | Guía completa de criaturas de Somundar > 20. Aureon > Técnicas |
+| 1442 | Guía completa de criaturas de Somundar > 20. Aureon > Técnicas > Aprende por nivel |
+| 1466 | Guía completa de criaturas de Somundar > 20. Aureon > Técnicas > Aprende por entrenamiento |
+| 1479 | Guía completa de criaturas de Somundar > 21. Archelia |
+| 1499 | Guía completa de criaturas de Somundar > 21. Archelia > Capacidades del Vínculo |
+| 1513 | Guía completa de criaturas de Somundar > 21. Archelia > Técnicas |
+| 1515 | Guía completa de criaturas de Somundar > 21. Archelia > Técnicas > Aprende por nivel |
+| 1548 | Guía completa de criaturas de Somundar > 21. Archelia > Técnicas > Aprende por entrenamiento |
+| 1579 | Guía completa de criaturas de Somundar > 22. Umbrín |
+| 1597 | Guía completa de criaturas de Somundar > 22. Umbrín > Capacidades del Vínculo |
+| 1601 | Guía completa de criaturas de Somundar > 22. Umbrín > Técnicas |
+| 1603 | Guía completa de criaturas de Somundar > 22. Umbrín > Técnicas > Aprende por nivel |
+| 1617 | Guía completa de criaturas de Somundar > 22. Umbrín > Técnicas > Aprende por entrenamiento |
+| 1628 | Guía completa de criaturas de Somundar > 23. Noctargo |
+| 1646 | Guía completa de criaturas de Somundar > 23. Noctargo > Capacidades del Vínculo |
+| 1650 | Guía completa de criaturas de Somundar > 23. Noctargo > Técnicas |
+| 1652 | Guía completa de criaturas de Somundar > 23. Noctargo > Técnicas > Aprende por nivel |
+| 1672 | Guía completa de criaturas de Somundar > 23. Noctargo > Técnicas > Aprende por entrenamiento |
+| 1688 | Guía completa de criaturas de Somundar > 24. Umbrafen |
+| 1708 | Guía completa de criaturas de Somundar > 24. Umbrafen > Capacidades del Vínculo |
+| 1722 | Guía completa de criaturas de Somundar > 24. Umbrafen > Técnicas |
+| 1724 | Guía completa de criaturas de Somundar > 24. Umbrafen > Técnicas > Aprende por nivel |
+| 1756 | Guía completa de criaturas de Somundar > 24. Umbrafen > Técnicas > Aprende por entrenamiento |
+| 1776 | Guía completa de criaturas de Somundar > 25. Broncian |
+| 1794 | Guía completa de criaturas de Somundar > 25. Broncian > Capacidades del Vínculo |
+| 1798 | Guía completa de criaturas de Somundar > 25. Broncian > Técnicas |
+| 1800 | Guía completa de criaturas de Somundar > 25. Broncian > Técnicas > Aprende por nivel |
+| 1813 | Guía completa de criaturas de Somundar > 25. Broncian > Técnicas > Aprende por entrenamiento |
+| 1823 | Guía completa de criaturas de Somundar > 26. Vetamur |
+| 1842 | Guía completa de criaturas de Somundar > 26. Vetamur > Capacidades del Vínculo |
+| 1848 | Guía completa de criaturas de Somundar > 26. Vetamur > Técnicas |
+| 1850 | Guía completa de criaturas de Somundar > 26. Vetamur > Técnicas > Aprende por nivel |
+| 1873 | Guía completa de criaturas de Somundar > 26. Vetamur > Técnicas > Aprende por entrenamiento |
+| 1891 | Guía completa de criaturas de Somundar > 27. Bráscajo |
+| 1909 | Guía completa de criaturas de Somundar > 27. Bráscajo > Capacidades del Vínculo |
+| 1913 | Guía completa de criaturas de Somundar > 27. Bráscajo > Técnicas |
+| 1915 | Guía completa de criaturas de Somundar > 27. Bráscajo > Técnicas > Aprende por nivel |
+| 1925 | Guía completa de criaturas de Somundar > 27. Bráscajo > Técnicas > Aprende por entrenamiento |
+| 1933 | Guía completa de criaturas de Somundar > 28. Cervolasto |
+| 1950 | Guía completa de criaturas de Somundar > 28. Cervolasto > Capacidades del Vínculo |
+| 1958 | Guía completa de criaturas de Somundar > 28. Cervolasto > Técnicas |
+| 1960 | Guía completa de criaturas de Somundar > 28. Cervolasto > Técnicas > Aprende por nivel |
+| 1979 | Guía completa de criaturas de Somundar > 28. Cervolasto > Técnicas > Aprende por entrenamiento |
+| 1998 | Guía completa de criaturas de Somundar > 29. Cauzarzas |
+| 2016 | Guía completa de criaturas de Somundar > 29. Cauzarzas > Capacidades del Vínculo |
+| 2020 | Guía completa de criaturas de Somundar > 29. Cauzarzas > Técnicas |
+| 2022 | Guía completa de criaturas de Somundar > 29. Cauzarzas > Técnicas > Aprende por nivel |
+| 2036 | Guía completa de criaturas de Somundar > 29. Cauzarzas > Técnicas > Aprende por entrenamiento |
+| 2043 | Guía completa de criaturas de Somundar > 30. Zarpiroza |
+| 2060 | Guía completa de criaturas de Somundar > 30. Zarpiroza > Capacidades del Vínculo |
+| 2066 | Guía completa de criaturas de Somundar > 30. Zarpiroza > Técnicas |
+| 2068 | Guía completa de criaturas de Somundar > 30. Zarpiroza > Técnicas > Aprende por nivel |
+| 2089 | Guía completa de criaturas de Somundar > 30. Zarpiroza > Técnicas > Aprende por entrenamiento |
+| 2103 | Guía completa de criaturas de Somundar > 31. Florain |
+| 2121 | Guía completa de criaturas de Somundar > 31. Florain > Capacidades del Vínculo |
+| 2125 | Guía completa de criaturas de Somundar > 31. Florain > Técnicas |
+| 2127 | Guía completa de criaturas de Somundar > 31. Florain > Técnicas > Aprende por nivel |
+| 2142 | Guía completa de criaturas de Somundar > 31. Florain > Técnicas > Aprende por entrenamiento |
+| 2152 | Guía completa de criaturas de Somundar > 32. Solandra |
+| 2169 | Guía completa de criaturas de Somundar > 32. Solandra > Capacidades del Vínculo |
+| 2177 | Guía completa de criaturas de Somundar > 32. Solandra > Técnicas |
+| 2179 | Guía completa de criaturas de Somundar > 32. Solandra > Técnicas > Aprende por nivel |
+| 2206 | Guía completa de criaturas de Somundar > 32. Solandra > Técnicas > Aprende por entrenamiento |
+| 2229 | Guía completa de criaturas de Somundar > 33. Ascuil |
+| 2247 | Guía completa de criaturas de Somundar > 33. Ascuil > Capacidades del Vínculo |
+| 2251 | Guía completa de criaturas de Somundar > 33. Ascuil > Técnicas |
+| 2253 | Guía completa de criaturas de Somundar > 33. Ascuil > Técnicas > Aprende por nivel |
+| 2266 | Guía completa de criaturas de Somundar > 33. Ascuil > Técnicas > Aprende por entrenamiento |
+| 2276 | Guía completa de criaturas de Somundar > 34. Aurascuil |
+| 2293 | Guía completa de criaturas de Somundar > 34. Aurascuil > Capacidades del Vínculo |
+| 2301 | Guía completa de criaturas de Somundar > 34. Aurascuil > Técnicas |
+| 2303 | Guía completa de criaturas de Somundar > 34. Aurascuil > Técnicas > Aprende por nivel |
+| 2326 | Guía completa de criaturas de Somundar > 34. Aurascuil > Técnicas > Aprende por entrenamiento |
+| 2344 | Guía completa de criaturas de Somundar > 35. Pantarin |
+| 2362 | Guía completa de criaturas de Somundar > 35. Pantarin > Capacidades del Vínculo |
+| 2366 | Guía completa de criaturas de Somundar > 35. Pantarin > Técnicas |
+| 2368 | Guía completa de criaturas de Somundar > 35. Pantarin > Técnicas > Aprende por nivel |
+| 2376 | Guía completa de criaturas de Somundar > 35. Pantarin > Técnicas > Aprende por entrenamiento |
+| 2388 | Guía completa de criaturas de Somundar > 36. Darnalo |
+| 2405 | Guía completa de criaturas de Somundar > 36. Darnalo > Capacidades del Vínculo |
+| 2411 | Guía completa de criaturas de Somundar > 36. Darnalo > Técnicas |
+| 2413 | Guía completa de criaturas de Somundar > 36. Darnalo > Técnicas > Aprende por nivel |
+| 2430 | Guía completa de criaturas de Somundar > 36. Darnalo > Técnicas > Aprende por entrenamiento |
+| 2450 | Guía completa de criaturas de Somundar > 37. Juncel |
+| 2468 | Guía completa de criaturas de Somundar > 37. Juncel > Capacidades del Vínculo |
+| 2472 | Guía completa de criaturas de Somundar > 37. Juncel > Técnicas |
+| 2474 | Guía completa de criaturas de Somundar > 37. Juncel > Técnicas > Aprende por nivel |
+| 2486 | Guía completa de criaturas de Somundar > 37. Juncel > Técnicas > Aprende por entrenamiento |
+| 2499 | Guía completa de criaturas de Somundar > 38. Batrioma |
+| 2516 | Guía completa de criaturas de Somundar > 38. Batrioma > Capacidades del Vínculo |
+| 2522 | Guía completa de criaturas de Somundar > 38. Batrioma > Técnicas |
+| 2524 | Guía completa de criaturas de Somundar > 38. Batrioma > Técnicas > Aprende por nivel |
+| 2547 | Guía completa de criaturas de Somundar > 38. Batrioma > Técnicas > Aprende por entrenamiento |
+| 2565 | Guía completa de criaturas de Somundar > 39. Brumel |
+| 2583 | Guía completa de criaturas de Somundar > 39. Brumel > Capacidades del Vínculo |
+| 2587 | Guía completa de criaturas de Somundar > 39. Brumel > Técnicas |
+| 2589 | Guía completa de criaturas de Somundar > 39. Brumel > Técnicas > Aprende por nivel |
+| 2599 | Guía completa de criaturas de Somundar > 39. Brumel > Técnicas > Aprende por entrenamiento |
+| 2609 | Guía completa de criaturas de Somundar > 40. Belusamunda |
+| 2626 | Guía completa de criaturas de Somundar > 40. Belusamunda > Capacidades del Vínculo |
+| 2634 | Guía completa de criaturas de Somundar > 40. Belusamunda > Técnicas |
+| 2636 | Guía completa de criaturas de Somundar > 40. Belusamunda > Técnicas > Aprende por nivel |
+| 2653 | Guía completa de criaturas de Somundar > 40. Belusamunda > Técnicas > Aprende por entrenamiento |
+| 2674 | Guía completa de criaturas de Somundar > 41. Linganui |
+| 2692 | Guía completa de criaturas de Somundar > 41. Linganui > Capacidades del Vínculo |
+| 2696 | Guía completa de criaturas de Somundar > 41. Linganui > Técnicas |
+| 2698 | Guía completa de criaturas de Somundar > 41. Linganui > Técnicas > Aprende por nivel |
+| 2709 | Guía completa de criaturas de Somundar > 41. Linganui > Técnicas > Aprende por entrenamiento |
+| 2718 | Guía completa de criaturas de Somundar > 42. Fulguilla |
+| 2735 | Guía completa de criaturas de Somundar > 42. Fulguilla > Capacidades del Vínculo |
+| 2743 | Guía completa de criaturas de Somundar > 42. Fulguilla > Técnicas |
+| 2745 | Guía completa de criaturas de Somundar > 42. Fulguilla > Técnicas > Aprende por nivel |
+| 2761 | Guía completa de criaturas de Somundar > 42. Fulguilla > Técnicas > Aprende por entrenamiento |
+| 2775 | Guía completa de criaturas de Somundar > 43. Brotalí |
+| 2793 | Guía completa de criaturas de Somundar > 43. Brotalí > Capacidades del Vínculo |
+| 2797 | Guía completa de criaturas de Somundar > 43. Brotalí > Técnicas |
+| 2799 | Guía completa de criaturas de Somundar > 43. Brotalí > Técnicas > Aprende por nivel |
+| 2808 | Guía completa de criaturas de Somundar > 43. Brotalí > Técnicas > Aprende por entrenamiento |
+| 2816 | Guía completa de criaturas de Somundar > 44. Rizabal |
+| 2833 | Guía completa de criaturas de Somundar > 44. Rizabal > Capacidades del Vínculo |
+| 2841 | Guía completa de criaturas de Somundar > 44. Rizabal > Técnicas |
+| 2843 | Guía completa de criaturas de Somundar > 44. Rizabal > Técnicas > Aprende por nivel |
+| 2861 | Guía completa de criaturas de Somundar > 44. Rizabal > Técnicas > Aprende por entrenamiento |
+| 2881 | Guía completa de criaturas de Somundar > 45. Camalín |
+| 2899 | Guía completa de criaturas de Somundar > 45. Camalín > Capacidades del Vínculo |
+| 2903 | Guía completa de criaturas de Somundar > 45. Camalín > Técnicas |
+| 2905 | Guía completa de criaturas de Somundar > 45. Camalín > Técnicas > Aprende por nivel |
+| 2917 | Guía completa de criaturas de Somundar > 45. Camalín > Técnicas > Aprende por entrenamiento |
+| 2927 | Guía completa de criaturas de Somundar > 46. Camabara |
+| 2944 | Guía completa de criaturas de Somundar > 46. Camabara > Capacidades del Vínculo |
+| 2950 | Guía completa de criaturas de Somundar > 46. Camabara > Técnicas |
+| 2952 | Guía completa de criaturas de Somundar > 46. Camabara > Técnicas > Aprende por nivel |
+| 2972 | Guía completa de criaturas de Somundar > 46. Camabara > Técnicas > Aprende por entrenamiento |
+| 2996 | Guía completa de criaturas de Somundar > 47. Sonderir |
+| 3014 | Guía completa de criaturas de Somundar > 47. Sonderir > Capacidades del Vínculo |
+| 3018 | Guía completa de criaturas de Somundar > 47. Sonderir > Técnicas |
+| 3020 | Guía completa de criaturas de Somundar > 47. Sonderir > Técnicas > Aprende por nivel |
+| 3030 | Guía completa de criaturas de Somundar > 47. Sonderir > Técnicas > Aprende por entrenamiento |
+| 3040 | Guía completa de criaturas de Somundar > 48. Nerponterre |
+| 3057 | Guía completa de criaturas de Somundar > 48. Nerponterre > Capacidades del Vínculo |
+| 3069 | Guía completa de criaturas de Somundar > 48. Nerponterre > Técnicas |
+| 3071 | Guía completa de criaturas de Somundar > 48. Nerponterre > Técnicas > Aprende por nivel |
+| 3087 | Guía completa de criaturas de Somundar > 48. Nerponterre > Técnicas > Aprende por entrenamiento |
+| 3112 | Guía completa de criaturas de Somundar > 49. Rolfel |
+| 3130 | Guía completa de criaturas de Somundar > 49. Rolfel > Capacidades del Vínculo |
+| 3134 | Guía completa de criaturas de Somundar > 49. Rolfel > Técnicas |
+| 3136 | Guía completa de criaturas de Somundar > 49. Rolfel > Técnicas > Aprende por nivel |
+| 3150 | Guía completa de criaturas de Somundar > 49. Rolfel > Técnicas > Aprende por entrenamiento |
+| 3161 | Guía completa de criaturas de Somundar > 50. Flarosol |
+| 3178 | Guía completa de criaturas de Somundar > 50. Flarosol > Capacidades del Vínculo |
+| 3192 | Guía completa de criaturas de Somundar > 50. Flarosol > Técnicas |
+| 3194 | Guía completa de criaturas de Somundar > 50. Flarosol > Técnicas > Aprende por nivel |
+| 3217 | Guía completa de criaturas de Somundar > 50. Flarosol > Técnicas > Aprende por entrenamiento |
+| 3239 | Guía completa de criaturas de Somundar > 51. Estapel |
+| 3260 | Guía completa de criaturas de Somundar > 51. Estapel > Capacidades del Vínculo |
+| 3264 | Guía completa de criaturas de Somundar > 51. Estapel > Técnicas |
+| 3266 | Guía completa de criaturas de Somundar > 51. Estapel > Técnicas > Aprende por nivel |
+| 3283 | Guía completa de criaturas de Somundar > 51. Estapel > Técnicas > Aprende por entrenamiento |
+| 3294 | Guía completa de criaturas de Somundar > 52. Raflegor |
+| 3314 | Guía completa de criaturas de Somundar > 52. Raflegor > Capacidades del Vínculo |
+| 3324 | Guía completa de criaturas de Somundar > 52. Raflegor > Técnicas |
+| 3326 | Guía completa de criaturas de Somundar > 52. Raflegor > Técnicas > Aprende por nivel |
+| 3353 | Guía completa de criaturas de Somundar > 52. Raflegor > Técnicas > Aprende por entrenamiento |
+| 3373 | Guía completa de criaturas de Somundar > 53. Zeropid |
+| 3391 | Guía completa de criaturas de Somundar > 53. Zeropid > Capacidades del Vínculo |
+| 3395 | Guía completa de criaturas de Somundar > 53. Zeropid > Técnicas |
+| 3397 | Guía completa de criaturas de Somundar > 53. Zeropid > Técnicas > Aprende por nivel |
+| 3410 | Guía completa de criaturas de Somundar > 53. Zeropid > Técnicas > Aprende por entrenamiento |
+| 3417 | Guía completa de criaturas de Somundar > 54. Musgarma |
+| 3434 | Guía completa de criaturas de Somundar > 54. Musgarma > Capacidades del Vínculo |
+| 3442 | Guía completa de criaturas de Somundar > 54. Musgarma > Técnicas |
+| 3444 | Guía completa de criaturas de Somundar > 54. Musgarma > Técnicas > Aprende por nivel |
+| 3466 | Guía completa de criaturas de Somundar > 54. Musgarma > Técnicas > Aprende por entrenamiento |
+| 3482 | Guía completa de criaturas de Somundar > 55. Nipto |
+| 3500 | Guía completa de criaturas de Somundar > 55. Nipto > Capacidades del Vínculo |
+| 3504 | Guía completa de criaturas de Somundar > 55. Nipto > Técnicas |
+| 3506 | Guía completa de criaturas de Somundar > 55. Nipto > Técnicas > Aprende por nivel |
+| 3519 | Guía completa de criaturas de Somundar > 55. Nipto > Técnicas > Aprende por entrenamiento |
+| 3529 | Guía completa de criaturas de Somundar > 56. Palmatagma |
+| 3546 | Guía completa de criaturas de Somundar > 56. Palmatagma > Capacidades del Vínculo |
+| 3560 | Guía completa de criaturas de Somundar > 56. Palmatagma > Técnicas |
+| 3562 | Guía completa de criaturas de Somundar > 56. Palmatagma > Técnicas > Aprende por nivel |
+| 3584 | Guía completa de criaturas de Somundar > 56. Palmatagma > Técnicas > Aprende por entrenamiento |
+| 3599 | Guía completa de criaturas de Somundar > 57. Ofelito |
+| 3617 | Guía completa de criaturas de Somundar > 57. Ofelito > Capacidades del Vínculo |
+| 3621 | Guía completa de criaturas de Somundar > 57. Ofelito > Técnicas |
+| 3623 | Guía completa de criaturas de Somundar > 57. Ofelito > Técnicas > Aprende por nivel |
+| 3636 | Guía completa de criaturas de Somundar > 57. Ofelito > Técnicas > Aprende por entrenamiento |
+| 3646 | Guía completa de criaturas de Somundar > 58. Litófis |
+| 3663 | Guía completa de criaturas de Somundar > 58. Litófis > Capacidades del Vínculo |
+| 3669 | Guía completa de criaturas de Somundar > 58. Litófis > Técnicas |
+| 3671 | Guía completa de criaturas de Somundar > 58. Litófis > Técnicas > Aprende por nivel |
+| 3692 | Guía completa de criaturas de Somundar > 58. Litófis > Técnicas > Aprende por entrenamiento |
+| 3708 | Guía completa de criaturas de Somundar > 59. Zercual |
+| 3726 | Guía completa de criaturas de Somundar > 59. Zercual > Capacidades del Vínculo |
+| 3730 | Guía completa de criaturas de Somundar > 59. Zercual > Técnicas |
+| 3732 | Guía completa de criaturas de Somundar > 59. Zercual > Técnicas > Aprende por nivel |
+| 3741 | Guía completa de criaturas de Somundar > 59. Zercual > Técnicas > Aprende por entrenamiento |
+| 3751 | Guía completa de criaturas de Somundar > 60. Luminax |
+| 3768 | Guía completa de criaturas de Somundar > 60. Luminax > Capacidades del Vínculo |
+| 3774 | Guía completa de criaturas de Somundar > 60. Luminax > Técnicas |
+| 3776 | Guía completa de criaturas de Somundar > 60. Luminax > Técnicas > Aprende por nivel |
+| 3793 | Guía completa de criaturas de Somundar > 60. Luminax > Técnicas > Aprende por entrenamiento |
+| 3813 | Guía completa de criaturas de Somundar > 61. Álverin |
+| 3831 | Guía completa de criaturas de Somundar > 61. Álverin > Capacidades del Vínculo |
+| 3835 | Guía completa de criaturas de Somundar > 61. Álverin > Técnicas |
+| 3837 | Guía completa de criaturas de Somundar > 61. Álverin > Técnicas > Aprende por nivel |
+| 3846 | Guía completa de criaturas de Somundar > 61. Álverin > Técnicas > Aprende por entrenamiento |
+| 3853 | Guía completa de criaturas de Somundar > 62. Torvalán |
+| 3870 | Guía completa de criaturas de Somundar > 62. Torvalán > Capacidades del Vínculo |
+| 3878 | Guía completa de criaturas de Somundar > 62. Torvalán > Técnicas |
+| 3880 | Guía completa de criaturas de Somundar > 62. Torvalán > Técnicas > Aprende por nivel |
+| 3898 | Guía completa de criaturas de Somundar > 62. Torvalán > Técnicas > Aprende por entrenamiento |
+| 3911 | Guía completa de criaturas de Somundar > 63. Lenipon |
+| 3929 | Guía completa de criaturas de Somundar > 63. Lenipon > Capacidades del Vínculo |
+| 3933 | Guía completa de criaturas de Somundar > 63. Lenipon > Técnicas |
+| 3935 | Guía completa de criaturas de Somundar > 63. Lenipon > Técnicas > Aprende por nivel |
+| 3944 | Guía completa de criaturas de Somundar > 63. Lenipon > Técnicas > Aprende por entrenamiento |
+| 3952 | Guía completa de criaturas de Somundar > 64. Verdálula |
+| 3969 | Guía completa de criaturas de Somundar > 64. Verdálula > Capacidades del Vínculo |
+| 3977 | Guía completa de criaturas de Somundar > 64. Verdálula > Técnicas |
+| 3979 | Guía completa de criaturas de Somundar > 64. Verdálula > Técnicas > Aprende por nivel |
+| 3995 | Guía completa de criaturas de Somundar > 64. Verdálula > Técnicas > Aprende por entrenamiento |
+| 4013 | Guía completa de criaturas de Somundar > 65. Cirrín |
+| 4031 | Guía completa de criaturas de Somundar > 65. Cirrín > Capacidades del Vínculo |
+| 4035 | Guía completa de criaturas de Somundar > 65. Cirrín > Técnicas |
+| 4037 | Guía completa de criaturas de Somundar > 65. Cirrín > Técnicas > Aprende por nivel |
+| 4048 | Guía completa de criaturas de Somundar > 65. Cirrín > Técnicas > Aprende por entrenamiento |
+| 4059 | Guía completa de criaturas de Somundar > 66. Zanolah |
+| 4076 | Guía completa de criaturas de Somundar > 66. Zanolah > Capacidades del Vínculo |
+| 4082 | Guía completa de criaturas de Somundar > 66. Zanolah > Técnicas |
+| 4084 | Guía completa de criaturas de Somundar > 66. Zanolah > Técnicas > Aprende por nivel |
+| 4102 | Guía completa de criaturas de Somundar > 66. Zanolah > Técnicas > Aprende por entrenamiento |
+| 4122 | Guía completa de criaturas de Somundar > 67. Curmin |
+| 4140 | Guía completa de criaturas de Somundar > 67. Curmin > Capacidades del Vínculo |
+| 4144 | Guía completa de criaturas de Somundar > 67. Curmin > Técnicas |
+| 4146 | Guía completa de criaturas de Somundar > 67. Curmin > Técnicas > Aprende por nivel |
+| 4157 | Guía completa de criaturas de Somundar > 67. Curmin > Técnicas > Aprende por entrenamiento |
+| 4168 | Guía completa de criaturas de Somundar > 68. Noctivelo |
+| 4185 | Guía completa de criaturas de Somundar > 68. Noctivelo > Capacidades del Vínculo |
+| 4193 | Guía completa de criaturas de Somundar > 68. Noctivelo > Técnicas |
+| 4195 | Guía completa de criaturas de Somundar > 68. Noctivelo > Técnicas > Aprende por nivel |
+| 4213 | Guía completa de criaturas de Somundar > 68. Noctivelo > Técnicas > Aprende por entrenamiento |
+| 4236 | Guía completa de criaturas de Somundar > 69. Fulmus |
+| 4254 | Guía completa de criaturas de Somundar > 69. Fulmus > Capacidades del Vínculo |
+| 4258 | Guía completa de criaturas de Somundar > 69. Fulmus > Técnicas |
+| 4260 | Guía completa de criaturas de Somundar > 69. Fulmus > Técnicas > Aprende por nivel |
+| 4272 | Guía completa de criaturas de Somundar > 69. Fulmus > Técnicas > Aprende por entrenamiento |
+| 4279 | Guía completa de criaturas de Somundar > 70. Centelox |
+| 4296 | Guía completa de criaturas de Somundar > 70. Centelox > Capacidades del Vínculo |
+| 4304 | Guía completa de criaturas de Somundar > 70. Centelox > Técnicas |
+| 4306 | Guía completa de criaturas de Somundar > 70. Centelox > Técnicas > Aprende por nivel |
+| 4325 | Guía completa de criaturas de Somundar > 70. Centelox > Técnicas > Aprende por entrenamiento |
+| 4338 | Guía completa de criaturas de Somundar > 71. Pardochis |
+| 4356 | Guía completa de criaturas de Somundar > 71. Pardochis > Capacidades del Vínculo |
+| 4360 | Guía completa de criaturas de Somundar > 71. Pardochis > Técnicas |
+| 4362 | Guía completa de criaturas de Somundar > 71. Pardochis > Técnicas > Aprende por nivel |
+| 4373 | Guía completa de criaturas de Somundar > 71. Pardochis > Técnicas > Aprende por entrenamiento |
+| 4380 | Guía completa de criaturas de Somundar > 72. Fulgurom |
+| 4397 | Guía completa de criaturas de Somundar > 72. Fulgurom > Capacidades del Vínculo |
+| 4405 | Guía completa de criaturas de Somundar > 72. Fulgurom > Técnicas |
+| 4407 | Guía completa de criaturas de Somundar > 72. Fulgurom > Técnicas > Aprende por nivel |
+| 4427 | Guía completa de criaturas de Somundar > 72. Fulgurom > Técnicas > Aprende por entrenamiento |
+| 4446 | Guía completa de criaturas de Somundar > 73. Zulpin |
+| 4464 | Guía completa de criaturas de Somundar > 73. Zulpin > Capacidades del Vínculo |
+| 4468 | Guía completa de criaturas de Somundar > 73. Zulpin > Técnicas |
+| 4470 | Guía completa de criaturas de Somundar > 73. Zulpin > Técnicas > Aprende por nivel |
+| 4479 | Guía completa de criaturas de Somundar > 73. Zulpin > Técnicas > Aprende por entrenamiento |
+| 4487 | Guía completa de criaturas de Somundar > 74. Valdoroi |
+| 4504 | Guía completa de criaturas de Somundar > 74. Valdoroi > Capacidades del Vínculo |
+| 4510 | Guía completa de criaturas de Somundar > 74. Valdoroi > Técnicas |
+| 4512 | Guía completa de criaturas de Somundar > 74. Valdoroi > Técnicas > Aprende por nivel |
+| 4529 | Guía completa de criaturas de Somundar > 74. Valdoroi > Técnicas > Aprende por entrenamiento |
+| 4548 | Guía completa de criaturas de Somundar > 75. Noxilo |
+| 4566 | Guía completa de criaturas de Somundar > 75. Noxilo > Capacidades del Vínculo |
+| 4570 | Guía completa de criaturas de Somundar > 75. Noxilo > Técnicas |
+| 4572 | Guía completa de criaturas de Somundar > 75. Noxilo > Técnicas > Aprende por nivel |
+| 4587 | Guía completa de criaturas de Somundar > 75. Noxilo > Técnicas > Aprende por entrenamiento |
+| 4599 | Guía completa de criaturas de Somundar > 76. Bramentor |
+| 4616 | Guía completa de criaturas de Somundar > 76. Bramentor > Capacidades del Vínculo |
+| 4624 | Guía completa de criaturas de Somundar > 76. Bramentor > Técnicas |
+| 4626 | Guía completa de criaturas de Somundar > 76. Bramentor > Técnicas > Aprende por nivel |
+| 4650 | Guía completa de criaturas de Somundar > 76. Bramentor > Técnicas > Aprende por entrenamiento |
+| 4675 | Guía completa de criaturas de Somundar > 77. Lucilo |
+| 4693 | Guía completa de criaturas de Somundar > 77. Lucilo > Capacidades del Vínculo |
+| 4697 | Guía completa de criaturas de Somundar > 77. Lucilo > Técnicas |
+| 4699 | Guía completa de criaturas de Somundar > 77. Lucilo > Técnicas > Aprende por nivel |
+| 4708 | Guía completa de criaturas de Somundar > 77. Lucilo > Técnicas > Aprende por entrenamiento |
+| 4721 | Guía completa de criaturas de Somundar > 78. Heliacris |
+| 4738 | Guía completa de criaturas de Somundar > 78. Heliacris > Capacidades del Vínculo |
+| 4746 | Guía completa de criaturas de Somundar > 78. Heliacris > Técnicas |
+| 4748 | Guía completa de criaturas de Somundar > 78. Heliacris > Técnicas > Aprende por nivel |
+| 4767 | Guía completa de criaturas de Somundar > 78. Heliacris > Técnicas > Aprende por entrenamiento |
+| 4787 | Guía completa de criaturas de Somundar > 79. Irisela |
+| 4805 | Guía completa de criaturas de Somundar > 79. Irisela > Capacidades del Vínculo |
+| 4809 | Guía completa de criaturas de Somundar > 79. Irisela > Técnicas |
+| 4811 | Guía completa de criaturas de Somundar > 79. Irisela > Técnicas > Aprende por nivel |
+| 4820 | Guía completa de criaturas de Somundar > 79. Irisela > Técnicas > Aprende por entrenamiento |
+| 4830 | Guía completa de criaturas de Somundar > 80. Halaria |
+| 4847 | Guía completa de criaturas de Somundar > 80. Halaria > Capacidades del Vínculo |
+| 4853 | Guía completa de criaturas de Somundar > 80. Halaria > Técnicas |
+| 4855 | Guía completa de criaturas de Somundar > 80. Halaria > Técnicas > Aprende por nivel |
+| 4871 | Guía completa de criaturas de Somundar > 80. Halaria > Técnicas > Aprende por entrenamiento |
+| 4891 | Guía completa de criaturas de Somundar > 81. Pelnir |
+| 4909 | Guía completa de criaturas de Somundar > 81. Pelnir > Capacidades del Vínculo |
+| 4913 | Guía completa de criaturas de Somundar > 81. Pelnir > Técnicas |
+| 4915 | Guía completa de criaturas de Somundar > 81. Pelnir > Técnicas > Aprende por nivel |
+| 4926 | Guía completa de criaturas de Somundar > 81. Pelnir > Técnicas > Aprende por entrenamiento |
+| 4939 | Guía completa de criaturas de Somundar > 82. Zularem |
+| 4956 | Guía completa de criaturas de Somundar > 82. Zularem > Capacidades del Vínculo |
+| 4962 | Guía completa de criaturas de Somundar > 82. Zularem > Técnicas |
+| 4964 | Guía completa de criaturas de Somundar > 82. Zularem > Técnicas > Aprende por nivel |
+| 4985 | Guía completa de criaturas de Somundar > 82. Zularem > Técnicas > Aprende por entrenamiento |
+| 5007 | Guía completa de criaturas de Somundar > 83. Vitrel |
+| 5025 | Guía completa de criaturas de Somundar > 83. Vitrel > Capacidades del Vínculo |
+| 5029 | Guía completa de criaturas de Somundar > 83. Vitrel > Técnicas |
+| 5031 | Guía completa de criaturas de Somundar > 83. Vitrel > Técnicas > Aprende por nivel |
+| 5046 | Guía completa de criaturas de Somundar > 83. Vitrel > Técnicas > Aprende por entrenamiento |
+| 5062 | Guía completa de criaturas de Somundar > 84. Talifano |
+| 5079 | Guía completa de criaturas de Somundar > 84. Talifano > Capacidades del Vínculo |
+| 5087 | Guía completa de criaturas de Somundar > 84. Talifano > Técnicas |
+| 5089 | Guía completa de criaturas de Somundar > 84. Talifano > Técnicas > Aprende por nivel |
+| 5117 | Guía completa de criaturas de Somundar > 84. Talifano > Técnicas > Aprende por entrenamiento |
+| 5145 | Guía completa de criaturas de Somundar > 85. Bural |
+| 5163 | Guía completa de criaturas de Somundar > 85. Bural > Capacidades del Vínculo |
+| 5167 | Guía completa de criaturas de Somundar > 85. Bural > Técnicas |
+| 5169 | Guía completa de criaturas de Somundar > 85. Bural > Técnicas > Aprende por nivel |
+| 5183 | Guía completa de criaturas de Somundar > 85. Bural > Técnicas > Aprende por entrenamiento |
+| 5195 | Guía completa de criaturas de Somundar > 86. Leucauro |
+| 5212 | Guía completa de criaturas de Somundar > 86. Leucauro > Capacidades del Vínculo |
+| 5220 | Guía completa de criaturas de Somundar > 86. Leucauro > Técnicas |
+| 5222 | Guía completa de criaturas de Somundar > 86. Leucauro > Técnicas > Aprende por nivel |
+| 5241 | Guía completa de criaturas de Somundar > 86. Leucauro > Técnicas > Aprende por entrenamiento |
+| 5259 | Guía completa de criaturas de Somundar > 87. Murrín |
+| 5277 | Guía completa de criaturas de Somundar > 87. Murrín > Capacidades del Vínculo |
+| 5281 | Guía completa de criaturas de Somundar > 87. Murrín > Técnicas |
+| 5283 | Guía completa de criaturas de Somundar > 87. Murrín > Técnicas > Aprende por nivel |
+| 5296 | Guía completa de criaturas de Somundar > 87. Murrín > Técnicas > Aprende por entrenamiento |
+| 5303 | Guía completa de criaturas de Somundar > 88. Palutra |
+| 5320 | Guía completa de criaturas de Somundar > 88. Palutra > Capacidades del Vínculo |
+| 5326 | Guía completa de criaturas de Somundar > 88. Palutra > Técnicas |
+| 5328 | Guía completa de criaturas de Somundar > 88. Palutra > Técnicas > Aprende por nivel |
+| 5351 | Guía completa de criaturas de Somundar > 88. Palutra > Técnicas > Aprende por entrenamiento |
+| 5367 | Guía completa de criaturas de Somundar > 89. Velín |
+| 5385 | Guía completa de criaturas de Somundar > 89. Velín > Capacidades del Vínculo |
+| 5389 | Guía completa de criaturas de Somundar > 89. Velín > Técnicas |
+| 5391 | Guía completa de criaturas de Somundar > 89. Velín > Técnicas > Aprende por nivel |
+| 5401 | Guía completa de criaturas de Somundar > 89. Velín > Técnicas > Aprende por entrenamiento |
+| 5412 | Guía completa de criaturas de Somundar > 90. Lacumbra |
+| 5429 | Guía completa de criaturas de Somundar > 90. Lacumbra > Capacidades del Vínculo |
+| 5437 | Guía completa de criaturas de Somundar > 90. Lacumbra > Técnicas |
+| 5439 | Guía completa de criaturas de Somundar > 90. Lacumbra > Técnicas > Aprende por nivel |
+| 5454 | Guía completa de criaturas de Somundar > 90. Lacumbra > Técnicas > Aprende por entrenamiento |
+| 5475 | Guía completa de criaturas de Somundar > 91. Calánima |
+| 5493 | Guía completa de criaturas de Somundar > 91. Calánima > Capacidades del Vínculo |
+| 5497 | Guía completa de criaturas de Somundar > 91. Calánima > Técnicas |
+| 5499 | Guía completa de criaturas de Somundar > 91. Calánima > Técnicas > Aprende por nivel |
+| 5509 | Guía completa de criaturas de Somundar > 91. Calánima > Técnicas > Aprende por entrenamiento |
+| 5519 | Guía completa de criaturas de Somundar > 92. Calignis |
+| 5536 | Guía completa de criaturas de Somundar > 92. Calignis > Capacidades del Vínculo |
+| 5542 | Guía completa de criaturas de Somundar > 92. Calignis > Técnicas |
+| 5544 | Guía completa de criaturas de Somundar > 92. Calignis > Técnicas > Aprende por nivel |
+| 5559 | Guía completa de criaturas de Somundar > 92. Calignis > Técnicas > Aprende por entrenamiento |
+| 5580 | Guía completa de criaturas de Somundar > 93. Kairil |
+| 5600 | Guía completa de criaturas de Somundar > 93. Kairil > Capacidades del Vínculo |
+| 5604 | Guía completa de criaturas de Somundar > 93. Kairil > Técnicas |
+| 5606 | Guía completa de criaturas de Somundar > 93. Kairil > Técnicas > Aprende por nivel |
+| 5620 | Guía completa de criaturas de Somundar > 93. Kairil > Técnicas > Aprende por entrenamiento |
+| 5629 | Guía completa de criaturas de Somundar > 94. Kairomar |
+| 5649 | Guía completa de criaturas de Somundar > 94. Kairomar > Capacidades del Vínculo |
+| 5653 | Guía completa de criaturas de Somundar > 94. Kairomar > Técnicas |
+| 5655 | Guía completa de criaturas de Somundar > 94. Kairomar > Técnicas > Aprende por nivel |
+| 5678 | Guía completa de criaturas de Somundar > 94. Kairomar > Técnicas > Aprende por entrenamiento |
+| 5691 | Guía completa de criaturas de Somundar > 95. Kairathor |
+| 5713 | Guía completa de criaturas de Somundar > 95. Kairathor > Capacidades del Vínculo |
+| 5729 | Guía completa de criaturas de Somundar > 95. Kairathor > Técnicas |
+| 5731 | Guía completa de criaturas de Somundar > 95. Kairathor > Técnicas > Aprende por nivel |
+| 5759 | Guía completa de criaturas de Somundar > 95. Kairathor > Técnicas > Aprende por entrenamiento |
+| 5774 | Guía completa de criaturas de Somundar > 96. Lurigan |
+| 5792 | Guía completa de criaturas de Somundar > 96. Lurigan > Capacidades del Vínculo |
+| 5796 | Guía completa de criaturas de Somundar > 96. Lurigan > Técnicas |
+| 5798 | Guía completa de criaturas de Somundar > 96. Lurigan > Técnicas > Aprende por nivel |
+| 5810 | Guía completa de criaturas de Somundar > 96. Lurigan > Técnicas > Aprende por entrenamiento |
+| 5823 | Guía completa de criaturas de Somundar > 97. Pelaskos |
+| 5841 | Guía completa de criaturas de Somundar > 97. Pelaskos > Capacidades del Vínculo |
+| 5845 | Guía completa de criaturas de Somundar > 97. Pelaskos > Técnicas |
+| 5847 | Guía completa de criaturas de Somundar > 97. Pelaskos > Técnicas > Aprende por nivel |
+| 5864 | Guía completa de criaturas de Somundar > 97. Pelaskos > Técnicas > Aprende por entrenamiento |
+| 5876 | Guía completa de criaturas de Somundar > 98. Pelagón |
+| 5893 | Guía completa de criaturas de Somundar > 98. Pelagón > Capacidades del Vínculo |
+| 5903 | Guía completa de criaturas de Somundar > 98. Pelagón > Técnicas |
+| 5905 | Guía completa de criaturas de Somundar > 98. Pelagón > Técnicas > Aprende por nivel |
+| 5924 | Guía completa de criaturas de Somundar > 98. Pelagón > Técnicas > Aprende por entrenamiento |
+| 5947 | Guía completa de criaturas de Somundar > 99. Dalgoni |
+| 5965 | Guía completa de criaturas de Somundar > 99. Dalgoni > Capacidades del Vínculo |
+| 5969 | Guía completa de criaturas de Somundar > 99. Dalgoni > Técnicas |
+| 5971 | Guía completa de criaturas de Somundar > 99. Dalgoni > Técnicas > Aprende por nivel |
+| 5981 | Guía completa de criaturas de Somundar > 99. Dalgoni > Técnicas > Aprende por entrenamiento |
+| 5995 | Guía completa de criaturas de Somundar > 100. Copolusa |
+| 6013 | Guía completa de criaturas de Somundar > 100. Copolusa > Capacidades del Vínculo |
+| 6017 | Guía completa de criaturas de Somundar > 100. Copolusa > Técnicas |
+| 6019 | Guía completa de criaturas de Somundar > 100. Copolusa > Técnicas > Aprende por nivel |
+| 6035 | Guía completa de criaturas de Somundar > 100. Copolusa > Técnicas > Aprende por entrenamiento |
+| 6058 | Guía completa de criaturas de Somundar > 101. Velaflora |
+| 6075 | Guía completa de criaturas de Somundar > 101. Velaflora > Capacidades del Vínculo |
+| 6085 | Guía completa de criaturas de Somundar > 101. Velaflora > Técnicas |
+| 6087 | Guía completa de criaturas de Somundar > 101. Velaflora > Técnicas > Aprende por nivel |
+| 6105 | Guía completa de criaturas de Somundar > 101. Velaflora > Técnicas > Aprende por entrenamiento |
+| 6134 | Guía completa de criaturas de Somundar > 102. Nairen |
+| 6152 | Guía completa de criaturas de Somundar > 102. Nairen > Capacidades del Vínculo |
+| 6156 | Guía completa de criaturas de Somundar > 102. Nairen > Técnicas |
+| 6158 | Guía completa de criaturas de Somundar > 102. Nairen > Técnicas > Aprende por nivel |
+| 6170 | Guía completa de criaturas de Somundar > 102. Nairen > Técnicas > Aprende por entrenamiento |
+| 6182 | Guía completa de criaturas de Somundar > 103. Valeduno |
+| 6200 | Guía completa de criaturas de Somundar > 103. Valeduno > Capacidades del Vínculo |
+| 6204 | Guía completa de criaturas de Somundar > 103. Valeduno > Técnicas |
+| 6206 | Guía completa de criaturas de Somundar > 103. Valeduno > Técnicas > Aprende por nivel |
+| 6224 | Guía completa de criaturas de Somundar > 103. Valeduno > Técnicas > Aprende por entrenamiento |
+| 6242 | Guía completa de criaturas de Somundar > 104. Brelatadire |
+| 6259 | Guía completa de criaturas de Somundar > 104. Brelatadire > Capacidades del Vínculo |
+| 6269 | Guía completa de criaturas de Somundar > 104. Brelatadire > Técnicas |
+| 6271 | Guía completa de criaturas de Somundar > 104. Brelatadire > Técnicas > Aprende por nivel |
+| 6296 | Guía completa de criaturas de Somundar > 104. Brelatadire > Técnicas > Aprende por entrenamiento |
+| 6319 | Guía completa de criaturas de Somundar > 105. Melín |
+| 6337 | Guía completa de criaturas de Somundar > 105. Melín > Capacidades del Vínculo |
+| 6341 | Guía completa de criaturas de Somundar > 105. Melín > Técnicas |
+| 6343 | Guía completa de criaturas de Somundar > 105. Melín > Técnicas > Aprende por nivel |
+| 6356 | Guía completa de criaturas de Somundar > 105. Melín > Técnicas > Aprende por entrenamiento |
+| 6366 | Guía completa de criaturas de Somundar > 106. Barramel |
+| 6384 | Guía completa de criaturas de Somundar > 106. Barramel > Capacidades del Vínculo |
+| 6388 | Guía completa de criaturas de Somundar > 106. Barramel > Técnicas |
+| 6390 | Guía completa de criaturas de Somundar > 106. Barramel > Técnicas > Aprende por nivel |
+| 6408 | Guía completa de criaturas de Somundar > 106. Barramel > Técnicas > Aprende por entrenamiento |
+| 6420 | Guía completa de criaturas de Somundar > 107. Megalés |
+| 6437 | Guía completa de criaturas de Somundar > 107. Megalés > Capacidades del Vínculo |
+| 6447 | Guía completa de criaturas de Somundar > 107. Megalés > Técnicas |
+| 6449 | Guía completa de criaturas de Somundar > 107. Megalés > Técnicas > Aprende por nivel |
+| 6477 | Guía completa de criaturas de Somundar > 107. Megalés > Técnicas > Aprende por entrenamiento |
+| 6495 | Guía completa de criaturas de Somundar > 108. Eosmis |
+| 6513 | Guía completa de criaturas de Somundar > 108. Eosmis > Capacidades del Vínculo |
+| 6517 | Guía completa de criaturas de Somundar > 108. Eosmis > Técnicas |
+| 6519 | Guía completa de criaturas de Somundar > 108. Eosmis > Técnicas > Aprende por nivel |
+| 6529 | Guía completa de criaturas de Somundar > 108. Eosmis > Técnicas > Aprende por entrenamiento |
+| 6541 | Guía completa de criaturas de Somundar > 109. Brumarina |
+| 6559 | Guía completa de criaturas de Somundar > 109. Brumarina > Capacidades del Vínculo |
+| 6563 | Guía completa de criaturas de Somundar > 109. Brumarina > Técnicas |
+| 6565 | Guía completa de criaturas de Somundar > 109. Brumarina > Técnicas > Aprende por nivel |
+| 6581 | Guía completa de criaturas de Somundar > 109. Brumarina > Técnicas > Aprende por entrenamiento |
+| 6600 | Guía completa de criaturas de Somundar > 110. Tempestral |
+| 6617 | Guía completa de criaturas de Somundar > 110. Tempestral > Capacidades del Vínculo |
+| 6627 | Guía completa de criaturas de Somundar > 110. Tempestral > Técnicas |
+| 6629 | Guía completa de criaturas de Somundar > 110. Tempestral > Técnicas > Aprende por nivel |
+| 6646 | Guía completa de criaturas de Somundar > 110. Tempestral > Técnicas > Aprende por entrenamiento |
+| 6670 | Guía completa de criaturas de Somundar > 111. Fulgocerno |
+| 6688 | Guía completa de criaturas de Somundar > 111. Fulgocerno > Capacidades del Vínculo |
+| 6692 | Guía completa de criaturas de Somundar > 111. Fulgocerno > Técnicas |
+| 6694 | Guía completa de criaturas de Somundar > 111. Fulgocerno > Técnicas > Aprende por nivel |
+| 6705 | Guía completa de criaturas de Somundar > 111. Fulgocerno > Técnicas > Aprende por entrenamiento |
+| 6712 | Guía completa de criaturas de Somundar > 112. Voltacerno |
+| 6730 | Guía completa de criaturas de Somundar > 112. Voltacerno > Capacidades del Vínculo |
+| 6734 | Guía completa de criaturas de Somundar > 112. Voltacerno > Técnicas |
+| 6736 | Guía completa de criaturas de Somundar > 112. Voltacerno > Técnicas > Aprende por nivel |
+| 6756 | Guía completa de criaturas de Somundar > 112. Voltacerno > Técnicas > Aprende por entrenamiento |
+| 6767 | Guía completa de criaturas de Somundar > 113. Brontocerno |
+| 6784 | Guía completa de criaturas de Somundar > 113. Brontocerno > Capacidades del Vínculo |
+| 6800 | Guía completa de criaturas de Somundar > 113. Brontocerno > Técnicas |
+| 6802 | Guía completa de criaturas de Somundar > 113. Brontocerno > Técnicas > Aprende por nivel |
+| 6829 | Guía completa de criaturas de Somundar > 113. Brontocerno > Técnicas > Aprende por entrenamiento |
+| 6849 | Guía completa de criaturas de Somundar > 114. Anjí |
+| 6870 | Guía completa de criaturas de Somundar > 114. Anjí > Capacidades del Vínculo |
+| 6874 | Guía completa de criaturas de Somundar > 114. Anjí > Técnicas |
+| 6876 | Guía completa de criaturas de Somundar > 114. Anjí > Técnicas > Aprende por nivel |
+| 6890 | Guía completa de criaturas de Somundar > 114. Anjí > Técnicas > Aprende por entrenamiento |
+| 6900 | Guía completa de criaturas de Somundar > 115. Raján |
+| 6921 | Guía completa de criaturas de Somundar > 115. Raján > Capacidades del Vínculo |
+| 6925 | Guía completa de criaturas de Somundar > 115. Raján > Técnicas |
+| 6927 | Guía completa de criaturas de Somundar > 115. Raján > Técnicas > Aprende por nivel |
+| 6945 | Guía completa de criaturas de Somundar > 115. Raján > Técnicas > Aprende por entrenamiento |
+| 6959 | Guía completa de criaturas de Somundar > 116. Bajrang |
+| 6980 | Guía completa de criaturas de Somundar > 116. Bajrang > Capacidades del Vínculo |
+| 6996 | Guía completa de criaturas de Somundar > 116. Bajrang > Técnicas |
+| 6998 | Guía completa de criaturas de Somundar > 116. Bajrang > Técnicas > Aprende por nivel |
+| 7021 | Guía completa de criaturas de Somundar > 116. Bajrang > Técnicas > Aprende por entrenamiento |
+| 7042 | Guía completa de criaturas de Somundar > 117. Cornelín |
+| 7060 | Guía completa de criaturas de Somundar > 117. Cornelín > Capacidades del Vínculo |
+| 7064 | Guía completa de criaturas de Somundar > 117. Cornelín > Técnicas |
+| 7066 | Guía completa de criaturas de Somundar > 117. Cornelín > Técnicas > Aprende por nivel |
+| 7082 | Guía completa de criaturas de Somundar > 117. Cornelín > Técnicas > Aprende por entrenamiento |
+| 7091 | Guía completa de criaturas de Somundar > 118. Unisylva |
+| 7109 | Guía completa de criaturas de Somundar > 118. Unisylva > Capacidades del Vínculo |
+| 7113 | Guía completa de criaturas de Somundar > 118. Unisylva > Técnicas |
+| 7115 | Guía completa de criaturas de Somundar > 118. Unisylva > Técnicas > Aprende por nivel |
+| 7139 | Guía completa de criaturas de Somundar > 118. Unisylva > Técnicas > Aprende por entrenamiento |
+| 7156 | Guía completa de criaturas de Somundar > 119. Silvakeros |
+| 7173 | Guía completa de criaturas de Somundar > 119. Silvakeros > Capacidades del Vínculo |
+| 7183 | Guía completa de criaturas de Somundar > 119. Silvakeros > Técnicas |
+| 7185 | Guía completa de criaturas de Somundar > 119. Silvakeros > Técnicas > Aprende por nivel |
+| 7215 | Guía completa de criaturas de Somundar > 119. Silvakeros > Técnicas > Aprende por entrenamiento |
+| 7237 | Guía completa de criaturas de Somundar > 120. Néspira |
+| 7255 | Guía completa de criaturas de Somundar > 120. Néspira > Capacidades del Vínculo |
+| 7259 | Guía completa de criaturas de Somundar > 120. Néspira > Técnicas |
+| 7261 | Guía completa de criaturas de Somundar > 120. Néspira > Técnicas > Aprende por nivel |
+| 7274 | Guía completa de criaturas de Somundar > 120. Néspira > Técnicas > Aprende por entrenamiento |
+| 7286 | Guía completa de criaturas de Somundar > 121. Deinarach |
+| 7304 | Guía completa de criaturas de Somundar > 121. Deinarach > Capacidades del Vínculo |
+| 7308 | Guía completa de criaturas de Somundar > 121. Deinarach > Técnicas |
+| 7310 | Guía completa de criaturas de Somundar > 121. Deinarach > Técnicas > Aprende por nivel |
+| 7334 | Guía completa de criaturas de Somundar > 121. Deinarach > Técnicas > Aprende por entrenamiento |
+| 7353 | Guía completa de criaturas de Somundar > 122. Aracnoir |
+| 7370 | Guía completa de criaturas de Somundar > 122. Aracnoir > Capacidades del Vínculo |
+| 7380 | Guía completa de criaturas de Somundar > 122. Aracnoir > Técnicas |
+| 7382 | Guía completa de criaturas de Somundar > 122. Aracnoir > Técnicas > Aprende por nivel |
+| 7411 | Guía completa de criaturas de Somundar > 122. Aracnoir > Técnicas > Aprende por entrenamiento |
+| 7440 | Guía completa de criaturas de Somundar > 123. Prunel |
+| 7458 | Guía completa de criaturas de Somundar > 123. Prunel > Capacidades del Vínculo |
+| 7462 | Guía completa de criaturas de Somundar > 123. Prunel > Técnicas |
+| 7464 | Guía completa de criaturas de Somundar > 123. Prunel > Técnicas > Aprende por nivel |
+| 7474 | Guía completa de criaturas de Somundar > 123. Prunel > Técnicas > Aprende por entrenamiento |
+| 7486 | Guía completa de criaturas de Somundar > 124. Ignar |
+| 7504 | Guía completa de criaturas de Somundar > 124. Ignar > Capacidades del Vínculo |
+| 7508 | Guía completa de criaturas de Somundar > 124. Ignar > Técnicas |
+| 7510 | Guía completa de criaturas de Somundar > 124. Ignar > Técnicas > Aprende por nivel |
+| 7523 | Guía completa de criaturas de Somundar > 124. Ignar > Técnicas > Aprende por entrenamiento |
+| 7536 | Guía completa de criaturas de Somundar > 125. Riftari |
+| 7554 | Guía completa de criaturas de Somundar > 125. Riftari > Capacidades del Vínculo |
+| 7568 | Guía completa de criaturas de Somundar > 125. Riftari > Técnicas |
+| 7570 | Guía completa de criaturas de Somundar > 125. Riftari > Técnicas > Aprende por nivel |
+| 7585 | Guía completa de criaturas de Somundar > 125. Riftari > Técnicas > Aprende por entrenamiento |
+| 7601 | Guía completa de criaturas de Somundar > 126. Gútula |
+| 7619 | Guía completa de criaturas de Somundar > 126. Gútula > Capacidades del Vínculo |
+| 7623 | Guía completa de criaturas de Somundar > 126. Gútula > Técnicas |
+| 7625 | Guía completa de criaturas de Somundar > 126. Gútula > Técnicas > Aprende por nivel |
+| 7634 | Guía completa de criaturas de Somundar > 126. Gútula > Técnicas > Aprende por entrenamiento |
+| 7649 | Guía completa de criaturas de Somundar > 127. Náyara |
+| 7667 | Guía completa de criaturas de Somundar > 127. Náyara > Capacidades del Vínculo |
+| 7671 | Guía completa de criaturas de Somundar > 127. Náyara > Técnicas |
+| 7673 | Guía completa de criaturas de Somundar > 127. Náyara > Técnicas > Aprende por nivel |
+| 7686 | Guía completa de criaturas de Somundar > 127. Náyara > Técnicas > Aprende por entrenamiento |
+| 7700 | Guía completa de criaturas de Somundar > 128. Undaria |
+| 7718 | Guía completa de criaturas de Somundar > 128. Undaria > Capacidades del Vínculo |
+| 7732 | Guía completa de criaturas de Somundar > 128. Undaria > Técnicas |
+| 7734 | Guía completa de criaturas de Somundar > 128. Undaria > Técnicas > Aprende por nivel |
+| 7748 | Guía completa de criaturas de Somundar > 128. Undaria > Técnicas > Aprende por entrenamiento |
+| 7768 | Guía completa de criaturas de Somundar > 129. Talíade |
+| 7786 | Guía completa de criaturas de Somundar > 129. Talíade > Capacidades del Vínculo |
+| 7790 | Guía completa de criaturas de Somundar > 129. Talíade > Técnicas |
+| 7792 | Guía completa de criaturas de Somundar > 129. Talíade > Técnicas > Aprende por nivel |
+| 7802 | Guía completa de criaturas de Somundar > 129. Talíade > Técnicas > Aprende por entrenamiento |
+| 7815 | Guía completa de criaturas de Somundar > 130. Dariad |
+| 7833 | Guía completa de criaturas de Somundar > 130. Dariad > Capacidades del Vínculo |
+| 7837 | Guía completa de criaturas de Somundar > 130. Dariad > Técnicas |
+| 7839 | Guía completa de criaturas de Somundar > 130. Dariad > Técnicas > Aprende por nivel |
+| 7852 | Guía completa de criaturas de Somundar > 130. Dariad > Técnicas > Aprende por entrenamiento |
+| 7868 | Guía completa de criaturas de Somundar > 131. Mairahda |
+| 7886 | Guía completa de criaturas de Somundar > 131. Mairahda > Capacidades del Vínculo |
+| 7900 | Guía completa de criaturas de Somundar > 131. Mairahda > Técnicas |
+| 7902 | Guía completa de criaturas de Somundar > 131. Mairahda > Técnicas > Aprende por nivel |
+| 7916 | Guía completa de criaturas de Somundar > 131. Mairahda > Técnicas > Aprende por entrenamiento |
+| 7936 | Guía completa de criaturas de Somundar > 132. Artelar |
+| 7954 | Guía completa de criaturas de Somundar > 132. Artelar > Capacidades del Vínculo |
+| 7958 | Guía completa de criaturas de Somundar > 132. Artelar > Técnicas |
+| 7960 | Guía completa de criaturas de Somundar > 132. Artelar > Técnicas > Aprende por nivel |
+| 7970 | Guía completa de criaturas de Somundar > 132. Artelar > Técnicas > Aprende por entrenamiento |
+| 7983 | Guía completa de criaturas de Somundar > 133. Litharra |
+| 8001 | Guía completa de criaturas de Somundar > 133. Litharra > Capacidades del Vínculo |
+| 8005 | Guía completa de criaturas de Somundar > 133. Litharra > Técnicas |
+| 8007 | Guía completa de criaturas de Somundar > 133. Litharra > Técnicas > Aprende por nivel |
+| 8020 | Guía completa de criaturas de Somundar > 133. Litharra > Técnicas > Aprende por entrenamiento |
+| 8033 | Guía completa de criaturas de Somundar > 134. Tamegona |
+| 8051 | Guía completa de criaturas de Somundar > 134. Tamegona > Capacidades del Vínculo |
+| 8065 | Guía completa de criaturas de Somundar > 134. Tamegona > Técnicas |
+| 8067 | Guía completa de criaturas de Somundar > 134. Tamegona > Técnicas > Aprende por nivel |
+| 8084 | Guía completa de criaturas de Somundar > 134. Tamegona > Técnicas > Aprende por entrenamiento |
+| 8104 | Guía completa de criaturas de Somundar > 135. Filsin |
+| 8122 | Guía completa de criaturas de Somundar > 135. Filsin > Capacidades del Vínculo |
+| 8126 | Guía completa de criaturas de Somundar > 135. Filsin > Técnicas |
+| 8128 | Guía completa de criaturas de Somundar > 135. Filsin > Técnicas > Aprende por nivel |
+| 8137 | Guía completa de criaturas de Somundar > 135. Filsin > Técnicas > Aprende por entrenamiento |
+| 8149 | Guía completa de criaturas de Somundar > 136. Foceri |
+| 8167 | Guía completa de criaturas de Somundar > 136. Foceri > Capacidades del Vínculo |
+| 8171 | Guía completa de criaturas de Somundar > 136. Foceri > Técnicas |
+| 8173 | Guía completa de criaturas de Somundar > 136. Foceri > Técnicas > Aprende por nivel |
+| 8183 | Guía completa de criaturas de Somundar > 136. Foceri > Técnicas > Aprende por entrenamiento |
+| 8199 | Guía completa de criaturas de Somundar > 137. Anemarca |
+| 8217 | Guía completa de criaturas de Somundar > 137. Anemarca > Capacidades del Vínculo |
+| 8231 | Guía completa de criaturas de Somundar > 137. Anemarca > Técnicas |
+| 8233 | Guía completa de criaturas de Somundar > 137. Anemarca > Técnicas > Aprende por nivel |
+| 8245 | Guía completa de criaturas de Somundar > 137. Anemarca > Técnicas > Aprende por entrenamiento |
+| 8270 | Guía completa de criaturas de Somundar > 138. Cistra |
+| 8288 | Guía completa de criaturas de Somundar > 138. Cistra > Capacidades del Vínculo |
+| 8292 | Guía completa de criaturas de Somundar > 138. Cistra > Técnicas |
+| 8294 | Guía completa de criaturas de Somundar > 138. Cistra > Técnicas > Aprende por nivel |
+| 8308 | Guía completa de criaturas de Somundar > 138. Cistra > Técnicas > Aprende por entrenamiento |
+| 8321 | Guía completa de criaturas de Somundar > 139. Raigral |
+| 8339 | Guía completa de criaturas de Somundar > 139. Raigral > Capacidades del Vínculo |
+| 8343 | Guía completa de criaturas de Somundar > 139. Raigral > Técnicas |
+| 8345 | Guía completa de criaturas de Somundar > 139. Raigral > Técnicas > Aprende por nivel |
+| 8365 | Guía completa de criaturas de Somundar > 139. Raigral > Técnicas > Aprende por entrenamiento |
+| 8378 | Guía completa de criaturas de Somundar > 140. Vajrakar |
+| 8396 | Guía completa de criaturas de Somundar > 140. Vajrakar > Capacidades del Vínculo |
+| 8410 | Guía completa de criaturas de Somundar > 140. Vajrakar > Técnicas |
+| 8412 | Guía completa de criaturas de Somundar > 140. Vajrakar > Técnicas > Aprende por nivel |
+| 8438 | Guía completa de criaturas de Somundar > 140. Vajrakar > Técnicas > Aprende por entrenamiento |
+| 8460 | Guía completa de criaturas de Somundar > 141. Aelio |
+| 8478 | Guía completa de criaturas de Somundar > 141. Aelio > Capacidades del Vínculo |
+| 8482 | Guía completa de criaturas de Somundar > 141. Aelio > Técnicas |
+| 8484 | Guía completa de criaturas de Somundar > 141. Aelio > Técnicas > Aprende por nivel |
+| 8493 | Guía completa de criaturas de Somundar > 141. Aelio > Técnicas > Aprende por entrenamiento |
+| 8507 | Guía completa de criaturas de Somundar > 142. Lefaries |
+| 8525 | Guía completa de criaturas de Somundar > 142. Lefaries > Capacidades del Vínculo |
+| 8529 | Guía completa de criaturas de Somundar > 142. Lefaries > Técnicas |
+| 8531 | Guía completa de criaturas de Somundar > 142. Lefaries > Técnicas > Aprende por nivel |
+| 8545 | Guía completa de criaturas de Somundar > 142. Lefaries > Técnicas > Aprende por entrenamiento |
+| 8559 | Guía completa de criaturas de Somundar > 143. Parohim |
+| 8577 | Guía completa de criaturas de Somundar > 143. Parohim > Capacidades del Vínculo |
+| 8591 | Guía completa de criaturas de Somundar > 143. Parohim > Técnicas |
+| 8593 | Guía completa de criaturas de Somundar > 143. Parohim > Técnicas > Aprende por nivel |
+| 8608 | Guía completa de criaturas de Somundar > 143. Parohim > Técnicas > Aprende por entrenamiento |
+| 8630 | Guía completa de criaturas de Somundar > 144. Sargot |
+| 8648 | Guía completa de criaturas de Somundar > 144. Sargot > Capacidades del Vínculo |
+| 8652 | Guía completa de criaturas de Somundar > 144. Sargot > Técnicas |
+| 8654 | Guía completa de criaturas de Somundar > 144. Sargot > Técnicas > Aprende por nivel |
+| 8666 | Guía completa de criaturas de Somundar > 144. Sargot > Técnicas > Aprende por entrenamiento |
+| 8682 | Guía completa de criaturas de Somundar > 145. Sedopan |
+| 8700 | Guía completa de criaturas de Somundar > 145. Sedopan > Capacidades del Vínculo |
+| 8704 | Guía completa de criaturas de Somundar > 145. Sedopan > Técnicas |
+| 8706 | Guía completa de criaturas de Somundar > 145. Sedopan > Técnicas > Aprende por nivel |
+| 8721 | Guía completa de criaturas de Somundar > 145. Sedopan > Técnicas > Aprende por entrenamiento |
+| 8739 | Guía completa de criaturas de Somundar > 146. Amra |
+| 8757 | Guía completa de criaturas de Somundar > 146. Amra > Capacidades del Vínculo |
+| 8771 | Guía completa de criaturas de Somundar > 146. Amra > Técnicas |
+| 8773 | Guía completa de criaturas de Somundar > 146. Amra > Técnicas > Aprende por nivel |
+| 8785 | Guía completa de criaturas de Somundar > 146. Amra > Técnicas > Aprende por entrenamiento |
+| 8811 | Guía completa de criaturas de Somundar > 147. Pirarín |
+| 8829 | Guía completa de criaturas de Somundar > 147. Pirarín > Capacidades del Vínculo |
+| 8833 | Guía completa de criaturas de Somundar > 147. Pirarín > Técnicas |
+| 8835 | Guía completa de criaturas de Somundar > 147. Pirarín > Técnicas > Aprende por nivel |
+| 8847 | Guía completa de criaturas de Somundar > 147. Pirarín > Técnicas > Aprende por entrenamiento |
+| 8854 | Guía completa de criaturas de Somundar > 148. Faresban |
+| 8872 | Guía completa de criaturas de Somundar > 148. Faresban > Capacidades del Vínculo |
+| 8876 | Guía completa de criaturas de Somundar > 148. Faresban > Técnicas |
+| 8878 | Guía completa de criaturas de Somundar > 148. Faresban > Técnicas > Aprende por nivel |
+| 8896 | Guía completa de criaturas de Somundar > 148. Faresban > Técnicas > Aprende por entrenamiento |
+| 8912 | Guía completa de criaturas de Somundar > 149. Fényrax |
+| 8930 | Guía completa de criaturas de Somundar > 149. Fényrax > Capacidades del Vínculo |
+| 8940 | Guía completa de criaturas de Somundar > 149. Fényrax > Técnicas |
+| 8942 | Guía completa de criaturas de Somundar > 149. Fényrax > Técnicas > Aprende por nivel |
+| 8964 | Guía completa de criaturas de Somundar > 149. Fényrax > Técnicas > Aprende por entrenamiento |
+| 8983 | Guía completa de criaturas de Somundar > 150. Murlín |
+| 9001 | Guía completa de criaturas de Somundar > 150. Murlín > Capacidades del Vínculo |
+| 9005 | Guía completa de criaturas de Somundar > 150. Murlín > Técnicas |
+| 9007 | Guía completa de criaturas de Somundar > 150. Murlín > Técnicas > Aprende por nivel |
+| 9018 | Guía completa de criaturas de Somundar > 150. Murlín > Técnicas > Aprende por entrenamiento |
+| 9030 | Guía completa de criaturas de Somundar > 151. Abisalia |
+| 9048 | Guía completa de criaturas de Somundar > 151. Abisalia > Capacidades del Vínculo |
+| 9052 | Guía completa de criaturas de Somundar > 151. Abisalia > Técnicas |
+| 9054 | Guía completa de criaturas de Somundar > 151. Abisalia > Técnicas > Aprende por nivel |
+| 9072 | Guía completa de criaturas de Somundar > 151. Abisalia > Técnicas > Aprende por entrenamiento |
+| 9096 | Guía completa de criaturas de Somundar > 152. Naugrima |
+| 9116 | Guía completa de criaturas de Somundar > 152. Naugrima > Capacidades del Vínculo |
+| 9126 | Guía completa de criaturas de Somundar > 152. Naugrima > Técnicas |
+| 9128 | Guía completa de criaturas de Somundar > 152. Naugrima > Técnicas > Aprende por nivel |
+| 9149 | Guía completa de criaturas de Somundar > 152. Naugrima > Técnicas > Aprende por entrenamiento |
+| 9179 | Guía completa de criaturas de Somundar > 153. Gelarín |
+| 9202 | Guía completa de criaturas de Somundar > 153. Gelarín > Capacidades del Vínculo |
+| 9206 | Guía completa de criaturas de Somundar > 153. Gelarín > Técnicas |
+| 9208 | Guía completa de criaturas de Somundar > 153. Gelarín > Técnicas > Aprende por nivel |
+| 9220 | Guía completa de criaturas de Somundar > 153. Gelarín > Técnicas > Aprende por entrenamiento |
+| 9230 | Guía completa de criaturas de Somundar > 154. Gelarion |
+| 9259 | Guía completa de criaturas de Somundar > 154. Gelarion > Capacidades del Vínculo |
+| 9263 | Guía completa de criaturas de Somundar > 154. Gelarion > Técnicas |
+| 9265 | Guía completa de criaturas de Somundar > 154. Gelarion > Técnicas > Aprende por nivel |
+| 9287 | Guía completa de criaturas de Somundar > 154. Gelarion > Técnicas > Aprende por entrenamiento |
+| 9303 | Guía completa de criaturas de Somundar > 155. Gelápagos |
+| 9337 | Guía completa de criaturas de Somundar > 155. Gelápagos > Capacidades del Vínculo |
+| 9351 | Guía completa de criaturas de Somundar > 155. Gelápagos > Técnicas |
+| 9353 | Guía completa de criaturas de Somundar > 155. Gelápagos > Técnicas > Aprende por nivel |
+| 9383 | Guía completa de criaturas de Somundar > 155. Gelápagos > Técnicas > Aprende por entrenamiento |
+| 9404 | Guía completa de criaturas de Somundar > 156. Vhal |
+| 9424 | Guía completa de criaturas de Somundar > 156. Vhal > Capacidades del Vínculo |
+| 9428 | Guía completa de criaturas de Somundar > 156. Vhal > Técnicas |
+| 9430 | Guía completa de criaturas de Somundar > 156. Vhal > Técnicas > Aprende por nivel |
+| 9441 | Guía completa de criaturas de Somundar > 156. Vhal > Técnicas > Aprende por entrenamiento |
+| 9452 | Guía completa de criaturas de Somundar > 157. Vhalok |
+| 9472 | Guía completa de criaturas de Somundar > 157. Vhalok > Capacidades del Vínculo |
+| 9476 | Guía completa de criaturas de Somundar > 157. Vhalok > Técnicas |
+| 9478 | Guía completa de criaturas de Somundar > 157. Vhalok > Técnicas > Aprende por nivel |
+| 9499 | Guía completa de criaturas de Somundar > 157. Vhalok > Técnicas > Aprende por entrenamiento |
+| 9518 | Guía completa de criaturas de Somundar > 158. Vhalgrim |
+| 9541 | Guía completa de criaturas de Somundar > 158. Vhalgrim > Capacidades del Vínculo |
+| 9555 | Guía completa de criaturas de Somundar > 158. Vhalgrim > Técnicas |
+| 9557 | Guía completa de criaturas de Somundar > 158. Vhalgrim > Técnicas > Aprende por nivel |
+| 9580 | Guía completa de criaturas de Somundar > 158. Vhalgrim > Técnicas > Aprende por entrenamiento |
+| 9603 | Guía completa de criaturas de Somundar > 159. Karún |
+| 9622 | Guía completa de criaturas de Somundar > 159. Karún > Capacidades del Vínculo |
+| 9626 | Guía completa de criaturas de Somundar > 159. Karún > Técnicas |
+| 9628 | Guía completa de criaturas de Somundar > 159. Karún > Técnicas > Aprende por nivel |
+| 9642 | Guía completa de criaturas de Somundar > 159. Karún > Técnicas > Aprende por entrenamiento |
+| 9651 | Guía completa de criaturas de Somundar > 160. Karasén |
+| 9671 | Guía completa de criaturas de Somundar > 160. Karasén > Capacidades del Vínculo |
+| 9675 | Guía completa de criaturas de Somundar > 160. Karasén > Técnicas |
+| 9677 | Guía completa de criaturas de Somundar > 160. Karasén > Técnicas > Aprende por nivel |
+| 9703 | Guía completa de criaturas de Somundar > 160. Karasén > Técnicas > Aprende por entrenamiento |
+| 9720 | Guía completa de criaturas de Somundar > 161. Tenguro |
+| 9741 | Guía completa de criaturas de Somundar > 161. Tenguro > Capacidades del Vínculo |
+| 9755 | Guía completa de criaturas de Somundar > 161. Tenguro > Técnicas |
+| 9757 | Guía completa de criaturas de Somundar > 161. Tenguro > Técnicas > Aprende por nivel |
+| 9785 | Guía completa de criaturas de Somundar > 161. Tenguro > Técnicas > Aprende por entrenamiento |
+| 9810 | Guía completa de criaturas de Somundar > 162. Mukiri |
+| 9829 | Guía completa de criaturas de Somundar > 162. Mukiri > Capacidades del Vínculo |
+| 9833 | Guía completa de criaturas de Somundar > 162. Mukiri > Técnicas |
+| 9835 | Guía completa de criaturas de Somundar > 162. Mukiri > Técnicas > Aprende por nivel |
+| 9849 | Guía completa de criaturas de Somundar > 162. Mukiri > Técnicas > Aprende por entrenamiento |
+| 9859 | Guía completa de criaturas de Somundar > 163. Mukarón |
+| 9879 | Guía completa de criaturas de Somundar > 163. Mukarón > Capacidades del Vínculo |
+| 9883 | Guía completa de criaturas de Somundar > 163. Mukarón > Técnicas |
+| 9885 | Guía completa de criaturas de Somundar > 163. Mukarón > Técnicas > Aprende por nivel |
+| 9909 | Guía completa de criaturas de Somundar > 163. Mukarón > Técnicas > Aprende por entrenamiento |
+| 9926 | Guía completa de criaturas de Somundar > 164. Omukade |
+| 9947 | Guía completa de criaturas de Somundar > 164. Omukade > Capacidades del Vínculo |
+| 9961 | Guía completa de criaturas de Somundar > 164. Omukade > Técnicas |
+| 9963 | Guía completa de criaturas de Somundar > 164. Omukade > Técnicas > Aprende por nivel |
+| 9990 | Guía completa de criaturas de Somundar > 164. Omukade > Técnicas > Aprende por entrenamiento |
+| 10014 | Guía completa de criaturas de Somundar > 165. Grotín |
+| 10032 | Guía completa de criaturas de Somundar > 165. Grotín > Capacidades del Vínculo |
+| 10036 | Guía completa de criaturas de Somundar > 165. Grotín > Técnicas |
+| 10038 | Guía completa de criaturas de Somundar > 165. Grotín > Técnicas > Aprende por nivel |
+| 10047 | Guía completa de criaturas de Somundar > 165. Grotín > Técnicas > Aprende por entrenamiento |
+| 10057 | Guía completa de criaturas de Somundar > 166. Corvexan |
+| 10077 | Guía completa de criaturas de Somundar > 166. Corvexan > Capacidades del Vínculo |
+| 10081 | Guía completa de criaturas de Somundar > 166. Corvexan > Técnicas |
+| 10083 | Guía completa de criaturas de Somundar > 166. Corvexan > Técnicas > Aprende por nivel |
+| 10099 | Guía completa de criaturas de Somundar > 166. Corvexan > Técnicas > Aprende por entrenamiento |
+| 10115 | Guía completa de criaturas de Somundar > 167. Gremorak |
+| 10137 | Guía completa de criaturas de Somundar > 167. Gremorak > Capacidades del Vínculo |
+| 10147 | Guía completa de criaturas de Somundar > 167. Gremorak > Técnicas |
+| 10149 | Guía completa de criaturas de Somundar > 167. Gremorak > Técnicas > Aprende por nivel |
+| 10174 | Guía completa de criaturas de Somundar > 167. Gremorak > Técnicas > Aprende por entrenamiento |
+| 10204 | Guía completa de criaturas de Somundar > 168. Mícora |
+| 10222 | Guía completa de criaturas de Somundar > 168. Mícora > Capacidades del Vínculo |
+| 10226 | Guía completa de criaturas de Somundar > 168. Mícora > Técnicas |
+| 10228 | Guía completa de criaturas de Somundar > 168. Mícora > Técnicas > Aprende por nivel |
+| 10238 | Guía completa de criaturas de Somundar > 168. Mícora > Técnicas > Aprende por entrenamiento |
+| 10248 | Guía completa de criaturas de Somundar > 169. Somícor |
+| 10266 | Guía completa de criaturas de Somundar > 169. Somícor > Capacidades del Vínculo |
+| 10270 | Guía completa de criaturas de Somundar > 169. Somícor > Técnicas |
+| 10272 | Guía completa de criaturas de Somundar > 169. Somícor > Técnicas > Aprende por nivel |
+| 10289 | Guía completa de criaturas de Somundar > 169. Somícor > Técnicas > Aprende por entrenamiento |
+| 10304 | Guía completa de criaturas de Somundar > 170. Holómicor |
+| 10324 | Guía completa de criaturas de Somundar > 170. Holómicor > Capacidades del Vínculo |
+| 10340 | Guía completa de criaturas de Somundar > 170. Holómicor > Técnicas |
+| 10342 | Guía completa de criaturas de Somundar > 170. Holómicor > Técnicas > Aprende por nivel |
+| 10361 | Guía completa de criaturas de Somundar > 170. Holómicor > Técnicas > Aprende por entrenamiento |
+| 10384 | Guía completa de criaturas de Somundar > 171. Nilloh |
+| 10402 | Guía completa de criaturas de Somundar > 171. Nilloh > Capacidades del Vínculo |
+| 10406 | Guía completa de criaturas de Somundar > 171. Nilloh > Técnicas |
+| 10408 | Guía completa de criaturas de Somundar > 171. Nilloh > Técnicas > Aprende por nivel |
+| 10421 | Guía completa de criaturas de Somundar > 171. Nilloh > Técnicas > Aprende por entrenamiento |
+| 10428 | Guía completa de criaturas de Somundar > 172. Cinthera |
+| 10446 | Guía completa de criaturas de Somundar > 172. Cinthera > Capacidades del Vínculo |
+| 10450 | Guía completa de criaturas de Somundar > 172. Cinthera > Técnicas |
+| 10452 | Guía completa de criaturas de Somundar > 172. Cinthera > Técnicas > Aprende por nivel |
+| 10474 | Guía completa de criaturas de Somundar > 172. Cinthera > Técnicas > Aprende por entrenamiento |
+| 10489 | Guía completa de criaturas de Somundar > 173. Manticorax |
+| 10512 | Guía completa de criaturas de Somundar > 173. Manticorax > Capacidades del Vínculo |
+| 10528 | Guía completa de criaturas de Somundar > 173. Manticorax > Técnicas |
+| 10530 | Guía completa de criaturas de Somundar > 173. Manticorax > Técnicas > Aprende por nivel |
+| 10561 | Guía completa de criaturas de Somundar > 173. Manticorax > Técnicas > Aprende por entrenamiento |
+| 10580 | Guía completa de criaturas de Somundar > 174. Telnice |
+| 10599 | Guía completa de criaturas de Somundar > 174. Telnice > Capacidades del Vínculo |
+| 10603 | Guía completa de criaturas de Somundar > 174. Telnice > Técnicas |
+| 10605 | Guía completa de criaturas de Somundar > 174. Telnice > Técnicas > Aprende por nivel |
+| 10618 | Guía completa de criaturas de Somundar > 174. Telnice > Técnicas > Aprende por entrenamiento |
+| 10632 | Guía completa de criaturas de Somundar > 175. Astrapí |
+| 10651 | Guía completa de criaturas de Somundar > 175. Astrapí > Capacidades del Vínculo |
+| 10655 | Guía completa de criaturas de Somundar > 175. Astrapí > Técnicas |
+| 10657 | Guía completa de criaturas de Somundar > 175. Astrapí > Técnicas > Aprende por nivel |
+| 10672 | Guía completa de criaturas de Somundar > 175. Astrapí > Técnicas > Aprende por entrenamiento |
+| 10689 | Guía completa de criaturas de Somundar > 176. Keraulí |
+| 10712 | Guía completa de criaturas de Somundar > 176. Keraulí > Capacidades del Vínculo |
+| 10726 | Guía completa de criaturas de Somundar > 176. Keraulí > Técnicas |
+| 10728 | Guía completa de criaturas de Somundar > 176. Keraulí > Técnicas > Aprende por nivel |
+| 10745 | Guía completa de criaturas de Somundar > 176. Keraulí > Técnicas > Aprende por entrenamiento |
+| 10767 | Guía completa de criaturas de Somundar > 177. Nirdih |
+| 10785 | Guía completa de criaturas de Somundar > 177. Nirdih > Capacidades del Vínculo |
+| 10789 | Guía completa de criaturas de Somundar > 177. Nirdih > Técnicas |
+| 10791 | Guía completa de criaturas de Somundar > 177. Nirdih > Técnicas > Aprende por nivel |
+| 10803 | Guía completa de criaturas de Somundar > 177. Nirdih > Técnicas > Aprende por entrenamiento |
+| 10816 | Guía completa de criaturas de Somundar > 178. Karydha |
+| 10834 | Guía completa de criaturas de Somundar > 178. Karydha > Capacidades del Vínculo |
+| 10838 | Guía completa de criaturas de Somundar > 178. Karydha > Técnicas |
+| 10840 | Guía completa de criaturas de Somundar > 178. Karydha > Técnicas > Aprende por nivel |
+| 10858 | Guía completa de criaturas de Somundar > 178. Karydha > Técnicas > Aprende por entrenamiento |
+| 10873 | Guía completa de criaturas de Somundar > 179. Lernyra |
+| 10891 | Guía completa de criaturas de Somundar > 179. Lernyra > Capacidades del Vínculo |
+| 10905 | Guía completa de criaturas de Somundar > 179. Lernyra > Técnicas |
+| 10907 | Guía completa de criaturas de Somundar > 179. Lernyra > Técnicas > Aprende por nivel |
+| 10935 | Guía completa de criaturas de Somundar > 179. Lernyra > Técnicas > Aprende por entrenamiento |
+| 10954 | Guía completa de criaturas de Somundar > 180. Photerion |
+| 10972 | Guía completa de criaturas de Somundar > 180. Photerion > Capacidades del Vínculo |
+| 10976 | Guía completa de criaturas de Somundar > 180. Photerion > Técnicas |
+| 10978 | Guía completa de criaturas de Somundar > 180. Photerion > Técnicas > Aprende por nivel |
+| 11004 | Guía completa de criaturas de Somundar > 180. Photerion > Técnicas > Aprende por entrenamiento |
+| 11031 | Guía completa de criaturas de Somundar > 181. Skoterion |
+| 11049 | Guía completa de criaturas de Somundar > 181. Skoterion > Capacidades del Vínculo |
+| 11053 | Guía completa de criaturas de Somundar > 181. Skoterion > Técnicas |
+| 11055 | Guía completa de criaturas de Somundar > 181. Skoterion > Técnicas > Aprende por nivel |
+| 11091 | Guía completa de criaturas de Somundar > 181. Skoterion > Técnicas > Aprende por entrenamiento |
+| 11115 | Guía completa de criaturas de Somundar > 182. Chronoboros |
+| 11126 | Guía completa de criaturas de Somundar > 182. Chronoboros > Cristal del Tiempo |
+| 11130 | Guía completa de criaturas de Somundar > 182. Chronoboros > Alimentación y constricción temporal |
+| 11147 | Guía completa de criaturas de Somundar > 182. Chronoboros > Capacidades del Vínculo |
+| 11151 | Guía completa de criaturas de Somundar > 182. Chronoboros > Técnicas |
+| 11153 | Guía completa de criaturas de Somundar > 182. Chronoboros > Técnicas > Aprende por nivel |
+| 11173 | Guía completa de criaturas de Somundar > 182. Chronoboros > Técnicas > Aprende por entrenamiento |
 
 INICIO_FUENTE: CANON-CREATURES
+
 # Guía completa de criaturas de Somundar
 
 Esta guía sirve como referencia completa sobre las criaturas extraordinarias conocidas en Somundar: su aspecto, capacidades, evolución, tamaño, poder y la forma general en que funcionan. Debe utilizarse para mantener consistencia cuando una criatura aparezca en la historia, cuando se describa una evolución o cuando sea necesario comprobar qué puede hacer una especie concreta.
@@ -245,10 +999,13 @@ El criterio es su integración en la criatura y el Vínculo. La regla no concede
 
 Estas inmunidades afectan al problema de estado, no conceden por sí mismas inmunidad al daño ni a todos los efectos de las técnicas de ese elemento.
 
+Hielo carece de Problema de estado elemental propio, pero es inmune a Saturado, igual que Agua. Corazón Glacial sustituye Agua por Hielo mientras está activo: las relaciones e inmunidades por tipo se comprueban según el tipo actual; la compatibilidad de Manifestaciones se comprueba según los tipos naturales. Véanse CANON-MECHANICS > 22 y 24.1; CANON-MANIFESTATIONS > Corazón Glacial.
+
 | Tipo presente en la criatura | Problema de estado al que es inmune |
 |---|---|
 | Fuego | Quemado |
 | Agua | Saturado |
+| Hielo (derivado de Agua) | Saturado |
 | Planta | Enraizado |
 | Tierra | Agrietado |
 | Rayo | Paralizado |
@@ -323,7 +1080,46 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 - **Corvexan y Gremorak** pueden aprender **Barrera de fuerza** y **Zona antimagia**: el dominio de un espacio y la imposición de condiciones dentro de él forman parte de la identidad desarrollada de la línea gremlin.
 - Cuando una forma se alcanza mediante una transfiguración por evento, su técnica propia de esa forma se desbloquea **al transfigurarse**. En las transfiguraciones Míticas esta regla es absoluta: la exclusiva no depende de alcanzar después otro Nivel de Vínculo.
 - Todas las técnicas especiales de especie o forma aparecen marcadas como **(exclusiva)** para distinguirlas inmediatamente del repertorio compartido.
+
+- Las técnicas glaciales pertenecen al tipo Hielo, derivado de Agua; su acceso se conserva según el aprendizaje de cada ficha, con independencia de Corazón Glacial.
 - Las técnicas por entrenamiento están ordenadas aproximadamente de menor a mayor exigencia, combinando Poder Base, magnitud del efecto y rareza.
+
+## Contrapartes naturales y condición preprimordial (DEC-018)
+
+**Antagonismo natural y recíproco (canon de autor):** las criaturas de cada pareja se odian mutuamente por representar la antítesis de la otra. Esta enemistad es inherente a su naturaleza, no una mera interpretación simbólica de los humanos ni una rivalidad que necesite una ofensa previa. En libertad, el encuentro con su contraparte provoca hostilidad incluso entre individuos que nunca se habían encontrado. No se establece que deban combatir inevitablemente hasta la muerte, ni se impone una conducta mecánica automática a las criaturas vinculadas. El odio natural no convierte a todos los individuos de tipo Oscuro en malvados ni obliga a sus invocadores a ser enemigos. La regla se refiere a las formas finales que constituyen las parejas; no se extiende automáticamente a sus preformas.
+
+| Elemento | Criatura Mítica | Contraparte | Conceptos contrapuestos |
+|---|---|---|---|
+| Fuego | Valdrakar | Manticorax | Regalo y custodia / tributo y apropiación |
+| Agua | Maraviel | Naugrima | Viaje y conocimiento / incertidumbre y temor |
+| Planta | Vercosalvi | Holómicor | Crecimiento y continuidad de la vida / subordinación del individuo a la colonia |
+| Tierra | Numegor | Gremorak | Pertenencia y memoria / usurpación |
+| Aire | Nimburai | Tenguro | Libertad y regreso voluntario / sometimiento y dependencia |
+| Rayo | Nerakous | Omukade | Unión entre cielo y tierra / dominio y sometimiento desde el suelo |
+| Luz / Oscuro | Archelia | Umbrafen | Protección asumida / lealtad mutua; luz y sombra complementarias |
+| Agua (Hielo mediante Corazón Glacial) | Gelápagos (no Mítico) | Vhalgrim | Protección / posesión |
+
+Las seis primeras parejas enfrentan una forma elemental/Mítica Legendaria a otra elemental/Oscuro Súper rara. Archelia/Umbrafen son ambas Legendarias/Míticas; Gelápagos/Vhalgrim son Súper raras no Míticas. Keraulí, la línea de Mítico puro de Lernyra y los tres Primordiales quedan fuera. Preprimordial es una condición ontológica de autor, no categoría ni tipo.
+
+Las fichas 168–182 incluyen propuestas expresamente identificadas; los valores sin cerrar no son reglas definitivas (ISS-016).
+
+## Orden del bestiario
+
+Las líneas completas permanecen juntas y se ordenan dentro de cada bloque por el tipo natural de la primera forma: Fuego, Agua, Planta, Tierra, Aire, Rayo, Luz, Oscuro y Mítico. A igualdad de tipo se conserva el orden relativo previo. Los elementales de tipo son las ocho líneas elementales puras de Apoteosis; Keraulí y sus preformas pertenecen a las Míticas restantes. Las posiciones de las exclusivas coinciden con las fichas.
+
+| Bloque | Posiciones | Fichas |
+|---|---:|---:|
+| Elementales/Mítico | 1–24 | 24 |
+| Una Transfiguración | 25–92 | 68 |
+| Dos Transfiguraciones sin Apoteosis | 93–122 | 30 |
+| Elementales de tipo | 123–146 | 24 |
+| Dos Transfiguraciones con Apoteosis | 147–173 | 27 |
+| Míticas restantes | 174–179 | 6 |
+| Primordiales | 180–182 | 3 |
+
+## Capacidades del Vínculo
+
+Las 71 líneas vinculables otorgan poderes compartidos al alcanzar su última forma y Amplitud del Invocador ≥250: NV50 (71), NV60 (37 líneas de tres formas), NV70 (8 elementales excepcionales y 10 míticas). Las preformas no despiertan grados; una transfiguración final tardía abre los grados correspondientes al NV existente. Las fichas siguientes indican las facultades, técnicas y formas; no acreditan el despertar o equipamiento de un individuo. Las técnicas de capacidad de la criatura fuente pueden equiparse con Coste 0 en sus cuatro espacios habituales y no alteran su repertorio ordinario de aprendizaje. Las reglas completas están en CANON-MECHANICS > 38 y los parámetros en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo. Los tres Primordiales no conceden estas capacidades. El repertorio personal humano tiene cuatro espacios equipables compartidos por técnicas, pasivas y transformaciones; las técnicas fijas de una forma no ocupan espacios humanos adicionales. Las transformaciones menores no confieren tipo corporal: T=1 al recibir daño elemental.
 
 ## 1. Brasal
 
@@ -342,6 +1138,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 45 |
 | Velocidad | 55 |
 | Vitalidad | 170 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Valdrakar**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -389,6 +1189,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Velocidad | 90 |
 | Vitalidad | 295 |
 
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Valdrakar**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
 ### Técnicas
 
 #### Aprende por nivel
@@ -428,7 +1232,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 **Tipo:** Fuego / Mítico  
 **Categoría de poder:** Legendaria  
-**Descripción:** Dragón cuadrúpedo gigantesco, de cuerpo largo y musculoso, pecho profundo, cuello grueso y una cola pesada que se afina progresivamente. La cabeza es enorme y muy ancha, con hocico corto, grandes mandíbulas y ojos anaranjados. Su cuerpo está cubierto de escamas y placas casi negras, mientras una franja dorada recorre el morro, la cabeza, el lomo y la cola, integrada en el propio blindaje dorsal. Sus alas son descomunales, oscuras y de membranas rojizas. Pese a sus enormes alas, un Valdrakar pesa demasiado para sostenerse únicamente mediante el aleteo. Durante el vuelo calienta intensamente el aire bajo las membranas, generando corrientes ascendentes que aumentan su sustentación; detrás de las patas traseras y a lo largo de la cola puede dirigir ese mismo calor hacia atrás para ganar impulso y corregir su trayectoria. El aire tiembla a su paso incluso cuando no expulsa llamas. Su enorme masa sigue exigiéndole espacio: alterna aleteos poderosos con largos planeos y, para despegar, aprovecha desniveles y terreno elevado siempre que puede.
+**Descripción:** Dragón cuadrúpedo gigantesco, de cuerpo largo y musculoso, pecho profundo, cuello grueso y una cola pesada que se afina progresivamente. La cabeza es enorme y muy ancha, con hocico corto, grandes mandíbulas y ojos anaranjados. Su cuerpo está cubierto de escamas y placas casi negras, mientras una franja dorada recorre el morro, la cabeza, el lomo y la cola, integrada en el propio blindaje dorsal. Sus alas son descomunales, oscuras y de membranas rojizas. Pese a sus enormes alas, un Valdrakar pesa demasiado para sostenerse únicamente mediante el aleteo. Durante el vuelo calienta intensamente el aire bajo las membranas, generando corrientes ascendentes que aumentan su sustentación; detrás de las patas traseras y a lo largo de la cola puede dirigir ese mismo calor hacia atrás para ganar impulso y corregir su trayectoria. El aire tiembla a su paso incluso cuando no expulsa llamas. Su enorme masa sigue exigiéndole espacio: alterna aleteos poderosos con largos planeos y, para despegar, aprovecha desniveles y terreno elevado siempre que puede. Siente odio natural y recíproco hacia Manticorax, su contraparte.  
 **Tamaño:** 22–30 m de largo y hasta unos 35 m de envergadura; enorme, pero comparable en longitud a un gran navío de guerra.  
 **Peso:** 25–45 t  
 **Apoteósis:** **El tesoro.** El invocador debe entregar voluntariamente a Dracendra un gran tesoro. Dracendra debe aceptarlo como suyo y decidir custodiarlo y defenderlo como una posesión propia.  
@@ -436,6 +1240,8 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 **Inmunidades de estado:** por ser Fuego/Mítico, no puede sufrir Quemado, Desvinculado ni Espíritu Cercenado.
 
 **Referencia individual — Risco, planificación de novela IV:** al transfigurar en Valdrakar, Risco y Adriano ganan Ruptura de Afinidad. La Manifestación pertenece a ese Vínculo, no a todos los miembros de la especie. Véanse CANON-NOVELS > Risco y preparación final de novela IV; CANON-MANIFESTATIONS > Ruptura de Afinidad.
+
+**Contraparte — Manticorax (173):** Pantera ígnea negra de melena ardiente y cola de escorpión. La Apoteosis El tributo contrapone la posesión exigida al tesoro ofrecido voluntariamente y custodiado por Valdrakar. Siente un odio natural hacia Manticorax por representar su antítesis; el odio es mutuo.
 
 | Stat | Valor a NV 50 |
 |---|---:|
@@ -445,6 +1251,20 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 155 |
 | Velocidad | 140 |
 | Vitalidad | 620 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Vigor dracónico (Fuego).** Activa la fuerza física y resistencia heredadas del dragón mediante calor interno.
+
+**NV60 — poder mayor. Sangre de la forja (Fuego, narrativa).** Tolera temperaturas de hornos y fuego ordinario con su cuerpo humano, incluidos los pulmones durante la exposición al calor. El aire respirable y los ataques mágicos conservan sus efectos propios. Puede atravesar incendios, trabajar en forjas extremas y manipular material incandescente mediante contacto directo.
+
+**NV70 — transformación. Ascensión dracónica (Fuego; tipo de la forma: Fuego/Mítico).** Adopta la forma de un dracónido: cara y torso humanos, garras, piernas reptilianas de dragón, cola poderosa, dos alas membranosas y escamas negras extraordinariamente resistentes con acentos dorados. Vuela, genera y domina llamas y escupe fuego. Sus escamas resisten armas ordinarias; la resistencia frente a técnicas depende del perfil y Escamas de dragón. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +700%; Ataque mágico +300%; Defensa +700%; Defensa mágica +300%; Velocidad +300%; Vitalidad +700%.
+
+**Técnicas de transformación:** Aliento ígneo; Garra incandescente; Escamas de dragón.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Vigor dracónico; Aliento ígneo; Garra incandescente; Escamas de dragón. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ### Técnicas
 
@@ -528,6 +1348,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Velocidad | 55 |
 | Vitalidad | 260 |
 
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Maraviel**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
 ### Técnicas
 
 #### Aprende por nivel
@@ -575,6 +1399,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Velocidad | 85 |
 | Vitalidad | 435 |
 
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Maraviel**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
 ### Técnicas
 
 #### Aprende por nivel
@@ -613,10 +1441,12 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 **Tipo:** Agua / Mítico  
 **Categoría de poder:** Legendaria  
-**Descripción:** Serpiente marina gigantesca de cuerpo largo y muy musculoso. La aleta dorsal que en Talassar recorre cabeza y lomo se vuelve mucho más extensa y rígida, mientras las aletas laterales del tramo anterior forman grandes superficies de maniobra capaces de modificar bruscamente su trayectoria. La cabeza continúa siendo serpentina, aunque más ancha y poderosa, y la aleta terminal de la cola adquiere mayor superficie para estabilizar un cuerpo enorme. Puede pasar días siguiendo corrientes profundas y utiliza el agua cercana para reforzar giros, amortiguar impactos o acelerar, no para mover océanos enteros. Los ejemplares transformados en Maraviel suelen ser conocidos por generaciones de marineros y comunidades costeras, que reconocen cicatrices, rutas migratorias y temperamentos individuales. Su condición Mítica hace que esos relatos acumulados formen parte inseparable de cómo otros seres perciben su presencia.  
+**Descripción:** Serpiente marina gigantesca de cuerpo largo y muy musculoso. La aleta dorsal que en Talassar recorre cabeza y lomo se vuelve mucho más extensa y rígida, mientras las aletas laterales del tramo anterior forman grandes superficies de maniobra capaces de modificar bruscamente su trayectoria. La cabeza continúa siendo serpentina, aunque más ancha y poderosa, y la aleta terminal de la cola adquiere mayor superficie para estabilizar un cuerpo enorme. Puede pasar días siguiendo corrientes profundas y utiliza el agua cercana para reforzar giros, amortiguar impactos o acelerar, no para mover océanos enteros. Los ejemplares transformados en Maraviel suelen ser conocidos por generaciones de marineros y comunidades costeras, que reconocen cicatrices, rutas migratorias y temperamentos individuales. Su condición Mítica hace que esos relatos acumulados formen parte inseparable de cómo otros seres perciben su presencia. Siente odio natural y recíproco hacia Naugrima, su contraparte.  
 **Tamaño:** 30–40 m de largo; excepcionalmente puede acercarse a los 45 m, pero no superar esa escala.  
 **Peso:** 55–90 t  
-**Apoteósis:** **Cerrar la ruta.** Talassar y su invocador deben fijar una ruta real entre dos orillas y recorrerla hasta completarla, de modo que el trayecto quede conocido y recordado por ambos como parte de su Vínculo.  
+**Apoteósis:** **Cerrar la ruta.** Talassar y su invocador deben fijar una ruta real entre dos orillas y recorrerla hasta completarla, de modo que el trayecto quede conocido y recordado por ambos como parte de su Vínculo.
+
+**Contraparte — Naugrima (152):** Espíritu acuático de agua, lodo y penumbra, cuya Apoteosis consiste en inducir la huida o rendición de un adversario mediante miedo e incertidumbre. Se opone a Maraviel, serpiente marina que completa una ruta real y conocida junto a su invocador. Siente un odio natural hacia Naugrima por representar su antítesis; el odio es mutuo.
 
 | Stat | Valor a NV 50 |
 |---|---:|
@@ -626,6 +1456,20 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 200 |
 | Velocidad | 140 |
 | Vitalidad | 610 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Respiración marina (Agua, narrativa).** Respira bajo el agua indefinidamente, conservando su apariencia humana. Puede trabajar sumergido, explorar ruinas y participar en rescates. La presión, temperatura y corrientes siguen condicionando la inmersión.
+
+**NV60 — poder mayor. Corriente protectora (Agua).** Envuelve a un aliado en agua que amortigua ataques mágicos y recupera una pequeña parte de su Vitalidad.
+
+**NV70 — transformación. Ascensión marina (Agua; tipo de la forma: Agua/Mítico).** Conserva torso y brazos humanos; las piernas se funden en una larga cola serpentiforme marina. Posee branquias, escamas y aletas; nada con extraordinaria agilidad y soporta la presión de las profundidades. Genera agua y domina corrientes y masas acuáticas externas. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +300%; Ataque mágico +700%; Defensa +300%; Defensa mágica +700%; Velocidad +300%; Vitalidad +700%.
+
+**Técnicas de transformación:** Marea creciente; Lanza de profundidad; Corriente reparadora.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Corriente protectora; Marea creciente; Lanza de profundidad; Corriente reparadora. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ### Técnicas
 
@@ -699,6 +1543,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Velocidad | 55 |
 | Vitalidad | 250 |
 
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Vercosalvi**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
 ### Técnicas
 
 #### Aprende por nivel
@@ -746,6 +1594,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Velocidad | 90 |
 | Vitalidad | 550 |
 
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Vercosalvi**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
 ### Técnicas
 
 #### Aprende por nivel
@@ -785,10 +1637,12 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 **Tipo:** Planta / Mítico  
 **Categoría de poder:** Legendaria  
-**Descripción:** Gran ciervo de aspecto antiguo y solemne, con cuerpo fuerte pero todavía elegante y una cornamenta tan extensa que recuerda a la copa completa de un árbol. Ramas, hojas, musgos y pequeños crecimientos vegetales cubren las astas y parte del cuello, de modo que un ejemplar inmóvil entre árboles viejos puede confundirse durante unos instantes con el propio bosque. Allí donde permanece durante años, el ecosistema empieza a organizarse alrededor de su presencia. La condición mítica se percibe como una densidad extraña en su presencia: incluso quieto parece cargar con símbolos, relatos y expectativas que exceden su cuerpo físico. La posición de orejas, cabeza y cornamenta comunica casi tanto como sus vocalizaciones, especialmente dentro de grupos estables.  
+**Descripción:** Gran ciervo de aspecto antiguo y solemne, con cuerpo fuerte pero todavía elegante y una cornamenta tan extensa que recuerda a la copa completa de un árbol. Ramas, hojas, musgos y pequeños crecimientos vegetales cubren las astas y parte del cuello, de modo que un ejemplar inmóvil entre árboles viejos puede confundirse durante unos instantes con el propio bosque. Allí donde permanece durante años, el ecosistema empieza a organizarse alrededor de su presencia. La condición mítica se percibe como una densidad extraña en su presencia: incluso quieto parece cargar con símbolos, relatos y expectativas que exceden su cuerpo físico. La posición de orejas, cabeza y cornamenta comunica casi tanto como sus vocalizaciones, especialmente dentro de grupos estables. Siente odio natural y recíproco hacia Holómicor, su contraparte.  
 **Tamaño:** 2,4–2,8 m hasta el lomo; la cornamenta puede abrirse 5–6 m.  
 **Peso:** 900–1.400 kg  
-**Apoteósis:** **La semilla y el regreso.** Varemar debe entregar una semilla propia a su invocador. El invocador debe plantarla; ambos deben alejarse y regresar cuando la semilla haya arraigado.  
+**Apoteósis:** **La semilla y el regreso.** Varemar debe entregar una semilla propia a su invocador. El invocador debe plantarla; ambos deben alejarse y regresar cuando la semilla haya arraigado.
+
+**Contraparte — Holómicor (170):** Colonia fúngica que incorpora cadáveres y los coordina como un único organismo. Su Apoteosis, El conjunto sobre el individuo, se contrapone a La semilla y el regreso, en la que una vida nueva arraiga a partir de una semilla entregada al invocador. Siente un odio natural hacia Holómicor por representar su antítesis; el odio es mutuo.
 
 | Stat | Valor a NV 50 |
 |---|---:|
@@ -798,6 +1652,20 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 260 |
 | Velocidad | 145 |
 | Vitalidad | 660 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Brote inmediato (Planta, narrativa).** Hace germinar y crecer plantas viables a partir de semillas, hasta producir una planta joven con suelo, agua y nutrientes suficientes. Permite restaurar cultivos, propagar variedades raras y crear vegetación de cobertura.
+
+**NV60 — poder mayor. Raíz guardiana (Planta).** Levanta raíces protectoras alrededor de un aliado y refuerza su Defensa mágica y Defensa.
+
+**NV70 — transformación. Ascensión del bosque (Planta; tipo de la forma: Planta/Mítico).** Adopta forma de centauro, torso humano sobre cuatro patas, melena de hojas y cornamenta arbórea. La corteza que recubre su cuerpo ofrece protección extraordinaria frente a magia. Dirige raíces, ramas y vegetación viva cercana, acelerando su crecimiento con recursos naturales. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +300%; Ataque mágico +300%; Defensa +700%; Defensa mágica +700%; Velocidad +300%; Vitalidad +700%.
+
+**Técnicas de transformación:** Corteza protectora; Abrazo del bosque; Arboleda reparadora.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Raíz guardiana; Corteza protectora; Abrazo del bosque; Arboleda reparadora. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ### Técnicas
 
@@ -877,6 +1745,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Velocidad | 35 |
 | Vitalidad | 440 |
 
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Numegor**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
 ### Técnicas
 
 #### Aprende por nivel
@@ -924,6 +1796,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Velocidad | 55 |
 | Vitalidad | 715 |
 
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Numegor**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
 ### Técnicas
 
 #### Aprende por nivel
@@ -965,10 +1841,12 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 **Tipo:** Tierra / Mítico  
 **Categoría de poder:** Legendaria  
-**Descripción:** Enorme gólem cuya morfología concreta depende del lugar en el que ocurrió su transfiguración. Conserva una organización general humanoide y monumental, pero puede incorporar a su cuerpo roca, vetas minerales, troncos, raíces, muros, fragmentos de edificios u otros materiales presentes en el entorno inmediato, hasta el punto de que dos Numegor pueden resultar visualmente muy distintos. Durante la transfiguración integra además un elemento profundamente personal ligado a la historia compartida con su invocador, que queda convertido en parte real de su cuerpo. Por eso algunos parecen monumentos minerales, otros masas de bosque y otros llegan a cargar elementos reconocibles de una población. No posee musculatura convencional: sus enormes piezas se sostienen y desplazan por fuerzas internas, y la relación prolongada con un lugar puede hacer que termine formando parte de su propia geografía.  
+**Descripción:** Enorme gólem cuya morfología concreta depende del lugar en el que ocurrió su transfiguración. Conserva una organización general humanoide y monumental, pero puede incorporar a su cuerpo roca, vetas minerales, troncos, raíces, muros, fragmentos de edificios u otros materiales presentes en el entorno inmediato, hasta el punto de que dos Numegor pueden resultar visualmente muy distintos. Durante la transfiguración integra además un elemento profundamente personal ligado a la historia compartida con su invocador, que queda convertido en parte real de su cuerpo. Por eso algunos parecen monumentos minerales, otros masas de bosque y otros llegan a cargar elementos reconocibles de una población. No posee musculatura convencional: sus enormes piezas se sostienen y desplazan por fuerzas internas, y la relación prolongada con un lugar puede hacer que termine formando parte de su propia geografía. Siente odio natural y recíproco hacia Gremorak, su contraparte.  
 **Tamaño:** 8–11 m de altura.  
 **Peso:** 35–60 t  
-**Apoteósis:** **La Piedra Fundacional.** Durante la transfiguración, Targor integra materiales del entorno inmediato en su nuevo cuerpo y debe incorporar también un elemento profundamente personal ligado a la historia compartida con su invocador; ese elemento permanece como parte física de Numegor.  
+**Apoteósis:** **La Piedra Fundacional.** Durante la transfiguración, Targor integra materiales del entorno inmediato en su nuevo cuerpo y debe incorporar también un elemento profundamente personal ligado a la historia compartida con su invocador; ese elemento permanece como parte física de Numegor.
+
+**Contraparte — Gremorak (167):** Gremlin gigantesco que incorpora materiales y objetos ajenos a su armadura. Su Apoteosis exige apropiarse de un lugar ajeno hasta controlar su uso, frente a Numegor, que incorpora un elemento personal de su historia compartida y materiales del entorno de su Transfiguración. Siente un odio natural hacia Gremorak por representar su antítesis; el odio es mutuo.
 
 | Stat | Valor a NV 50 |
 |---|---:|
@@ -978,6 +1856,20 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 190 |
 | Velocidad | 80 |
 | Vitalidad | 850 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Carga pétrea (Tierra, narrativa).** Refuerza el apoyo del cuerpo sobre terreno firme y permite levantar y transportar cargas extraordinariamente pesadas.
+
+**NV60 — poder mayor. Muralla mineral (Tierra).** Levanta una protección mineral ante el usuario o un aliado, amortiguando varios golpes físicos durante un intervalo breve.
+
+**NV70 — transformación. Ascensión mineral (Tierra; tipo de la forma: Tierra/Mítico).** Su cuerpo humano queda recubierto de placas negras de roca semejante a obsidiana y adquiere aspecto de gólem. Domina tierra y roca existentes; puede levantar muros y desplazar grandes masas de roca con apoyo y concentración. Las placas pueden fracturarse ante técnicas de potencia comparable. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +700%; Ataque mágico +300%; Defensa +700%; Defensa mágica +300%; Velocidad +300%; Vitalidad +700%.
+
+**Técnicas de transformación:** Puño de obsidiana; Bastión mineral; Fractura terrestre.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Muralla mineral; Puño de obsidiana; Bastión mineral; Fractura terrestre. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ### Técnicas
 
@@ -1057,6 +1949,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Velocidad | 90 |
 | Vitalidad | 305 |
 
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Nimburai**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
 ### Técnicas
 
 #### Aprende por nivel
@@ -1101,6 +1997,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Velocidad | 155 |
 | Vitalidad | 515 |
 
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Nimburai**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
 ### Técnicas
 
 #### Aprende por nivel
@@ -1141,10 +2041,12 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 **Tipo:** Aire / Mítico  
 **Categoría de poder:** Legendaria  
-**Descripción:** Gran zorro blanco de nueve colas y porte extraordinariamente señorial, con una silueta que recuerda más a una representación idealizada del animal que a un zorro corriente. El cuerpo conserva proporciones esbeltas, pero las nueve colas son desmesuradas: cada una puede alcanzar varios metros y los ejemplares mayores pueden acercarse a los diez, prolongándose en estelas de aire cuyo límite se confunde con el propio pelaje. Cuando se desplaza parece arrastrar detrás un abanico de corrientes antes que nueve apéndices perfectamente delimitados. Puede caminar, sostenerse y cambiar de dirección sobre el aire con una naturalidad casi imposible de seguir a simple vista. Algunas culturas lo consideran mensajero, embaucador, protector o espíritu de los caminos.  
+**Descripción:** Gran zorro blanco de nueve colas y porte extraordinariamente señorial, con una silueta que recuerda más a una representación idealizada del animal que a un zorro corriente. El cuerpo conserva proporciones esbeltas, pero las nueve colas son desmesuradas: cada una puede alcanzar varios metros y los ejemplares mayores pueden acercarse a los diez, prolongándose en estelas de aire cuyo límite se confunde con el propio pelaje. Cuando se desplaza parece arrastrar detrás un abanico de corrientes antes que nueve apéndices perfectamente delimitados. Puede caminar, sostenerse y cambiar de dirección sobre el aire con una naturalidad casi imposible de seguir a simple vista. Algunas culturas lo consideran mensajero, embaucador, protector o espíritu de los caminos. Siente odio natural y recíproco hacia Tenguro, su contraparte.  
 **Tamaño:** 1,6–2 m de cuerpo; cada una de las nueve colas puede medir varios metros y los ejemplares mayores pueden acercarse a los 10 m por cola.  
 **Peso:** 28–40 kg  
-**Apoteósis:** **Volver por voluntad propia.** El invocador debe liberar voluntariamente a Nimbaro del Vínculo. Una vez libre y pudiendo marcharse para siempre, Nimbaro debe decidir regresar y restablecer el Vínculo por voluntad propia.  
+**Apoteósis:** **Volver por voluntad propia.** El invocador debe liberar voluntariamente a Nimbaro del Vínculo. Una vez libre y pudiendo marcharse para siempre, Nimbaro debe decidir regresar y restablecer el Vínculo por voluntad propia.
+
+**Contraparte — Tenguro (161):** Cuervo gigantesco de plumaje negro que domina las corrientes aéreas y limita el movimiento ajeno. Su Apoteosis exige provocar una renuncia a la libertad, frente al regreso voluntario de Nimbaro al Vínculo. Siente un odio natural hacia Tenguro por representar su antítesis; el odio es mutuo.
 
 | Stat | Valor a NV 50 |
 |---|---:|
@@ -1154,6 +2056,20 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 160 |
 | Velocidad | 265 |
 | Vitalidad | 420 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Salto del viento (Aire, narrativa).** Usa una corriente para impulsarse en grandes saltos y amortiguar su aterrizaje.
+
+**NV60 — poder mayor. Suspensión aérea (Aire).** Sostiene su cuerpo en el aire con corrientes propias y acelera su desplazamiento; en combate la técnica refuerza su Velocidad y le permite levitar.
+
+**NV70 — transformación. Ascensión de las nueve colas (Aire; tipo de la forma: Aire/Mítico).** Conserva cuerpo y rostro humanos, con nueve colas blancas que salen de la espalda baja, patas blancas de zorro, melena blanca, orejas vulpinas y bigotes de zorro. Realiza saltos enormes, se suspende y vuela mediante corrientes indefinidamente; controla aire externo. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +300%; Ataque mágico +700%; Defensa +300%; Defensa mágica +700%; Velocidad +700%; Vitalidad +300%.
+
+**Técnicas de transformación:** Vendaval de nueve colas; Salto de las nubes; Corte del horizonte.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Suspensión aérea; Vendaval de nueve colas; Salto de las nubes; Corte del horizonte. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ### Técnicas
 
@@ -1229,6 +2145,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Velocidad | 85 |
 | Vitalidad | 305 |
 
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Nerakous**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
 ### Técnicas
 
 #### Aprende por nivel
@@ -1272,6 +2192,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Velocidad | 150 |
 | Vitalidad | 515 |
 
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Nerakous**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
 ### Técnicas
 
 #### Aprende por nivel
@@ -1313,10 +2237,12 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 **Tipo:** Rayo / Mítico  
 **Categoría de poder:** Legendaria  
-**Descripción:** Gran dragón serpentiforme y cuadrúpedo, sin alas, de cuerpo extraordinariamente largo y flexible. Su cabeza recuerda a la de los grandes dragones orientales: posee largos bigotes sensitivos, cuernos que nacen sobre el cráneo y una melena que rodea cabeza y cuello. Todo el cuerpo está cubierto por escamas azul oscuro que, cuando reciben directamente el brillo del sol, reflejan un azul cristalino intenso; al concentrar electricidad, ese color cambia progresivamente hacia un azul verdoso, haciendo visible cómo la carga recorre el cuerpo antes de ser liberada. Sus cuatro patas son relativamente pequeñas frente a la longitud total y su desplazamiento aéreo parece una prolongación del movimiento serpentino más que un vuelo convencional. Su aparición ha sido interpretada como presagio por numerosas culturas, y su condición Mítica amplifica esa asociación sin volverlo omnipotente.  
+**Descripción:** Gran dragón serpentiforme y cuadrúpedo, sin alas, de cuerpo extraordinariamente largo y flexible. Su cabeza recuerda a la de los grandes dragones orientales: posee largos bigotes sensitivos, cuernos que nacen sobre el cráneo y una melena que rodea cabeza y cuello. Todo el cuerpo está cubierto por escamas azul oscuro que, cuando reciben directamente el brillo del sol, reflejan un azul cristalino intenso; al concentrar electricidad, ese color cambia progresivamente hacia un azul verdoso, haciendo visible cómo la carga recorre el cuerpo antes de ser liberada. Sus cuatro patas son relativamente pequeñas frente a la longitud total y su desplazamiento aéreo parece una prolongación del movimiento serpentino más que un vuelo convencional. Su aparición ha sido interpretada como presagio por numerosas culturas, y su condición Mítica amplifica esa asociación sin volverlo omnipotente. Siente odio natural y recíproco hacia Omukade, su contraparte.  
 **Tamaño:** 15–22 m de largo, con cuerpo fino y serpentiforme.  
 **Peso:** 6–12 t  
-**Apoteósis:** **Lo que une cielo y tierra.** Keraul y su invocador deben ascender juntos a través de una gran tormenta hasta superar por completo las nubes. Al alcanzar el cielo despejado, ambos deben separarse: Keraul continúa ascendiendo mientras su invocador se deja caer hacia la tierra. Durante ese instante en que uno se eleva y el otro desciende, separados físicamente y unidos únicamente por el Vínculo, Keraul transfigura en Nerakous.  
+**Apoteósis:** **Lo que une cielo y tierra.** Keraul y su invocador deben ascender juntos a través de una gran tormenta hasta superar por completo las nubes. Al alcanzar el cielo despejado, ambos deben separarse: Keraul continúa ascendiendo mientras su invocador se deja caer hacia la tierra. Durante ese instante en que uno se eleva y el otro desciende, separados físicamente y unidos únicamente por el Vínculo, Keraul transfigura en Nerakous.
+
+**Contraparte — Omukade (164):** Ciempiés colosal negro y morado, de Rayo/Oscuro, que repta, se aferra al terreno y genera campos magnéticos. Contrapone el sometimiento de un adversario que domina las alturas a la unión entre cielo y tierra de la Apoteosis de Nerakous. Siente un odio natural hacia Omukade por representar su antítesis; el odio es mutuo.
 
 | Stat | Valor a NV 50 |
 |---|---:|
@@ -1326,6 +2252,20 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 120 |
 | Velocidad | 265 |
 | Vitalidad | 360 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Rayo dirigido (Rayo).** Canaliza una descarga eléctrica dirigida que puede Paralizar y sirve para encender chispas.
+
+**NV60 — poder mayor. Pararrayos (Rayo).** Atrae y desvía descargas eléctricas hacia sí mismo y conduce la energía a tierra; en combate protege a los aliados frente a técnicas de Rayo durante un intervalo.
+
+**NV70 — transformación. Ascensión de la tormenta (Rayo; tipo de la forma: Rayo/Mítico).** Adopta cuerpo de hombre con cabeza de dragón oriental, largos bigotes y melena que despide rayos; se sienta sobre una nube estable que dirige voluntariamente y puede llevar acompañantes. Domina Rayo y atrae descargas de tormentas existentes. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +300%; Ataque mágico +700%; Defensa +300%; Defensa mágica +300%; Velocidad +700%; Vitalidad +700%.
+
+**Técnicas de transformación:** Rayo de tormenta; Lluvia de rayos; Nube de tormenta.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Rayo dirigido; Pararrayos; Rayo de tormenta; Lluvia de rayos; Nube de tormenta. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ### Técnicas
 
@@ -1398,6 +2338,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Velocidad | 55 |
 | Vitalidad | 270 |
 
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Archelia**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
 ### Técnicas
 
 #### Aprende por nivel
@@ -1446,6 +2390,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Velocidad | 85 |
 | Vitalidad | 450 |
 
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Archelia**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
 ### Técnicas
 
 #### Aprende por nivel
@@ -1489,10 +2437,12 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 **Tipo:** Luz / Mítico  
 **Categoría de poder:** Legendaria  
-**Descripción:** León monumental cuya melena parece contener un amanecer permanente. Su imagen aparece con frecuencia en templos, coronas y estandartes. La condición mítica se percibe como una densidad extraña en su presencia: incluso quieto parece cargar con símbolos, relatos y expectativas que exceden su cuerpo físico. Combina curiosidad, territorialidad y una marcada preferencia por observar antes de actuar; incluso los ejemplares grandes conservan movimientos silenciosos.  
+**Descripción:** León monumental cuya melena parece contener un amanecer permanente. Su imagen aparece con frecuencia en templos, coronas y estandartes. La condición mítica se percibe como una densidad extraña en su presencia: incluso quieto parece cargar con símbolos, relatos y expectativas que exceden su cuerpo físico. Combina curiosidad, territorialidad y una marcada preferencia por observar antes de actuar; incluso los ejemplares grandes conservan movimientos silenciosos. Siente odio natural y recíproco hacia Umbrafen, su contraparte.  
 **Tamaño:** 4–5 m de largo y unos 2,2 m hasta el hombro.  
 **Peso:** 900–1.400 kg  
-**Apoteósis:** **La protección ante todas sus consecuencias.** Invocador y Aureon deben asumir conscientemente una misma responsabilidad de protección y sostenerla hasta sus últimas consecuencias, incluso cuando huir sea más seguro o proteger implique aceptar una pérdida real. La apoteosis se completa cuando ambos se niegan a abandonar aquello que han asumido proteger mientras aún exista posibilidad de defenderlo.  
+**Apoteósis:** **La protección ante todas sus consecuencias.** Invocador y Aureon deben asumir conscientemente una misma responsabilidad de protección y sostenerla hasta sus últimas consecuencias, incluso cuando huir sea más seguro o proteger implique aceptar una pérdida real. La apoteosis se completa cuando ambos se niegan a abandonar aquello que han asumido proteger mientras aún exista posibilidad de defenderlo.
+
+**Contraparte — Umbrafen (24):** Lobo espectral de Oscuro/Mítico cuya Apoteosis exige protección mutua y lealtad incluso cuando abandonar al otro permitiría salvarse. No es una versión malvada de Archelia: los dos son Legendarios y forman una pareja complementaria de luz y oscuridad. Siente un odio natural hacia Umbrafen por representar su antítesis; el odio es mutuo.
 
 | Stat | Valor a NV 50 |
 |---|---:|
@@ -1502,6 +2452,20 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 245 |
 | Velocidad | 120 |
 | Vitalidad | 650 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Rugido de valor (Luz).** Emite un rugido luminoso que fortalece el ánimo y la Defensa mágica de los aliados.
+
+**NV60 — poder mayor. Barrera luminosa (Luz).** Crea una barrera de luz protectora alrededor de un aliado, amortiguando daño físico y mágico.
+
+**NV70 — transformación. Ascensión leonina (Luz; tipo de la forma: Luz/Mítico).** Adopta forma de hombre león: cuerpo humanoide, cabeza leonina con melena luminosa, cola, garras y rugido sobrenatural. Domina luz y levanta grandes barreras; su resistencia se reparte sobre la superficie. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +300%; Ataque mágico +700%; Defensa +300%; Defensa mágica +700%; Velocidad +300%; Vitalidad +700%.
+
+**Técnicas de transformación:** Rugido del alba; Santuario luminoso; Garra luminosa.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Rugido de valor; Barrera luminosa; Rugido del alba; Santuario luminoso; Garra luminosa. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ### Técnicas
 
@@ -1587,6 +2551,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Velocidad | 85 |
 | Vitalidad | 285 |
 
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Umbrafen**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
 ### Técnicas
 
 #### Aprende por nivel
@@ -1632,6 +2600,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Velocidad | 145 |
 | Vitalidad | 495 |
 
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Umbrafen**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
 ### Técnicas
 
 #### Aprende por nivel
@@ -1674,10 +2646,12 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 **Tipo:** Oscuro / Mítico  
 **Categoría de poder:** Legendaria  
-**Descripción:** Lobo gigantesco de apariencia espectral cuya forma parece construida enteramente con sombra. La cabeza, el lomo, las extremidades y la cola pueden reconocerse por la silueta general, pero los bordes se deshacen continuamente y la luz cercana se atenúa a su paso, como si fuese absorbida antes de alcanzarlo. Una llama, una lámpara o cualquier foco próximo pierde intensidad cuando el Umbrafen cruza delante, y cuanto más se intenta distinguir su cuerpo con precisión menos definido parece. Su presencia puede dejar una impresión persistente incluso después de que haya abandonado un lugar, y distintas culturas lo relacionan con memoria, muerte, caza o protección nocturna.  
+**Descripción:** Lobo gigantesco de apariencia espectral cuya forma parece construida enteramente con sombra. La cabeza, el lomo, las extremidades y la cola pueden reconocerse por la silueta general, pero los bordes se deshacen continuamente y la luz cercana se atenúa a su paso, como si fuese absorbida antes de alcanzarlo. Una llama, una lámpara o cualquier foco próximo pierde intensidad cuando el Umbrafen cruza delante, y cuanto más se intenta distinguir su cuerpo con precisión menos definido parece. Su presencia puede dejar una impresión persistente incluso después de que haya abandonado un lugar, y distintas culturas lo relacionan con memoria, muerte, caza o protección nocturna. Siente odio natural y recíproco hacia Archelia, su contraparte.  
 **Tamaño:** 3,5–4,5 m de largo.  
 **Peso:** 120–180 kg  
-**Apoteósis:** **La lealtad sin juramento.** Invocador y Noctargo deben protegerse mutuamente sin vacilar incluso cuando hacerlo pueda costarles la vida. La prueba sólo se completa cuando ambos tienen una posibilidad real de salvarse abandonando al otro y, aun así, se eligen hasta el final. Si sobreviven sin que ninguno rompa el Vínculo ni abandone al otro, Noctargo transfigura en Umbrafen.  
+**Apoteósis:** **La lealtad sin juramento.** Invocador y Noctargo deben protegerse mutuamente sin vacilar incluso cuando hacerlo pueda costarles la vida. La prueba sólo se completa cuando ambos tienen una posibilidad real de salvarse abandonando al otro y, aun así, se eligen hasta el final. Si sobreviven sin que ninguno rompa el Vínculo ni abandone al otro, Noctargo transfigura en Umbrafen.
+
+**Contraparte — Archelia (21):** León monumental de Luz/Mítico, de melena semejante a un amanecer, cuya Apoteosis exige asumir una responsabilidad de protección y mantenerla hasta sus últimas consecuencias. Su oposición con Umbrafen no elimina los valores positivos de ambos. Siente un odio natural hacia Archelia por representar su antítesis; el odio es mutuo.
 
 | Stat | Valor a NV 50 |
 |---|---:|
@@ -1687,6 +2661,20 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 125 |
 | Velocidad | 240 |
 | Vitalidad | 380 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Tránsito de las sombras (Oscuridad, narrativa).** Franquea una sombra de tamaño suficiente y accede al Mundo de las Sombras, realidad preexistente que refleja el mundo material como un espejo. Allí recorre físicamente la geografía reflejada y sale por otra sombra correspondiente al punto alcanzado. El tiempo y las distancias mantienen correspondencia uno a uno. Puede llevar sus pertenencias personales y depositarlas en ese mundo para recuperarlas posteriormente. Cada entrada o regreso consume una acción durante un combate; el desplazamiento intermedio sigue su velocidad efectiva.
+
+**NV60 — poder mayor. Aullido de la noche (Oscuridad).** Emite un aullido sobrenatural que infunde miedo en los enemigos alcanzados, debilitando su Ataque físico.
+
+**NV70 — transformación. Ascensión de las sombras (Oscuridad; tipo de la forma: Oscuridad/Mítico).** Adopta forma de licántropo humanoide, cabeza y garras de lobo y pelaje hecho de oscuridad. Domina sombras y puede ejercer fuerza sobre los dos planos correspondientes, como una pinza entre la realidad física y su reflejo. Esta doble presencia permite sujetar una presa durante el inicio de su Retirada hacia el Intermedio mediante Fauces de la noche. Puede extender un umbral sobre la sombra de un conjunto material continuo, incluidos edificios completos, su mobiliario y sus ocupantes, y trasladarlo íntegramente a la posición correspondiente del Mundo de las Sombras. Requiere abarcar su perímetro con una sombra continua y concentrarse durante un intervalo proporcional al tamaño; el autor determina la duración del traslado. El traslado conserva la estructura y a sus ocupantes. Puede devolverla al punto material correspondiente cuando éste esté libre; el acceso físico al perímetro reflejado permite iniciar el retorno. Mantener el traslado requiere la disponibilidad de Umbrafen; ante su pérdida se aplica el retorno forzoso al lugar material correspondiente, priorizando la integridad de la estructura y sus ocupantes. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +700%; Ataque mágico +300%; Defensa +300%; Defensa mágica +300%; Velocidad +700%; Vitalidad +700%.
+
+**Técnicas de transformación:** Emboscada sombría; Fauces de la noche; Manto de penumbra.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Aullido de la noche; Emboscada sombría; Fauces de la noche; Manto de penumbra. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ### Técnicas
 
@@ -1760,6 +2748,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Velocidad | 35 |
 | Vitalidad | 420 |
 
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Vetamur**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
 ### Técnicas
 
 #### Aprende por nivel
@@ -1789,9 +2781,11 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 **Tipo:** Fuego / Tierra  
 **Categoría de poder:** Rara  
-**Descripción:** Gran roedor excavador de cuerpo alargado y pesado, patas cortas pero bien diferenciadas y miembros delanteros poderosos terminados en garras anchas. Después de años excavando a gran profundidad, placas de minerales y metales se integran físicamente en lomo, hombros, cabeza y extremidades: algunos ejemplares muestran hierro, otros estaño, cobre, oro u otras vetas propias del terreno donde crecieron. Estas incorporaciones producen brillos, colores, pesos y durezas diferentes entre individuos y forman una armadura irregular. Sus galerías pueden permanecer calientes durante días y su afinidad con Fuego y Tierra le permite compactar, fracturar o mover material mineral en el espacio inmediato.  
+**Descripción:** Gran roedor cuadrúpedo de aspecto ratonil, cuerpo alargado y pesado, hocico prominente, orejas redondeadas, grandes incisivos y una cola larga y gruesa parcialmente cubierta por depósitos minerales. Conserva el pelaje negro de Broncian, aunque buena parte del lomo, la cabeza, los hombros y los flancos queda protegida por placas irregulares de piedra y metal incorporadas durante sus excavaciones. Algunos ejemplares presentan vetas de hierro, cobre, estaño u oro, por lo que su armadura natural varía en color, dureza y peso según el terreno. Sus patas son cortas y robustas y las delanteras terminan en garras anchas, pero no alcanzan las proporciones desmesuradas de las de Palmatagma. Reconoce las galerías mediante el olfato, la temperatura y las vibraciones del suelo. Puede calentar sus placas minerales hasta llevarlas al rojo vivo, aprovechar su masa para embestir y compactar, fracturar o desplazar materiales minerales en su proximidad. Sus galerías pueden permanecer calientes durante días. En combate aprovecha las aceleraciones cortas y el peso de sus placas para embestir con violencia, en lugar de limitarse a resistir impactos.  
 **Tamaño:** 1,5–2,5 m en su dimensión principal.  
-**Peso:** 130–220 kg  
+**Peso:** 130–220 kg
+
+**Rediseño estadístico aprobado en orientación, cifras pendientes:** atacante físico agresivo. Hasta validación numérica, se conserva la tabla de referencia vigente de abajo; no recalcular individuos con los valores propuestos. Propuesta NV50: Ataque físico 180, Ataque mágico 55, Defensa 110, Defensa mágica 80, Velocidad 110, Vitalidad 460 (ISS-016).
 
 | Stat | Valor a NV 50 |
 |---|---:|
@@ -1801,6 +2795,12 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 105 |
 | Velocidad | 50 |
 | Vitalidad | 715 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Transmutación (Tierra, narrativa).** Reorganiza la composición de los materiales. Permite, entre otras aplicaciones, extraer hierro de la roca, obtener acero y transformar metales ordinarios en oro auténtico. Los productos son materiales reales y pueden integrarse en la economía. La facultad puede transformar una industria, crear riqueza, abastecer a comunidades o alterar mercados y monopolios. El autor define libremente su alcance y sus limitaciones para cada personaje y situación narrativa.
 
 ### Técnicas
 
@@ -1845,161 +2845,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 27. Pirarín
-
-**Tipo:** Fuego  
-**Categoría de poder:** Típica  
-**Descripción:** Ave ígnea juvenil de la línea de los fénix, de cuerpo pequeño pero perfectamente funcional y una cabeza ligeramente mayor de lo que exigirían sus proporciones adultas. El plumaje rojizo y anaranjado permanece caliente incluso en reposo, y las alas ya le permiten volar con solvencia, aunque sus maniobras son menos precisas y elegantes que las de sus formas posteriores. No es un polluelo indefenso: puede graduar su temperatura desde un calor confortable hasta ráfagas breves capaces de calcinar materiales secos. En libertad alterna vigilancia con estallidos de actividad y utiliza las plumas también para expresar su estado de ánimo.  
-**Tamaño:** 20–35 cm de cuerpo.  
-**Peso:** 250–500 g  
-**Transfiguración:** Nivel 18.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 35 |
-| Ataque mágico | 80 |
-| Defensa | 45 |
-| Defensa mágica | 55 |
-| Velocidad | 85 |
-| Vitalidad | 170 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Picoteo frenético
-- Nivel 1: Picotazo
-- Nivel 1: Golpe de ala
-- Nivel 4: Llama
-- Nivel 7: Proyectil ígneo
-- Nivel 10: Pluma ígnea (exclusiva)
-- Nivel 11: Proyectiles ígneos
-- Nivel 14: Llamarada
-- Nivel 24: Paso de ceniza
-- Nivel 27: Prender
-- Nivel 78: Incinerar
-#### Aprende por entrenamiento
-- Desconcentrar
-- Endurecer
-- Enfado
-
----
-
-## 28. Faresban
-
-**Tipo:** Fuego / Aire  
-**Categoría de poder:** Rara  
-**Descripción:** Fénix joven de silueta esbelta, pecho estrecho, alas largas y puntiagudas y cabeza relativamente pequeña. Su pico es casi recto y sólo se curva en el extremo, mientras una cola de plumas prolongadas se abre detrás del cuerpo durante el vuelo. El plumaje parece arder sin consumirse y aprovecha las corrientes térmicas para mantenerse suspendido, ascender o girar entre ceniza y remolinos. Controla diferencias de presión a corta distancia como una extensión de su propio movimiento y combina esa maniobrabilidad con ráfagas de calor.  
-**Tamaño:** 0,8–1,3 m de cuerpo y 1,5–2,5 m de envergadura.  
-**Peso:** 4,3–7,2 kg  
-**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **El renacer de las cenizas.** Faresban debe morir en combate y su cuerpo reducirse a cenizas. Su invocador debe permanecer junto a ellas y velar su muerte durante tres días completos, sin abandonar la vigilia. Al concluir el tercer día, Fényrax nace de las cenizas del Faresban muerto.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 60 |
-| Ataque mágico | 140 |
-| Defensa | 70 |
-| Defensa mágica | 90 |
-| Velocidad | 140 |
-| Vitalidad | 295 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Picoteo frenético
-- Nivel 1: Picotazo
-- Nivel 1: Golpe de ala
-- Nivel 1: Taladrar
-- Nivel 4: Llama
-- Nivel 4: Ráfaga
-- Nivel 8: Proyectil ígneo
-- Nivel 10: Pluma ígnea (exclusiva)
-- Nivel 12: Cortes de viento
-- Nivel 12: Proyectiles ígneos
-- Nivel 16: Llamarada
-- Nivel 25: Desorientar
-- Nivel 25: Paso de ceniza
-- Nivel 29: Hoja de viento
-- Nivel 29: Prender
-- Nivel 30: Lágrimas de fénix (exclusiva)
-- Nivel 90: Incinerar
-#### Aprende por entrenamiento
-- Acelerar
-- Canalizar
-- Desconcentrar
-- Endurecer
-- Enfado
-- Onda sónica
-- Corrientes cambiantes
-- Turbulencia
-- Bola de fuego
-- Vendaval cortante
-- Consumir el vínculo
-- Estela
-
----
-
-## 29. Fényrax
-
-**Tipo:** Fuego / Aire  
-**Categoría de poder:** Súper rara  
-**Descripción:** Ave de tamaño enorme, pecho poderoso, alas muy anchas y cola larga, perteneciente a la forma madura de la línea del fénix. Sus plumas presentan un efecto cromático muy particular: cuando reciben la luz de lleno parecen rojo-anaranjadas, mientras desde el reverso, la sombra o ciertos ángulos adquieren un brillo metálico de oro auténtico. En vuelo, el cambio continuo de orientación hace que alas y cola alternen entre llamaradas rojizas y superficies doradas. Cada batir combina fuego y viento, y su afinidad con el aire reduce el esfuerzo necesario para sostener un cuerpo tan grande. Los individuos vinculados conservan temperamentos muy personales pese a la solemnidad que suele atribuirles quien los observa.  
-**Tamaño:** 2,5–3 m de cuerpo y 6–7 m de envergadura.  
-**Peso:** 70–110 kg  
-**Apoteósis:** **El renacer de las cenizas.** Faresban debe morir en combate y su cuerpo reducirse a cenizas. Su invocador debe permanecer junto a ellas y velar su muerte durante tres días completos, sin abandonar la vigilia. Al concluir el tercer día, Fényrax nace de las cenizas del Faresban muerto.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 100 |
-| Ataque mágico | 220 |
-| Defensa | 120 |
-| Defensa mágica | 140 |
-| Velocidad | 170 |
-| Vitalidad | 400 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Picoteo frenético
-- Nivel 1: Picotazo
-- Nivel 1: Golpe de ala
-- Nivel 1: Taladrar
-- Nivel 1: Descenso aéreo
-- Nivel 4: Llama
-- Nivel 4: Ráfaga
-- Nivel 8: Proyectil ígneo
-- Nivel 10: Pluma ígnea (exclusiva)
-- Nivel 13: Cortes de viento
-- Nivel 13: Proyectiles ígneos
-- Nivel 17: Llamarada
-- Nivel 27: Desorientar
-- Nivel 27: Paso de ceniza
-- Nivel 30: Lágrimas de fénix (exclusiva)
-- Nivel 32: Hoja de viento
-- Nivel 32: Prender
-- Nivel 50: Incinerar
-- Nivel 50: Vendaval cortante
-- Nivel 100: Conflagración
-- Al transfigurarse: Canto final (exclusiva)
-#### Aprende por entrenamiento
-- Acelerar
-- Canalizar
-- Desconcentrar
-- Endurecer
-- Enfado
-- Onda sónica
-- Corrientes cambiantes
-- Turbulencia
-- Bola de fuego
-- Aceleración
-- Concentración intensa
-- Romper concentración
-- Tornado
-- Consumir el vínculo
-- Estela
-
----
-
-## 30. Bráscajo
+## 27. Bráscajo
 
 **Tipo:** Fuego  
 **Categoría de poder:** Típica  
@@ -2016,6 +2862,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 45 |
 | Velocidad | 70 |
 | Vitalidad | 285 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Cervolasto**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -2037,7 +2887,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 31. Cervolasto
+## 28. Cervolasto
 
 **Tipo:** Fuego / Rayo  
 **Categoría de poder:** Rara  
@@ -2053,6 +2903,14 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 80 |
 | Velocidad | 90 |
 | Vitalidad | 460 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Arco de descarga (Rayo).** Proyecta una descarga eléctrica dirigida que puede paralizar al adversario.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Arco de descarga. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ### Técnicas
 
@@ -2094,7 +2952,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 32. Cauzarzas
+## 29. Cauzarzas
 
 **Tipo:** Fuego  
 **Categoría de poder:** Típica  
@@ -2111,6 +2969,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 55 |
 | Velocidad | 50 |
 | Vitalidad | 345 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Zarpiroza**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -2135,7 +2997,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 33. Zarpiroza
+## 30. Zarpiroza
 
 **Tipo:** Fuego / Planta  
 **Categoría de poder:** Rara  
@@ -2151,6 +3013,12 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 90 |
 | Velocidad | 70 |
 | Vitalidad | 580 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Impronta ignífuga (Fuego, narrativa).** Trata madera, cuero, tejido o metal por contacto para que resistan el calor y la combustión. Permite fabricar equipos de forja, trajes de rescate y revestimientos resistentes al fuego, con aplicaciones industriales y comunitarias.
 
 ### Técnicas
 
@@ -2189,7 +3057,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 34. Florain
+## 31. Florain
 
 **Tipo:** Fuego  
 **Categoría de poder:** Típica  
@@ -2206,6 +3074,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 60 |
 | Velocidad | 60 |
 | Vitalidad | 250 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Solandra**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -2234,7 +3106,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 35. Solandra
+## 32. Solandra
 
 **Tipo:** Fuego / Luz  
 **Categoría de poder:** Rara  
@@ -2250,6 +3122,14 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 100 |
 | Velocidad | 100 |
 | Vitalidad | 415 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Esfera luminosa (Luz).** Proyecta una esfera luminosa de intensidad regulable; en combate la concentra en una descarga que reduce la capacidad visual del objetivo. Permite iluminación de trabajo y señales nocturnas.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Esfera luminosa. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ### Técnicas
 
@@ -2303,7 +3183,122 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 36. Pantarin
+## 33. Ascuil
+
+**Tipo:** Fuego  
+**Categoría de poder:** Típica  
+**Descripción:** Pequeña ardilla rojiza de cuerpo ágil, patas finas, orejas puntiagudas y una cola enorme y muy tupida que supera con facilidad la longitud del cuerpo. La mayor parte del calor se almacena precisamente en esa cola, cuyos pelos adquieren un resplandor de brasa cuando la criatura se altera. Cuando se asusta, el pelo se ilumina como una brasa. El calor que genera se concentra cerca del cuerpo y sólo se vuelve peligroso cuando decide liberarlo, evitando incendiar constantemente su propio hábitat. Es activo, atento y muy dado a almacenar alimento u objetos útiles en escondites repartidos por su territorio.  
+**Tamaño:** 20–40 cm de largo.  
+**Peso:** 0,7–1,2 kg  
+**Transfiguración:** Nivel 17.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 65 |
+| Ataque mágico | 60 |
+| Defensa | 45 |
+| Defensa mágica | 50 |
+| Velocidad | 80 |
+| Vitalidad | 285 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Aurascuil**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Arañazo
+- Nivel 1: Mordisco
+- Nivel 1: Coletazo
+- Nivel 1: Patada
+- Nivel 6: Llama
+- Nivel 9: Proyectil ígneo
+- Nivel 10: Cola de brasa (exclusiva)
+- Nivel 12: Proyectiles ígneos
+- Nivel 16: Llamarada
+- Nivel 19: Fauces en llamas
+- Nivel 27: Prender
+- Nivel 78: Incinerar
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Desconcentrar
+- Enfado
+- Frenar
+- Romper guardia
+
+---
+
+## 34. Aurascuil
+
+**Tipo:** Fuego / Luz  
+**Categoría de poder:** Rara  
+**Descripción:** Ardilla de cuerpo esbelto y pelaje dorado, con una cola todavía más larga y abundante que la de Ascuil. Los pelos de la cola se iluminan desde la base hasta la punta hasta parecer una llamarada, mientras pequeños reflejos dorados recorren también el lomo y las orejas. Salta entre ramas dejando pequeños destellos suspendidos y utiliza fogonazos para desorientar depredadores. La luz que produce puede ser cálida, fría o cegadora según su intención, y suele concentrarse en piel, ojos, cuernos, plumas o estructuras especializadas. Aunque pequeño, muestra una gran capacidad para modificar su entorno inmediato mediante madrigueras, nidos o reservas cuidadosamente escondidas.  
+**Tamaño:** 0,7–1,2 m de largo.  
+**Peso:** 8–14 kg  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 100 |
+| Ataque mágico | 125 |
+| Defensa | 70 |
+| Defensa mágica | 90 |
+| Velocidad | 115 |
+| Vitalidad | 495 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Reflejo ilusorio (Luz).** Proyecta un doble visual móvil que distrae al adversario. En combate, cada ataque dirigido individualmente contra el usuario tiene un 50% de probabilidad de seleccionar al original y un 50% de seleccionar al doble; el original conserva la comprobación ordinaria de Precisión.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Reflejo ilusorio. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Arañazo
+- Nivel 1: Ráfaga de zarpazos
+- Nivel 1: Mordisco
+- Nivel 1: Coletazo
+- Nivel 1: Patada
+- Nivel 4: Haz de luz
+- Nivel 4: Llama
+- Nivel 10: Proyectil ígneo
+- Nivel 10: Cola de brasa (exclusiva)
+- Nivel 13: Proyectiles ígneos
+- Nivel 13: Salva radiante
+- Nivel 19: Llamarada
+- Nivel 22: Recomponer
+- Nivel 23: Fauces en llamas
+- Nivel 30: Corte espiritual
+- Nivel 30: Estela dorada (exclusiva)
+- Nivel 32: Prender
+- Nivel 34: Purificar
+- Nivel 38: Orbe del alba
+- Nivel 50: Incinerar
+- Nivel 60: Sacramento
+- Nivel 100: Conflagración
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Desconcentrar
+- Enfado
+- Frenar
+- Romper guardia
+- Oleada sagrada
+- Centelleo
+- Rayo purificador
+- Bola de fuego
+- Lanza prismática
+- Concentración intensa
+- Columna sagrada
+- Consumir el vínculo
+
+---
+
+## 35. Pantarin
 
 **Tipo:** Agua  
 **Categoría de poder:** Típica  
@@ -2320,6 +3315,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 65 |
 | Velocidad | 35 |
 | Vitalidad | 420 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Darnalo**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -2343,7 +3342,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 37. Darnalo
+## 36. Darnalo
 
 **Tipo:** Agua / Tierra  
 **Categoría de poder:** Rara  
@@ -2359,6 +3358,12 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 105 |
 | Velocidad | 50 |
 | Vitalidad | 715 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Eco terrestre (Tierra, narrativa).** Percibe vibraciones, cavidades y movimientos a través del suelo firme. Distingue siluetas aproximadas, tamaño y dirección. Permite localizar supervivientes bajo escombros, descubrir galerías ocultas y detectar aproximaciones.
 
 ### Técnicas
 
@@ -2399,7 +3404,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 38. Juncel
+## 37. Juncel
 
 **Tipo:** Agua  
 **Categoría de poder:** Típica  
@@ -2416,6 +3421,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 90 |
 | Velocidad | 40 |
 | Vitalidad | 390 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Batrioma**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -2444,7 +3453,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 39. Batrioma
+## 38. Batrioma
 
 **Tipo:** Agua / Planta  
 **Categoría de poder:** Rara  
@@ -2460,6 +3469,12 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 150 |
 | Velocidad | 55 |
 | Vitalidad | 650 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Potabilización (Agua, narrativa).** Separa sal, lodo, microorganismos y sustancias disueltas del agua mediante contacto, obteniendo agua potable y separando los residuos. Permite abastecer comunidades, especialmente en el Dominio de las Mareas, donde el acceso al agua dulce convierte a sus usuarios en figuras de enorme valor social y económico.
 
 ### Técnicas
 
@@ -2504,7 +3519,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 40. Brumel
+## 39. Brumel
 
 **Tipo:** Agua  
 **Categoría de poder:** Típica  
@@ -2521,6 +3536,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 55 |
 | Velocidad | 85 |
 | Vitalidad | 170 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Belusamunda**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -2544,7 +3563,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 41. Belusamunda
+## 40. Belusamunda
 
 **Tipo:** Agua / Aire  
 **Categoría de poder:** Rara  
@@ -2560,6 +3579,14 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 90 |
 | Velocidad | 140 |
 | Vitalidad | 295 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Manto de niebla (Agua).** Produce niebla densa alrededor de un objetivo para dificultar su puntería y cubrir movimientos.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Manto de niebla. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ### Técnicas
 
@@ -2601,7 +3628,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 42. Linganui
+## 41. Linganui
 
 **Tipo:** Agua  
 **Categoría de poder:** Típica  
@@ -2618,6 +3645,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 45 |
 | Velocidad | 85 |
 | Vitalidad | 170 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Fulguilla**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -2641,7 +3672,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 43. Fulguilla
+## 42. Fulguilla
 
 **Tipo:** Agua / Rayo  
 **Categoría de poder:** Rara  
@@ -2657,6 +3688,14 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 70 |
 | Velocidad | 140 |
 | Vitalidad | 295 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Toque eléctrico (Rayo).** Transmite una descarga eléctrica por contacto, con alta probabilidad de Paralizar.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Toque eléctrico. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ### Técnicas
 
@@ -2690,14 +3729,235 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 44. Murlín
+## 43. Brotalí
 
-**Tipo:** Agua  
+**Tipo:** Planta  
 **Categoría de poder:** Típica  
-**Descripción:** Pequeño pez de cuerpo estrecho y oscuro, con ojos desproporcionadamente grandes adaptados a aguas donde apenas penetra la luz. Sus aletas son largas y finas, casi transparentes, y la coloración azul negruzca del cuerpo hace que desaparezca con facilidad cuando se aleja de la superficie. Suele desaparecer donde el agua se vuelve negra. Puede concentrar agua en chorros, capas protectoras o impulsos breves; su control es más preciso cuanto más cerca está el líquido. Los movimientos de aletas y cuerpo transmiten señales sutiles que otros ejemplares reconocen incluso a cierta distancia.  
+**Descripción:** Pequeño jabalí de cuerpo compacto, patas cortas, hocico fuerte y cerdas oscuras y rígidas. Entre las cerdas del lomo crecen pequeños tallos, hojas y brotes vegetales que cambian lentamente con la estación y la salud del animal. Puede orientar raíces, hojas o zarcillos próximos con movimientos lentos pero constantes y aprovechar la luz como parte de su metabolismo. Posee un fuerte sentido territorial y social; suele advertir antes de cargar, reservando la fuerza física para amenazas que considera reales.  
+**Tamaño:** 0,7–1 m hasta el lomo.  
+**Peso:** 25–50 kg  
+**Transfiguración:** Nivel 16.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 85 |
+| Ataque mágico | 30 |
+| Defensa | 80 |
+| Defensa mágica | 55 |
+| Velocidad | 50 |
+| Vitalidad | 345 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Rizabal**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Mordisco
+- Nivel 1: Embestida
+- Nivel 1: Patada
+- Nivel 8: Semilla acerada
+- Nivel 10: Hocico de brotes (exclusiva)
+- Nivel 24: Presa de raíces
+- Nivel 37: Martillo de raíces
+- Nivel 78: Tronco arrollador
+#### Aprende por entrenamiento
+- Canalizar
+- Resguardo
+- Romper guardia
+- Renovar
+
+---
+
+## 44. Rizabal
+
+**Tipo:** Planta / Tierra  
+**Categoría de poder:** Rara  
+**Descripción:** Gran jabalí de hombros enormes, patas cortas y poderosas, hocico ancho y largos colmillos curvados. La piel y las cerdas quedan parcialmente ocultas bajo raíces endurecidas, terrones compactados y placas de tierra que forman una armadura irregular sobre lomo y costados. Su afinidad con la tierra refuerza peso, tracción y resistencia, y le permite desplazar suelo o piedra en volúmenes proporcionales a su propio tamaño. La posición de orejas, cabeza y cornamenta comunica casi tanto como sus vocalizaciones, especialmente dentro de grupos estables.  
+**Tamaño:** 1,4–1,8 m hasta la cruz.  
+**Peso:** 250–400 kg  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 150 |
+| Ataque mágico | 60 |
+| Defensa | 130 |
+| Defensa mágica | 90 |
+| Velocidad | 70 |
+| Vitalidad | 580 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Cepo de raíces (Planta).** Hace brotar raíces que sujetan un objetivo al suelo y aplican Enraizado.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Cepo de raíces. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Mordisco
+- Nivel 1: Embestida
+- Nivel 1: Patada
+- Nivel 1: Colmillazo
+- Nivel 1: Pisotón
+- Nivel 1: Patadón
+- Nivel 1: Embestida pesada
+- Nivel 9: Esquirla de cuarzo
+- Nivel 9: Semilla acerada
+- Nivel 10: Hocico de brotes (exclusiva)
+- Nivel 13: Embate de roca
+- Nivel 27: Salto de arena
+- Nivel 28: Presa de raíces
+- Nivel 29: Fractura
+- Nivel 30: Arado de raíces (exclusiva)
+- Nivel 44: Martillo de raíces
+- Nivel 100: Tronco arrollador
+#### Aprende por entrenamiento
+- Canalizar
+- Debilitar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Resguardo
+- Romper guardia
+- Renovar
+- Granalla mineral
+- Sacudida
+- Afilar
+- Fortificar
+- Prensa tectónica
+- Avalancha
+- Terremoto
+- Consumir el vínculo
+
+---
+
+## 45. Camalín
+
+**Tipo:** Planta  
+**Categoría de poder:** Típica  
+**Descripción:** Roedor ribereño de cuerpo rechoncho y alargado, patas cortas, hocico romo y orejas pequeñas y redondeadas. Entre el pelaje espeso crecen brotes tiernos que responden a humedad, estación y estado emocional. Le gusta dormir medio sumergido entre vegetación flotante y sus movimientos, aunque rápidos y nerviosos, siguen rutas de escape y puntos de alimento que memoriza con facilidad.  
 **Tamaño:** 20–40 cm de largo.  
-**Peso:** 243–405 g  
-**Transfiguración:** Nivel 19.  
+**Peso:** 3–6 kg  
+**Transfiguración:** Nivel 18.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 60 |
+| Ataque mágico | 60 |
+| Defensa | 70 |
+| Defensa mágica | 65 |
+| Velocidad | 45 |
+| Vitalidad | 320 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Camabara**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Mordisco
+- Nivel 1: Embestida
+- Nivel 1: Patada
+- Nivel 6: Semilla acerada
+- Nivel 10: Sesteo (exclusiva)
+- Nivel 12: Lluvia de espinas
+- Nivel 16: Renovar
+- Nivel 24: Presa de raíces
+- Nivel 26: Maraña
+- Nivel 29: Drenar
+- Nivel 78: Lanza de espinas
+#### Aprende por entrenamiento
+- Canalizar
+- Desconcentrar
+- Endurecer
+- Enfado
+- Resguardo
+- Romper guardia
+
+---
+
+## 46. Camabara
+
+**Tipo:** Planta / Agua  
+**Categoría de poder:** Rara  
+**Descripción:** Gran capibara de cuerpo ancho y casi cilíndrico, patas cortas, orejas pequeñas y hocico cuadrado. Su afinidad acuática le permite conservar humedad y orientarse por corrientes con una precisión que supera ampliamente a la de animales ordinarios. Aunque pequeño, muestra una gran capacidad para modificar su entorno inmediato mediante madrigueras, nidos o reservas cuidadosamente escondidas.  
+**Tamaño:** 0,7–1,2 m de largo.  
+**Peso:** 45–75 kg  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 100 |
+| Ataque mágico | 100 |
+| Defensa | 125 |
+| Defensa mágica | 115 |
+| Velocidad | 60 |
+| Vitalidad | 605 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Riego profundo (Agua, narrativa).** Extrae agua subterránea mediante contacto con el suelo y la conduce a la superficie. Permite abastecer huertos y cisternas en terrenos secos; el dominio de pozos puede sostener comunidades, rutas caravaneras y conflictos de propiedad.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Mordisco
+- Nivel 1: Embestida
+- Nivel 1: Patada
+- Nivel 1: Mordisco de presa
+- Nivel 6: Chorro
+- Nivel 6: Semilla acerada
+- Nivel 10: Sesteo (exclusiva)
+- Nivel 12: Agua curativa
+- Nivel 15: Lluvia de espinas
+- Nivel 15: Salva a presión
+- Nivel 17: Renovar
+- Nivel 18: Rebrotar
+- Nivel 21: Depurar
+- Nivel 28: Presa de raíces
+- Nivel 30: Remanso (exclusiva)
+- Nivel 32: Maraña
+- Nivel 34: Drenar
+- Nivel 40: Cavitación
+- Nivel 100: Lanza de espinas
+#### Aprende por entrenamiento
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Resguardo
+- Romper guardia
+- Saturar
+- Vapor abrasador
+- Descarga de presión
+- Gelifracción
+- Lanza de hielo
+- Afilar
+- Concentración intensa
+- Postura firme
+- Florecer
+- Helar
+- Impulso hidráulico
+- Consumir el vínculo
+
+---
+
+## 47. Sonderir
+
+**Tipo:** Planta  
+**Categoría de poder:** Típica  
+**Descripción:** Planta móvil formada por un cuerpo central bulboso sostenido sobre raíces articuladas, alrededor del cual se abre una roseta de grandes hojas pegajosas. Las raíces funcionan como patas lentas y las hojas pueden orientarse hacia movimiento, humedad o luz. Atrae insectos con un brillo suave y combina ritmos vegetales con conducta animal: busca suelo adecuado, agua y exposición luminosa y puede pasar horas inmóvil.  
+**Tamaño:** 0,3–0,6 m de altura.  
+**Peso:** 478–797 g  
+**Transfiguración:** Nivel 20.  
 
 | Stat | Valor a NV 50 |
 |---|---:|
@@ -2708,39 +3968,39 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Velocidad | 50 |
 | Vitalidad | 345 |
 
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Nerponterre**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
 ### Técnicas
 
 #### Aprende por nivel
-- Nivel 1: Coletazo
-- Nivel 1: Golpe de aleta
-- Nivel 4: Chorro
-- Nivel 10: Pulso abisal (exclusiva)
-- Nivel 11: Salva a presión
-- Nivel 22: Saturar
-- Nivel 24: Descarga de presión
-- Nivel 28: Gelifracción
-- Nivel 33: Cavitación
-- Nivel 78: Lanza de hielo
+- Nivel 4: Semilla acerada
+- Nivel 10: Hoja trampa (exclusiva)
+- Nivel 11: Lluvia de espinas
+- Nivel 24: Maraña
+- Nivel 24: Presa de raíces
+- Nivel 28: Drenar
+- Nivel 33: Fruto explosivo
+- Nivel 42: Lanza de espinas
+- Nivel 78: Florecer
 #### Aprende por entrenamiento
-- Puño preciso
 - Desconcentrar
 - Endurecer
 - Enfado
-- Agua curativa
-- Depurar
-- Vapor abrasador
-- Cola de agua
+- Renovar
+- Raíz de agarre
+- Polen urticante
 
 ---
 
-## 45. Abisalia
+## 48. Nerponterre
 
-**Tipo:** Agua / Oscuro  
+**Tipo:** Planta / Oscuro  
 **Categoría de poder:** Rara  
-**Descripción:** Gran pez de cuerpo alargado y oscuro, cabeza ancha y aplanada, grandes aletas laterales y una cola poderosa. Las escamas son mates y reflejan muy poca luz, lo que vuelve difícil distinguirlo en aguas turbias. Su afinidad acuática le permite concentrar agua en impulsos, capas protectoras o chorros cercanos al cuerpo y navegar por corrientes que otros animales apenas perciben. Prefiere zonas profundas o de visibilidad reducida y puede permanecer inmóvil antes de moverse con una aceleración repentina.  
-**Tamaño:** 1,5–2,5 m en su dimensión principal.  
-**Peso:** Variable, normalmente 30–70 kg.  
-**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **El monstruo que nunca llega.** Abisalia debe conseguir, junto con su invocador, que un adversario real abandone, huya o se rinda sin ser derrotado mediante daño directo, utilizando incertidumbre, presencia y miedo hasta que el enemigo tema más lo que podría ocurrir que lo que ya está ocurriendo.  
+**Descripción:** Gran planta carnívora de base bulbosa y raíces gruesas capaces de desplazarse, de la que nacen varios tallos terminados en enormes hojas-trampa dentadas. Además de sus órganos vegetales posee rasgos sensoriales de apariencia animal: varios ojos le permiten seguir movimiento y una estructura semejante a una nariz detecta olores y rastros químicos; carece de oído. Embosca desde sombra y maleza densa y sus trampas desprenden un perfume hipnótico. También percibe vibraciones y cambios químicos a través de raíces y superficies vegetales, por lo que resulta mucho menos pasiva de lo que parece.  
+**Tamaño:** 1–1,8 m de altura.  
+**Peso:** 35–70 kg  
 
 | Stat | Valor a NV 50 |
 |---|---:|
@@ -2751,28 +4011,37 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Velocidad | 70 |
 | Vitalidad | 580 |
 
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Flor hipnótica (Planta, transformación menor).** De la espalda del Invocador brota una gran flor, acompañada de brotes vegetales y enredaderas. La flor produce el perfume hipnótico de Nerponterre. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +0%; Ataque mágico +0%; Defensa +0%; Defensa mágica +100%; Velocidad +0%; Vitalidad +0%. La forma carece de tipo elemental; su multiplicador elemental defensivo es ×1.
+
+**Perfume hipnótico (Planta).** Libera un perfume que provoca somnolencia y reduce de forma pronunciada la Velocidad del objetivo. Requiere la flor.
+
+**Técnicas de transformación:** Perfume hipnótico.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Perfume hipnótico. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
 ### Técnicas
 
 #### Aprende por nivel
-- Nivel 1: Mordisco
-- Nivel 1: Coletazo
-- Nivel 1: Golpe de aleta
-- Nivel 4: Chorro
 - Nivel 4: Saeta umbría
-- Nivel 10: Pulso abisal (exclusiva)
-- Nivel 12: Salva a presión
-- Nivel 12: Salva de saetas
-- Nivel 20: Agua curativa
-- Nivel 26: Depurar
-- Nivel 26: Saturar
-- Nivel 27: Descarga de presión
-- Nivel 30: Acecho (exclusiva)
-- Nivel 32: Gelifracción
-- Nivel 34: Calavera maldita
-- Nivel 34: Cavitación
-- Nivel 90: Lanza de hielo
+- Nivel 4: Semilla acerada
+- Nivel 10: Hoja trampa (exclusiva)
+- Nivel 13: Lluvia de espinas
+- Nivel 13: Salva de saetas
+- Nivel 17: Renovar
+- Nivel 21: Rebrotar
+- Nivel 28: Presa de raíces
+- Nivel 30: Maraña
+- Nivel 30: Digestión (exclusiva)
+- Nivel 35: Drenar
+- Nivel 38: Calavera maldita
+- Nivel 38: Fruto explosivo
+- Nivel 100: Florecer
+- Nivel 100: Lanza de espinas
 #### Aprende por entrenamiento
-- Puño preciso
 - Canalizar
 - Debilitar
 - Desconcentrar
@@ -2783,90 +4052,282 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 - Corte de vínculo
 - Pacto de sangre
 - Absorber vida
+- Látigo de lianas
+- Raíz de agarre
 - Ectoplasma corrosivo
-- Vapor abrasador
-- Cola de agua
-- Desgarro maldito
+- Polen urticante
 - Desvanecerse
 - Pisar la sombra
 - Drenar vida
 - Mal de ojo
+- Concentración intensa
+- Hueste espectral
 - Consumir el vínculo
 
 ---
 
-## 46. Naugrima
+## 49. Rolfel
 
-**Tipo:** Agua / Oscuro  
-**Categoría de poder:** Súper rara  
-**Descripción:** Espíritu acuático oscuro de figura vagamente humanoide, formado por una mezcla de agua, lodo y penumbra. Posee un torso alargado y brazos largos, pero las piernas nunca llegan a definirse completamente y terminan fundiéndose con el agua bajo él. El rostro apenas tiene rasgos y puede borrarse todavía más cuando entra en aguas oscuras. Se manifiesta cerca de remansos, pozos y lugares de naufragio. Las sombras cercanas parecen adherirse a sus movimientos, y su presencia resulta más difícil de seguir cuanto menor es la iluminación ambiental. No necesita respirar ni alimentarse de la misma manera que un animal, pero sí alterna periodos de actividad y reposo y muestra preferencias muy definidas por ciertos lugares.  
-**Tamaño:** 2–2,5 m de altura aparente cuando adopta forma humanoide.  
-**Peso:** Indeterminado; su cuerpo no mantiene una masa física estable.  
-**Apoteósis:** **El monstruo que nunca llega.** Abisalia debe conseguir, junto con su invocador, que un adversario real abandone, huya o se rinda sin ser derrotado mediante daño directo, utilizando incertidumbre, presencia y miedo hasta que el enemigo tema más lo que podría ocurrir que lo que ya está ocurriendo.  
+**Tipo:** Planta  
+**Categoría de poder:** Típica  
+**Descripción:** Pequeño roedor de aspecto semejante a un ratón, de cuerpo compacto, patas cortas, hocico fino y dos grandes orejas entre las que crece una única flor. Es herbívoro y combina comportamiento animal con ritmos vegetales: busca semillas, brotes, luz y humedad y puede pasar largos periodos casi inmóvil. La flor y otras pequeñas estructuras vegetales responden a la estación, la salud y el estado emocional del individuo.  
+**Tamaño:** 0,3–0,6 m de altura.  
+**Peso:** 1,2–2,1 kg  
+**Transfiguración:** Nivel 19.  
 
 | Stat | Valor a NV 50 |
 |---|---:|
-| Ataque físico | 95 |
-| Ataque mágico | 235 |
-| Defensa | 130 |
-| Defensa mágica | 170 |
-| Velocidad | 120 |
-| Vitalidad | 645 |
+| Ataque físico | 60 |
+| Ataque mágico | 60 |
+| Defensa | 60 |
+| Defensa mágica | 60 |
+| Velocidad | 60 |
+| Vitalidad | 250 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Flarosol**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
 #### Aprende por nivel
 - Nivel 1: Mordisco
-- Nivel 1: Coletazo
-- Nivel 1: Golpe de aleta
-- Nivel 4: Chorro
-- Nivel 4: Saeta umbría
-- Nivel 10: Pulso abisal (exclusiva)
-- Nivel 13: Salva a presión
-- Nivel 13: Salva de saetas
-- Nivel 15: Agua curativa
-- Nivel 21: Depurar
-- Nivel 28: Saturar
-- Nivel 30: Descarga de presión
-- Nivel 30: Acecho (exclusiva)
-- Nivel 35: Gelifracción
-- Nivel 38: Calavera maldita
-- Nivel 38: Cavitación
-- Nivel 50: Lanza de hielo
-- Nivel 50: Mal de ojo
-- Nivel 100: Helar
-- Al transfigurarse: Pavor abisal (exclusiva)
+- Nivel 1: Embestida
+- Nivel 1: Patada
+- Nivel 6: Semilla acerada
+- Nivel 10: Polen nutritivo (exclusiva)
+- Nivel 12: Lluvia de espinas
+- Nivel 16: Renovar
+- Nivel 24: Presa de raíces
+- Nivel 26: Maraña
+- Nivel 29: Drenar
+- Nivel 34: Fruto explosivo
+- Nivel 43: Lanza de espinas
+- Nivel 78: Florecer
 #### Aprende por entrenamiento
-- Puño preciso
-- Acelerar
 - Canalizar
-- Debilitar
 - Desconcentrar
-- Dispersar energía
 - Endurecer
 - Enfado
 - Resguardo
-- Corte de vínculo
-- Pacto de sangre
-- Absorber vida
-- Ectoplasma corrosivo
-- Vapor abrasador
-- Cola de agua
-- Desgarro maldito
-- Desvanecerse
-- Pisar la sombra
-- Drenar vida
-- Concentración intensa
-- Disrupción
-- Intimidar
-- Romper concentración
-- Hueste espectral
-- Consumir el vínculo
-- Anular impulso
+- Romper guardia
+- Polen urticante
 
 ---
 
-## 47. Zeropid
+## 50. Flarosol
+
+**Tipo:** Planta / Luz  
+**Categoría de poder:** Rara  
+**Descripción:** Gran roedor de la misma línea de Rolfel, de cuerpo grueso y especialmente voluminoso en el vientre, patas relativamente cortas y grandes orejas. Flores luminosas cubren lomo, cabeza y costados y siguen instintivamente la posición del sol. Pese a su aspecto pesado, puede moverse con una velocidad sorprendente cuando necesita huir o cambiar de posición. La luz de las flores varía en intensidad y puede utilizarse para comunicación o defensa.  
+**Tamaño:** 1,5–2,5 m en su dimensión principal.  
+**Peso:** 40–80 kg  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 100 |
+| Ataque mágico | 100 |
+| Defensa | 100 |
+| Defensa mágica | 100 |
+| Velocidad | 100 |
+| Vitalidad | 415 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Forma solar (Planta, transformación menor).** En los brazos del Invocador crecen grandes hojas resistentes y sobre su cabeza nace una delicada flor semejante a un narciso. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +0%; Ataque mágico +0%; Defensa +0%; Defensa mágica +0%; Velocidad +0%; Vitalidad +100%. La forma carece de tipo elemental; su multiplicador elemental defensivo es ×1.
+
+**Fotosíntesis (Planta, narrativa).** Las hojas permiten al Invocador aprovechar la luz solar mediante fotosíntesis para obtener sustento. Requiere la Forma solar.
+
+**Savia solar (Planta).** Aprovecha la luz solar para recuperar Vitalidad y reparar tejidos superficiales. Requiere la Forma solar.
+
+**Técnicas de transformación:** Savia solar.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Savia solar. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Mordisco
+- Nivel 1: Embestida
+- Nivel 1: Patada
+- Nivel 1: Mordisco de presa
+- Nivel 6: Haz de luz
+- Nivel 6: Semilla acerada
+- Nivel 10: Polen nutritivo (exclusiva)
+- Nivel 12: Recomponer
+- Nivel 15: Lluvia de espinas
+- Nivel 15: Salva radiante
+- Nivel 17: Renovar
+- Nivel 18: Rebrotar
+- Nivel 27: Purificar
+- Nivel 28: Presa de raíces
+- Nivel 30: Flor solar (exclusiva)
+- Nivel 32: Maraña
+- Nivel 37: Drenar
+- Nivel 40: Fruto explosivo
+- Nivel 40: Orbe del alba
+- Nivel 53: Sacramento
+- Nivel 100: Florecer
+- Nivel 100: Lanza de espinas
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Desconcentrar
+- Endurecer
+- Enfado
+- Resguardo
+- Romper guardia
+- Corte espiritual
+- Oleada sagrada
+- Polen urticante
+- Envite radiante
+- Centelleo
+- Rayo purificador
+- Lanza prismática
+- Afilar
+- Concentración intensa
+- Columna sagrada
+- Consumir el vínculo
+
+---
+
+## 51. Estapel
+
+**Tipo:** Planta  
+**Categoría de poder:** Típica  
+**Descripción:** Pequeña criatura vegetal bípeda de torso estrecho, brazos largos y delgados, manos terminadas en garras curvas y piernas digitígradas. Su cuerpo está formado por haces de fibras vegetales flexibles de tonos verdes y pardos, semejantes a tallos entrelazados. Carece de un rostro convencional: la cabeza es un capullo que puede abrirse en cinco pétalos estrechos, puntiagudos y ligeramente vellosos, dispuestos como una estrella. En el centro aparece una cavidad bucal circular provista de pequeños dientes. Cuando abre la flor desprende un olor parecido al de la carne en descomposición que atrae insectos. Percibe principalmente olores, vibraciones del suelo y cambios del aire mediante pequeñas estructuras sensitivas distribuidas por los pétalos y el cuerpo. Sus extremidades ligeras le permiten trepar, saltar y cambiar rápidamente de dirección. Las garras contienen sustancias vegetales capaces de entumecer los músculos de sus presas. Es inquieto y curioso; suele buscar refugio entre raíces y vegetación espesa.  
+**Tamaño:** 0,8–1,1 m de altura.  
+**Peso:** 10–18 kg.  
+**Transfiguración:** Nivel 20.  
+**Inmunidad de estado:** Enraizado, por su tipo Planta.
+
+**Estado de integración:** identidad y repertorio documentados; categoría, NV20, Factor de Profundización Normal (×1,00), estadísticas y parámetros de exclusivas propuestos, pendientes de validación (ISS-016).
+
+| Stat | Valor propuesto a NV50 |
+|---|---:|
+| Ataque físico | 90 |
+| Ataque mágico | 35 |
+| Defensa | 40 |
+| Defensa mágica | 45 |
+| Velocidad | 85 |
+| Vitalidad | 350 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Raflegor**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+
+- Nivel 1: Arañazo
+- Nivel 1: Mordisco
+- Nivel 1: Embestida
+- Nivel 1: Patada
+- Nivel 6: Semilla acerada
+- Nivel 10: Garra paralizante (exclusiva)
+- Nivel 12: Látigo de lianas
+- Nivel 18: Lluvia de espinas
+- Nivel 22: Raíz de agarre
+- Nivel 24: Presa de raíces
+- Nivel 28: Maraña
+- Nivel 34: Drenar
+- Nivel 42: Martillo de raíces
+- Nivel 78: Tronco arrollador
+
+#### Aprende por entrenamiento
+
+- Acelerar
+- Endurecer
+- Enfado
+- Resguardo
+- Romper guardia
+- Polen urticante
+
+---
+
+## 52. Raflegor
+
+**Tipo:** Planta  
+**Categoría de poder:** Rara  
+**Descripción:** Gran depredador vegetal de silueta licántropa, espalda encorvada, pecho ancho, piernas digitígradas y brazos enormes, capaces de sostener parte del peso del cuerpo cuando corre a cuatro apoyos. Su musculatura está formada por haces de fibras vegetales tensas, entrelazadas bajo una piel flexible de tonos verdes y pardos. De los hombros y la espalda sobresalen grandes espinas vegetales, acompañadas de otras menores en los antebrazos. No constituyen una coraza: entre ellas queda expuesto el tejido fibroso del cuerpo. La cabeza floral se ha transformado en una estructura carnívora enorme de cinco pétalos gruesos, anchos y carnosos, verdes por fuera y rojizos o rosados por dentro, que rodean una boca con varias hileras de dientes. Los pétalos pueden plegarse sobre las fauces o abrirse ampliamente para morder. Su olor a carne en descomposición se intensifica al abrir la flor; no constituye por sí mismo un efecto de combate ni produce estados automáticamente. Conserva la sensibilidad a olores, vibraciones y movimientos del aire de Estapel. Puede perseguir presas mediante rápidas zancadas y saltos, sujetarlas con sus poderosas manos y desgarrarlas con garras y fauces. Sus fibras superficiales pueden prolongarse en raíces y lianas breves; al morder puede transmitir sustancias paralizantes y generar raíces que sujetan a su presa. Su resistencia procede de su abundante Vitalidad, no de una gran capacidad para amortiguar impactos. Es territorial, activo y de hábitos depredadores, sin que ello implique maldad inherente.  
+**Tamaño:** 3–3,6 m de altura erguido.  
+**Peso:** 260–420 kg.  
+**Inmunidad de estado:** Enraizado, por su tipo Planta.
+
+**Estado de integración:** identidad y repertorio documentados; categoría, NV20, Factor de Profundización Normal (×1,00), estadísticas y parámetros de exclusivas propuestos, pendientes de validación (ISS-016).
+
+| Stat | Valor propuesto a NV50 |
+|---|---:|
+| Ataque físico | 170 |
+| Ataque mágico | 55 |
+| Defensa | 65 |
+| Defensa mágica | 70 |
+| Velocidad | 135 |
+| Vitalidad | 620 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Garras paralizantes (Planta, transformación menor).** Los dedos del Invocador adquieren garras semejantes a las de Raflegor que transmiten una toxina paralizante al golpear. No produce cambio de tipo elemental. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +100%; Ataque mágico +0%; Defensa +0%; Defensa mágica +0%; Velocidad +0%; Vitalidad +0%. La forma carece de tipo elemental; su multiplicador elemental defensivo es ×1.
+
+**Técnicas de transformación:** Garras paralizantes.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Garras paralizantes. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+### Técnicas
+
+#### Aprende por nivel
+
+- Nivel 1: Arañazo
+- Nivel 1: Ráfaga de zarpazos
+- Nivel 1: Mordisco
+- Nivel 1: Embestida
+- Nivel 1: Patada
+- Nivel 1: Desgarrar
+- Nivel 1: Zarpazo
+- Nivel 1: Mordisco de presa
+- Nivel 1: Garra brutal
+- Nivel 1: Mordida brutal
+- Nivel 1: Embestida pesada
+- Nivel 4: Semilla acerada
+- Nivel 10: Garra paralizante (exclusiva)
+- Nivel 12: Látigo de lianas
+- Nivel 13: Lluvia de espinas
+- Nivel 25: Raíz de agarre
+- Nivel 27: Presa de raíces
+- Nivel 30: Mordisco radicular (exclusiva)
+- Nivel 32: Maraña
+- Nivel 38: Martillo de raíces
+- Nivel 42: Drenar
+- Nivel 48: Fruto explosivo
+- Nivel 55: Lanza de espinas
+- Nivel 100: Tronco arrollador
+
+#### Aprende por entrenamiento
+
+- Acelerar
+- Endurecer
+- Enfado
+- Resguardo
+- Romper guardia
+- Polen urticante
+- Renovar
+- Afilar
+- Aceleración
+- Danza de combate
+- Intimidar
+- Quebrar postura
+- Consumir el vínculo
+
+**Función táctica:** atacante físico de Planta que ralentiza y dificulta la retirada de sus presas. Puede combinar Garra paralizante (25), Mordisco radicular (37,5), Martillo de raíces (37,5) y Garra brutal (0): cuatro técnicas y exactamente 100 de Coste de Vínculo. Es una Preparación ilustrativa, no obligatoria. Su elevada Vitalidad compensa parcialmente las defensas bajas; carece de inmunidad a Paralizado y no puede aplicar Enraizado a criaturas inmunes a este estado.
+
+---
+
+## 53. Zeropid
 
 **Tipo:** Tierra  
 **Categoría de poder:** Típica  
@@ -2883,6 +4344,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 55 |
 | Velocidad | 50 |
 | Vitalidad | 345 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Musgarma**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -2906,7 +4371,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 48. Musgarma
+## 54. Musgarma
 
 **Tipo:** Tierra / Planta  
 **Categoría de poder:** Rara  
@@ -2922,6 +4387,14 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 90 |
 | Velocidad | 70 |
 | Vitalidad | 580 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Piel de roca (Tierra).** Endurece mágicamente la dermis del Invocador: la piel se vuelve más gruesa, compacta y resistente, con una textura que recuerda a la piedra. Sigue siendo tejido vivo y flexible en las articulaciones, no una armadura de roca literal ni una transformación corporal equipada. La técnica aumenta considerablemente la Defensa sin cambiar la anatomía ni el tipo del usuario.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Piel de roca. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ### Técnicas
 
@@ -2963,7 +4436,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 49. Nipto
+## 55. Nipto
 
 **Tipo:** Tierra  
 **Categoría de poder:** Típica  
@@ -2980,6 +4453,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 65 |
 | Velocidad | 35 |
 | Vitalidad | 420 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Palmatagma**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -3006,11 +4483,11 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 50. Palmatagma
+## 56. Palmatagma
 
 **Tipo:** Tierra / Fuego  
 **Categoría de poder:** Rara  
-**Descripción:** Enorme topo de cuerpo cilíndrico y compacto, cuello casi inexistente, hocico endurecido, ojos muy reducidos y patas delanteras desproporcionadas terminadas en garras gruesas semejantes a picos. Está construido para excavar durante largos periodos: los hombros ocupan buena parte del volumen corporal y el lomo protege la columna frente a derrumbes y presión. Percibe vibraciones del terreno como un sentido adicional y puede compactar o fracturar roca y tierra en el espacio inmediato.  
+**Descripción:** Enorme topo de cuerpo corto, cilíndrico y compacto, cuello casi inexistente y hombros extraordinariamente anchos. Carece de orejas externas visibles, tiene ojos diminutos, una cola residual y un hocico endurecido de color rosado rodeado de pequeñas prolongaciones sensitivas. Sus extremidades delanteras ocupan buena parte de su silueta y terminan en cinco enormes garras curvas, gruesas y resistentes, semejantes a picos de excavación. Puede recalentar esas garras hasta la incandescencia y utilizarlas para perforar materiales especialmente duros. Su pelaje es corto, aterciopelado y gris oscuro; a diferencia de Vetamur, no incorpora depósitos de roca ni metal a su cuerpo. Sus poderosos hombros y el lomo compacto protegen la columna frente a la presión y los derrumbes. Percibe las vibraciones del terreno y puede compactar o fracturar roca y tierra en el espacio inmediato. Está adaptado a la excavación prolongada y a abrir paso a través de obstáculos resistentes.  
 **Tamaño:** 1,5–2,5 m en su dimensión principal.  
 **Peso:** 150–250 kg  
 
@@ -3022,6 +4499,20 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 105 |
 | Velocidad | 50 |
 | Vitalidad | 715 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Garras de topo (Tierra, transformación menor).** Las manos del Invocador adquieren grandes garras curvas, gruesas y resistentes semejantes a las de Palmatagma, adaptadas a la excavación. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +100%; Ataque mágico +0%; Defensa +0%; Defensa mágica +0%; Velocidad +0%; Vitalidad +0%. La forma carece de tipo elemental; su multiplicador elemental defensivo es ×1.
+
+**Excavación (Tierra, narrativa).** Permite excavar tierra y roca de forma extraordinaria mediante las garras transformadas. No sustituye la arquitectura subterránea de Megalés ni la Transmutación de Vetamur.
+
+**Zarpazo excavador.** Golpea al adversario con las garras. Requiere la transformación.
+
+**Técnicas de transformación:** Zarpazo excavador.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Zarpazo excavador. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ### Técnicas
 
@@ -3062,7 +4553,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 51. Ofelito
+## 57. Ofelito
 
 **Tipo:** Tierra  
 **Categoría de poder:** Típica  
@@ -3079,6 +4570,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 70 |
 | Velocidad | 55 |
 | Vitalidad | 360 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Litófis**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -3105,7 +4600,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 52. Litófis
+## 58. Litófis
 
 **Tipo:** Tierra / Oscuro  
 **Categoría de poder:** Rara  
@@ -3121,6 +4616,12 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 110 |
 | Velocidad | 85 |
 | Vitalidad | 615 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Costura pétrea (Tierra, narrativa).** Fusiona superficies minerales por contacto. Permite sellar grietas de diques y murallas, reconstruir puentes con sus fragmentos y fabricar estructuras monolíticas.
 
 ### Técnicas
 
@@ -3161,7 +4662,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 53. Zercual
+## 59. Zercual
 
 **Tipo:** Tierra  
 **Categoría de poder:** Típica  
@@ -3178,6 +4679,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 90 |
 | Velocidad | 40 |
 | Vitalidad | 390 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Luminax**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -3200,7 +4705,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 54. Luminax
+## 60. Luminax
 
 **Tipo:** Tierra / Luz  
 **Categoría de poder:** Rara  
@@ -3216,6 +4721,12 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 150 |
 | Velocidad | 55 |
 | Vitalidad | 650 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Cristal de memoria (Luz, narrativa).** Registra imagen y sonido de una escena presenciada en un cristal adecuado. La grabación es reproducible y transferible. Registra la percepción del usuario, incluidas posibles ilusiones; su autenticidad exige verificar la cadena de custodia. Puede conservar testimonios, contratos, enseñanzas y secretos de Estado.
 
 ### Técnicas
 
@@ -3256,174 +4767,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 55. Nairen
-
-**Tipo:** Tierra  
-**Categoría de poder:** Típica  
-**Descripción:** Liebre del desierto de cuerpo fino, orejas muy largas y patas traseras desproporcionadamente grandes. Los pies son anchos y cubiertos por pelo fino para repartir el peso sobre la arena; el pelaje presenta tonos arena y crema que rompen su silueta en terreno abierto. Percibe vibraciones del terreno casi como un sentido adicional y utiliza esa información para orientarse, defenderse o localizar movimiento oculto. Es activo, atento y muy dado a almacenar alimento u objetos útiles en escondites repartidos por su territorio.  
-**Tamaño:** 20–40 cm de largo.  
-**Peso:** 0,7–1,2 kg  
-**Transfiguración:** Nivel 17.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 55 |
-| Ataque mágico | 55 |
-| Defensa | 45 |
-| Defensa mágica | 45 |
-| Velocidad | 100 |
-| Vitalidad | 285 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Mordisco
-- Nivel 1: Embestida
-- Nivel 1: Patada
-- Nivel 6: Esquirla de cuarzo
-- Nivel 10: Patada rasante (exclusiva)
-- Nivel 12: Salva de esquirlas
-- Nivel 25: Fractura
-- Nivel 26: Maza de basalto
-- Nivel 26: Salto de arena
-- Nivel 29: Jabalina de hierro
-- Nivel 78: Bala de plata
-#### Aprende por entrenamiento
-- Acelerar
-- Canalizar
-- Desconcentrar
-- Enfado
-- Frenar
-- Romper guardia
-- Embate de roca
-- Granalla mineral
-
----
-
-## 56. Valeduno
-
-**Tipo:** Tierra / Aire  
-**Categoría de poder:** Rara  
-**Descripción:** Liebre de cuerpo muy ligero, patas traseras enormemente desarrolladas, orejas largas y estrechas y pies anchos que reparten su peso sobre arena y terreno suelto. Su afinidad con el aire reduce todavía más el esfuerzo de cada salto y le permite corregir la trayectoria durante el movimiento. Prefiere la huida a la confrontación y puede recorrer grandes distancias con muy pocas pausas.  
-**Tamaño:** 0,7–1,2 m de largo.  
-**Peso:** 25–40 kg  
-**Transfiguración:** Nivel 39.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 80 |
-| Ataque mágico | 110 |
-| Defensa | 70 |
-| Defensa mágica | 70 |
-| Velocidad | 170 |
-| Vitalidad | 495 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Mordisco
-- Nivel 1: Embestida
-- Nivel 1: Patada
-- Nivel 1: Patadón
-- Nivel 4: Esquirla de cuarzo
-- Nivel 4: Ráfaga
-- Nivel 10: Patada rasante (exclusiva)
-- Nivel 12: Cortes de viento
-- Nivel 12: Salva de esquirlas
-- Nivel 23: Desorientar
-- Nivel 25: Fractura
-- Nivel 27: Hoja de viento
-- Nivel 27: Jabalina de hierro
-- Nivel 27: Maza de basalto
-- Nivel 27: Salto de arena
-- Nivel 30: Quiebro aéreo (exclusiva)
-- Nivel 42: Bala de plata
-#### Aprende por entrenamiento
-- Acelerar
-- Canalizar
-- Desconcentrar
-- Enfado
-- Frenar
-- Romper guardia
-- Embate de roca
-- Granalla mineral
-- Onda sónica
-- Corrientes cambiantes
-- Turbulencia
-- Sacudida
-- Vendaval cortante
-- Consumir el vínculo
-
----
-
-## 57. Brelatadire
-
-**Tipo:** Tierra / Aire  
-**Categoría de poder:** Súper rara  
-**Descripción:** Gran lagomorfo de pecho compacto y cuartos traseros desproporcionadamente musculosos, con largas orejas inclinadas hacia atrás, enormes patas posteriores y zarpas delanteras anchas para excavar. Puede combinar impulsos de aire con la fuerza de las patas para ejecutar saltos y cambios de dirección de gran violencia. En tierra blanda abre refugios con rapidez y memoriza rutas de escape alrededor de su territorio.  
-**Tamaño:** 2,5–3 m de largo y aproximadamente 1,6 m de altura.  
-**Peso:** 280–420 kg  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 140 |
-| Ataque mágico | 170 |
-| Defensa | 120 |
-| Defensa mágica | 120 |
-| Velocidad | 200 |
-| Vitalidad | 670 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Arañazo
-- Nivel 1: Mordisco
-- Nivel 1: Embestida
-- Nivel 1: Patada
-- Nivel 1: Zarpazo
-- Nivel 1: Patadón
-- Nivel 1: Embestida pesada
-- Nivel 1: Garra perforante
-- Nivel 6: Esquirla de cuarzo
-- Nivel 6: Ráfaga
-- Nivel 10: Patada rasante (exclusiva)
-- Nivel 15: Cortes de viento
-- Nivel 15: Salva de esquirlas
-- Nivel 27: Desorientar
-- Nivel 29: Fractura
-- Nivel 30: Quiebro aéreo (exclusiva)
-- Nivel 32: Maza de basalto
-- Nivel 32: Salto de arena
-- Nivel 34: Hoja de viento
-- Nivel 34: Jabalina de hierro
-- Nivel 50: Salto balístico (exclusiva)
-- Nivel 52: Bala de plata
-- Nivel 52: Vendaval cortante
-- Nivel 100: Avalancha
-#### Aprende por entrenamiento
-- Acelerar
-- Canalizar
-- Desconcentrar
-- Enfado
-- Frenar
-- Romper guardia
-- Embate de roca
-- Granalla mineral
-- Onda sónica
-- Corrientes cambiantes
-- Turbulencia
-- Sacudida
-- Aceleración
-- Afilar
-- Concentración intensa
-- Desestabilizar
-- Tornado
-- Prensa tectónica
-- Consumir el vínculo
-
----
-
-## 58. Álverin
+## 61. Álverin
 
 **Tipo:** Aire  
 **Categoría de poder:** Típica  
@@ -3440,6 +4784,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 45 |
 | Velocidad | 85 |
 | Vitalidad | 170 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Torvalán**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -3459,7 +4807,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 59. Torvalán
+## 62. Torvalán
 
 **Tipo:** Aire / Rayo  
 **Categoría de poder:** Rara  
@@ -3475,6 +4823,14 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 70 |
 | Velocidad | 140 |
 | Vitalidad | 295 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Estampido sónico (Aire).** Proyecta una onda acústica dirigida capaz de lesionar y debilitar la defensa mágica.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Estampido sónico. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ### Técnicas
 
@@ -3509,7 +4865,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 60. Lenipon
+## 63. Lenipon
 
 **Tipo:** Aire  
 **Categoría de poder:** Típica  
@@ -3526,6 +4882,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 55 |
 | Velocidad | 85 |
 | Vitalidad | 170 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Verdálula**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -3546,7 +4906,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 61. Verdálula
+## 64. Verdálula
 
 **Tipo:** Aire / Planta  
 **Categoría de poder:** Rara  
@@ -3562,6 +4922,14 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 90 |
 | Velocidad | 140 |
 | Vitalidad | 295 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Sutura vegetal (Planta).** Une tejidos dañados mediante fibras mágicas por contacto, estabilizando hemorragias y recuperando Vitalidad.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Sutura vegetal. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ### Técnicas
 
@@ -3599,7 +4967,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 62. Cirrín
+## 65. Cirrín
 
 **Tipo:** Aire  
 **Categoría de poder:** Típica  
@@ -3616,6 +4984,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 60 |
 | Velocidad | 60 |
 | Vitalidad | 250 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Zanolah**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -3641,7 +5013,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 63. Zanolah
+## 66. Zanolah
 
 **Tipo:** Aire / Luz  
 **Categoría de poder:** Rara  
@@ -3657,6 +5029,12 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 100 |
 | Velocidad | 100 |
 | Vitalidad | 415 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Explorador espectral (Luz, narrativa).** Proyecta una figura intangible con el aspecto animal de su Zanolah, percibiendo desde ella mientras su cuerpo permanece inmóvil. La figura recorre aberturas accesibles y transmite imagen y sonido. Permite explorar ruinas, reconocer posiciones y presenciar conversaciones a distancia.
 
 ### Técnicas
 
@@ -3698,7 +5076,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 64. Curmin
+## 67. Curmin
 
 **Tipo:** Aire  
 **Categoría de poder:** Típica  
@@ -3715,6 +5093,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 45 |
 | Velocidad | 100 |
 | Vitalidad | 285 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Noctivelo**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -3740,7 +5122,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 65. Noctivelo
+## 68. Noctivelo
 
 **Tipo:** Aire / Oscuro  
 **Categoría de poder:** Rara  
@@ -3756,6 +5138,14 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 70 |
 | Velocidad | 170 |
 | Vitalidad | 495 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Velo de invisibilidad (Aire).** Desvía la luz alrededor de su silueta y adquiere invisibilidad visual durante un breve intervalo. El sonido, el olor y las huellas permanecen perceptibles. En combate concede Esquiva con 100% de probabilidad de éxito durante la ronda de activación y potencia el siguiente ataque personal del Invocador un 50%.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Velo de invisibilidad. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ### Técnicas
 
@@ -3800,163 +5190,6 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 66. Eosmis
-
-**Tipo:** Aire  
-**Categoría de poder:** Típica  
-**Descripción:** Pequeño espíritu de vapor con una forma de reposo semejante a una figura rechoncha: cabeza redondeada, torso corto, dos brazos diminutos y una parte inferior que se estrecha hasta deshacerse en niebla. El cuerpo puede deformarse con facilidad y responde parcialmente a su estado emocional, pero suele regresar a esa configuración cuando está tranquilo. Aparece con frecuencia al amanecer sobre aguas quietas y controla diferencias de presión a corta distancia para impulsarse o desviar objetos ligeros.  
-**Tamaño:** 0,5–0,9 m de altura aparente.  
-**Peso:** Indeterminado; su cuerpo no mantiene una masa física estable.  
-**Transfiguración:** Nivel 22.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 35 |
-| Ataque mágico | 75 |
-| Defensa | 60 |
-| Defensa mágica | 90 |
-| Velocidad | 40 |
-| Vitalidad | 390 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 4: Ráfaga
-- Nivel 10: Compresión (exclusiva)
-- Nivel 11: Cortes de viento
-- Nivel 23: Desorientar
-- Nivel 24: Corrientes cambiantes
-- Nivel 24: Turbulencia
-- Nivel 28: Hoja de viento
-- Nivel 42: Vendaval cortante
-- Nivel 78: Tornado
-#### Aprende por entrenamiento
-- Puño preciso
-- Debilitar
-- Desconcentrar
-- Dispersar energía
-- Endurecer
-- Enfado
-- Resguardo
-- Onda sónica
-
----
-
-## 67. Brumarina
-
-**Tipo:** Aire / Agua  
-**Categoría de poder:** Rara  
-**Descripción:** Espíritu nuboso de torso ancho y largos brazos, sin piernas diferenciadas; desde la cintura hacia abajo el cuerpo se convierte en una masa de nubes y vapor que gira lentamente. La densidad de la nube cambia con su estado y puede ocultar parcialmente la parte superior sin llegar a borrar su silueta principal. Arrastra humedad a su alrededor, descarga lluvias localizadas y se orienta por corrientes de aire y agua con gran precisión.  
-**Tamaño:** 1,4–2 m de altura aparente.  
-**Peso:** Indeterminado; su cuerpo no mantiene una masa física estable.  
-**Transfiguración:** Nivel 41.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 55 |
-| Ataque mágico | 140 |
-| Defensa | 100 |
-| Defensa mágica | 150 |
-| Velocidad | 55 |
-| Vitalidad | 650 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 4: Chorro
-- Nivel 4: Ráfaga
-- Nivel 10: Compresión (exclusiva)
-- Nivel 12: Cortes de viento
-- Nivel 12: Salva a presión
-- Nivel 19: Agua curativa
-- Nivel 23: Desorientar
-- Nivel 24: Depurar
-- Nivel 26: Corrientes cambiantes
-- Nivel 26: Turbulencia
-- Nivel 27: Hoja de viento
-- Nivel 30: Lluvia propia (exclusiva)
-- Nivel 32: Cavitación
-- Nivel 84: Tornado
-- Nivel 84: Vendaval cortante
-#### Aprende por entrenamiento
-- Puño preciso
-- Canalizar
-- Debilitar
-- Desconcentrar
-- Dispersar energía
-- Endurecer
-- Enfado
-- Resguardo
-- Saturar
-- Onda sónica
-- Vapor abrasador
-- Descarga de presión
-- Gelifracción
-- Lanza de hielo
-- Consumir el vínculo
-
----
-
-## 68. Tempestral
-
-**Tipo:** Aire / Rayo  
-**Categoría de poder:** Súper rara  
-**Descripción:** Tormenta viviente cuya única parte relativamente estable recuerda a la mitad superior de una figura humanoide: un torso ancho y dos brazos se forman dentro de la nube, pero no posee un rostro humano ni una anatomía humana real. Desde la zona inferior del torso todo se deshace en una masa informe de nube, viento y descargas. Mirarlo da antes la impresión de contemplar una tormenta que ha adquirido intención que la de ver un ser con cuerpo definido. Sus impulsos eléctricos recorren la nube y aceleran sus movimientos, mientras el viento que lo compone cambia de forma constantemente.  
-**Tamaño:** núcleo visible de 2–3 m; la nube tormentosa que genera puede extenderse varias decenas de metros.  
-**Peso:** Indeterminado; sólo su núcleo conserva una masa relativamente estable.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 70 |
-| Ataque mágico | 220 |
-| Defensa | 110 |
-| Defensa mágica | 170 |
-| Velocidad | 180 |
-| Vitalidad | 360 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 4: Chispa
-- Nivel 4: Ráfaga
-- Nivel 10: Compresión (exclusiva)
-- Nivel 13: Cadena de chispas
-- Nivel 13: Cortes de viento
-- Nivel 25: Calambre
-- Nivel 27: Desorientar
-- Nivel 30: Corrientes cambiantes
-- Nivel 30: Turbulencia
-- Nivel 30: Lluvia propia (exclusiva)
-- Nivel 32: Hoja de viento
-- Nivel 32: Relámpago
-- Nivel 45: Tormenta encarnada (exclusiva)
-- Nivel 50: Lanza de plasma
-- Nivel 50: Vendaval cortante
-- Nivel 100: Tornado
-#### Aprende por entrenamiento
-- Puño preciso
-- Acelerar
-- Canalizar
-- Debilitar
-- Desconcentrar
-- Dispersar energía
-- Endurecer
-- Enfado
-- Resguardo
-- Arco eléctrico
-- Onda sónica
-- Carga excesiva
-- Salto de voltaje
-- Aceleración
-- Concentración intensa
-- Romper concentración
-- Rayo
-- Consumir el vínculo
-- Velocidad invertida
-- Anular prioridad
-
----
-
 ## 69. Fulmus
 
 **Tipo:** Rayo  
@@ -3974,6 +5207,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 45 |
 | Velocidad | 85 |
 | Vitalidad | 170 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Centelox**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -4012,6 +5249,14 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 70 |
 | Velocidad | 140 |
 | Vitalidad | 295 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Sobreaceleración (Rayo).** Acelera los movimientos y reflejos mediante estimulación eléctrica del cuerpo.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Sobreaceleración. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ### Técnicas
 
@@ -4065,6 +5310,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Velocidad | 50 |
 | Vitalidad | 345 |
 
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Fulgurom**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
 ### Técnicas
 
 #### Aprende por nivel
@@ -4101,6 +5350,14 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 90 |
 | Velocidad | 70 |
 | Vitalidad | 580 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Pulso magnético (Rayo).** Atrae y repele metales ferromagnéticos externos. En combate descarga un impulso magnético sobre el adversario y puede arrancarle armas metálicas.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Pulso magnético. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ### Técnicas
 
@@ -4143,162 +5400,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 73. Fulgocerno
-
-**Tipo:** Rayo  
-**Categoría de poder:** Típica  
-**Descripción:** Cría de rinoceronte de cuerpo compacto, cabeza demasiado grande respecto al tronco y patas cortas y robustas. Posee uno o dos pequeños cuernos todavía poco desarrollados y una piel gruesa y arrugada en la que aparecen pequeñas chispas cuando se excita o embiste. Sus pequeños cuernos saltan chispas al embestir. Acumula carga en tejidos especializados y la libera en pulsos controlados; la electricidad suele anunciarse mediante olor a ozono, pelo erizado o pequeños chasquidos. Posee un fuerte sentido territorial y social; suele advertir antes de cargar, reservando la fuerza física para amenazas que considera reales.  
-**Tamaño:** 0,7–1 m hasta el lomo.  
-**Peso:** 70–120 kg  
-**Transfiguración:** Nivel 18.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 80 |
-| Ataque mágico | 35 |
-| Defensa | 70 |
-| Defensa mágica | 50 |
-| Velocidad | 65 |
-| Vitalidad | 270 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Mordisco
-- Nivel 1: Embestida
-- Nivel 1: Patada
-- Nivel 1: Cornada
-- Nivel 8: Chispa
-- Nivel 10: Embestida de chispa (exclusiva)
-- Nivel 18: Arco eléctrico
-- Nivel 22: Calambre
-- Nivel 46: Lanza de plasma
-- Nivel 78: Rayo
-#### Aprende por entrenamiento
-- Canalizar
-- Resguardo
-- Romper guardia
-
----
-
-## 74. Voltacerno
-
-**Tipo:** Rayo / Fuego  
-**Categoría de poder:** Rara  
-**Descripción:** Rinoceronte joven de hombros muy desarrollados, cuello corto, patas gruesas y un cuerno frontal ya largo y pesado. La piel es gruesa y oscura, especialmente alrededor del cuello y los hombros, y cuando acumula electricidad aparecen zonas calientes y rojizas alrededor del cuerno y las placas más gruesas. Sus embestidas dejan marcas chamuscadas en piedra y tierra. Puede graduar su temperatura desde un calor confortable hasta ráfagas breves capaces de calcinar materiales secos o ablandar metal fino. La posición de orejas, cabeza y cornamenta comunica casi tanto como sus vocalizaciones, especialmente dentro de grupos estables.  
-**Tamaño:** 1,4–1,8 m hasta la cruz.  
-**Peso:** 500–800 kg  
-**Transfiguración:** Nivel 40.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 145 |
-| Ataque mágico | 70 |
-| Defensa | 120 |
-| Defensa mágica | 80 |
-| Velocidad | 85 |
-| Vitalidad | 460 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Mordisco
-- Nivel 1: Embestida
-- Nivel 1: Patada
-- Nivel 1: Cornada
-- Nivel 1: Pisotón
-- Nivel 1: Taladrar
-- Nivel 1: Embestida pesada
-- Nivel 1: Cornada poderosa
-- Nivel 8: Chispa
-- Nivel 8: Llama
-- Nivel 10: Embestida de chispa (exclusiva)
-- Nivel 17: Fauces en llamas
-- Nivel 18: Arco eléctrico
-- Nivel 22: Calambre
-- Nivel 27: Prender
-- Nivel 30: Cuerno al rojo (exclusiva)
-- Nivel 49: Lanza de plasma
-- Nivel 84: Envite ardiente
-- Nivel 84: Rayo
-#### Aprende por entrenamiento
-- Canalizar
-- Enfado
-- Resguardo
-- Romper guardia
-- Proyectil ígneo
-- Llamarada
-- Consumir el vínculo
-
----
-
-## 75. Brontocerno
-
-**Tipo:** Rayo / Fuego  
-**Categoría de poder:** Súper rara  
-**Descripción:** Rinoceronte gigantesco de cuerpo bajo y extremadamente ancho, cuello casi fundido con los hombros, patas gruesas y dos grandes cuernos delanteros recorridos por grietas incandescentes. El calor se concentra en la cabeza y los cuernos, que descargan electricidad al impactar; cuando inicia una carga, su masa basta para hacer vibrar el suelo. Su afinidad con el fuego le permite soportar humo, brasas y temperaturas elevadas sin reducir su agresividad.  
-**Tamaño:** 4–5 m de largo y alrededor de 2,2 m al hombro.  
-**Peso:** 1,8–2,8 t  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 220 |
-| Ataque mágico | 120 |
-| Defensa | 180 |
-| Defensa mágica | 110 |
-| Velocidad | 120 |
-| Vitalidad | 420 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Mordisco
-- Nivel 1: Embestida
-- Nivel 1: Patada
-- Nivel 1: Cornada
-- Nivel 1: Pisotón
-- Nivel 1: Taladrar
-- Nivel 1: Patadón
-- Nivel 1: Embestida pesada
-- Nivel 1: Cornada poderosa
-- Nivel 1: Pisotón aplastante
-- Nivel 9: Chispa
-- Nivel 9: Llama
-- Nivel 10: Embestida de chispa (exclusiva)
-- Nivel 18: Cadena de chispas
-- Nivel 20: Fauces en llamas
-- Nivel 21: Arco eléctrico
-- Nivel 25: Calambre
-- Nivel 30: Cuerno al rojo (exclusiva)
-- Nivel 32: Prender
-- Nivel 37: Relámpago
-- Nivel 43: Bomba de magma
-- Nivel 50: Carga de tormenta (exclusiva)
-- Nivel 55: Incinerar
-- Nivel 55: Lanza de plasma
-- Nivel 100: Envite ardiente
-- Nivel 100: Rayo
-#### Aprende por entrenamiento
-- Acelerar
-- Canalizar
-- Enfado
-- Resguardo
-- Romper guardia
-- Proyectil ígneo
-- Proyectiles ígneos
-- Llamarada
-- Carga excesiva
-- Martillo magmático
-- Salto de voltaje
-- Bola de fuego
-- Afilar
-- Quebrar postura
-- Conflagración
-- Consumir el vínculo
-
----
-
-## 76. Zulpin
+## 73. Zulpin
 
 **Tipo:** Rayo  
 **Categoría de poder:** Típica  
@@ -4315,6 +5417,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 55 |
 | Velocidad | 85 |
 | Vitalidad | 170 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Valdoroi**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -4335,7 +5441,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 77. Valdoroi
+## 74. Valdoroi
 
 **Tipo:** Rayo / Luz  
 **Categoría de poder:** Rara  
@@ -4351,6 +5457,12 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 90 |
 | Velocidad | 140 |
 | Vitalidad | 295 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Señal gemela (Rayo, narrativa).** Inscribe dos piezas metálicas con un mismo patrón eléctrico. Permite transmitir mensajes mediante pulsos luminosos de una a otra, interpretados por un receptor mediante un código acordado. Tiene aplicaciones militares, comerciales y de comunicación entre poblaciones.
 
 ### Técnicas
 
@@ -4390,7 +5502,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 78. Noxilo
+## 75. Noxilo
 
 **Tipo:** Rayo  
 **Categoría de poder:** Típica  
@@ -4407,6 +5519,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 45 |
 | Velocidad | 100 |
 | Vitalidad | 285 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Bramentor**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -4437,7 +5553,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 79. Bramentor
+## 76. Bramentor
 
 **Tipo:** Rayo / Oscuro  
 **Categoría de poder:** Rara  
@@ -4453,6 +5569,14 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 70 |
 | Velocidad | 170 |
 | Vitalidad | 495 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Adherencia eléctrica (Rayo).** Adhiere manos y pies a superficies firmes, permite caminar por paredes y techos y resistir desplazamientos hostiles durante el contacto.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Adherencia eléctrica. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ### Técnicas
 
@@ -4505,584 +5629,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 80. Brotalí
-
-**Tipo:** Planta  
-**Categoría de poder:** Típica  
-**Descripción:** Pequeño jabalí de cuerpo compacto, patas cortas, hocico fuerte y cerdas oscuras y rígidas. Entre las cerdas del lomo crecen pequeños tallos, hojas y brotes vegetales que cambian lentamente con la estación y la salud del animal. Puede orientar raíces, hojas o zarcillos próximos con movimientos lentos pero constantes y aprovechar la luz como parte de su metabolismo. Posee un fuerte sentido territorial y social; suele advertir antes de cargar, reservando la fuerza física para amenazas que considera reales.  
-**Tamaño:** 0,7–1 m hasta el lomo.  
-**Peso:** 25–50 kg  
-**Transfiguración:** Nivel 16.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 85 |
-| Ataque mágico | 30 |
-| Defensa | 80 |
-| Defensa mágica | 55 |
-| Velocidad | 50 |
-| Vitalidad | 345 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Mordisco
-- Nivel 1: Embestida
-- Nivel 1: Patada
-- Nivel 8: Semilla acerada
-- Nivel 10: Hocico de brotes (exclusiva)
-- Nivel 24: Presa de raíces
-- Nivel 37: Martillo de raíces
-- Nivel 78: Tronco arrollador
-#### Aprende por entrenamiento
-- Canalizar
-- Resguardo
-- Romper guardia
-- Renovar
-
----
-
-## 81. Rizabal
-
-**Tipo:** Planta / Tierra  
-**Categoría de poder:** Rara  
-**Descripción:** Gran jabalí de hombros enormes, patas cortas y poderosas, hocico ancho y largos colmillos curvados. La piel y las cerdas quedan parcialmente ocultas bajo raíces endurecidas, terrones compactados y placas de tierra que forman una armadura irregular sobre lomo y costados. Su afinidad con la tierra refuerza peso, tracción y resistencia, y le permite desplazar suelo o piedra en volúmenes proporcionales a su propio tamaño. La posición de orejas, cabeza y cornamenta comunica casi tanto como sus vocalizaciones, especialmente dentro de grupos estables.  
-**Tamaño:** 1,4–1,8 m hasta la cruz.  
-**Peso:** 250–400 kg  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 150 |
-| Ataque mágico | 60 |
-| Defensa | 130 |
-| Defensa mágica | 90 |
-| Velocidad | 70 |
-| Vitalidad | 580 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Mordisco
-- Nivel 1: Embestida
-- Nivel 1: Patada
-- Nivel 1: Colmillazo
-- Nivel 1: Pisotón
-- Nivel 1: Patadón
-- Nivel 1: Embestida pesada
-- Nivel 9: Esquirla de cuarzo
-- Nivel 9: Semilla acerada
-- Nivel 10: Hocico de brotes (exclusiva)
-- Nivel 13: Embate de roca
-- Nivel 27: Salto de arena
-- Nivel 28: Presa de raíces
-- Nivel 29: Fractura
-- Nivel 30: Arado de raíces (exclusiva)
-- Nivel 44: Martillo de raíces
-- Nivel 100: Tronco arrollador
-#### Aprende por entrenamiento
-- Canalizar
-- Debilitar
-- Dispersar energía
-- Endurecer
-- Enfado
-- Resguardo
-- Romper guardia
-- Renovar
-- Granalla mineral
-- Sacudida
-- Afilar
-- Fortificar
-- Prensa tectónica
-- Avalancha
-- Terremoto
-- Consumir el vínculo
-
----
-
-## 82. Camalín
-
-**Tipo:** Planta  
-**Categoría de poder:** Típica  
-**Descripción:** Roedor ribereño de cuerpo rechoncho y alargado, patas cortas, hocico romo y orejas pequeñas y redondeadas. Entre el pelaje espeso crecen brotes tiernos que responden a humedad, estación y estado emocional. Le gusta dormir medio sumergido entre vegetación flotante y sus movimientos, aunque rápidos y nerviosos, siguen rutas de escape y puntos de alimento que memoriza con facilidad.  
-**Tamaño:** 20–40 cm de largo.  
-**Peso:** 3–6 kg  
-**Transfiguración:** Nivel 18.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 60 |
-| Ataque mágico | 60 |
-| Defensa | 70 |
-| Defensa mágica | 65 |
-| Velocidad | 45 |
-| Vitalidad | 320 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Mordisco
-- Nivel 1: Embestida
-- Nivel 1: Patada
-- Nivel 6: Semilla acerada
-- Nivel 10: Sesteo (exclusiva)
-- Nivel 12: Lluvia de espinas
-- Nivel 16: Renovar
-- Nivel 24: Presa de raíces
-- Nivel 26: Maraña
-- Nivel 29: Drenar
-- Nivel 78: Lanza de espinas
-#### Aprende por entrenamiento
-- Canalizar
-- Desconcentrar
-- Endurecer
-- Enfado
-- Resguardo
-- Romper guardia
-
----
-
-## 83. Camabara
-
-**Tipo:** Planta / Agua  
-**Categoría de poder:** Rara  
-**Descripción:** Gran capibara de cuerpo ancho y casi cilíndrico, patas cortas, orejas pequeñas y hocico cuadrado. Su afinidad acuática le permite conservar humedad y orientarse por corrientes con una precisión que supera ampliamente a la de animales ordinarios. Aunque pequeño, muestra una gran capacidad para modificar su entorno inmediato mediante madrigueras, nidos o reservas cuidadosamente escondidas.  
-**Tamaño:** 0,7–1,2 m de largo.  
-**Peso:** 45–75 kg  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 100 |
-| Ataque mágico | 100 |
-| Defensa | 125 |
-| Defensa mágica | 115 |
-| Velocidad | 60 |
-| Vitalidad | 605 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Mordisco
-- Nivel 1: Embestida
-- Nivel 1: Patada
-- Nivel 1: Mordisco de presa
-- Nivel 6: Chorro
-- Nivel 6: Semilla acerada
-- Nivel 10: Sesteo (exclusiva)
-- Nivel 12: Agua curativa
-- Nivel 15: Lluvia de espinas
-- Nivel 15: Salva a presión
-- Nivel 17: Renovar
-- Nivel 18: Rebrotar
-- Nivel 21: Depurar
-- Nivel 28: Presa de raíces
-- Nivel 30: Remanso (exclusiva)
-- Nivel 32: Maraña
-- Nivel 34: Drenar
-- Nivel 40: Cavitación
-- Nivel 100: Lanza de espinas
-#### Aprende por entrenamiento
-- Canalizar
-- Debilitar
-- Desconcentrar
-- Dispersar energía
-- Endurecer
-- Enfado
-- Resguardo
-- Romper guardia
-- Saturar
-- Vapor abrasador
-- Descarga de presión
-- Gelifracción
-- Lanza de hielo
-- Afilar
-- Concentración intensa
-- Postura firme
-- Florecer
-- Helar
-- Impulso hidráulico
-- Consumir el vínculo
-
----
-
-## 84. Sonderir
-
-**Tipo:** Planta  
-**Categoría de poder:** Típica  
-**Descripción:** Planta móvil formada por un cuerpo central bulboso sostenido sobre raíces articuladas, alrededor del cual se abre una roseta de grandes hojas pegajosas. Las raíces funcionan como patas lentas y las hojas pueden orientarse hacia movimiento, humedad o luz. Atrae insectos con un brillo suave y combina ritmos vegetales con conducta animal: busca suelo adecuado, agua y exposición luminosa y puede pasar horas inmóvil.  
-**Tamaño:** 0,3–0,6 m de altura.  
-**Peso:** 478–797 g  
-**Transfiguración:** Nivel 20.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 30 |
-| Ataque mágico | 85 |
-| Defensa | 55 |
-| Defensa mágica | 80 |
-| Velocidad | 50 |
-| Vitalidad | 345 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 4: Semilla acerada
-- Nivel 10: Hoja trampa (exclusiva)
-- Nivel 11: Lluvia de espinas
-- Nivel 24: Maraña
-- Nivel 24: Presa de raíces
-- Nivel 28: Drenar
-- Nivel 33: Fruto explosivo
-- Nivel 42: Lanza de espinas
-- Nivel 78: Florecer
-#### Aprende por entrenamiento
-- Desconcentrar
-- Endurecer
-- Enfado
-- Renovar
-- Raíz de agarre
-- Polen urticante
-
----
-
-## 85. Nerponterre
-
-**Tipo:** Planta / Oscuro  
-**Categoría de poder:** Rara  
-**Descripción:** Gran planta carnívora de base bulbosa y raíces gruesas capaces de desplazarse, de la que nacen varios tallos terminados en enormes hojas-trampa dentadas. Además de sus órganos vegetales posee rasgos sensoriales de apariencia animal: varios ojos le permiten seguir movimiento y una estructura semejante a una nariz detecta olores y rastros químicos; carece de oído. Embosca desde sombra y maleza densa y sus trampas desprenden un perfume hipnótico. También percibe vibraciones y cambios químicos a través de raíces y superficies vegetales, por lo que resulta mucho menos pasiva de lo que parece.  
-**Tamaño:** 1–1,8 m de altura.  
-**Peso:** 35–70 kg  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 60 |
-| Ataque mágico | 150 |
-| Defensa | 90 |
-| Defensa mágica | 130 |
-| Velocidad | 70 |
-| Vitalidad | 580 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 4: Saeta umbría
-- Nivel 4: Semilla acerada
-- Nivel 10: Hoja trampa (exclusiva)
-- Nivel 13: Lluvia de espinas
-- Nivel 13: Salva de saetas
-- Nivel 17: Renovar
-- Nivel 21: Rebrotar
-- Nivel 28: Presa de raíces
-- Nivel 30: Maraña
-- Nivel 30: Digestión (exclusiva)
-- Nivel 35: Drenar
-- Nivel 38: Calavera maldita
-- Nivel 38: Fruto explosivo
-- Nivel 100: Florecer
-- Nivel 100: Lanza de espinas
-#### Aprende por entrenamiento
-- Canalizar
-- Debilitar
-- Desconcentrar
-- Dispersar energía
-- Endurecer
-- Enfado
-- Resguardo
-- Corte de vínculo
-- Pacto de sangre
-- Absorber vida
-- Látigo de lianas
-- Raíz de agarre
-- Ectoplasma corrosivo
-- Polen urticante
-- Desvanecerse
-- Pisar la sombra
-- Drenar vida
-- Mal de ojo
-- Concentración intensa
-- Hueste espectral
-- Consumir el vínculo
-
----
-
-## 86. Dalgoni
-
-**Tipo:** Planta  
-**Categoría de poder:** Típica  
-**Descripción:** Pequeña criatura vegetal cuyo cuerpo central recuerda a una semilla oscura, rodeada por una enorme corona de fibras blancas semejantes a algodón. Dos ojos brillantes sobresalen del cuerpo y varias raíces finísimas pueden actuar como pequeñas extremidades cuando necesita agarrarse; el resto del tiempo se deja transportar por el viento. Flota con cualquier brisa y se pega a todo. Puede orientar raíces, hojas o zarcillos próximos con movimientos lentos pero constantes y aprovechar la luz como parte de su metabolismo. Combina comportamiento animal con ritmos vegetales: busca luz, humedad y suelo adecuado y puede pasar horas casi inmóvil cuando no necesita desplazarse.  
-**Tamaño:** 0,3–0,6 m de altura.  
-**Peso:** 1,2–2,1 kg  
-**Transfiguración:** Nivel 19.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 30 |
-| Ataque mágico | 70 |
-| Defensa | 55 |
-| Defensa mágica | 85 |
-| Velocidad | 60 |
-| Vitalidad | 405 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 4: Semilla acerada
-- Nivel 10: Prenderse (exclusiva)
-- Nivel 11: Lluvia de espinas
-- Nivel 24: Maraña
-- Nivel 24: Presa de raíces
-- Nivel 28: Drenar
-- Nivel 33: Fruto explosivo
-- Nivel 42: Lanza de espinas
-- Nivel 78: Florecer
-#### Aprende por entrenamiento
-- Debilitar
-- Desconcentrar
-- Dispersar energía
-- Endurecer
-- Enfado
-- Resguardo
-- Renovar
-- Polen urticante
-- Estela
-- Velocidad invertida
-
----
-
-## 87. Copolusa
-
-**Tipo:** Planta / Aire  
-**Categoría de poder:** Rara  
-**Descripción:** Criatura flotante semejante a una gran flor de algodón abierta, con un núcleo central redondeado rodeado de pétalos y fibras blancas. Bajo el cuerpo cuelgan raíces y filamentos largos y flexibles que utiliza para agarrarse o manipular objetos mientras las partes superiores actúan como superficies de sustentación. Las corrientes que genera se ajustan con gran precisión alrededor de su cuerpo, favoreciendo velocidad y maniobra antes que fuerza bruta. Sus tejidos se renuevan de forma visible con las estaciones, y hojas, flores o corteza pueden cambiar según dieta, clima y edad.  
-**Tamaño:** 1–1,8 m de altura.  
-**Peso:** Indeterminado; gran parte de su volumen es fibra vegetal hueca y aire.  
-**Transfiguración:** Nivel 38.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 45 |
-| Ataque mágico | 115 |
-| Defensa | 80 |
-| Defensa mágica | 140 |
-| Velocidad | 120 |
-| Vitalidad | 615 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 4: Ráfaga
-- Nivel 4: Semilla acerada
-- Nivel 10: Prenderse (exclusiva)
-- Nivel 12: Cortes de viento
-- Nivel 12: Lluvia de espinas
-- Nivel 15: Renovar
-- Nivel 18: Rebrotar
-- Nivel 24: Presa de raíces
-- Nivel 26: Maraña
-- Nivel 27: Hoja de viento
-- Nivel 28: Polen anestésico (exclusiva)
-- Nivel 30: Drenar
-- Nivel 32: Fruto explosivo
-- Nivel 84: Florecer
-- Nivel 84: Lanza de espinas
-#### Aprende por entrenamiento
-- Acelerar
-- Canalizar
-- Debilitar
-- Desconcentrar
-- Dispersar energía
-- Endurecer
-- Enfado
-- Resguardo
-- Desorientar
-- Látigo de lianas
-- Onda sónica
-- Polen urticante
-- Corrientes cambiantes
-- Liana de retorno
-- Turbulencia
-- Vendaval cortante
-- Consumir el vínculo
-- Estela
-- Velocidad invertida
-
----
-
-## 88. Velaflora
-
-**Tipo:** Planta / Aire  
-**Categoría de poder:** Súper rara  
-**Descripción:** Gran criatura vegetal flotante con un núcleo fibroso oculto entre capas de pétalos, largas hojas semejantes a velas y numerosos zarcillos finos que cuelgan bajo ella. Se desplaza sostenida por corrientes de aire y puede enredar, adormecer, empujar y desgastar mientras cambia de posición con enorme facilidad. Las hojas y zarcillos reaccionan a amenaza, alimento y humedad, y los individuos suelen desarrollar rutinas territoriales muy marcadas.  
-**Tamaño:** 3–6 m en su dimensión principal.  
-**Peso:** Indeterminado; su masa fluctúa mucho con la humedad y las corrientes que lo sostienen.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 60 |
-| Ataque mágico | 165 |
-| Defensa | 110 |
-| Defensa mágica | 200 |
-| Velocidad | 215 |
-| Vitalidad | 935 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 4: Ráfaga
-- Nivel 4: Semilla acerada
-- Nivel 10: Prenderse (exclusiva)
-- Nivel 13: Cortes de viento
-- Nivel 13: Lluvia de espinas
-- Nivel 17: Renovar
-- Nivel 21: Rebrotar
-- Nivel 28: Presa de raíces
-- Nivel 28: Polen anestésico (exclusiva)
-- Nivel 30: Maraña
-- Nivel 32: Hoja de viento
-- Nivel 35: Drenar
-- Nivel 38: Fruto explosivo
-- Nivel 42: Dispersión (exclusiva)
-- Nivel 50: Lanza de espinas
-- Nivel 50: Vendaval cortante
-- Nivel 100: Florecer
-#### Aprende por entrenamiento
-- Acelerar
-- Canalizar
-- Debilitar
-- Desconcentrar
-- Dispersar energía
-- Endurecer
-- Enfado
-- Resguardo
-- Desorientar
-- Látigo de lianas
-- Raíz de agarre
-- Onda sónica
-- Polen urticante
-- Corrientes cambiantes
-- Liana de retorno
-- Turbulencia
-- Aceleración
-- Concentración intensa
-- Disrupción
-- Intimidar
-- Romper concentración
-- Tornado
-- Consumir el vínculo
-- Estela
-- Velocidad invertida
-
----
-
-## 89. Rolfel
-
-**Tipo:** Planta  
-**Categoría de poder:** Típica  
-**Descripción:** Pequeño roedor de aspecto semejante a un ratón, de cuerpo compacto, patas cortas, hocico fino y dos grandes orejas entre las que crece una única flor. Es herbívoro y combina comportamiento animal con ritmos vegetales: busca semillas, brotes, luz y humedad y puede pasar largos periodos casi inmóvil. La flor y otras pequeñas estructuras vegetales responden a la estación, la salud y el estado emocional del individuo.  
-**Tamaño:** 0,3–0,6 m de altura.  
-**Peso:** 1,2–2,1 kg  
-**Transfiguración:** Nivel 19.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 60 |
-| Ataque mágico | 60 |
-| Defensa | 60 |
-| Defensa mágica | 60 |
-| Velocidad | 60 |
-| Vitalidad | 250 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Mordisco
-- Nivel 1: Embestida
-- Nivel 1: Patada
-- Nivel 6: Semilla acerada
-- Nivel 10: Polen nutritivo (exclusiva)
-- Nivel 12: Lluvia de espinas
-- Nivel 16: Renovar
-- Nivel 24: Presa de raíces
-- Nivel 26: Maraña
-- Nivel 29: Drenar
-- Nivel 34: Fruto explosivo
-- Nivel 43: Lanza de espinas
-- Nivel 78: Florecer
-#### Aprende por entrenamiento
-- Canalizar
-- Desconcentrar
-- Endurecer
-- Enfado
-- Resguardo
-- Romper guardia
-- Polen urticante
-
----
-
-## 90. Flarosol
-
-**Tipo:** Planta / Luz  
-**Categoría de poder:** Rara  
-**Descripción:** Gran roedor de la misma línea de Rolfel, de cuerpo grueso y especialmente voluminoso en el vientre, patas relativamente cortas y grandes orejas. Flores luminosas cubren lomo, cabeza y costados y siguen instintivamente la posición del sol. Pese a su aspecto pesado, puede moverse con una velocidad sorprendente cuando necesita huir o cambiar de posición. La luz de las flores varía en intensidad y puede utilizarse para comunicación o defensa.  
-**Tamaño:** 1,5–2,5 m en su dimensión principal.  
-**Peso:** 40–80 kg  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 100 |
-| Ataque mágico | 100 |
-| Defensa | 100 |
-| Defensa mágica | 100 |
-| Velocidad | 100 |
-| Vitalidad | 415 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Mordisco
-- Nivel 1: Embestida
-- Nivel 1: Patada
-- Nivel 1: Mordisco de presa
-- Nivel 6: Haz de luz
-- Nivel 6: Semilla acerada
-- Nivel 10: Polen nutritivo (exclusiva)
-- Nivel 12: Recomponer
-- Nivel 15: Lluvia de espinas
-- Nivel 15: Salva radiante
-- Nivel 17: Renovar
-- Nivel 18: Rebrotar
-- Nivel 27: Purificar
-- Nivel 28: Presa de raíces
-- Nivel 30: Flor solar (exclusiva)
-- Nivel 32: Maraña
-- Nivel 37: Drenar
-- Nivel 40: Fruto explosivo
-- Nivel 40: Orbe del alba
-- Nivel 53: Sacramento
-- Nivel 100: Florecer
-- Nivel 100: Lanza de espinas
-#### Aprende por entrenamiento
-- Acelerar
-- Canalizar
-- Desconcentrar
-- Endurecer
-- Enfado
-- Resguardo
-- Romper guardia
-- Corte espiritual
-- Oleada sagrada
-- Polen urticante
-- Envite radiante
-- Centelleo
-- Rayo purificador
-- Lanza prismática
-- Afilar
-- Concentración intensa
-- Columna sagrada
-- Consumir el vínculo
-
----
-
-## 91. Lucilo
+## 77. Lucilo
 
 **Tipo:** Luz  
 **Categoría de poder:** Típica  
@@ -5099,6 +5646,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 45 |
 | Velocidad | 100 |
 | Vitalidad | 285 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Heliacris**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -5124,7 +5675,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 92. Heliacris
+## 78. Heliacris
 
 **Tipo:** Luz / Fuego  
 **Categoría de poder:** Rara  
@@ -5140,6 +5691,14 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 70 |
 | Velocidad | 170 |
 | Vitalidad | 495 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Haz luminoso (Luz).** Concentra luz en un haz capaz de perforar o cortar material y causar daño mágico.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Haz luminoso. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ### Técnicas
 
@@ -5182,7 +5741,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 93. Irisela
+## 79. Irisela
 
 **Tipo:** Luz  
 **Categoría de poder:** Típica  
@@ -5199,6 +5758,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 55 |
 | Velocidad | 85 |
 | Vitalidad | 170 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Halaria**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -5221,7 +5784,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 94. Halaria
+## 80. Halaria
 
 **Tipo:** Luz / Aire  
 **Categoría de poder:** Rara  
@@ -5237,6 +5800,12 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 90 |
 | Velocidad | 140 |
 | Vitalidad | 295 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Caída de pluma (Aire, narrativa).** Ralentiza voluntariamente su descenso y el de quienes sujete, permitiendo aterrizajes seguros, rescates desde alturas y acceso a riscos.
 
 ### Técnicas
 
@@ -5276,188 +5845,11 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 95. Cornelín
+## 81. Pelnir
 
 **Tipo:** Luz  
 **Categoría de poder:** Típica  
-**Descripción:** Potro de patas largas, cuerpo ligero, cabeza fina y pelaje muy claro. En el centro de la frente crece un pequeño brote córneo todavía redondeado, precursor del cuerno adulto, mientras la crin corta y los ojos emiten un brillo suave. Su presencia calma animales y parece purificar el aire. Puede condensar luminosidad en destellos, halos o haces breves, y muchos individuos utilizan esa capacidad también para comunicación.  
-**Tamaño:** 0,5–1 m en su dimensión principal.  
-**Peso:** 25–45 kg  
-**Transfiguración:** Nivel 18.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 50 |
-| Ataque mágico | 75 |
-| Defensa | 55 |
-| Defensa mágica | 70 |
-| Velocidad | 50 |
-| Vitalidad | 260 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Mordisco
-- Nivel 1: Embestida
-- Nivel 1: Patada
-- Nivel 1: Cornada
-- Nivel 4: Haz de luz
-- Nivel 10: Cuerno sereno (exclusiva)
-- Nivel 11: Salva radiante
-- Nivel 19: Recomponer
-- Nivel 24: Centelleo
-- Nivel 24: Rayo purificador
-- Nivel 26: Corte espiritual
-- Nivel 29: Purificar
-- Nivel 33: Orbe del alba
-- Nivel 42: Lanza prismática
-- Nivel 78: Columna sagrada
-#### Aprende por entrenamiento
-- Desconcentrar
-- Endurecer
-- Enfado
-- Oleada sagrada
-- Envite radiante
-
----
-
-## 96. Unisylva
-
-**Tipo:** Luz / Planta  
-**Categoría de poder:** Rara  
-**Descripción:** Unicornio joven de cuerpo equino esbelto, patas largas, cabeza fina y un único cuerno recto ya bien formado. Su pelaje es pálido y la crin se mezcla con hojas, flores y pequeños tallos que nacen directamente entre los pelos y cambian de aspecto con las estaciones. Prefiere claros de bosque y manantiales. Las estructuras vegetales de su cuerpo responden a humedad, estación y estado emocional, ofreciendo señales visibles de salud y temperamento. Sus patas y cuello están adaptados a esfuerzos breves y contundentes, y los individuos adultos pueden defender a un grupo entero si se sienten responsables de él.  
-**Tamaño:** 1,4–1,8 m hasta la cruz.  
-**Peso:** 180–280 kg  
-**Transfiguración:** Nivel 40.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 80 |
-| Ataque mágico | 145 |
-| Defensa | 85 |
-| Defensa mágica | 115 |
-| Velocidad | 75 |
-| Vitalidad | 450 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Mordisco
-- Nivel 1: Embestida
-- Nivel 1: Patada
-- Nivel 1: Cornada
-- Nivel 1: Taladrar
-- Nivel 4: Haz de luz
-- Nivel 4: Semilla acerada
-- Nivel 10: Cuerno sereno (exclusiva)
-- Nivel 12: Lluvia de espinas
-- Nivel 12: Salva radiante
-- Nivel 19: Recomponer
-- Nivel 21: Renovar
-- Nivel 24: Rebrotar
-- Nivel 26: Centelleo
-- Nivel 26: Corte espiritual
-- Nivel 26: Rayo purificador
-- Nivel 28: Savia luminosa (exclusiva)
-- Nivel 29: Purificar
-- Nivel 32: Fruto explosivo
-- Nivel 32: Orbe del alba
-- Nivel 51: Sacramento
-- Nivel 84: Columna sagrada
-- Nivel 84: Lanza prismática
-#### Aprende por entrenamiento
-- Canalizar
-- Desconcentrar
-- Endurecer
-- Enfado
-- Presa de raíces
-- Oleada sagrada
-- Polen urticante
-- Envite radiante
-- Maraña
-- Drenar
-- Filo del alba
-- Lanza de espinas
-- Consumir el vínculo
-
----
-
-## 97. Silvakeros
-
-**Tipo:** Luz / Planta  
-**Categoría de poder:** Súper rara  
-**Descripción:** Gran cuadrúpedo de cuerpo alto y esbelto, patas largas, cuello arqueado y cabeza fina, coronada por un único cuerno muy prolongado. La crin y la cola se mezclan con hojas, flores y filamentos luminosos, y el paso puede estimular brevemente el crecimiento de hierba y brotes cercanos. Su cuerno irradia luz viva y las estructuras vegetales del cuerpo responden a humedad, estación y estado emocional. La posición de orejas, cabeza y cuello comunica casi tanto como sus vocalizaciones.  
-**Tamaño:** 2,5–3 m de largo y unos 1,8 m hasta la cruz.  
-**Peso:** 350–500 kg  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 120 |
-| Ataque mágico | 220 |
-| Defensa | 120 |
-| Defensa mágica | 170 |
-| Velocidad | 120 |
-| Vitalidad | 400 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Mordisco
-- Nivel 1: Embestida
-- Nivel 1: Patada
-- Nivel 1: Cornada
-- Nivel 1: Pisotón
-- Nivel 1: Taladrar
-- Nivel 1: Patadón
-- Nivel 1: Embestida pesada
-- Nivel 1: Cornada poderosa
-- Nivel 4: Haz de luz
-- Nivel 4: Semilla acerada
-- Nivel 10: Cuerno sereno (exclusiva)
-- Nivel 13: Lluvia de espinas
-- Nivel 13: Salva radiante
-- Nivel 22: Recomponer
-- Nivel 24: Renovar
-- Nivel 28: Rebrotar
-- Nivel 28: Savia luminosa (exclusiva)
-- Nivel 30: Centelleo
-- Nivel 30: Corte espiritual
-- Nivel 30: Rayo purificador
-- Nivel 34: Purificar
-- Nivel 38: Fruto explosivo
-- Nivel 38: Orbe del alba
-- Nivel 50: Lanza de espinas
-- Nivel 50: Lanza prismática
-- Nivel 50: Lanza vital (exclusiva)
-- Nivel 60: Sacramento
-- Nivel 100: Columna sagrada
-#### Aprende por entrenamiento
-- Acelerar
-- Canalizar
-- Desconcentrar
-- Endurecer
-- Enfado
-- Presa de raíces
-- Oleada sagrada
-- Polen urticante
-- Envite radiante
-- Maraña
-- Drenar
-- Filo del alba
-- Concentración intensa
-- Disrupción
-- Intimidar
-- Romper concentración
-- Florecer
-- Consumir el vínculo
-
----
-
-## 98. Pelnir
-
-**Tipo:** Luz  
-**Categoría de poder:** Típica  
-**Descripción:** Pequeño pez plateado de cuerpo fusiforme, cola bifurcada y aletas casi transparentes. A ambos lados del cuerpo posee una línea de pequeños órganos luminosos que producen pulsos coordinados, por lo que un banco entero puede parecer una nube de luces moviéndose bajo el agua. La luz que produce puede ser cálida, fría o cegadora según su intención, y suele concentrarse en piel, ojos, cuernos, plumas o estructuras especializadas. Lee cambios mínimos de presión con toda la superficie del cuerpo y puede orientarse en aguas turbias donde la vista apenas sirve.  
+**Descripción:** Pequeño pez plateado de cuerpo fusiforme, cola bifurcada y aletas casi transparentes. A ambos lados del cuerpo posee una línea de pequeños órganos luminosos que producen pulsos coordinados, por lo que un banco entero puede parecer una nube de luces moviéndose bajo el agua. La luz que produce puede ser cálida, fría o cegadora según su intención, y suele concentrarse en piel, ojos, cuernos, plumas o estructuras especializadas. Lee cambios mínimos de presión con toda la superficie del cuerpo y puede orientarse en aguas turbias donde la vista apenas sirve. Su hábitat natural es el mar, pero puede salir del agua y volar de manera innata mediante su afinidad con Luz. La luz que genera sostiene únicamente su propio cuerpo, permitiéndole desplazarse por el aire con las mismas ondulaciones y movimientos de aletas que utiliza al nadar. No necesita alas, corrientes de aire ni Vínculo para hacerlo. Puede ascender, descender, detenerse y volver a sumergirse con naturalidad, pero no puede transportar a una persona ni utilizar esta capacidad para sostener una carga ajena. El vuelo no sustituye sus necesidades de agua, alimentación y descanso.  
 **Tamaño:** 20–40 cm de largo.  
 **Peso:** 243–405 g  
 **Transfiguración:** Nivel 18.  
@@ -5470,6 +5862,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 90 |
 | Velocidad | 40 |
 | Vitalidad | 390 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Zularem**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -5497,11 +5893,11 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 99. Zularem
+## 82. Zularem
 
 **Tipo:** Luz / Agua  
 **Categoría de poder:** Rara  
-**Descripción:** Gran pez de cuerpo robusto y ligeramente comprimido lateralmente, con aletas pectorales largas y una amplia aleta dorsal. Sus grandes escamas plateadas poseen superficies luminosas capaces de encenderse siguiendo patrones que recorren el cuerpo y pueden verse incluso desde la superficie. Su afinidad acuática le permite conservar humedad y orientarse por corrientes con una precisión que supera ampliamente a la de animales ordinarios. Los movimientos de aletas y cuerpo transmiten señales sutiles que otros ejemplares reconocen incluso a cierta distancia.  
+**Descripción:** Gran pez de cuerpo robusto y ligeramente comprimido lateralmente, con aletas pectorales largas y una amplia aleta dorsal. Sus grandes escamas plateadas poseen superficies luminosas capaces de encenderse siguiendo patrones que recorren el cuerpo y pueden verse incluso desde la superficie. Su afinidad acuática le permite conservar humedad y orientarse por corrientes con una precisión que supera ampliamente a la de animales ordinarios. Los movimientos de aletas y cuerpo transmiten señales sutiles que otros ejemplares reconocen incluso a cierta distancia. Aunque habita normalmente el mar, conserva y desarrolla el vuelo natural de Pelnir mediante su afinidad con Luz. La luminosidad de sus escamas y aletas sostiene su propio cuerpo en el aire, donde nada con los mismos movimientos que bajo el agua, sin necesidad de alas ni Vínculo. Puede desplazarse libremente, mantenerse suspendido y regresar al mar. No puede transportar a una persona ni sostener cargas ajenas mediante este vuelo, a pesar de su mayor tamaño. Su hábitat y necesidades siguen siendo principalmente acuáticos.  
 **Tamaño:** 0,8–1,5 m de largo.  
 **Peso:** 18–35 kg  
 
@@ -5513,6 +5909,12 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 150 |
 | Velocidad | 55 |
 | Vitalidad | 650 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Espejo acuático (Agua, narrativa).** Marca por contacto una superficie de agua estable y observa su entorno desde otra superficie acuática. Transmite imagen en directo. Permite vigilancia de cámaras, puertos y pasos protegidos; alterar o dispersar el agua puede interrumpir la observación.
 
 ### Técnicas
 
@@ -5559,7 +5961,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 100. Vitrel
+## 83. Vitrel
 
 **Tipo:** Luz  
 **Categoría de poder:** Típica  
@@ -5576,6 +5978,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 80 |
 | Velocidad | 40 |
 | Vitalidad | 380 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Talifano**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -5610,7 +6016,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 101. Talifano
+## 84. Talifano
 
 **Tipo:** Luz / Tierra  
 **Categoría de poder:** Rara  
@@ -5626,6 +6032,14 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 130 |
 | Velocidad | 80 |
 | Vitalidad | 640 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Escudo prismático (Luz).** Forma un escudo compacto de luz sólida para interceptar un golpe dirigido a sí mismo o a un aliado.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Escudo prismático. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ### Técnicas
 
@@ -5685,7 +6099,121 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 102. Murrín
+## 85. Bural
+
+**Tipo:** Luz  
+**Categoría de poder:** Típica  
+**Descripción:** Ternero de cuerpo robusto, patas cortas y cuello fuerte, cubierto por un pelaje completamente blanco. Posee dos pequeños cuernos nacarados y ojos muy claros; bajo el sol, el pelo adquiere un brillo uniforme que suaviza los bordes de su silueta. Su pelaje adquiere un brillo suave cuando permanece bajo el sol. Su presencia altera sombras y reflejos próximos sin convertir el entorno entero en pleno día; el efecto permanece claramente centrado en la criatura. Posee un fuerte sentido territorial y social; suele advertir antes de cargar, reservando la fuerza física para amenazas que considera reales.  
+**Tamaño:** 0,7–1 m hasta el lomo.  
+**Peso:** 80–140 kg  
+**Transfiguración:** Nivel 20.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 80 |
+| Ataque mágico | 60 |
+| Defensa | 80 |
+| Defensa mágica | 55 |
+| Velocidad | 25 |
+| Vitalidad | 345 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Leucauro**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Mordisco
+- Nivel 1: Embestida
+- Nivel 1: Patada
+- Nivel 1: Cornada
+- Nivel 8: Haz de luz
+- Nivel 10: Cabeza baja (exclusiva)
+- Nivel 17: Envite radiante
+- Nivel 26: Corte espiritual
+- Nivel 28: Centelleo
+- Nivel 28: Filo del alba
+- Nivel 36: Orbe del alba
+- Nivel 46: Lanza prismática
+- Nivel 78: Columna sagrada
+#### Aprende por entrenamiento
+- Canalizar
+- Endurecer
+- Romper guardia
+- Purificar
+- Recomponer
+- Salva radiante
+- Oleada sagrada
+- Rayo purificador
+
+---
+
+## 86. Leucauro
+
+**Tipo:** Luz  
+**Categoría de poder:** Rara  
+**Descripción:** Toro enorme de pecho y hombros descomunales, cuello muy grueso y pelaje blanco corto. Dos grandes cuernos dorados salen hacia los lados antes de curvarse hacia delante, y la luz tiende a concentrarse en cabeza, frente y cuernos cuando prepara una embestida. Antes de embestir, la luz se concentra sobre su frente hasta envolver todo su cuerpo en un resplandor cegador. Su presencia altera sombras y reflejos próximos sin convertir el entorno entero en pleno día; el efecto permanece claramente centrado en la criatura. Sus patas y cuello están adaptados a esfuerzos breves y contundentes, y los individuos adultos pueden defender a un grupo entero si se sienten responsables de él.  
+**Tamaño:** 1,4–1,8 m hasta la cruz.  
+**Peso:** 550–850 kg  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 150 |
+| Ataque mágico | 100 |
+| Defensa | 130 |
+| Defensa mágica | 90 |
+| Velocidad | 30 |
+| Vitalidad | 580 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Destello (Luz).** Emite un fogonazo frontal que reduce la Precisión del objetivo durante varios turnos.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Destello. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Mordisco
+- Nivel 1: Embestida
+- Nivel 1: Patada
+- Nivel 1: Cornada
+- Nivel 1: Pisotón
+- Nivel 1: Patadón
+- Nivel 1: Embestida pesada
+- Nivel 1: Cornada poderosa
+- Nivel 9: Haz de luz
+- Nivel 10: Cabeza baja (exclusiva)
+- Nivel 20: Envite radiante
+- Nivel 30: Corte espiritual
+- Nivel 30: Carga cegadora (exclusiva)
+- Nivel 32: Centelleo
+- Nivel 32: Filo del alba
+- Nivel 43: Orbe del alba
+- Nivel 100: Columna sagrada
+- Nivel 100: Lanza prismática
+#### Aprende por entrenamiento
+- Canalizar
+- Debilitar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Resguardo
+- Romper guardia
+- Purificar
+- Recomponer
+- Salva radiante
+- Oleada sagrada
+- Rayo purificador
+- Afilar
+- Consumir el vínculo
+
+---
+
+## 87. Murrín
 
 **Tipo:** Oscuro  
 **Categoría de poder:** Típica  
@@ -5702,6 +6230,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 45 |
 | Velocidad | 85 |
 | Vitalidad | 170 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Palutra**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -5725,7 +6257,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 103. Palutra
+## 88. Palutra
 
 **Tipo:** Oscuro / Agua  
 **Categoría de poder:** Rara  
@@ -5741,6 +6273,12 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 70 |
 | Velocidad | 140 |
 | Vitalidad | 295 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Rastro velado (Oscuridad, narrativa).** Amortigua las huellas, el olor y las ondulaciones que produce su paso, junto con las de su equipo. Los observadores directos conservan sus sentidos habituales. Permite atravesar zonas vigiladas por rastreadores y transportar mensajes clandestinos; los indicios materiales de sus acciones permanecen.
 
 ### Técnicas
 
@@ -5783,175 +6321,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 104. Grotín
-
-**Tipo:** Oscuro  
-**Categoría de poder:** Típica  
-**Descripción:** Pequeño gremlin de postura encorvada, brazos desproporcionadamente largos, piernas cortas, grandes manos y enormes ojos adaptados a la oscuridad. Las orejas son puntiagudas y la piel grisácea, y sus largos dedos le permiten introducirse en grietas o alcanzar objetos aparentemente inaccesibles. Roba objetos brillantes y los esconde en grietas imposibles. Las sombras cercanas parecen adherirse a sus movimientos, y su presencia resulta más difícil de seguir cuanto menor es la iluminación ambiental. Su forma responde parcialmente a su estado emocional, de modo que calma, miedo o hostilidad pueden percibirse antes de que actúe.  
-**Tamaño:** 0,5–0,9 m de altura aparente.  
-**Peso:** 12–25 kg  
-**Transfiguración:** Nivel 18.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 75 |
-| Ataque mágico | 35 |
-| Defensa | 90 |
-| Defensa mágica | 65 |
-| Velocidad | 35 |
-| Vitalidad | 420 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Puñetazo
-- Nivel 1: Patada
-- Nivel 8: Saeta umbría
-- Nivel 10: Mano larga (exclusiva)
-- Nivel 15: Absorber vida
-- Nivel 18: Ectoplasma corrosivo
-- Nivel 26: Corte de vínculo
-- Nivel 78: Arremetida suicida
-#### Aprende por entrenamiento
-- Canalizar
-- Debilitar
-- Dispersar energía
-- Endurecer
-- Resguardo
-- Romper guardia
-
----
-
-## 105. Corvexan
-
-**Tipo:** Oscuro / Tierra  
-**Categoría de poder:** Rara  
-**Descripción:** Gremlin corpulento de espalda ancha, cuello corto, brazos largos y piernas relativamente pequeñas. Piedra, metal, hueso y chatarra quedan incrustados en la piel y los músculos como placas improvisadas, de modo que la forma exacta del cuerpo depende parcialmente de aquello que haya encontrado y utilizado para reforzarse. Utiliza piedra, chatarra y hueso para reforzar su cuerpo. Puede compactar, fracturar o mover material mineral cercano, pero su alcance sigue ligado al espacio inmediato que ocupa. Su forma responde parcialmente a su estado emocional, de modo que calma, miedo o hostilidad pueden percibirse antes de que actúe.  
-**Tamaño:** 1,4–2 m de altura aparente.  
-**Peso:** 80–135 kg  
-**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **Robar lo que no cabe en un saco.** Corvexan y su invocador deben apropiarse deliberadamente de un lugar que pertenezca a otro —una casa, terreno, torre, taller u otro espacio— y mantener su posesión hasta que, en términos prácticos, sólo pueda utilizarse con su permiso. Al completarse la transfiguración, Corvexan incorpora físicamente una parte de ese lugar.  
-
-**Objetos e Intermedio:** las piezas y objetos integrados en Corvexan pueden pasar con él al Intermedio. Forman parte de la criatura y de su relación metafísica con el invocador; la incorporación de parte de un lugar al transfigurarse sigue ese mismo principio.
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 140 |
-| Ataque mágico | 55 |
-| Defensa | 150 |
-| Defensa mágica | 105 |
-| Velocidad | 50 |
-| Vitalidad | 715 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Puñetazo
-- Nivel 1: Patada
-- Nivel 1: Gancho ascendente
-- Nivel 1: Impacto acorazado
-- Nivel 8: Esquirla de cuarzo
-- Nivel 8: Saeta umbría
-- Nivel 10: Mano larga (exclusiva)
-- Nivel 17: Absorber vida
-- Nivel 19: Ectoplasma corrosivo
-- Nivel 19: Granalla mineral
-- Nivel 25: Salto de arena
-- Nivel 28: Corte de vínculo
-- Nivel 30: Blindaje de despojos (exclusiva)
-- Nivel 58: Pacto de sangre
-- Nivel 90: Arremetida suicida
-#### Aprende por entrenamiento
-- Canalizar
-- Debilitar
-- Dispersar energía
-- Endurecer
-- Enfado
-- Resguardo
-- Romper guardia
-- Fractura
-- Sacudida
-- Consumir el vínculo
-- Barrera de fuerza
-- Zona antimagia
-
----
-
-## 106. Gremorak
-
-**Tipo:** Oscuro / Tierra  
-**Categoría de poder:** Súper rara  
-**Descripción:** Gremlin gigantesco, encorvado y deliberadamente asimétrico, con brazos enormes, manos anchas y piernas cortas capaces de sostener una masa enorme. Décadas de metal, piedra, huesos y objetos robados forman una armadura adherida al cuerpo en capas desiguales, haciendo que cada Gremorak posea una silueta distinta y reconocible. Es sorprendentemente inteligente y dirige grupos de gremlins menores como pequeñas bandas organizadas. Puede compactar, fracturar o mover material mineral cercano, pero su alcance sigue ligado al espacio inmediato que ocupa. Su forma responde parcialmente a su estado emocional, de modo que calma, miedo o hostilidad pueden percibirse antes de que actúe.  
-**Tamaño:** 2,5–4 m de altura aparente.  
-**Peso:** 350–600 kg  
-**Apoteósis:** **Robar lo que no cabe en un saco.** Corvexan y su invocador deben apropiarse deliberadamente de un lugar que pertenezca a otro —una casa, terreno, torre, taller u otro espacio— y mantener su posesión hasta que, en términos prácticos, sólo pueda utilizarse con su permiso. Al completarse la transfiguración, Corvexan incorpora físicamente una parte de ese lugar.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 180 |
-| Ataque mágico | 100 |
-| Defensa | 190 |
-| Defensa mágica | 150 |
-| Velocidad | 130 |
-| Vitalidad | 940 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Puñetazo
-- Nivel 1: Patada
-- Nivel 1: Gancho ascendente
-- Nivel 1: Puño preciso
-- Nivel 1: Embestida pesada
-- Nivel 1: Impacto acorazado
-- Nivel 9: Esquirla de cuarzo
-- Nivel 9: Saeta umbría
-- Nivel 10: Mano larga (exclusiva)
-- Nivel 18: Absorber vida
-- Nivel 18: Salva de esquirlas
-- Nivel 18: Salva de saetas
-- Nivel 21: Ectoplasma corrosivo
-- Nivel 21: Granalla mineral
-- Nivel 27: Salto de arena
-- Nivel 30: Blindaje de despojos (exclusiva)
-- Nivel 31: Corte de vínculo
-- Nivel 43: Calavera maldita
-- Nivel 50: Sacudida
-- Nivel 55: Mal de ojo
-- Nivel 64: Pacto de sangre
-- Nivel 100: Arremetida suicida
-- Nivel 100: Hueste espectral
-- Al transfigurarse: Saqueo (exclusiva)
-#### Aprende por entrenamiento
-- Acelerar
-- Canalizar
-- Debilitar
-- Dispersar energía
-- Endurecer
-- Enfado
-- Resguardo
-- Romper guardia
-- Fractura
-- Desvanecerse
-- Maza de basalto
-- Pisar la sombra
-- Drenar vida
-- Jabalina de hierro
-- Bala de plata
-- Afilar
-- Disrupción
-- Fortificar
-- Intimidar
-- Quebrar postura
-- Prensa tectónica
-- Avalancha
-- Terremoto
-- Consumir el vínculo
-- Barrera de fuerza
-- Zona antimagia
-
----
-
-## 107. Velín
+## 89. Velín
 
 **Tipo:** Oscuro  
 **Categoría de poder:** Típica  
@@ -5968,6 +6338,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 55 |
 | Velocidad | 85 |
 | Vitalidad | 170 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Lacumbra**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -5992,11 +6366,11 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 108. Lacumbra
+## 90. Lacumbra
 
 **Tipo:** Oscuro / Aire  
 **Categoría de poder:** Rara  
-**Descripción:** Espíritu alto y hueco de silueta humanoide, con cabeza lisa sin facciones, torso estrecho y brazos muy largos. Carece de piernas definidas: la parte inferior se deshilacha en jirones oscuros movidos por el aire, como si el cuerpo nunca terminara de cerrarse. Se desplaza sin producir sonido y las corrientes que genera favorecen velocidad y maniobra. Su forma responde parcialmente al estado emocional, por lo que miedo, calma u hostilidad pueden alterar la tensión de esos jirones.  
+**Descripción:** Espíritu formado por una envoltura hueca de oscuridad suspendida en el aire. Su parte superior recuerda a una capucha abierta cuyo interior permanece completamente negro, mientras el resto del cuerpo se prolonga en numerosos jirones estrechos y flexibles. No existe una figura humanoide oculta dentro de esa envoltura: carece de rostro, torso sólido, piernas y extremidades permanentes. Puede extender los jirones lateralmente, enrollarlos alrededor de sí mismo o reunirlos temporalmente en prolongaciones capaces de golpear. Manipula las corrientes que atraviesan su cuerpo para desplazarse silenciosamente y alterar los contornos de cuanto lo rodea; puede aplanar su silueta y confundir sus bordes con las sombras cercanas, dificultando que otros seres determinen dónde se encuentra. Percibe su entorno principalmente mediante las variaciones del aire que atraviesa la envoltura. Su estado emocional se manifiesta en la tensión, velocidad y disposición de sus jirones.  
 **Tamaño:** 1,4–2 m de altura aparente.  
 **Peso:** Indeterminado; su cuerpo no mantiene una masa física estable.  
 
@@ -6008,6 +6382,14 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 90 |
 | Velocidad | 140 |
 | Vitalidad | 295 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Velo de silencio (Oscuridad).** Amortigua el sonido alrededor del usuario. En combate interrumpe las técnicas cuyo mecanismo requiere emitir sonido.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Velo de silencio. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ### Técnicas
 
@@ -6047,125 +6429,33 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 109. Nilloh
+## 91. Calánima
 
 **Tipo:** Oscuro  
 **Categoría de poder:** Típica  
-**Descripción:** Pequeño felino de cuerpo largo y flexible, enormes orejas triangulares, hocico corto y una cola desproporcionadamente larga. El pelaje negro, corto y mate recuerda al hollín y permite que el cuerpo desaparezca visualmente entre chimeneas, hornos y edificios abandonados. Puede apagar reflejos y distorsionar contornos a corta distancia. Su musculatura favorece aceleraciones cortas y potentes seguidas de largos periodos de descanso.  
-**Tamaño:** 0,5–0,8 m de largo.  
-**Peso:** 5–10 kg  
-**Transfiguración:** Nivel 17.  
+**Descripción:** Espíritu oscuro que utiliza una calabaza hueca como cuerpo principal. De las aberturas inferiores y laterales emergen pequeñas extremidades hechas de sombra y fibras vegetales, mientras desde dentro talla continuamente nuevos ojos, bocas y expresiones sobre la superficie de la calabaza. Cambia constantemente la expresión tallando nuevas caras desde dentro. Su afinidad oscura amortigua luz, contraste y percepción alrededor de su silueta, favoreciendo ocultación y confusión antes que una oscuridad absoluta. Su anatomía no es del todo material: bordes, extremidades o rasgos pueden difuminarse cuando se altera, aunque conserva una identidad visual reconocible.  
+**Tamaño:** 0,5–0,9 m de altura aparente.  
+**Peso:** 4–9 kg  
+**Transfiguración:** Nivel 21.  
 
 | Stat | Valor a NV 50 |
 |---|---:|
-| Ataque físico | 80 |
-| Ataque mágico | 35 |
-| Defensa | 55 |
-| Defensa mágica | 45 |
-| Velocidad | 85 |
-| Vitalidad | 170 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Arañazo
-- Nivel 1: Mordisco
-- Nivel 1: Coletazo
-- Nivel 1: Embestida
-- Nivel 1: Patada
-- Nivel 8: Saeta umbría
-- Nivel 10: Salto de hollín (exclusiva)
-- Nivel 15: Absorber vida
-- Nivel 17: Desgarro maldito
-- Nivel 18: Ectoplasma corrosivo
-- Nivel 26: Corte de vínculo
-- Nivel 78: Arremetida suicida
-#### Aprende por entrenamiento
-- Canalizar
-- Resguardo
-- Romper guardia
-
----
-
-## 110. Cinthera
-
-**Tipo:** Oscuro / Fuego  
-**Categoría de poder:** Rara  
-**Descripción:** Gran felino de pecho ancho y poderosas extremidades delanteras, con una espesa gola de pelo oscuro alrededor del cuello y una cola gruesa cuyo extremo parece conservar brasas. Cuando se eriza durante una pelea, el pelaje expulsa humo negro y pequeñas chispas, y puede elevar su temperatura hasta producir ráfagas de calor intenso. Su musculatura está adaptada a aceleraciones breves y embestidas más que a persecuciones largas.  
-**Tamaño:** 1,5–2,2 m de largo.  
-**Peso:** 45–70 kg  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 140 |
-| Ataque mágico | 60 |
-| Defensa | 90 |
-| Defensa mágica | 70 |
-| Velocidad | 140 |
-| Vitalidad | 295 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Arañazo
-- Nivel 1: Ráfaga de zarpazos
-- Nivel 1: Mordisco
-- Nivel 1: Coletazo
-- Nivel 1: Embestida
-- Nivel 1: Patada
-- Nivel 1: Desgarrar
-- Nivel 1: Zarpazo
-- Nivel 1: Mordisco de presa
-- Nivel 9: Llama
-- Nivel 9: Saeta umbría
-- Nivel 10: Salto de hollín (exclusiva)
-- Nivel 18: Absorber vida
-- Nivel 20: Desgarro maldito
-- Nivel 20: Fauces en llamas
-- Nivel 21: Ectoplasma corrosivo
-- Nivel 30: Asalto ahumado (exclusiva)
-- Nivel 31: Corte de vínculo
-- Nivel 64: Pacto de sangre
-- Nivel 73: Envite ardiente
-- Nivel 100: Arremetida suicida
-#### Aprende por entrenamiento
-- Acelerar
-- Canalizar
-- Enfado
-- Resguardo
-- Romper guardia
-- Prender
-- Proyectil ígneo
-- Llamarada
-- Aceleración
-- Afilar
-- Consumir el vínculo
-
----
-
-## 111. Mícora
-
-**Tipo:** Oscuro  
-**Categoría de poder:** Típica  
-**Descripción:** Pequeño organismo fúngico compuesto por un cuerpo blando semejante a un tallo corto y grueso, coronado por un sombrero oscuro y húmedo. Bajo el borde del sombrero aparecen dos ojos brillantes, mientras pequeñas raíces móviles en la base le permiten desplazarse lentamente sobre madera, suelo o restos orgánicos. No es agresivo por naturaleza, pero su ciclo vital explica por qué las formas evolucionadas de la especie resultan tan inquietantes.  
-**Tamaño:** 0,3–0,6 m de altura.  
-**Peso:** 1,2–2,1 kg  
-**Transfiguración:** Nivel 19.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 30 |
-| Ataque mágico | 85 |
+| Ataque físico | 35 |
+| Ataque mágico | 90 |
 | Defensa | 55 |
 | Defensa mágica | 80 |
-| Velocidad | 50 |
+| Velocidad | 40 |
 | Vitalidad | 345 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Calignis**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
 #### Aprende por nivel
 - Nivel 4: Saeta umbría
-- Nivel 10: Infección (exclusiva)
+- Nivel 10: Mueca (exclusiva)
 - Nivel 11: Salva de saetas
 - Nivel 24: Desvanecerse
 - Nivel 26: Corte de vínculo
@@ -6183,97 +6473,522 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 112. Somícor
+## 92. Calignis
 
-**Tipo:** Oscuro / Planta  
+**Tipo:** Oscuro / Fuego  
 **Categoría de poder:** Rara  
-**Descripción:** Colonia de hongos oscuros que utiliza un cadáver como cuerpo móvil. El huésped puede proceder de una persona, un animal o una criatura y conserva su anatomía original, por lo que Somícor no posee una silueta única; lo constante es el entramado de micelio que sustituye o refuerza músculos, atraviesa articulaciones y emerge en forma de cuerpos fúngicos visibles. El cadáver forma parte real de la criatura mientras está ocupado y continúa deteriorándose, de modo que la colonia lo refuerza con tejido fúngico, corteza y raíces. Un invocador puede escoger deliberadamente cadáveres útiles o poderosos para proporcionar a la colonia cuerpos con capacidades físicas distintas.  
-**Tamaño:** Variable; depende por completo del cadáver huésped.  
-**Peso:** Variable; corresponde al huésped más la masa de la colonia fúngica.  
-**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **El conjunto sobre el individuo.** Tras la muerte de un ser amado por el invocador, este debe permitir que Somícor lo incorpore a la colonia y aceptar la lógica del conjunto sobre el individuo.  
+**Descripción:** Espíritu vegetal alto construido alrededor de un gran recipiente ennegrecido que forma el centro de su cuerpo. Largas raíces carbonizadas funcionan como piernas, ramas oscuras como brazos y una abertura en la corteza hace de rostro, con una llama permanente ardiendo en el interior. El fuego proyecta sombras deformadas a través de esa abertura y puede graduarse desde calor moderado hasta ráfagas capaces de calcinar materiales secos. No necesita respirar ni alimentarse como un animal, pero alterna actividad y reposo y desarrolla preferencias claras por ciertos lugares.  
+**Tamaño:** 1,4–2 m de altura aparente.  
+**Peso:** 30–55 kg  
 
 | Stat | Valor a NV 50 |
 |---|---:|
-| Ataque físico | 85 |
-| Ataque mágico | 120 |
-| Defensa | 110 |
-| Defensa mágica | 105 |
-| Velocidad | 80 |
-| Vitalidad | 405 |
+| Ataque físico | 60 |
+| Ataque mágico | 150 |
+| Defensa | 90 |
+| Defensa mágica | 130 |
+| Velocidad | 70 |
+| Vitalidad | 580 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Fuego de conservación (Fuego, narrativa).** Imprime calor estable en una piedra o pieza cerámica, que lo entrega de forma gradual y puede reutilizarse mediante otra ejecución. Permite transportar alimentos calientes, calentar refugios, mantener incubadoras y establecer talleres y caravanas en climas hostiles.
 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 4: Llama
 - Nivel 4: Saeta umbría
-- Nivel 4: Semilla acerada
-- Nivel 10: Infección (exclusiva)
-- Nivel 12: Lluvia de espinas
-- Nivel 12: Salva de saetas
-- Nivel 22: Renovar
-- Nivel 26: Presa de raíces
-- Nivel 26: Rebrotar
-- Nivel 27: Desvanecerse
-- Nivel 28: Corte de vínculo
-- Nivel 30: Regeneración micelial (exclusiva)
-- Nivel 32: Drenar vida
-- Nivel 34: Calavera maldita
-- Nivel 34: Fruto explosivo
-- Nivel 90: Hueste espectral
-- Nivel 90: Mal de ojo
+- Nivel 10: Mueca (exclusiva)
+- Nivel 13: Proyectiles ígneos
+- Nivel 13: Salva de saetas
+- Nivel 27: Paso de ceniza
+- Nivel 30: Desvanecerse
+- Nivel 30: Boca del brasero (exclusiva)
+- Nivel 31: Corte de vínculo
+- Nivel 32: Prender
+- Nivel 35: Drenar vida
+- Nivel 38: Calavera maldita
+- Nivel 100: Hueste espectral
+- Nivel 100: Mal de ojo
 #### Aprende por entrenamiento
 - Canalizar
+- Debilitar
 - Desconcentrar
+- Dispersar energía
 - Endurecer
 - Enfado
+- Resguardo
+- Proyectil ígneo
 - Absorber vida
 - Ectoplasma corrosivo
-- Maraña
+- Llamarada
 - Pisar la sombra
-- Drenar
-- Lanza de espinas
+- Bola de fuego
+- Incinerar
+- Concentración intensa
+- Conflagración
 - Consumir el vínculo
 
 ---
 
-## 113. Holómicor
+## 93. Kairil
 
-**Tipo:** Oscuro / Planta  
-**Categoría de poder:** Súper rara  
-**Descripción:** Colonia fúngica distribuida entre varios cadáveres que funcionan juntos como un único organismo. Los huéspedes pueden ser personas, animales o criaturas de especies y tamaños diferentes, de modo que tampoco existe una silueta corporal fija: la identidad visual reside en el micelio oscuro, los nódulos y cuerpos fúngicos que invaden cada cadáver y en la coordinación imposible entre todos ellos. Al ser invocada puede manifestar simultáneamente varios de los cuerpos que la colonia ha incorporado a lo largo del tiempo; para quien la observa desde fuera puede parecer un grupo entero de criaturas, aunque el Vínculo corresponde a una sola entidad. Los invocadores experimentados buscan cadáveres especialmente poderosos para ampliar ese repertorio. La colonia no siente apego por cada huésped y redistribuye esporas y materia cuando uno queda inutilizado.  
-**Tamaño:** Variable; depende del número, tamaño y especie de los cadáveres que la colonia haya incorporado.  
-**Peso:** Variable; depende del conjunto de cuerpos controlados y de la masa fúngica que los conecta.  
-**Apoteósis:** **El conjunto sobre el individuo.** Tras la muerte de un ser amado por el invocador, este debe permitir que Somícor lo incorpore a la colonia y aceptar la lógica del conjunto sobre el individuo.  
+**Tipo:** Agua  
+**Categoría de poder:** Común  
+**Descripción:** Pequeña criatura de anatomía híbrida entre un camarón mantis y un humanoide. El cuerpo inferior es alargado y segmentado, con varias parejas de patas articuladas que terminan en puntas endurecidas y una pequeña cola en abanico. Su parte anterior se eleva formando un torso humanoide estrecho, de hombros poco desarrollados y sin musculatura marcada. Posee dos brazos finos con manos de dedos articulados y otros dos apéndices independientes, proporcionalmente grandes, que permanecen plegados a los lados del torso y pueden desplegarse a gran velocidad para golpear. Su rostro es semihumano y crustáceo: conserva una boca expresiva, placas faciales de quitina, grandes ojos compuestos sobre pedúnculos cortos y dos antenas largas. El exoesqueleto es iridiscente, predominantemente turquesa, verde y azul, con reflejos anaranjados y rojizos en las extremidades. Habita arrecifes, fondos rocosos y grietas submarinas; también puede desplazarse por tierra. Utiliza sus apéndices de impacto para romper conchas y caparazones; bajo el agua, el colapso de las burbujas de cavitación refuerza sus golpes. Es curioso, territorial y expresivo, y acostumbra a tantear con pequeños golpes los objetos desconocidos para comprobar su resistencia. Su perfil de combate es híbrido, físico y mágico, con una ligera inclinación física.  
+**Tamaño:** 60–90 cm de longitud total; 35–45 cm de altura con el torso erguido.  
+**Peso:** 8–15 kg  
+**Transfiguración:** Nivel 20.  
+
+**Factor de Profundización de la línea Kairil → Kairomar → Kairathor:** Exigente (×1,20). Las dos Transfiguraciones se producen por Nivel de Vínculo, sin Apoteosis ni evento adicional. El factor permanece invariable en las tres formas.
 
 | Stat | Valor a NV 50 |
 |---|---:|
-| Ataque físico | 120 |
-| Ataque mágico | 210 |
-| Defensa | 170 |
-| Defensa mágica | 150 |
-| Velocidad | 100 |
-| Vitalidad | 800 |
+| Ataque físico | 90 |
+| Ataque mágico | 85 |
+| Defensa | 70 |
+| Defensa mágica | 55 |
+| Velocidad | 65 |
+| Vitalidad | 260 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Kairathor**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
 #### Aprende por nivel
-- Nivel 4: Saeta umbría
+- Nivel 1: Puñetazo
+- Nivel 1: Golpe de aleta
+- Nivel 1: Embestida
+- Nivel 4: Chorro
+- Nivel 12: Puño de marea (exclusiva)
+- Nivel 13: Salva a presión
+- Nivel 18: Vapor abrasador
+- Nivel 22: Cola de agua
+- Nivel 25: Saturar
+- Nivel 28: Descarga de presión
+- Nivel 33: Cavitación
+- Nivel 78: Impulso hidráulico
+
+#### Aprende por entrenamiento
+- Canalizar
+- Endurecer
+- Enfado
+- Romper guardia
+- Agua curativa
+
+---
+
+## 94. Kairomar
+
+**Tipo:** Fuego / Agua  
+**Categoría de poder:** Rara  
+**Descripción:** Criatura de cuerpo inferior alargado y segmentado semejante al de un camarón mantis, sostenido por varias parejas de patas articuladas terminadas en puntas duras. Su extremo anterior se eleva hasta formar un torso humanoide más alto y desarrollado que el de Kairil, con dos brazos y manos provistas de garras articuladas. A estos brazos se suman dos grandes apéndices golpeadores independientes, de extremo ancho y ovalado, capaces de desplegarse violentamente para provocar cavitación. La cabeza es inequívocamente crustácea, con grandes ojos compuestos móviles, antenas largas y estructuras bucales articuladas. Las placas de quitina se superponen sobre el abdomen y el torso; conservan los verdes y azules iridiscentes de la primera forma, con bordes cobrizos y rojizos. Al transfigurarse adquiere la afinidad con Fuego: puede calentar el agua que concentra y reforzar la liberación de energía producida por sus golpes. Genera una envoltura de agua alrededor de los apéndices para producir cavitación también fuera del mar. Es un nadador potente, se desplaza por tierra con agilidad y todavía carece de alas. Mantiene el temperamento curioso y territorial de su preforma. Su Ataque físico y su Ataque mágico se desarrollan en paralelo.  
+**Tamaño:** 3–4 m de longitud total; 1,8–2,2 m de altura con el torso erguido.  
+**Peso:** 180–300 kg  
+**Transfiguración:** Nivel 42.  
+
+**Factor de Profundización:** Exigente (×1,20), compartido por toda la línea. La Transfiguración en Kairathor no requiere Apoteosis.
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 140 |
+| Ataque mágico | 135 |
+| Defensa | 105 |
+| Defensa mágica | 80 |
+| Velocidad | 100 |
+| Vitalidad | 440 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Kairathor**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Puñetazo
+- Nivel 1: Golpe de aleta
+- Nivel 1: Embestida
+- Nivel 1: Coletazo
+- Nivel 1: Impacto de caparazón
+- Nivel 1: Zarpazo
+- Nivel 4: Chorro
+- Nivel 12: Puño de marea (exclusiva)
+- Nivel 14: Salva a presión
+- Nivel 19: Vapor abrasador
+- Nivel 20: Llama
+- Nivel 22: Proyectil ígneo
+- Nivel 24: Cola de agua
+- Nivel 26: Saturar
+- Nivel 28: Estallido térmico (exclusiva)
+- Nivel 30: Descarga de presión
+- Nivel 34: Cavitación
+- Nivel 39: Llamarada
+- Nivel 48: Bola de fuego
+- Nivel 70: Conflagración
+- Nivel 90: Impulso hidráulico
+
+#### Aprende por entrenamiento
+- Canalizar
+- Endurecer
+- Enfado
+- Romper guardia
+- Agua curativa
+- Prender
+- Proyectiles ígneos
+- Danza de combate
+- Consumir el vínculo
+
+---
+
+## 95. Kairathor
+
+**Tipo:** Fuego / Agua  
+**Categoría de poder:** Excepcional  
+**Descripción:** Gran criatura de cuerpo inferior crustáceo, largo y segmentado, cubierto por placas de quitina iridiscentes, con varias parejas de patas propias del camarón mantis terminadas en puntas endurecidas y una cola poderosa rematada en aletas. En el extremo anterior se levanta un torso humanoide robusto y musculoso, con dos brazos poderosos y manos de grandes garras. Sus antiguos apéndices golpeadores se han convertido en dos estructuras ovaladas que descansan sobre los hombros como hombreras naturales. Cada una aloja una extremidad articulada retráctil que puede desplegarse varios metros a gran velocidad, golpear independientemente de los brazos principales y volver a recogerse sobre el hombro. Su cabeza ya no es crustácea: posee un rostro dracónido, mandíbula poderosa, aletas orientadas hacia atrás y dos largos bigotes electrorreceptores que detectan campos eléctricos débiles y corrientes eléctricas del entorno, especialmente bajo el agua. Esta percepción es natural y no le concede el tipo Rayo. Dos grandes alas membranosas nacen de la espalda del torso; los reflejos de sus membranas y placas mantienen la paleta turquesa, verde, azul, dorada y cobriza de toda la línea. Puede volar a gran velocidad, ayudando a la sustentación mediante el calentamiento del aire bajo las alas, aunque su rapidez general de combate y su aceleración no igualan las de las especies especializadas en Velocidad. Puede sumergirse desde el vuelo y nadar con las alas recogidas, utilizando el abdomen, las patas y las aletas caudales. Conserva su afinidad natural por el agua, la presión y el calor, y es capaz de combinar golpes físicos de cavitación y ataques mágicos de agua sobrecalentada o fuego. Su perfil es el de un atacante híbrido, con buena Defensa física y una Defensa mágica más modesta.  
+**Tamaño:** 10–15 m de longitud total, con un máximo de 15 m; 4–5 m de altura cuando eleva y estira el torso.  
+**Peso:** 3–5 t  
+**Transfiguración:** Ninguna; forma definitiva alcanzada por Nivel de Vínculo, sin Apoteosis.  
+
+**Factor de Profundización:** Exigente (×1,20), compartido por toda la línea.
+
+**Inmunidades de estado:** por ser Fuego/Agua, no puede sufrir Quemado ni Saturado.
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 205 |
+| Ataque mágico | 195 |
+| Defensa | 150 |
+| Defensa mágica | 115 |
+| Velocidad | 155 |
+| Vitalidad | 740 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Tensión muscular (Fuego).** Acumula energía en la musculatura y la libera de forma explosiva al moverse. Sube dos etapas la Velocidad del usuario. No modifica el tipo del Invocador.
+
+**NV60 — poder mayor. Pinzas de mantis (transformación media).** Del dorso del Invocador nacen dos apéndices golpeadores articulados y retráctiles, semejantes a los de un camarón mantis. Se despliegan para golpear y vuelven a recogerse. Sus ojos adquieren las capacidades visuales de los ojos de mantis. No modifica el tipo elemental del Invocador. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +300%; Ataque mágico +100%; Defensa +100%; Defensa mágica +100%; Velocidad +100%; Vitalidad +300%.
+
+**Visión de mantis (narrativa).** Los ojos de la transformación permiten ver más lejos y percibir detalles y estímulos visuales que escapan a la vista humana.
+
+**Puño de cavitación (Agua).** Golpea mediante una de las pinzas de la transformación. La cavitación del agua amplifica el impacto, de forma análoga a la de un camarón mantis o un camarón pistola. Requiere las pinzas.
+
+**Técnicas de transformación:** Puño de cavitación.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Tensión muscular; Puño de cavitación. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Puñetazo
+- Nivel 1: Golpe de aleta
+- Nivel 1: Embestida
+- Nivel 1: Coletazo
+- Nivel 1: Impacto de caparazón
+- Nivel 1: Zarpazo
+- Nivel 1: Golpe de ala
+- Nivel 1: Descenso aéreo
+- Nivel 1: Embestida pesada
+- Nivel 1: Garra brutal
+- Nivel 4: Chorro
+- Nivel 12: Puño de marea (exclusiva)
+- Nivel 15: Salva a presión
+- Nivel 20: Vapor abrasador
+- Nivel 20: Llama
+- Nivel 23: Proyectil ígneo
+- Nivel 25: Cola de agua
+- Nivel 27: Saturar
+- Nivel 28: Estallido térmico (exclusiva)
+- Nivel 32: Descarga de presión
+- Nivel 36: Cavitación
+- Nivel 41: Llamarada
+- Nivel 46: Doble ruptura (exclusiva)
+- Nivel 50: Bola de fuego
+- Nivel 74: Conflagración
+- Nivel 100: Impulso hidráulico
+
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Endurecer
+- Enfado
+- Romper guardia
+- Agua curativa
+- Prender
+- Proyectiles ígneos
+- Danza de combate
+- Concentración intensa
+- Consumir el vínculo
+
+---
+
+## 96. Lurigan
+
+**Tipo:** Agua  
+**Categoría de poder:** Típica  
+**Descripción:** Ave costera de cuerpo compacto, cuello corto y flexible, pico largo y aplanado y una gran bolsa extensible bajo la mandíbula. Las alas son anchas y las patas cortas terminan en dedos palmeados, una combinación que recuerda a ciertas aves pescadoras sin que el Lurigan sea una de ellas. Puede almacenar en la bolsa mucha más agua de la que su tamaño haría esperar y concentrarla en chorros o impulsos breves. Posee una vista muy aguda y ajusta cada giro con precisión casi instantánea.  
+**Tamaño:** 20–35 cm de cuerpo.  
+**Peso:** 2–4 kg  
+**Transfiguración:** Nivel 17.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 55 |
+| Ataque mágico | 55 |
+| Defensa | 45 |
+| Defensa mágica | 50 |
+| Velocidad | 95 |
+| Vitalidad | 285 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Pelagón**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Picoteo frenético
+- Nivel 1: Picotazo
+- Nivel 1: Golpe de ala
+- Nivel 6: Chorro
+- Nivel 10: Disparo gular (exclusiva)
+- Nivel 12: Salva a presión
+- Nivel 22: Saturar
+- Nivel 26: Descarga de presión
+- Nivel 29: Gelifracción
+- Nivel 34: Cavitación
+- Nivel 78: Lanza de hielo
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Desconcentrar
+- Enfado
+- Frenar
+- Romper guardia
+- Agua curativa
+- Depurar
+- Vapor abrasador
+
+---
+
+## 97. Pelaskos
+
+**Tipo:** Agua  
+**Categoría de poder:** Rara  
+**Descripción:** Gran ave costera de cuerpo robusto, cuello más largo que el de Lurigan, pico fuerte casi recto y una enorme bolsa gular. Las alas largas y anchas sostienen vuelos costeros prolongados y las patas siguen siendo cortas y palmeadas. Utiliza la bolsa como cámara de compresión para expulsar agua a gran presión y también para transportar pequeños animales u objetos. Su control acuático altera corrientes y presión alrededor del cuerpo sin mover masas desproporcionadas.  
+**Tamaño:** 0,8–1,3 m de cuerpo y 1,5–2,5 m de envergadura.  
+**Peso:** 12–20 kg  
+**Transfiguración:** Nivel 39.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 85 |
+| Ataque mágico | 110 |
+| Defensa | 70 |
+| Defensa mágica | 85 |
+| Velocidad | 150 |
+| Vitalidad | 495 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Pelagón**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Picoteo frenético
+- Nivel 1: Picotazo
+- Nivel 1: Golpe de ala
+- Nivel 1: Taladrar
+- Nivel 4: Chorro
+- Nivel 10: Disparo gular (exclusiva)
+- Nivel 12: Salva a presión
+- Nivel 19: Agua curativa
+- Nivel 24: Depurar
+- Nivel 24: Saturar
+- Nivel 27: Descarga de presión
+- Nivel 27: Gelifracción
+- Nivel 30: Cañón gular (exclusiva)
+- Nivel 32: Cavitación
+- Nivel 42: Lanza de hielo
+- Nivel 84: Helar
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Desconcentrar
+- Enfado
+- Frenar
+- Romper guardia
+- Vapor abrasador
+- Consumir el vínculo
+
+---
+
+## 98. Pelagón
+
+**Tipo:** Agua  
+**Categoría de poder:** Súper rara  
+**Descripción:** Ave oceánica gigantesca de pecho poderoso, alas extraordinariamente largas y rígidas, cuello musculoso y un enorme pico recto bajo el que cuelga una bolsa profunda y reforzada. Está construida para permanecer semanas sobre el mar, alternando vuelo activo con largos planeos. La bolsa funciona como una auténtica cámara hidráulica y puede liberar agua comprimida con una fuerza devastadora. Su afinidad acuática le permite conservar humedad, leer corrientes y maniobrar con gran precisión pese al tamaño.  
+**Tamaño:** 3–4 m de cuerpo y 7–9 m de envergadura.  
+**Peso:** 160–260 kg  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 125 |
+| Ataque mágico | 165 |
+| Defensa | 110 |
+| Defensa mágica | 125 |
+| Velocidad | 225 |
+| Vitalidad | 700 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Cañón de agua (Agua).** Genera un chorro de agua a gran presión y lo proyecta contra un objetivo. La concentración del chorro le permite golpear con fuerza incluso a cierta distancia.
+
+**NV60 — poder mayor. Invocar lluvia (Agua).** Convoca una lluvia fina y continua sobre el espacio de combate, imponiendo el Clima Llovizna mediante su propia acción. En el entorno cotidiano puede convocar y disipar la lluvia sobre la zona en la que ejerce su magia. Su presencia favorece a los usuarios de Agua y Rayo y debilita las técnicas de Fuego. El clima ocupa el espacio ambiental global y se rige por las reglas canónicas de Llovizna. Pelagón es la única fuente actual de una técnica personal de Capacidad del Vínculo destinada a imponer directamente un gran Clima.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Cañón de agua; Invocar lluvia. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Picoteo frenético
+- Nivel 1: Picotazo
+- Nivel 1: Golpe de ala
+- Nivel 1: Taladrar
+- Nivel 1: Descenso aéreo
+- Nivel 4: Chorro
+- Nivel 10: Disparo gular (exclusiva)
+- Nivel 13: Salva a presión
+- Nivel 22: Agua curativa
+- Nivel 27: Descarga de presión
+- Nivel 28: Depurar
+- Nivel 28: Saturar
+- Nivel 30: Cañón gular (exclusiva)
+- Nivel 32: Gelifracción
+- Nivel 38: Cavitación
+- Nivel 50: Lanza de hielo
+- Nivel 50: Bombardeo hidráulico (exclusiva)
+- Nivel 100: Helar
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Frenar
+- Resguardo
+- Romper guardia
+- Vapor abrasador
+- Aceleración
+- Concentración intensa
+- Desestabilizar
+- Disrupción
+- Impulso mágico
+- Intimidar
+- Romper concentración
+- Consumir el vínculo
+
+---
+
+## 99. Dalgoni
+
+**Tipo:** Planta  
+**Categoría de poder:** Típica  
+**Descripción:** Pequeña criatura vegetal cuyo cuerpo central recuerda a una semilla oscura, rodeada por una enorme corona de fibras blancas semejantes a algodón. Dos ojos brillantes sobresalen del cuerpo y varias raíces finísimas pueden actuar como pequeñas extremidades cuando necesita agarrarse; el resto del tiempo se deja transportar por el viento. Flota con cualquier brisa y se pega a todo. Puede orientar raíces, hojas o zarcillos próximos con movimientos lentos pero constantes y aprovechar la luz como parte de su metabolismo. Combina comportamiento animal con ritmos vegetales: busca luz, humedad y suelo adecuado y puede pasar horas casi inmóvil cuando no necesita desplazarse.  
+**Tamaño:** 0,3–0,6 m de altura.  
+**Peso:** 1,2–2,1 kg  
+**Transfiguración:** Nivel 19.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 30 |
+| Ataque mágico | 70 |
+| Defensa | 55 |
+| Defensa mágica | 85 |
+| Velocidad | 60 |
+| Vitalidad | 405 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Velaflora**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
 - Nivel 4: Semilla acerada
-- Nivel 10: Infección (exclusiva)
-- Nivel 13: Lluvia de espinas
-- Nivel 13: Salva de saetas
-- Nivel 24: Renovar
-- Nivel 28: Presa de raíces
-- Nivel 28: Rebrotar
-- Nivel 30: Desvanecerse
-- Nivel 30: Regeneración micelial (exclusiva)
-- Nivel 31: Corte de vínculo
-- Nivel 35: Drenar vida
-- Nivel 38: Calavera maldita
-- Nivel 38: Fruto explosivo
-- Nivel 50: Lanza de espinas
-- Nivel 50: Mal de ojo
-- Nivel 100: Hueste espectral
-- Al transfigurarse: Horda (exclusiva)
+- Nivel 10: Prenderse (exclusiva)
+- Nivel 11: Lluvia de espinas
+- Nivel 24: Maraña
+- Nivel 24: Presa de raíces
+- Nivel 28: Drenar
+- Nivel 33: Fruto explosivo
+- Nivel 42: Lanza de espinas
+- Nivel 78: Florecer
+#### Aprende por entrenamiento
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Resguardo
+- Renovar
+- Polen urticante
+- Estela
+- Velocidad invertida
+
+---
+
+## 100. Copolusa
+
+**Tipo:** Planta / Aire  
+**Categoría de poder:** Rara  
+**Descripción:** Criatura flotante semejante a una gran flor de algodón abierta, con un núcleo central redondeado rodeado de pétalos y fibras blancas. Bajo el cuerpo cuelgan raíces y filamentos largos y flexibles que utiliza para agarrarse o manipular objetos mientras las partes superiores actúan como superficies de sustentación. Las corrientes que genera se ajustan con gran precisión alrededor de su cuerpo, favoreciendo velocidad y maniobra antes que fuerza bruta. Sus tejidos se renuevan de forma visible con las estaciones, y hojas, flores o corteza pueden cambiar según dieta, clima y edad.  
+**Tamaño:** 1–1,8 m de altura.  
+**Peso:** Indeterminado; gran parte de su volumen es fibra vegetal hueca y aire.  
+**Transfiguración:** Nivel 38.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 45 |
+| Ataque mágico | 115 |
+| Defensa | 80 |
+| Defensa mágica | 140 |
+| Velocidad | 120 |
+| Vitalidad | 615 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Velaflora**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 4: Ráfaga
+- Nivel 4: Semilla acerada
+- Nivel 10: Prenderse (exclusiva)
+- Nivel 12: Cortes de viento
+- Nivel 12: Lluvia de espinas
+- Nivel 15: Renovar
+- Nivel 18: Rebrotar
+- Nivel 24: Presa de raíces
+- Nivel 26: Maraña
+- Nivel 27: Hoja de viento
+- Nivel 28: Polen anestésico (exclusiva)
+- Nivel 30: Drenar
+- Nivel 32: Fruto explosivo
+- Nivel 84: Florecer
+- Nivel 84: Lanza de espinas
 #### Aprende por entrenamiento
 - Acelerar
 - Canalizar
@@ -6283,21 +6998,282 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 - Endurecer
 - Enfado
 - Resguardo
-- Absorber vida
-- Ectoplasma corrosivo
-- Maraña
-- Pisar la sombra
-- Drenar
+- Desorientar
+- Látigo de lianas
+- Onda sónica
+- Polen urticante
+- Corrientes cambiantes
+- Liana de retorno
+- Turbulencia
+- Vendaval cortante
+- Consumir el vínculo
+- Estela
+- Velocidad invertida
+
+---
+
+## 101. Velaflora
+
+**Tipo:** Planta / Aire  
+**Categoría de poder:** Súper rara  
+**Descripción:** Gran criatura vegetal flotante con un núcleo fibroso oculto entre capas de pétalos, largas hojas semejantes a velas y numerosos zarcillos finos que cuelgan bajo ella. Se desplaza sostenida por corrientes de aire y puede enredar, adormecer, empujar y desgastar mientras cambia de posición con enorme facilidad. Las hojas y zarcillos reaccionan a amenaza, alimento y humedad, y los individuos suelen desarrollar rutinas territoriales muy marcadas.  
+**Tamaño:** 3–6 m en su dimensión principal.  
+**Peso:** Indeterminado; su masa fluctúa mucho con la humedad y las corrientes que lo sostienen.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 60 |
+| Ataque mágico | 165 |
+| Defensa | 110 |
+| Defensa mágica | 200 |
+| Velocidad | 215 |
+| Vitalidad | 935 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Presa flotante (Planta).** Fibras vegetales flotantes envuelven y dificultan el movimiento del adversario.
+
+**NV60 — poder mayor. Telequinesis aérea (Aire, narrativa).** Manipula objetos a distancia mediante corrientes precisas. Permite mover cargas, herramientas y objetos delicados.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Presa flotante. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 4: Ráfaga
+- Nivel 4: Semilla acerada
+- Nivel 10: Prenderse (exclusiva)
+- Nivel 13: Cortes de viento
+- Nivel 13: Lluvia de espinas
+- Nivel 17: Renovar
+- Nivel 21: Rebrotar
+- Nivel 28: Presa de raíces
+- Nivel 28: Polen anestésico (exclusiva)
+- Nivel 30: Maraña
+- Nivel 32: Hoja de viento
+- Nivel 35: Drenar
+- Nivel 38: Fruto explosivo
+- Nivel 42: Dispersión (exclusiva)
+- Nivel 50: Lanza de espinas
+- Nivel 50: Vendaval cortante
+- Nivel 100: Florecer
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Resguardo
+- Desorientar
+- Látigo de lianas
+- Raíz de agarre
+- Onda sónica
+- Polen urticante
+- Corrientes cambiantes
+- Liana de retorno
+- Turbulencia
+- Aceleración
 - Concentración intensa
 - Disrupción
 - Intimidar
 - Romper concentración
-- Florecer
+- Tornado
+- Consumir el vínculo
+- Estela
+- Velocidad invertida
+
+---
+
+## 102. Nairen
+
+**Tipo:** Tierra  
+**Categoría de poder:** Típica  
+**Descripción:** Liebre del desierto de cuerpo fino, orejas muy largas y patas traseras desproporcionadamente grandes. Los pies son anchos y cubiertos por pelo fino para repartir el peso sobre la arena; el pelaje presenta tonos arena y crema que rompen su silueta en terreno abierto. Percibe vibraciones del terreno casi como un sentido adicional y utiliza esa información para orientarse, defenderse o localizar movimiento oculto. Es activo, atento y muy dado a almacenar alimento u objetos útiles en escondites repartidos por su territorio.  
+**Tamaño:** 20–40 cm de largo.  
+**Peso:** 0,7–1,2 kg  
+**Transfiguración:** Nivel 17.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 55 |
+| Ataque mágico | 55 |
+| Defensa | 45 |
+| Defensa mágica | 45 |
+| Velocidad | 100 |
+| Vitalidad | 285 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Brelatadire**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Mordisco
+- Nivel 1: Embestida
+- Nivel 1: Patada
+- Nivel 6: Esquirla de cuarzo
+- Nivel 10: Patada rasante (exclusiva)
+- Nivel 12: Salva de esquirlas
+- Nivel 25: Fractura
+- Nivel 26: Maza de basalto
+- Nivel 26: Salto de arena
+- Nivel 29: Jabalina de hierro
+- Nivel 78: Bala de plata
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Desconcentrar
+- Enfado
+- Frenar
+- Romper guardia
+- Embate de roca
+- Granalla mineral
+
+---
+
+## 103. Valeduno
+
+**Tipo:** Tierra / Aire  
+**Categoría de poder:** Rara  
+**Descripción:** Liebre de cuerpo muy ligero, patas traseras enormemente desarrolladas, orejas largas y estrechas y pies anchos que reparten su peso sobre arena y terreno suelto. Su afinidad con el aire reduce todavía más el esfuerzo de cada salto y le permite corregir la trayectoria durante el movimiento. Prefiere la huida a la confrontación y puede recorrer grandes distancias con muy pocas pausas.  
+**Tamaño:** 0,7–1,2 m de largo.  
+**Peso:** 25–40 kg  
+**Transfiguración:** Nivel 39.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 80 |
+| Ataque mágico | 110 |
+| Defensa | 70 |
+| Defensa mágica | 70 |
+| Velocidad | 170 |
+| Vitalidad | 495 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Brelatadire**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Mordisco
+- Nivel 1: Embestida
+- Nivel 1: Patada
+- Nivel 1: Patadón
+- Nivel 4: Esquirla de cuarzo
+- Nivel 4: Ráfaga
+- Nivel 10: Patada rasante (exclusiva)
+- Nivel 12: Cortes de viento
+- Nivel 12: Salva de esquirlas
+- Nivel 23: Desorientar
+- Nivel 25: Fractura
+- Nivel 27: Hoja de viento
+- Nivel 27: Jabalina de hierro
+- Nivel 27: Maza de basalto
+- Nivel 27: Salto de arena
+- Nivel 30: Quiebro aéreo (exclusiva)
+- Nivel 42: Bala de plata
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Desconcentrar
+- Enfado
+- Frenar
+- Romper guardia
+- Embate de roca
+- Granalla mineral
+- Onda sónica
+- Corrientes cambiantes
+- Turbulencia
+- Sacudida
+- Vendaval cortante
 - Consumir el vínculo
 
 ---
 
-## 114. Melín
+## 104. Brelatadire
+
+**Tipo:** Tierra / Aire  
+**Categoría de poder:** Súper rara  
+**Descripción:** Gran lagomorfo de pecho compacto y cuartos traseros desproporcionadamente musculosos, con largas orejas inclinadas hacia atrás, enormes patas posteriores y zarpas delanteras anchas para excavar. Puede combinar impulsos de aire con la fuerza de las patas para ejecutar saltos y cambios de dirección de gran violencia. En tierra blanda abre refugios con rapidez y memoriza rutas de escape alrededor de su territorio.  
+**Tamaño:** 2,5–3 m de largo y aproximadamente 1,6 m de altura.  
+**Peso:** 280–420 kg  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 140 |
+| Ataque mágico | 170 |
+| Defensa | 120 |
+| Defensa mágica | 120 |
+| Velocidad | 200 |
+| Vitalidad | 670 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Presión descendente (Aire).** Ejerce una corriente que dificulta el movimiento del objetivo.
+
+**NV60 — poder mayor. Alteración gravitatoria (Tierra, narrativa).** Modifica por contacto el peso aparente de cargas inertes, haciéndolas más ligeras o pesadas. La masa y la inercia se conservan. Permite transporte, construcción y manipulación de contrapesos.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Presión descendente. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Arañazo
+- Nivel 1: Mordisco
+- Nivel 1: Embestida
+- Nivel 1: Patada
+- Nivel 1: Zarpazo
+- Nivel 1: Patadón
+- Nivel 1: Embestida pesada
+- Nivel 1: Garra perforante
+- Nivel 6: Esquirla de cuarzo
+- Nivel 6: Ráfaga
+- Nivel 10: Patada rasante (exclusiva)
+- Nivel 15: Cortes de viento
+- Nivel 15: Salva de esquirlas
+- Nivel 27: Desorientar
+- Nivel 29: Fractura
+- Nivel 30: Quiebro aéreo (exclusiva)
+- Nivel 32: Maza de basalto
+- Nivel 32: Salto de arena
+- Nivel 34: Hoja de viento
+- Nivel 34: Jabalina de hierro
+- Nivel 50: Salto balístico (exclusiva)
+- Nivel 52: Bala de plata
+- Nivel 52: Vendaval cortante
+- Nivel 100: Avalancha
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Desconcentrar
+- Enfado
+- Frenar
+- Romper guardia
+- Embate de roca
+- Granalla mineral
+- Onda sónica
+- Corrientes cambiantes
+- Turbulencia
+- Sacudida
+- Aceleración
+- Afilar
+- Concentración intensa
+- Desestabilizar
+- Tornado
+- Prensa tectónica
+- Consumir el vínculo
+
+---
+
+## 105. Melín
 
 **Tipo:** Tierra  
 **Categoría de poder:** Típica  
@@ -6314,6 +7290,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 60 |
 | Velocidad | 35 |
 | Vitalidad | 390 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Megalés**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -6340,7 +7320,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 115. Barramel
+## 106. Barramel
 
 **Tipo:** Tierra  
 **Categoría de poder:** Rara  
@@ -6357,6 +7337,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 100 |
 | Velocidad | 55 |
 | Vitalidad | 650 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Megalés**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -6390,7 +7374,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 116. Megalés
+## 107. Megalés
 
 **Tipo:** Tierra  
 **Categoría de poder:** Súper rara  
@@ -6406,6 +7390,16 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 145 |
 | Velocidad | 80 |
 | Vitalidad | 1075 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Suelo quebradizo (Tierra).** Desestabiliza el suelo mineral bajo un adversario.
+
+**NV60 — poder mayor. Arquitectura subterránea (Tierra, narrativa).** Excava y compacta galerías, redistribuyendo materia en sus paredes. Permite construir minas, refugios y pasos subterráneos.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Suelo quebradizo. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ### Técnicas
 
@@ -6455,81 +7449,94 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 117. Calánima
+## 108. Eosmis
 
-**Tipo:** Oscuro  
+**Tipo:** Aire  
 **Categoría de poder:** Típica  
-**Descripción:** Espíritu oscuro que utiliza una calabaza hueca como cuerpo principal. De las aberturas inferiores y laterales emergen pequeñas extremidades hechas de sombra y fibras vegetales, mientras desde dentro talla continuamente nuevos ojos, bocas y expresiones sobre la superficie de la calabaza. Cambia constantemente la expresión tallando nuevas caras desde dentro. Su afinidad oscura amortigua luz, contraste y percepción alrededor de su silueta, favoreciendo ocultación y confusión antes que una oscuridad absoluta. Su anatomía no es del todo material: bordes, extremidades o rasgos pueden difuminarse cuando se altera, aunque conserva una identidad visual reconocible.  
+**Descripción:** Pequeño espíritu de vapor con una forma de reposo semejante a una figura rechoncha: cabeza redondeada, torso corto, dos brazos diminutos y una parte inferior que se estrecha hasta deshacerse en niebla. El cuerpo puede deformarse con facilidad y responde parcialmente a su estado emocional, pero suele regresar a esa configuración cuando está tranquilo. Aparece con frecuencia al amanecer sobre aguas quietas y controla diferencias de presión a corta distancia para impulsarse o desviar objetos ligeros.  
 **Tamaño:** 0,5–0,9 m de altura aparente.  
-**Peso:** 4–9 kg  
-**Transfiguración:** Nivel 21.  
+**Peso:** Indeterminado; su cuerpo no mantiene una masa física estable.  
+**Transfiguración:** Nivel 22.  
 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 35 |
-| Ataque mágico | 90 |
-| Defensa | 55 |
-| Defensa mágica | 80 |
+| Ataque mágico | 75 |
+| Defensa | 60 |
+| Defensa mágica | 90 |
 | Velocidad | 40 |
-| Vitalidad | 345 |
+| Vitalidad | 390 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Tempestral**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
 #### Aprende por nivel
-- Nivel 4: Saeta umbría
-- Nivel 10: Mueca (exclusiva)
-- Nivel 11: Salva de saetas
-- Nivel 24: Desvanecerse
-- Nivel 26: Corte de vínculo
-- Nivel 28: Drenar vida
-- Nivel 33: Calavera maldita
-- Nivel 42: Mal de ojo
-- Nivel 78: Hueste espectral
+- Nivel 4: Ráfaga
+- Nivel 10: Compresión (exclusiva)
+- Nivel 11: Cortes de viento
+- Nivel 23: Desorientar
+- Nivel 24: Corrientes cambiantes
+- Nivel 24: Turbulencia
+- Nivel 28: Hoja de viento
+- Nivel 42: Vendaval cortante
+- Nivel 78: Tornado
 #### Aprende por entrenamiento
+- Puño preciso
+- Debilitar
 - Desconcentrar
+- Dispersar energía
 - Endurecer
 - Enfado
-- Absorber vida
-- Ectoplasma corrosivo
-- Pisar la sombra
+- Resguardo
+- Onda sónica
 
 ---
 
-## 118. Calignis
+## 109. Brumarina
 
-**Tipo:** Oscuro / Fuego  
+**Tipo:** Aire / Agua  
 **Categoría de poder:** Rara  
-**Descripción:** Espíritu vegetal alto construido alrededor de un gran recipiente ennegrecido que forma el centro de su cuerpo. Largas raíces carbonizadas funcionan como piernas, ramas oscuras como brazos y una abertura en la corteza hace de rostro, con una llama permanente ardiendo en el interior. El fuego proyecta sombras deformadas a través de esa abertura y puede graduarse desde calor moderado hasta ráfagas capaces de calcinar materiales secos. No necesita respirar ni alimentarse como un animal, pero alterna actividad y reposo y desarrolla preferencias claras por ciertos lugares.  
+**Descripción:** Espíritu nuboso de torso ancho y largos brazos, sin piernas diferenciadas; desde la cintura hacia abajo el cuerpo se convierte en una masa de nubes y vapor que gira lentamente. La densidad de la nube cambia con su estado y puede ocultar parcialmente la parte superior sin llegar a borrar su silueta principal. Arrastra humedad a su alrededor, descarga lluvias localizadas y se orienta por corrientes de aire y agua con gran precisión.  
 **Tamaño:** 1,4–2 m de altura aparente.  
-**Peso:** 30–55 kg  
+**Peso:** Indeterminado; su cuerpo no mantiene una masa física estable.  
+**Transfiguración:** Nivel 41.  
 
 | Stat | Valor a NV 50 |
 |---|---:|
-| Ataque físico | 60 |
-| Ataque mágico | 150 |
-| Defensa | 90 |
-| Defensa mágica | 130 |
-| Velocidad | 70 |
-| Vitalidad | 580 |
+| Ataque físico | 55 |
+| Ataque mágico | 140 |
+| Defensa | 100 |
+| Defensa mágica | 150 |
+| Velocidad | 55 |
+| Vitalidad | 650 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Tempestral**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
 #### Aprende por nivel
-- Nivel 4: Llama
-- Nivel 4: Saeta umbría
-- Nivel 10: Mueca (exclusiva)
-- Nivel 13: Proyectiles ígneos
-- Nivel 13: Salva de saetas
-- Nivel 27: Paso de ceniza
-- Nivel 30: Desvanecerse
-- Nivel 30: Boca del brasero (exclusiva)
-- Nivel 31: Corte de vínculo
-- Nivel 32: Prender
-- Nivel 35: Drenar vida
-- Nivel 38: Calavera maldita
-- Nivel 100: Hueste espectral
-- Nivel 100: Mal de ojo
+- Nivel 4: Chorro
+- Nivel 4: Ráfaga
+- Nivel 10: Compresión (exclusiva)
+- Nivel 12: Cortes de viento
+- Nivel 12: Salva a presión
+- Nivel 19: Agua curativa
+- Nivel 23: Desorientar
+- Nivel 24: Depurar
+- Nivel 26: Corrientes cambiantes
+- Nivel 26: Turbulencia
+- Nivel 27: Hoja de viento
+- Nivel 30: Lluvia propia (exclusiva)
+- Nivel 32: Cavitación
+- Nivel 84: Tornado
+- Nivel 84: Vendaval cortante
 #### Aprende por entrenamiento
+- Puño preciso
 - Canalizar
 - Debilitar
 - Desconcentrar
@@ -6537,139 +7544,107 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 - Endurecer
 - Enfado
 - Resguardo
-- Proyectil ígneo
-- Absorber vida
-- Ectoplasma corrosivo
-- Llamarada
-- Pisar la sombra
-- Bola de fuego
-- Incinerar
-- Concentración intensa
-- Conflagración
+- Saturar
+- Onda sónica
+- Vapor abrasador
+- Descarga de presión
+- Gelifracción
+- Lanza de hielo
 - Consumir el vínculo
 
 ---
 
-## 119. Ascuil
+## 110. Tempestral
 
-**Tipo:** Fuego  
-**Categoría de poder:** Típica  
-**Descripción:** Pequeña ardilla rojiza de cuerpo ágil, patas finas, orejas puntiagudas y una cola enorme y muy tupida que supera con facilidad la longitud del cuerpo. La mayor parte del calor se almacena precisamente en esa cola, cuyos pelos adquieren un resplandor de brasa cuando la criatura se altera. Cuando se asusta, el pelo se ilumina como una brasa. El calor que genera se concentra cerca del cuerpo y sólo se vuelve peligroso cuando decide liberarlo, evitando incendiar constantemente su propio hábitat. Es activo, atento y muy dado a almacenar alimento u objetos útiles en escondites repartidos por su territorio.  
-**Tamaño:** 20–40 cm de largo.  
-**Peso:** 0,7–1,2 kg  
-**Transfiguración:** Nivel 17.  
+**Tipo:** Aire / Rayo  
+**Categoría de poder:** Súper rara  
+**Descripción:** Tormenta viviente de silueta humanoide completa, ancha de hombros y de proporciones vigorosas, formada por numerosos fragmentos oscuros de materia atmosférica densamente condensada. Los fragmentos mayores delimitan una cabeza angulosa, un torso, dos brazos de grandes antebrazos y dos piernas diferenciadas, sin llegar a tocarse entre sí. En lugar de articulaciones anatómicas, arcos eléctricos azulados y blancos atraviesan los espacios que los separan; pequeñas corrientes mantienen cada fragmento suspendido y en posición respecto a los demás. Entre las piezas se acumulan nubes oscuras, que se iluminan desde dentro con cada descarga. La cabeza no posee facciones humanas permanentes. Fragmentos menores permanecen en suspensión alrededor del cuerpo, incorporándose a sus movimientos o apartándose cuando aumenta la actividad eléctrica. Puede separar y recomponer temporalmente partes de su figura sin perder su configuración general. Las piernas contribuyen a definir su silueta, pero su desplazamiento se realiza principalmente en suspensión, sin necesidad de caminar ni de sostenerse sobre un tornado. Percibe cambios de humedad, presión y actividad eléctrica; al acumular energía, las descargas se multiplican entre sus fragmentos y la nube tormentosa que lo rodea aumenta de extensión.  
+**Tamaño:** núcleo visible de 2–3 m; la nube tormentosa que genera puede extenderse varias decenas de metros.  
+**Peso:** Indeterminado; sólo su núcleo conserva una masa relativamente estable.  
 
 | Stat | Valor a NV 50 |
 |---|---:|
-| Ataque físico | 65 |
-| Ataque mágico | 60 |
-| Defensa | 45 |
-| Defensa mágica | 50 |
-| Velocidad | 80 |
-| Vitalidad | 285 |
+| Ataque físico | 70 |
+| Ataque mágico | 220 |
+| Defensa | 110 |
+| Defensa mágica | 170 |
+| Velocidad | 180 |
+| Vitalidad | 360 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Descarga de tormenta (Rayo).** Proyecta electricidad a través de una corriente de aire.
+
+**NV60 — poder mayor. Manto de borrasca (Aire).** Rodea el cuerpo material con una capa de nubes y viento que amortigua golpes y permite levitar a poca altura.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Descarga de tormenta; Manto de borrasca. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ### Técnicas
 
 #### Aprende por nivel
-- Nivel 1: Arañazo
-- Nivel 1: Mordisco
-- Nivel 1: Coletazo
-- Nivel 1: Patada
-- Nivel 6: Llama
-- Nivel 9: Proyectil ígneo
-- Nivel 10: Cola de brasa (exclusiva)
-- Nivel 12: Proyectiles ígneos
-- Nivel 16: Llamarada
-- Nivel 19: Fauces en llamas
-- Nivel 27: Prender
-- Nivel 78: Incinerar
+- Nivel 4: Chispa
+- Nivel 4: Ráfaga
+- Nivel 10: Compresión (exclusiva)
+- Nivel 13: Cadena de chispas
+- Nivel 13: Cortes de viento
+- Nivel 25: Calambre
+- Nivel 27: Desorientar
+- Nivel 30: Corrientes cambiantes
+- Nivel 30: Turbulencia
+- Nivel 30: Lluvia propia (exclusiva)
+- Nivel 32: Hoja de viento
+- Nivel 32: Relámpago
+- Nivel 45: Tormenta encarnada (exclusiva)
+- Nivel 50: Lanza de plasma
+- Nivel 50: Vendaval cortante
+- Nivel 100: Tornado
 #### Aprende por entrenamiento
+- Puño preciso
 - Acelerar
 - Canalizar
+- Debilitar
 - Desconcentrar
+- Dispersar energía
+- Endurecer
 - Enfado
-- Frenar
-- Romper guardia
-
----
-
-## 120. Aurascuil
-
-**Tipo:** Fuego / Luz  
-**Categoría de poder:** Rara  
-**Descripción:** Ardilla de cuerpo esbelto y pelaje dorado, con una cola todavía más larga y abundante que la de Ascuil. Los pelos de la cola se iluminan desde la base hasta la punta hasta parecer una llamarada, mientras pequeños reflejos dorados recorren también el lomo y las orejas. Salta entre ramas dejando pequeños destellos suspendidos y utiliza fogonazos para desorientar depredadores. La luz que produce puede ser cálida, fría o cegadora según su intención, y suele concentrarse en piel, ojos, cuernos, plumas o estructuras especializadas. Aunque pequeño, muestra una gran capacidad para modificar su entorno inmediato mediante madrigueras, nidos o reservas cuidadosamente escondidas.  
-**Tamaño:** 0,7–1,2 m de largo.  
-**Peso:** 8–14 kg  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 100 |
-| Ataque mágico | 125 |
-| Defensa | 70 |
-| Defensa mágica | 90 |
-| Velocidad | 115 |
-| Vitalidad | 495 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Arañazo
-- Nivel 1: Ráfaga de zarpazos
-- Nivel 1: Mordisco
-- Nivel 1: Coletazo
-- Nivel 1: Patada
-- Nivel 4: Haz de luz
-- Nivel 4: Llama
-- Nivel 10: Proyectil ígneo
-- Nivel 10: Cola de brasa (exclusiva)
-- Nivel 13: Proyectiles ígneos
-- Nivel 13: Salva radiante
-- Nivel 19: Llamarada
-- Nivel 22: Recomponer
-- Nivel 23: Fauces en llamas
-- Nivel 30: Corte espiritual
-- Nivel 30: Estela dorada (exclusiva)
-- Nivel 32: Prender
-- Nivel 34: Purificar
-- Nivel 38: Orbe del alba
-- Nivel 50: Incinerar
-- Nivel 60: Sacramento
-- Nivel 100: Conflagración
-#### Aprende por entrenamiento
-- Acelerar
-- Canalizar
-- Desconcentrar
-- Enfado
-- Frenar
-- Romper guardia
-- Oleada sagrada
-- Centelleo
-- Rayo purificador
-- Bola de fuego
-- Lanza prismática
+- Resguardo
+- Arco eléctrico
+- Onda sónica
+- Carga excesiva
+- Salto de voltaje
+- Aceleración
 - Concentración intensa
-- Columna sagrada
+- Romper concentración
+- Rayo
 - Consumir el vínculo
+- Velocidad invertida
+- Anular prioridad
 
 ---
 
-## 121. Bural
+## 111. Fulgocerno
 
-**Tipo:** Luz  
+**Tipo:** Rayo  
 **Categoría de poder:** Típica  
-**Descripción:** Ternero de cuerpo robusto, patas cortas y cuello fuerte, cubierto por un pelaje completamente blanco. Posee dos pequeños cuernos nacarados y ojos muy claros; bajo el sol, el pelo adquiere un brillo uniforme que suaviza los bordes de su silueta. Su pelaje adquiere un brillo suave cuando permanece bajo el sol. Su presencia altera sombras y reflejos próximos sin convertir el entorno entero en pleno día; el efecto permanece claramente centrado en la criatura. Posee un fuerte sentido territorial y social; suele advertir antes de cargar, reservando la fuerza física para amenazas que considera reales.  
+**Descripción:** Cría de rinoceronte de cuerpo compacto, cabeza demasiado grande respecto al tronco y patas cortas y robustas. Posee uno o dos pequeños cuernos todavía poco desarrollados y una piel gruesa y arrugada en la que aparecen pequeñas chispas cuando se excita o embiste. Sus pequeños cuernos saltan chispas al embestir. Acumula carga en tejidos especializados y la libera en pulsos controlados; la electricidad suele anunciarse mediante olor a ozono, pelo erizado o pequeños chasquidos. Posee un fuerte sentido territorial y social; suele advertir antes de cargar, reservando la fuerza física para amenazas que considera reales.  
 **Tamaño:** 0,7–1 m hasta el lomo.  
-**Peso:** 80–140 kg  
-**Transfiguración:** Nivel 20.  
+**Peso:** 70–120 kg  
+**Transfiguración:** Nivel 18.  
 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 80 |
-| Ataque mágico | 60 |
-| Defensa | 80 |
-| Defensa mágica | 55 |
-| Velocidad | 25 |
-| Vitalidad | 345 |
+| Ataque mágico | 35 |
+| Defensa | 70 |
+| Defensa mágica | 50 |
+| Velocidad | 65 |
+| Vitalidad | 270 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Brontocerno**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -6678,43 +7653,40 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Cornada
-- Nivel 8: Haz de luz
-- Nivel 10: Cabeza baja (exclusiva)
-- Nivel 17: Envite radiante
-- Nivel 26: Corte espiritual
-- Nivel 28: Centelleo
-- Nivel 28: Filo del alba
-- Nivel 36: Orbe del alba
-- Nivel 46: Lanza prismática
-- Nivel 78: Columna sagrada
+- Nivel 8: Chispa
+- Nivel 10: Embestida de chispa (exclusiva)
+- Nivel 18: Arco eléctrico
+- Nivel 22: Calambre
+- Nivel 46: Lanza de plasma
+- Nivel 78: Rayo
 #### Aprende por entrenamiento
 - Canalizar
-- Endurecer
+- Resguardo
 - Romper guardia
-- Purificar
-- Recomponer
-- Salva radiante
-- Oleada sagrada
-- Rayo purificador
 
 ---
 
-## 122. Leucauro
+## 112. Voltacerno
 
-**Tipo:** Luz  
+**Tipo:** Rayo / Fuego  
 **Categoría de poder:** Rara  
-**Descripción:** Toro enorme de pecho y hombros descomunales, cuello muy grueso y pelaje blanco corto. Dos grandes cuernos dorados salen hacia los lados antes de curvarse hacia delante, y la luz tiende a concentrarse en cabeza, frente y cuernos cuando prepara una embestida. Antes de embestir, la luz se concentra sobre su frente hasta envolver todo su cuerpo en un resplandor cegador. Su presencia altera sombras y reflejos próximos sin convertir el entorno entero en pleno día; el efecto permanece claramente centrado en la criatura. Sus patas y cuello están adaptados a esfuerzos breves y contundentes, y los individuos adultos pueden defender a un grupo entero si se sienten responsables de él.  
+**Descripción:** Rinoceronte joven de hombros muy desarrollados, cuello corto, patas gruesas y un cuerno frontal ya largo y pesado. La piel es gruesa y oscura, especialmente alrededor del cuello y los hombros, y cuando acumula electricidad aparecen zonas calientes y rojizas alrededor del cuerno y las placas más gruesas. Sus embestidas dejan marcas chamuscadas en piedra y tierra. Puede graduar su temperatura desde un calor confortable hasta ráfagas breves capaces de calcinar materiales secos o ablandar metal fino. La posición de orejas, cabeza y cornamenta comunica casi tanto como sus vocalizaciones, especialmente dentro de grupos estables.  
 **Tamaño:** 1,4–1,8 m hasta la cruz.  
-**Peso:** 550–850 kg  
+**Peso:** 500–800 kg  
+**Transfiguración:** Nivel 40.  
 
 | Stat | Valor a NV 50 |
 |---|---:|
-| Ataque físico | 150 |
-| Ataque mágico | 100 |
-| Defensa | 130 |
-| Defensa mágica | 90 |
-| Velocidad | 30 |
-| Vitalidad | 580 |
+| Ataque físico | 145 |
+| Ataque mágico | 70 |
+| Defensa | 120 |
+| Defensa mágica | 80 |
+| Velocidad | 85 |
+| Vitalidad | 460 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Brontocerno**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -6724,1553 +7696,502 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 - Nivel 1: Patada
 - Nivel 1: Cornada
 - Nivel 1: Pisotón
+- Nivel 1: Taladrar
+- Nivel 1: Embestida pesada
+- Nivel 1: Cornada poderosa
+- Nivel 8: Chispa
+- Nivel 8: Llama
+- Nivel 10: Embestida de chispa (exclusiva)
+- Nivel 17: Fauces en llamas
+- Nivel 18: Arco eléctrico
+- Nivel 22: Calambre
+- Nivel 27: Prender
+- Nivel 30: Cuerno al rojo (exclusiva)
+- Nivel 49: Lanza de plasma
+- Nivel 84: Envite ardiente
+- Nivel 84: Rayo
+#### Aprende por entrenamiento
+- Canalizar
+- Enfado
+- Resguardo
+- Romper guardia
+- Proyectil ígneo
+- Llamarada
+- Consumir el vínculo
+
+---
+
+## 113. Brontocerno
+
+**Tipo:** Rayo / Fuego  
+**Categoría de poder:** Súper rara  
+**Descripción:** Rinoceronte gigantesco de cuerpo bajo y extremadamente ancho, cuello casi fundido con los hombros, patas gruesas y dos grandes cuernos delanteros recorridos por grietas incandescentes. El calor se concentra en la cabeza y los cuernos, que descargan electricidad al impactar; cuando inicia una carga, su masa basta para hacer vibrar el suelo. Su afinidad con el fuego le permite soportar humo, brasas y temperaturas elevadas sin reducir su agresividad.  
+**Tamaño:** 4–5 m de largo y alrededor de 2,2 m al hombro.  
+**Peso:** 1,8–2,8 t  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 220 |
+| Ataque mágico | 120 |
+| Defensa | 180 |
+| Defensa mágica | 110 |
+| Velocidad | 120 |
+| Vitalidad | 420 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Absorción cinética (Rayo).** Amortigua mágicamente un golpe físico recibido. Es una técnica independiente de la forma humana.
+
+**NV60 — poder mayor. Forma de rinoceronte (Rayo/Fuego, transformación media).** La cabeza del Invocador adquiere el rostro alargado de un rinoceronte, con un cuerno principal y otro secundario. Aparecen grandes hombreras acorazadas; el resto del cuerpo conserva su anatomía humana. Para atacar puede echar los hombros hacia atrás e inclinar la cabeza hacia delante, orientando los cuernos que canalizan electricidad y calor. Su combate es mágico, no depende de embestidas físicas. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +100%; Ataque mágico +300%; Defensa +300%; Defensa mágica +100%; Velocidad +100%; Vitalidad +100%.
+
+**Rayo de Brontocerno (Rayo).** Proyecta una descarga eléctrica dirigida desde los cuernos, capaz de Paralizar. Requiere la Forma de rinoceronte.
+
+**Rayo de plasma (Fuego).** Proyecta una descarga de plasma que combina electricidad y calor, capaz de Quemar. Requiere la Forma de rinoceronte.
+
+**Técnicas de transformación:** Rayo de Brontocerno; Rayo de plasma.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Absorción cinética; Rayo de plasma; Rayo de Brontocerno. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Mordisco
+- Nivel 1: Embestida
+- Nivel 1: Patada
+- Nivel 1: Cornada
+- Nivel 1: Pisotón
+- Nivel 1: Taladrar
 - Nivel 1: Patadón
 - Nivel 1: Embestida pesada
 - Nivel 1: Cornada poderosa
-- Nivel 9: Haz de luz
-- Nivel 10: Cabeza baja (exclusiva)
-- Nivel 20: Envite radiante
-- Nivel 30: Corte espiritual
-- Nivel 30: Carga cegadora (exclusiva)
-- Nivel 32: Centelleo
-- Nivel 32: Filo del alba
-- Nivel 43: Orbe del alba
-- Nivel 100: Columna sagrada
-- Nivel 100: Lanza prismática
-#### Aprende por entrenamiento
-- Canalizar
-- Debilitar
-- Dispersar energía
-- Endurecer
-- Enfado
-- Resguardo
-- Romper guardia
-- Purificar
-- Recomponer
-- Salva radiante
-- Oleada sagrada
-- Rayo purificador
-- Afilar
-- Consumir el vínculo
-
----
-
-## 123. Lorican
-
-**Tipo:** Agua  
-**Categoría de poder:** Típica  
-**Descripción:** Pequeña colonia coralina móvil de forma baja y redondeada. La parte superior está formada por ramas cortas de coral y numerosos pólipos, mientras centenares de pequeñas estructuras inferiores se contraen y extienden como diminutas patas para arrastrar lentamente toda la colonia. Busca aguas claras y ricas en minerales. Puede concentrar agua en chorros, capas protectoras o impulsos breves; su control es más preciso cuanto más cerca está el líquido. Cada pólipo responde de manera local, pero la colonia comparte impulsos, memoria sencilla y una dirección común que la hace comportarse como un solo ser.  
-**Tamaño:** 30–50 cm de diámetro.  
-**Peso:** 8–15 kg  
-**Transfiguración:** Nivel 18.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 20 |
-| Ataque mágico | 90 |
-| Defensa | 75 |
-| Defensa mágica | 100 |
-| Velocidad | 15 |
-| Vitalidad | 390 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 4: Chorro
-- Nivel 10: Pólipos a presión (exclusiva)
-- Nivel 11: Salva a presión
-- Nivel 22: Saturar
-- Nivel 24: Descarga de presión
-- Nivel 28: Gelifracción
-- Nivel 33: Cavitación
-- Nivel 42: Lanza de hielo
-- Nivel 78: Helar
-#### Aprende por entrenamiento
-- Debilitar
-- Desconcentrar
-- Dispersar energía
-- Endurecer
-- Enfado
-- Resguardo
-- Agua curativa
-- Depurar
-- Vapor abrasador
-
----
-
-## 124. Curxola
-
-**Tipo:** Agua / Luz  
-**Categoría de poder:** Rara  
-**Descripción:** Colonia coralina grande y muy ramificada, sostenida por un esqueleto mineral común del que nacen cientos de pólipos luminosos. Las ramas superiores forman una estructura semejante a un pequeño arrecife y la base está cubierta por numerosos apoyos contráctiles que permiten al conjunto desplazarse. Diferentes partes del organismo pueden reaccionar independientemente, pero todas comparten una única voluntad. La luz que produce puede ser cálida, fría o cegadora según su intención, y suele concentrarse en piel, ojos, cuernos, plumas o estructuras especializadas. Su aparente inmovilidad engaña: miles de pequeñas contracciones coordinadas le permiten desplazarse, alimentarse y orientarse con precisión.  
-**Tamaño:** 1,5–2,5 m de diámetro.  
-**Peso:** 250–500 kg  
-**Transfiguración:** Nivel 40.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 35 |
-| Ataque mágico | 145 |
-| Defensa | 120 |
-| Defensa mágica | 165 |
-| Velocidad | 35 |
-| Vitalidad | 665 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 4: Chorro
-- Nivel 4: Haz de luz
-- Nivel 10: Pólipos a presión (exclusiva)
-- Nivel 12: Salva a presión
-- Nivel 12: Salva radiante
-- Nivel 19: Agua curativa
-- Nivel 19: Recomponer
-- Nivel 24: Depurar
-- Nivel 24: Saturar
-- Nivel 26: Descarga de presión
-- Nivel 28: Manto coralino (exclusiva)
-- Nivel 29: Purificar
-- Nivel 30: Gelifracción
-- Nivel 32: Cavitación
-- Nivel 32: Orbe del alba
-- Nivel 51: Sacramento
-- Nivel 84: Helar
-- Nivel 84: Lanza de hielo
-#### Aprende por entrenamiento
-- Canalizar
-- Debilitar
-- Desconcentrar
-- Dispersar energía
-- Endurecer
-- Enfado
-- Resguardo
-- Corte espiritual
-- Oleada sagrada
-- Vapor abrasador
-- Centelleo
-- Rayo purificador
-- Lanza prismática
-- Consumir el vínculo
-
----
-
-## 125. Cerreali
-
-**Tipo:** Agua / Luz  
-**Categoría de poder:** Súper rara  
-**Descripción:** Enorme arrecife ambulante de forma ancha y aplanada, formado por miles de organismos unidos alrededor de una estructura común. Gruesos pedúnculos coralinos sostienen la masa principal y numerosos pólipos retráctiles actúan como apoyos mientras grandes ramas de coral se elevan desde la superficie superior. Cada pólipo responde localmente, pero la colonia comparte impulsos, memoria sencilla y una dirección común. Bajo el agua produce auténticos jardines de luz y puede lanzar haces luminosos desde varios puntos del cuerpo al mismo tiempo.  
-**Tamaño:** 6–9 m de diámetro total; está formado por numerosos organismos coordinados.  
-**Peso:** 4–8 t  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 60 |
-| Ataque mágico | 220 |
-| Defensa | 180 |
-| Defensa mágica | 235 |
-| Velocidad | 55 |
-| Vitalidad | 965 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Impacto acorazado
-- Nivel 4: Chorro
-- Nivel 4: Haz de luz
-- Nivel 10: Pólipos a presión (exclusiva)
-- Nivel 13: Salva a presión
-- Nivel 13: Salva radiante
-- Nivel 22: Agua curativa
-- Nivel 22: Recomponer
-- Nivel 28: Depurar
-- Nivel 28: Saturar
-- Nivel 28: Manto coralino (exclusiva)
-- Nivel 30: Descarga de presión
-- Nivel 34: Purificar
-- Nivel 35: Gelifracción
-- Nivel 38: Cavitación
-- Nivel 38: Orbe del alba
-- Nivel 50: Lanza de hielo
-- Nivel 50: Lanza prismática
-- Nivel 50: Mil faros (exclusiva)
-- Nivel 60: Sacramento
-- Nivel 100: Helar
-#### Aprende por entrenamiento
-- Canalizar
-- Debilitar
-- Desconcentrar
-- Dispersar energía
-- Endurecer
-- Enfado
-- Resguardo
-- Corte espiritual
-- Oleada sagrada
-- Vapor abrasador
-- Centelleo
-- Rayo purificador
-- Concentración intensa
-- Disrupción
-- Fortificar
-- Intimidar
-- Romper concentración
-- Columna sagrada
-- Consumir el vínculo
-- Barrera de fuerza
-
----
-
-## 126. Lurigan
-
-**Tipo:** Agua  
-**Categoría de poder:** Típica  
-**Descripción:** Ave costera de cuerpo compacto, cuello corto y flexible, pico largo y aplanado y una gran bolsa extensible bajo la mandíbula. Las alas son anchas y las patas cortas terminan en dedos palmeados, una combinación que recuerda a ciertas aves pescadoras sin que el Lurigan sea una de ellas. Puede almacenar en la bolsa mucha más agua de la que su tamaño haría esperar y concentrarla en chorros o impulsos breves. Posee una vista muy aguda y ajusta cada giro con precisión casi instantánea.  
-**Tamaño:** 20–35 cm de cuerpo.  
-**Peso:** 2–4 kg  
-**Transfiguración:** Nivel 17.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 55 |
-| Ataque mágico | 55 |
-| Defensa | 45 |
-| Defensa mágica | 50 |
-| Velocidad | 95 |
-| Vitalidad | 285 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Picoteo frenético
-- Nivel 1: Picotazo
-- Nivel 1: Golpe de ala
-- Nivel 6: Chorro
-- Nivel 10: Disparo gular (exclusiva)
-- Nivel 12: Salva a presión
-- Nivel 22: Saturar
-- Nivel 26: Descarga de presión
-- Nivel 29: Gelifracción
-- Nivel 34: Cavitación
-- Nivel 78: Lanza de hielo
-#### Aprende por entrenamiento
-- Acelerar
-- Canalizar
-- Desconcentrar
-- Enfado
-- Frenar
-- Romper guardia
-- Agua curativa
-- Depurar
-- Vapor abrasador
-
----
-
-## 127. Pelaskos
-
-**Tipo:** Agua  
-**Categoría de poder:** Rara  
-**Descripción:** Gran ave costera de cuerpo robusto, cuello más largo que el de Lurigan, pico fuerte casi recto y una enorme bolsa gular. Las alas largas y anchas sostienen vuelos costeros prolongados y las patas siguen siendo cortas y palmeadas. Utiliza la bolsa como cámara de compresión para expulsar agua a gran presión y también para transportar pequeños animales u objetos. Su control acuático altera corrientes y presión alrededor del cuerpo sin mover masas desproporcionadas.  
-**Tamaño:** 0,8–1,3 m de cuerpo y 1,5–2,5 m de envergadura.  
-**Peso:** 12–20 kg  
-**Transfiguración:** Nivel 39.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 85 |
-| Ataque mágico | 110 |
-| Defensa | 70 |
-| Defensa mágica | 85 |
-| Velocidad | 150 |
-| Vitalidad | 495 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Picoteo frenético
-- Nivel 1: Picotazo
-- Nivel 1: Golpe de ala
-- Nivel 1: Taladrar
-- Nivel 4: Chorro
-- Nivel 10: Disparo gular (exclusiva)
-- Nivel 12: Salva a presión
-- Nivel 19: Agua curativa
-- Nivel 24: Depurar
-- Nivel 24: Saturar
-- Nivel 27: Descarga de presión
-- Nivel 27: Gelifracción
-- Nivel 30: Cañón gular (exclusiva)
-- Nivel 32: Cavitación
-- Nivel 42: Lanza de hielo
-- Nivel 84: Helar
-#### Aprende por entrenamiento
-- Acelerar
-- Canalizar
-- Desconcentrar
-- Enfado
-- Frenar
-- Romper guardia
-- Vapor abrasador
-- Consumir el vínculo
-
----
-
-## 128. Pelagón
-
-**Tipo:** Agua  
-**Categoría de poder:** Súper rara  
-**Descripción:** Ave oceánica gigantesca de pecho poderoso, alas extraordinariamente largas y rígidas, cuello musculoso y un enorme pico recto bajo el que cuelga una bolsa profunda y reforzada. Está construida para permanecer semanas sobre el mar, alternando vuelo activo con largos planeos. La bolsa funciona como una auténtica cámara hidráulica y puede liberar agua comprimida con una fuerza devastadora. Su afinidad acuática le permite conservar humedad, leer corrientes y maniobrar con gran precisión pese al tamaño.  
-**Tamaño:** 3–4 m de cuerpo y 7–9 m de envergadura.  
-**Peso:** 160–260 kg  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 125 |
-| Ataque mágico | 165 |
-| Defensa | 110 |
-| Defensa mágica | 125 |
-| Velocidad | 225 |
-| Vitalidad | 700 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Picoteo frenético
-- Nivel 1: Picotazo
-- Nivel 1: Golpe de ala
-- Nivel 1: Taladrar
-- Nivel 1: Descenso aéreo
-- Nivel 4: Chorro
-- Nivel 10: Disparo gular (exclusiva)
-- Nivel 13: Salva a presión
-- Nivel 22: Agua curativa
-- Nivel 27: Descarga de presión
-- Nivel 28: Depurar
-- Nivel 28: Saturar
-- Nivel 30: Cañón gular (exclusiva)
-- Nivel 32: Gelifracción
-- Nivel 38: Cavitación
-- Nivel 50: Lanza de hielo
-- Nivel 50: Bombardeo hidráulico (exclusiva)
-- Nivel 100: Helar
-#### Aprende por entrenamiento
-- Acelerar
-- Canalizar
-- Debilitar
-- Desconcentrar
-- Dispersar energía
-- Endurecer
-- Enfado
-- Frenar
-- Resguardo
-- Romper guardia
-- Vapor abrasador
-- Aceleración
-- Concentración intensa
-- Desestabilizar
-- Disrupción
-- Impulso mágico
-- Intimidar
-- Romper concentración
-- Consumir el vínculo
-
----
-
-## 129. Prunel
-
-**Tipo:** Fuego  
-**Categoría de poder:** Común  
-**Descripción:** Pequeño elemental de silueta humanoide rechoncha, formado alrededor de un torso redondeado de carbón incandescente. Brazos y piernas cortos sobresalen de esa masa y la cabeza queda casi fundida con los hombros; las grietas luminosas del carbón forman ojos y una abertura semejante a una boca. Las llamas recubren partes del cuerpo sin consumirlo y disminuyen cuando duerme. Se alimenta del calor ambiental y resiste humo, brasas y aire caliente con naturalidad.  
-**Tamaño:** 0,5–0,9 m de altura aparente.  
-**Peso:** Indeterminado; su núcleo físico es pequeño y el resto del cuerpo es fuego sostenido.  
-**Transfiguración:** Nivel 20.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 45 |
-| Ataque mágico | 105 |
-| Defensa | 55 |
-| Defensa mágica | 65 |
-| Velocidad | 80 |
-| Vitalidad | 325 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Puñetazo
-- Nivel 4: Llama
-- Nivel 10: Brasa desprendida (exclusiva)
-- Nivel 11: Proyectiles ígneos
-- Nivel 27: Prender
-- Nivel 33: Bomba de magma
-- Nivel 37: Bola de fuego
-- Nivel 42: Incinerar
-- Nivel 78: Conflagración
-#### Aprende por entrenamiento
-- Puño preciso
-- Desconcentrar
-- Endurecer
-- Enfado
-- Proyectil ígneo
-- Llamarada
-- Martillo magmático
-- Paso de ceniza
-
----
-
-## 130. Ignar
-
-**Tipo:** Fuego  
-**Categoría de poder:** Poco común  
-**Descripción:** Elemental humanoide alto y delgado, con brazos largos, manos terminadas en dedos de llama y un pequeño núcleo sólido visible en el pecho. La cabeza es lisa y apenas presenta rasgos aparte de dos puntos incandescentes que funcionan como ojos. El resto de la silueta está formado por fuego contenido alrededor de ese núcleo y puede deformarse sin perder identidad. Manipula las llamas con mucha más precisión que una criatura ordinaria y no necesita respirar ni alimentarse de la misma manera que un animal. Ignar siente una inclinación natural a alimentar el fuego y contemplar cómo se propaga; a través del Vínculo, esa fascinación suele contagiar también a su invocador, que puede desarrollar un gusto difícil de ignorar por ver arder las cosas.  
-**Tamaño:** 1,4–2 m de altura aparente.  
-**Peso:** Indeterminado; su masa cambia con la cantidad de materia incandescente que incorpora.  
-**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **El fuego que aprende dónde detenerse.** Ignar, naturalmente atraído por alimentar y contemplar el fuego, debe enfrentarse junto a su invocador a un gran incendio y, en vez de avivarlo, absorberlo hasta extinguirlo. Riftari surge cuando ambos comprenden el equilibrio entre aquello que puede arder y aquello que no debe permitirse que arda.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 50 |
-| Ataque mágico | 125 |
-| Defensa | 60 |
-| Defensa mágica | 75 |
-| Velocidad | 90 |
-| Vitalidad | 405 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Puñetazo
-- Nivel 1: Gancho ascendente
-- Nivel 4: Llama
-- Nivel 10: Brasa desprendida (exclusiva)
-- Nivel 12: Proyectiles ígneos
-- Nivel 26: Martillo magmático
-- Nivel 29: Prender
-- Nivel 30: Fuego guiado (exclusiva)
-- Nivel 36: Bomba de magma
-- Nivel 42: Bola de fuego
-- Nivel 47: Incinerar
-- Nivel 90: Conflagración
-#### Aprende por entrenamiento
-- Puño preciso
-- Canalizar
-- Desconcentrar
-- Endurecer
-- Enfado
-- Proyectil ígneo
-- Llamarada
-- Paso de ceniza
-- Consumir el vínculo
-
----
-
-## 131. Riftari
-
-**Tipo:** Fuego  
-**Categoría de poder:** Excepcional  
-**Descripción:** Gran espíritu ígneo de figura humanoide, hombros anchos y brazos largos, coronado por dos grandes cuernos dirigidos hacia atrás. El cuerpo parece formado por fuego contenido alrededor de una estructura oscura y agrietada; las fisuras brillan con intensidad y los pies dejan la piedra caliente o parcialmente fundida allí donde permanece. El aire vibra a su alrededor y la piedra puede empezar a fundirse bajo sus pies. Su afinidad con el fuego se manifiesta tanto en la temperatura corporal como en una resistencia extraordinaria al humo, las brasas y el aire caliente. Su anatomía no es del todo material: bordes, extremidades o rasgos pueden difuminarse cuando se altera, aunque conserva una identidad visual reconocible.  
-**Tamaño:** 3–3,5 m de altura aparente.  
-**Peso:** Indeterminado; gran parte de su volumen es fuego y gases sobrecalentados.  
-**Apoteósis:** **El fuego que aprende dónde detenerse.** Ignar, naturalmente atraído por alimentar y contemplar el fuego, debe enfrentarse junto a su invocador a un gran incendio y, en vez de avivarlo, absorberlo hasta extinguirlo. Riftari surge cuando ambos comprenden el equilibrio entre aquello que puede arder y aquello que no debe permitirse que arda.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 100 |
-| Ataque mágico | 250 |
-| Defensa | 135 |
-| Defensa mágica | 145 |
-| Velocidad | 170 |
-| Vitalidad | 765 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Puñetazo
-- Nivel 1: Gancho ascendente
-- Nivel 1: Puño preciso
-- Nivel 4: Llama
-- Nivel 10: Brasa desprendida (exclusiva)
-- Nivel 13: Proyectiles ígneos
-- Nivel 24: Martillo magmático
-- Nivel 30: Fuego guiado (exclusiva)
+- Nivel 1: Pisotón aplastante
+- Nivel 9: Chispa
+- Nivel 9: Llama
+- Nivel 10: Embestida de chispa (exclusiva)
+- Nivel 18: Cadena de chispas
+- Nivel 20: Fauces en llamas
+- Nivel 21: Arco eléctrico
+- Nivel 25: Calambre
+- Nivel 30: Cuerno al rojo (exclusiva)
 - Nivel 32: Prender
-- Nivel 35: Bomba de magma
-- Nivel 41: Bola de fuego
-- Nivel 47: Incinerar
-- Nivel 100: Conflagración
-- Al transfigurarse: Punto blanco (exclusiva)
+- Nivel 37: Relámpago
+- Nivel 43: Bomba de magma
+- Nivel 50: Carga de tormenta (exclusiva)
+- Nivel 55: Incinerar
+- Nivel 55: Lanza de plasma
+- Nivel 100: Envite ardiente
+- Nivel 100: Rayo
 #### Aprende por entrenamiento
 - Acelerar
 - Canalizar
-- Desconcentrar
-- Endurecer
 - Enfado
+- Resguardo
+- Romper guardia
 - Proyectil ígneo
+- Proyectiles ígneos
 - Llamarada
-- Paso de ceniza
-- Aceleración
-- Concentración intensa
-- Romper concentración
-- Consumir el vínculo
-
----
-
-## 132. Gútula
-
-**Tipo:** Agua  
-**Categoría de poder:** Común  
-**Descripción:** Espíritu acuático semitransparente cuya forma de reposo es redondeada: cabeza ancha, torso en forma de gota, dos brazos cortos y una parte inferior que se estrecha hasta confundirse con el agua sobre la que se mueve. Puede deformarse continuamente para atravesar pasos estrechos o acompañar una corriente, pero suele recuperar esa silueta cuando está tranquilo. Concentra agua en chorros, capas protectoras o impulsos breves y habita fuentes y pequeños cursos de agua.  
-**Tamaño:** 0,5–0,9 m de altura aparente.  
-**Peso:** Indeterminado; su cuerpo intercambia agua continuamente con el entorno.  
-**Transfiguración:** Nivel 19.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 35 |
-| Ataque mágico | 90 |
-| Defensa | 65 |
-| Defensa mágica | 100 |
-| Velocidad | 60 |
-| Vitalidad | 470 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 4: Chorro
-- Nivel 10: Ceder (exclusiva)
-- Nivel 11: Salva a presión
-- Nivel 22: Saturar
-- Nivel 28: Gelifracción
-- Nivel 33: Cavitación
-- Nivel 42: Lanza de hielo
-- Nivel 78: Helar
-#### Aprende por entrenamiento
-- Puño preciso
-- Debilitar
-- Desconcentrar
-- Dispersar energía
-- Endurecer
-- Enfado
-- Resguardo
-- Agua curativa
-- Depurar
-- Vapor abrasador
-- Descarga de presión
-
----
-
-## 133. Náyara
-
-**Tipo:** Agua  
-**Categoría de poder:** Poco común  
-**Descripción:** Espíritu acuático de figura humanoide alta y esbelta, con extremidades alargadas y rostro liso. De la cabeza caen corrientes semejantes a cabello y los pies se deshacen en agua cuando se desplaza. Puede licuar parcialmente brazos, torso o piernas para atravesar espacios estrechos o evitar impactos. Su afinidad acuática le permite conservar humedad y orientarse por corrientes con una precisión extraordinaria.  
-**Tamaño:** 1,4–2 m de altura aparente.  
-**Peso:** Indeterminado; puede alterar la cantidad de agua que forma su cuerpo.  
-**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **El agua no guarda aquello que ama.** Náyara y su invocador deben dejar marchar voluntariamente algo que aman y que realmente podrían retener. No basta con perderlo: deben ser ellos quienes permitan su partida y comprendan que dejar fluir algo no elimina el valor que tuvo.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 40 |
-| Ataque mágico | 110 |
-| Defensa | 75 |
-| Defensa mágica | 110 |
-| Velocidad | 65 |
-| Vitalidad | 570 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 4: Chorro
-- Nivel 10: Ceder (exclusiva)
-- Nivel 12: Salva a presión
-- Nivel 20: Agua curativa
-- Nivel 26: Depurar
-- Nivel 26: Saturar
-- Nivel 26: Descarga de presión
-- Nivel 30: Licuar (exclusiva)
-- Nivel 31: Gelifracción
-- Nivel 36: Cavitación
-- Nivel 47: Lanza de hielo
-- Nivel 90: Helar
-#### Aprende por entrenamiento
-- Puño preciso
-- Canalizar
-- Debilitar
-- Desconcentrar
-- Dispersar energía
-- Endurecer
-- Enfado
-- Resguardo
-- Vapor abrasador
-- Consumir el vínculo
-
----
-
-## 134. Undaria
-
-**Tipo:** Agua  
-**Categoría de poder:** Excepcional  
-**Descripción:** Espíritu acuático cuya forma de reposo recuerda a una mujer alta construida enteramente de agua. El rostro es liso, los brazos largos y una masa de corrientes cae desde la cabeza como cabello; desde la cintura hacia abajo la figura puede deshacerse en ola, remolino o corriente y reconstruirse después. Puede desplazar enormes cantidades de agua sin perder su propia cohesión. Puede concentrar agua en chorros, capas protectoras o impulsos breves; su control es más preciso cuanto más cerca está el líquido. No necesita respirar ni alimentarse de la misma manera que un animal, pero sí alterna periodos de actividad y reposo y muestra preferencias muy definidas por ciertos lugares.  
-**Tamaño:** 2–2,5 m de altura aparente, aunque puede estirar su cuerpo en corrientes más largas.  
-**Peso:** Indeterminado; su forma física es una corriente cohesionada más que un cuerpo de masa fija.  
-**Apoteósis:** **El agua no guarda aquello que ama.** Náyara y su invocador deben dejar marchar voluntariamente algo que aman y que realmente podrían retener. No basta con perderlo: deben ser ellos quienes permitan su partida y comprendan que dejar fluir algo no elimina el valor que tuvo.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 70 |
-| Ataque mágico | 220 |
-| Defensa | 150 |
-| Defensa mágica | 220 |
-| Velocidad | 140 |
-| Vitalidad | 1140 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 4: Chorro
-- Nivel 10: Ceder (exclusiva)
-- Nivel 13: Salva a presión
-- Nivel 22: Agua curativa
-- Nivel 24: Descarga de presión
-- Nivel 28: Depurar
-- Nivel 28: Saturar
-- Nivel 29: Gelifracción
-- Nivel 30: Licuar (exclusiva)
-- Nivel 35: Cavitación
-- Nivel 47: Lanza de hielo
-- Nivel 100: Helar
-- Al transfigurarse: Forma de ola (exclusiva)
-#### Aprende por entrenamiento
-- Puño preciso
-- Acelerar
-- Canalizar
-- Debilitar
-- Desconcentrar
-- Dispersar energía
-- Endurecer
-- Enfado
-- Resguardo
-- Vapor abrasador
-- Aceleración
-- Concentración intensa
-- Disrupción
-- Intimidar
-- Romper concentración
-- Consumir el vínculo
-
----
-
-## 135. Artelar
-
-**Tipo:** Tierra  
-**Categoría de poder:** Común  
-**Descripción:** Pequeña criatura terrestre semejante a una raya redondeada, de cuerpo plano, cabeza poco diferenciada y ojos situados cerca del borde superior. Dos grandes aletas delanteras funcionan como palas excavadoras y la cola corta termina en una estructura endurecida semejante a una pequeña pala. Vive justo bajo la superficie y nada por suelo blando como si fuese agua.  
-**Tamaño:** 0,5–1 m en su dimensión principal.  
-**Peso:** 15–30 kg  
-**Transfiguración:** Nivel 21.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 70 |
-| Ataque mágico | 55 |
-| Defensa | 90 |
-| Defensa mágica | 70 |
-| Velocidad | 65 |
-| Vitalidad | 455 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Golpe de aleta
-- Nivel 8: Esquirla de cuarzo
-- Nivel 10: Aletazo de pala (exclusiva)
-- Nivel 15: Salva de esquirlas
-- Nivel 25: Fractura
-- Nivel 28: Maza de basalto
-- Nivel 32: Jabalina de hierro
-- Nivel 46: Bala de plata
-- Nivel 78: Prensa tectónica
-#### Aprende por entrenamiento
-- Canalizar
-- Debilitar
-- Desconcentrar
-- Dispersar energía
-- Endurecer
-- Enfado
-- Resguardo
-- Romper guardia
-- Granalla mineral
-
----
-
-## 136. Litharra
-
-**Tipo:** Tierra  
-**Categoría de poder:** Poco común  
-**Descripción:** Gran criatura terrestre de cuerpo aplanado y alargado, cabeza en cuña y silueta general semejante a una raya que se desplazara bajo tierra. Posee cuatro aletas articuladas; las delanteras se han convertido en grandes cuchillas minerales, dos estructuras dorsales pétreas sobresalen del suelo al avanzar y la cola termina en un látigo segmentado. Fractura tierra compacta y roca mediante vibraciones antes de atravesarlas. La composición de sus placas y cuchillas conserva minerales del terreno en el que ha crecido.  
-**Tamaño:** 1,5–2,5 m en su dimensión principal.  
-**Peso:** 180–320 kg  
-**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **La piedra que encuentra el paso.** Litharra y su invocador deben enfrentarse a un obstáculo real que necesariamente tengan que salvar y que no pueda superarse mediante fuerza bruta. Deben comprender su estructura y encontrar una forma de atravesarlo, superarlo o abrirse paso trabajando con el terreno en lugar de imponerse ciegamente sobre él.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 80 |
-| Ataque mágico | 65 |
-| Defensa | 100 |
-| Defensa mágica | 75 |
-| Velocidad | 80 |
-| Vitalidad | 365 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Golpe de aleta
-- Nivel 1: Aleta cortante
-- Nivel 6: Esquirla de cuarzo
-- Nivel 10: Aletazo de pala (exclusiva)
-- Nivel 14: Salva de esquirlas
-- Nivel 17: Granalla mineral
-- Nivel 26: Fractura
-- Nivel 28: Maza de basalto
-- Nivel 30: Cuchillas cruzadas (exclusiva)
-- Nivel 33: Jabalina de hierro
-- Nivel 90: Bala de plata
-- Nivel 90: Prensa tectónica
-#### Aprende por entrenamiento
-- Canalizar
-- Debilitar
-- Desconcentrar
-- Dispersar energía
-- Endurecer
-- Enfado
-- Resguardo
-- Romper guardia
-- Consumir el vínculo
-
----
-
-## 137. Tamegona
-
-**Tipo:** Tierra  
-**Categoría de poder:** Excepcional  
-**Descripción:** Gran criatura de cuerpo ancho y aplanado, con la forma general de una manta recubierta por placas minerales. La cabeza apenas se diferencia del borde anterior, donde se sitúan los ojos, mientras cuatro grandes aletas articuladas se extienden a los lados y una cresta pétrea recorre el centro del dorso. Al desplazarse bajo tierra, esa cresta puede sobresalir como la aleta de una criatura marina. Sus cuatro aletas articuladas comprimen y aflojan el terreno a su alrededor, permitiéndole avanzar por arena, arcilla y roca fracturada como si atravesara un medio viscoso. No convierte continentes en líquido: modifica sólo una masa de terreno cercana a su cuerpo, suficiente para desplazarse con una fluidez desconcertante.  
-**Tamaño:** 16–22 m de largo y 18–24 m de envergadura mineral.  
-**Peso:** 45–75 t  
-**Apoteósis:** **La piedra que encuentra el paso.** Litharra y su invocador deben enfrentarse a un obstáculo real que necesariamente tengan que salvar y que no pueda superarse mediante fuerza bruta. Deben comprender su estructura y encontrar una forma de atravesarlo, superarlo o abrirse paso trabajando con el terreno en lugar de imponerse ciegamente sobre él.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 170 |
-| Ataque mágico | 130 |
-| Defensa | 190 |
-| Defensa mágica | 130 |
-| Velocidad | 180 |
-| Vitalidad | 780 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Golpe de aleta
-- Nivel 1: Aleta cortante
-- Nivel 1: Impacto acorazado
-- Nivel 9: Esquirla de cuarzo
-- Nivel 10: Aletazo de pala (exclusiva)
-- Nivel 18: Granalla mineral
-- Nivel 18: Salva de esquirlas
-- Nivel 29: Fractura
-- Nivel 30: Cuchillas cruzadas (exclusiva)
-- Nivel 31: Maza de basalto
-- Nivel 34: Jabalina de hierro
-- Nivel 52: Bala de plata
-- Nivel 76: Prensa tectónica
-- Nivel 82: Terremoto
-- Nivel 100: Avalancha
-- Al transfigurarse: Marea mineral (exclusiva)
-#### Aprende por entrenamiento
-- Acelerar
-- Canalizar
-- Debilitar
-- Desconcentrar
-- Dispersar energía
-- Endurecer
-- Enfado
-- Resguardo
-- Romper guardia
-- Aceleración
+- Carga excesiva
+- Martillo magmático
+- Salto de voltaje
+- Bola de fuego
 - Afilar
-- Disrupción
-- Fortificar
-- Intimidar
 - Quebrar postura
+- Conflagración
 - Consumir el vínculo
 
 ---
 
-## 138. Filsin
-
-**Tipo:** Aire  
-**Categoría de poder:** Común  
-**Descripción:** Pequeño espíritu formado alrededor de un núcleo fusiforme de polvo suspendido, con una cabeza apenas diferenciada, dos corrientes laterales que funcionan como brazos y una cola de aire en espiral. Nunca toca voluntariamente el suelo y los bordes del cuerpo se deshacen y recomponen mientras se mueve. Las corrientes que genera favorecen velocidad y maniobra antes que fuerza bruta.  
-**Tamaño:** 0,5–0,9 m de altura aparente.  
-**Peso:** Indeterminado; está compuesto principalmente por aire y partículas suspendidas.  
-**Transfiguración:** Nivel 18.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 35 |
-| Ataque mágico | 80 |
-| Defensa | 40 |
-| Defensa mágica | 70 |
-| Velocidad | 125 |
-| Vitalidad | 385 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 4: Ráfaga
-- Nivel 10: Sin inercia (exclusiva)
-- Nivel 11: Cortes de viento
-- Nivel 23: Desorientar
-- Nivel 24: Corrientes cambiantes
-- Nivel 28: Hoja de viento
-- Nivel 42: Vendaval cortante
-- Nivel 78: Tornado
-#### Aprende por entrenamiento
-- Puño preciso
-- Acelerar
-- Desconcentrar
-- Endurecer
-- Enfado
-- Frenar
-- Onda sónica
-- Turbulencia
-
----
-
-## 139. Foceri
-
-**Tipo:** Aire  
-**Categoría de poder:** Poco común  
-**Descripción:** Espíritu de silueta vagamente humanoide y muy estilizada, con cabeza sin rostro y torso estrecho. A ambos lados se forman dos grandes remolinos que ocupan la posición de alas sin llegar a convertirse en estructuras sólidas; al desplazarse, brazos, torso y esas falsas alas pueden deshacerse y recomponerse. Su afinidad con el aire reduce el esfuerzo de cualquier cambio de dirección y le permite sentir variaciones atmosféricas con gran sensibilidad.  
-**Tamaño:** 1,4–2 m de altura aparente.  
-**Peso:** Indeterminado; no mantiene una masa corporal estable.  
-**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **Contra el viento.** Foceri y su invocador deben atravesar un periodo de circunstancias persistentemente adversas en el que todo parezca empujarlos en dirección contraria a su objetivo. No deben esperar a que las condiciones mejoren ni abandonar el rumbo por resultar más difícil; deben aprender a avanzar dentro de la adversidad, aceptando retrocesos sin permitir que las circunstancias decidan hacia dónde van.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 40 |
-| Ataque mágico | 95 |
-| Defensa | 45 |
-| Defensa mágica | 80 |
-| Velocidad | 140 |
-| Vitalidad | 470 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 4: Ráfaga
-- Nivel 10: Sin inercia (exclusiva)
-- Nivel 12: Cortes de viento
-- Nivel 25: Desorientar
-- Nivel 26: Corrientes cambiantes
-- Nivel 30: Retorno (exclusiva)
-- Nivel 31: Hoja de viento
-- Nivel 47: Vendaval cortante
-- Nivel 90: Tornado
-#### Aprende por entrenamiento
-- Puño preciso
-- Acelerar
-- Canalizar
-- Desconcentrar
-- Endurecer
-- Enfado
-- Frenar
-- Onda sónica
-- Turbulencia
-- Consumir el vínculo
-- Estela
-- Velocidad invertida
-
----
-
-## 140. Anemarca
-
-**Tipo:** Aire  
-**Categoría de poder:** Excepcional  
-**Descripción:** Espíritu mayor del aire, alto y estrecho, con una figura central vagamente humanoide, brazos largos y una parte inferior que desaparece dentro de un vórtice. Dos enormes arcos de corriente permanecen abiertos a ambos lados como alas transparentes, aunque el verdadero cuerpo visible es sólo el centro estable de un sistema de vientos en movimiento. Puede alterar corrientes en un radio amplio, pero concentra su mayor precisión cerca de sí, donde desvía proyectiles, sostiene el vuelo y cambia de dirección sin inercia aparente. Cuando se enfurece, la figura central puede perderse casi por completo dentro del vendaval.  
-**Tamaño:** 2,5–3 m de altura aparente; el vendaval que lo rodea puede ocupar varias decenas de metros.  
-**Peso:** Indeterminado; el cuerpo visible es sólo el núcleo de un sistema de corrientes.  
-**Apoteósis:** **Contra el viento.** Foceri y su invocador deben atravesar un periodo de circunstancias persistentemente adversas en el que todo parezca empujarlos en dirección contraria a su objetivo. No deben esperar a que las condiciones mejoren ni abandonar el rumbo por resultar más difícil; deben aprender a avanzar dentro de la adversidad, aceptando retrocesos sin permitir que las circunstancias decidan hacia dónde van.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 75 |
-| Ataque mágico | 190 |
-| Defensa | 85 |
-| Defensa mágica | 150 |
-| Velocidad | 300 |
-| Vitalidad | 965 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 4: Ráfaga
-- Nivel 10: Sin inercia (exclusiva)
-- Nivel 13: Cortes de viento
-- Nivel 24: Corrientes cambiantes
-- Nivel 24: Turbulencia
-- Nivel 27: Desorientar
-- Nivel 29: Hoja de viento
-- Nivel 30: Retorno (exclusiva)
-- Nivel 47: Vendaval cortante
-- Nivel 100: Tornado
-- Al transfigurarse: Cizalla (exclusiva)
-#### Aprende por entrenamiento
-- Puño preciso
-- Acelerar
-- Canalizar
-- Debilitar
-- Desconcentrar
-- Dispersar energía
-- Endurecer
-- Enfado
-- Frenar
-- Resguardo
-- Onda sónica
-- Aceleración
-- Concentración intensa
-- Desestabilizar
-- Disrupción
-- Impulso mágico
-- Intimidar
-- Romper concentración
-- Consumir el vínculo
-- Estela
-- Velocidad invertida
-
----
-
-## 141. Cistra
+## 114. Anjí
 
 **Tipo:** Rayo  
-**Categoría de poder:** Común  
-**Descripción:** Pequeño felino de cuerpo compacto, patas ligeras, orejas triangulares y cola larga. El pelaje se mantiene permanentemente algo erizado por la electricidad acumulada y cada salto hace que los pelos del lomo se separen todavía más antes de producir un pequeño chasquido. Puede conducir descargas por superficies húmedas o minerales, pero evita desperdiciar energía y reserva los arcos mayores para situaciones de peligro. Utiliza cola, orejas y postura para comunicarse con gran claridad, y forma vínculos intensos aunque no siempre obedientes.  
-**Tamaño:** 0,5–0,8 m de largo.  
-**Peso:** 8–14 kg  
-**Transfiguración:** Nivel 20.  
+**Categoría de poder:** Típica  
+**Descripción:** Pequeño simio de cuerpo esbelto, brazos desproporcionadamente largos, manos grandes y piernas relativamente cortas. Tiene una cola larga que utiliza para equilibrarse al trepar y balancearse entre las ramas. Su pelaje es pardo oscuro, con mechones amarillos alrededor de las orejas y en los antebrazos. Produce impulsos eléctricos en la musculatura que refuerzan su agarre, sus aceleraciones y la potencia de sus movimientos. Cuando concentra energía, los mechones amarillos se erizan y saltan pequeñas chispas entre sus dedos. Es inquieto, curioso y juguetón, y suele manipular objetos con las manos. Su anatomía todavía es claramente la de un simio arborícola ligero, no la de un gorila en miniatura.  
+**Tamaño:** 60–80 cm de altura erguido.  
+**Peso:** 12–22 kg.  
+**Transfiguración:** Nivel 18.  
+**Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Dimensiones, niveles ordinarios y repertorio compartido propuestos. Factor de Profundización pendiente de aprobación.
 
-| Stat | Valor a NV 50 |
+**Perfil estadístico:** Ataque físico y Velocidad altos, Vitalidad considerable, Ataque mágico secundario y defensas moderadas. Sin Apoteosis ni contraparte natural.
+
+| Stat | Valor a NV 50 (pendiente) |
 |---|---:|
-| Ataque físico | 70 |
-| Ataque mágico | 80 |
-| Defensa | 45 |
-| Defensa mágica | 45 |
-| Velocidad | 110 |
-| Vitalidad | 360 |
+| Ataque físico | — |
+| Ataque mágico | — |
+| Defensa | — |
+| Defensa mágica | — |
+| Velocidad | — |
+| Vitalidad | — |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Bajrang**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
 #### Aprende por nivel
-- Nivel 1: Arañazo
-- Nivel 1: Mordisco
-- Nivel 1: Coletazo
-- Nivel 1: Embestida
+- Nivel 1: Puñetazo
 - Nivel 1: Patada
-- Nivel 6: Chispa
-- Nivel 10: Salto estático (exclusiva)
+- Nivel 1: Embestida
+- Nivel 1: Mordisco
+- Nivel 4: Chispa
+- Nivel 10: Electroestimulación (exclusiva)
 - Nivel 12: Cadena de chispas
 - Nivel 22: Calambre
-- Nivel 26: Carga excesiva
-- Nivel 29: Relámpago
-- Nivel 43: Lanza de plasma
+- Nivel 26: Arco eléctrico
+- Nivel 32: Relámpago
+- Nivel 45: Lanza de plasma
 - Nivel 78: Rayo
+
 #### Aprende por entrenamiento
 - Acelerar
 - Canalizar
-- Desconcentrar
-- Enfado
-- Frenar
-- Romper guardia
-- Arco eléctrico
-- Garra de tormenta
-- Salto de voltaje
-
----
-
-## 142. Raigral
-
-**Tipo:** Rayo  
-**Categoría de poder:** Poco común  
-**Descripción:** Gran felino musculoso de cabeza estrecha, patas potentes y cuerpo construido para aceleraciones bruscas. Del cuello, hombros y lomo nacen largas púas rígidas y conductoras que se separan entre sí cuando acumula electricidad, formando una silueta espinosa alrededor del cuerpo. Sus movimientos son tan rápidos que suelen percibirse antes sus descargas que su cuerpo. Acumula carga en tejidos especializados y la libera en pulsos controlados; la electricidad suele anunciarse mediante olor a ozono, pelo erizado o pequeños chasquidos. Combina curiosidad, territorialidad y una marcada preferencia por observar antes de actuar; incluso los ejemplares grandes conservan movimientos silenciosos.  
-**Tamaño:** 1,5–2,2 m de largo.  
-**Peso:** 60–100 kg  
-**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **El rayo no puede cambiar de idea a mitad del cielo.** Raigral y su invocador deben tomar juntos una decisión importante con información incompleta y sin tiempo para garantizar que sea correcta. Deben actuar sin vacilar a mitad del movimiento y aceptar después todas sus consecuencias, incluso si se equivocaron.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 80 |
-| Ataque mágico | 95 |
-| Defensa | 50 |
-| Defensa mágica | 50 |
-| Velocidad | 125 |
-| Vitalidad | 445 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Arañazo
-- Nivel 1: Ráfaga de zarpazos
-- Nivel 1: Mordisco
-- Nivel 1: Coletazo
-- Nivel 1: Embestida
-- Nivel 1: Patada
-- Nivel 1: Desgarrar
-- Nivel 1: Zarpazo
-- Nivel 1: Mordisco de presa
-- Nivel 6: Chispa
-- Nivel 10: Salto estático (exclusiva)
-- Nivel 14: Cadena de chispas
-- Nivel 23: Calambre
-- Nivel 28: Carga excesiva
-- Nivel 28: Salto de voltaje
-- Nivel 30: Púas cargadas (exclusiva)
-- Nivel 33: Relámpago
-- Nivel 49: Lanza de plasma
-- Nivel 90: Rayo
-#### Aprende por entrenamiento
-- Acelerar
-- Canalizar
-- Desconcentrar
-- Enfado
-- Frenar
-- Romper guardia
-- Arco eléctrico
-- Garra de tormenta
-- Consumir el vínculo
-
----
-
-## 143. Vajrakar
-
-**Tipo:** Rayo  
-**Categoría de poder:** Excepcional  
-**Descripción:** Enorme tigre de cuerpo largo, cabeza ancha y extremidades delanteras desproporcionadamente musculosas respecto a unos cuartos traseros más ligeros. La potencia se concentra en pecho, hombros y patas anteriores, dándole una silueta inclinada hacia delante. Su pelaje está recorrido por bandas oscuras entre las que nacen largos filamentos conductores que producen arcos eléctricos, y una cola pesada ayuda a equilibrar las cargas y los cambios violentos de dirección. Las descargas recorren continuamente su cuerpo incluso cuando está en reposo. Puede conducir descargas por superficies húmedas o minerales, pero evita desperdiciar energía y reserva los arcos mayores para situaciones de peligro. En libertad desarrolla rutinas territoriales muy marcadas y suele reaccionar de manera distinta ante amenazas, alimento y criaturas conocidas.  
-**Tamaño:** 3,5–4,5 m de largo.  
-**Peso:** 350–550 kg  
-**Apoteósis:** **El rayo no puede cambiar de idea a mitad del cielo.** Raigral y su invocador deben tomar juntos una decisión importante con información incompleta y sin tiempo para garantizar que sea correcta. Deben actuar sin vacilar a mitad del movimiento y aceptar después todas sus consecuencias, incluso si se equivocaron.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 160 |
-| Ataque mágico | 195 |
-| Defensa | 95 |
-| Defensa mágica | 100 |
-| Velocidad | 250 |
-| Vitalidad | 910 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Arañazo
-- Nivel 1: Ráfaga de zarpazos
-- Nivel 1: Mordisco
-- Nivel 1: Coletazo
-- Nivel 1: Embestida
-- Nivel 1: Patada
-- Nivel 1: Desgarrar
-- Nivel 1: Zarpazo
-- Nivel 1: Mordisco de presa
-- Nivel 1: Patadón
-- Nivel 1: Embestida pesada
-- Nivel 1: Garra brutal
-- Nivel 1: Mordida brutal
-- Nivel 6: Chispa
-- Nivel 10: Salto estático (exclusiva)
-- Nivel 15: Cadena de chispas
-- Nivel 22: Garra de tormenta
-- Nivel 25: Calambre
-- Nivel 26: Carga excesiva
-- Nivel 26: Salto de voltaje
-- Nivel 30: Púas cargadas (exclusiva)
-- Nivel 31: Relámpago
-- Nivel 49: Lanza de plasma
-- Nivel 100: Rayo
-- Al transfigurarse: Asalto del rayo (exclusiva)
-#### Aprende por entrenamiento
-- Acelerar
-- Canalizar
-- Debilitar
-- Desconcentrar
-- Dispersar energía
 - Endurecer
 - Enfado
-- Frenar
 - Resguardo
 - Romper guardia
-- Arco eléctrico
-- Aceleración
+
+---
+
+## 115. Raján
+
+**Tipo:** Rayo  
+**Categoría de poder:** Rara  
+**Descripción:** Simio de aspecto progresivamente gorilesco, hombros anchos, mandíbula prominente, pecho desarrollado y largos brazos musculosos. La cola se reduce considerablemente. El pelaje oscuro contrasta con una cresta dorada que comienza a extenderse desde la cabeza hacia los hombros. Sobre el cráneo aparecen dos abultamientos óseos aún cubiertos parcialmente por el pelo. Alterna la marcha sobre los nudillos con desplazamientos bípedos y saltos rápidos. Puede concentrar electricidad en las extremidades y extenderla por el cuerpo al lanzarse contra un adversario; su aceleración resulta sorprendente para su masa. Es competitivo, territorial y capaz de reconocer y proteger a los miembros de su grupo.  
+**Tamaño:** 1,5–1,9 m de altura erguido.  
+**Peso:** 110–190 kg.  
+**Transfiguración:** Nivel 38.  
+**Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Dimensiones, niveles ordinarios y repertorio compartido propuestos. Factor de Profundización pendiente de aprobación.
+
+**Perfil estadístico:** Ataque físico y Velocidad altos, Vitalidad considerable, Ataque mágico secundario y defensas moderadas. Sin Apoteosis ni contraparte natural.
+
+| Stat | Valor a NV 50 (pendiente) |
+|---|---:|
+| Ataque físico | — |
+| Ataque mágico | — |
+| Defensa | — |
+| Defensa mágica | — |
+| Velocidad | — |
+| Vitalidad | — |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Bajrang**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Puñetazo
+- Nivel 1: Patada
+- Nivel 1: Embestida
+- Nivel 1: Mordisco
+- Nivel 1: Gancho ascendente
+- Nivel 1: Puño preciso
+- Nivel 1: Mordisco de presa
+- Nivel 4: Chispa
+- Nivel 10: Electroestimulación (exclusiva)
+- Nivel 13: Cadena de chispas
+- Nivel 25: Calambre
+- Nivel 27: Arco eléctrico
+- Nivel 30: Placaje eléctrico (exclusiva)
+- Nivel 32: Relámpago
+- Nivel 48: Lanza de plasma
+- Nivel 90: Rayo
+
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Endurecer
+- Enfado
+- Resguardo
+- Romper guardia
+- Danza de combate
 - Afilar
-- Concentración intensa
-- Desestabilizar
-- Disrupción
 - Intimidar
 - Consumir el vínculo
 
 ---
 
-## 144. Talíade
+## 116. Bajrang
 
-**Tipo:** Planta  
-**Categoría de poder:** Común  
-**Descripción:** Pequeño espíritu vegetal de figura humanoide, cuerpo estrecho de corteza flexible y extremidades delgadas semejantes a ramas jóvenes. El cabello está formado por hojas nuevas y los pies terminan en raíces cortas que puede introducir en el suelo cuando permanece quieto. Se esconde entre raíces cuando siente peligro. Las estructuras vegetales de su cuerpo responden a humedad, estación y estado emocional, ofreciendo señales visibles de salud y temperamento. Su anatomía no es del todo material: bordes, extremidades o rasgos pueden difuminarse cuando se altera, aunque conserva una identidad visual reconocible.  
-**Tamaño:** 0,5–0,9 m de altura aparente.  
-**Peso:** Variable, normalmente 12–25 kg.  
-**Transfiguración:** Nivel 19.  
+**Tipo:** Rayo  
+**Categoría de poder:** Excepcional  
+**Descripción:** Gorila gigantesco, sin cola, de pecho muy ancho, espalda encorvada y brazos extraordinariamente grandes, cuyos antebrazos y nudillos dominan su silueta. Posee dos grandes cuernos negros curvados hacia delante y una hilera de gruesas púas óseas conductoras a lo largo del lomo. El pelaje es negro, salvo por una abundante melena dorada que cubre la cabeza, los hombros y buena parte de la espalda. Conserva permanentemente la apariencia de un simio en estado de máxima potencia; cuando acumula electricidad, la melena se eriza y los arcos eléctricos recorren los cuernos, las púas dorsales y sus enormes brazos. Pese a su masa, destaca por su rapidez. La estimulación eléctrica de la musculatura permite aceleraciones violentas, cambios de dirección y saltos de enorme altura. Puede impulsarse mediante una descarga dirigida hacia el terreno y concentrar electricidad en ambos brazos durante el descenso, golpeando el suelo con los dos puños a gran velocidad. La energía liberada en el impacto puede establecer Campo Magnético. No vuela ni altera la gravedad: el ascenso y el descenso son parte de un salto impulsado por Rayo. Es orgulloso, competitivo y territorial, sin que ello implique crueldad inherente. No tiene una contraparte natural establecida.  
+**Tamaño:** 3–3,5 m de altura erguido.  
+**Peso:** 550–850 kg.  
 
-| Stat | Valor a NV 50 |
+**Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Dimensiones, niveles ordinarios y repertorio compartido propuestos. Factor de Profundización pendiente de aprobación.
+
+**Perfil estadístico:** Ataque físico y Velocidad altos, Vitalidad considerable, Ataque mágico secundario y defensas moderadas. Sin Apoteosis ni contraparte natural.
+
+| Stat | Valor a NV 50 (pendiente) |
 |---|---:|
-| Ataque físico | 45 |
-| Ataque mágico | 85 |
-| Defensa | 75 |
-| Defensa mágica | 95 |
-| Velocidad | 50 |
-| Vitalidad | 495 |
+| Ataque físico | — |
+| Ataque mágico | — |
+| Defensa | — |
+| Defensa mágica | — |
+| Velocidad | — |
+| Vitalidad | — |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Impulso muscular (Rayo).** Incrementa la corriente eléctrica de la musculatura y sube dos etapas el Ataque físico. Es también una técnica propia de la Forma de gorila.
+
+**NV60 — poder mayor. Forma de gorila (Rayo, transformación media).** Los brazos adquieren la anatomía poderosa de un gorila, el rostro presenta rasgos simiescos y aparece pelaje amarillo por la espalda y el cuerpo. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +300%; Ataque mágico +100%; Defensa +100%; Defensa mágica +100%; Velocidad +300%; Vitalidad +100%. El tipo de la forma es Rayo.
+
+**Salto eléctrico (Rayo, narrativa).** Puede ejecutar saltos enormes mediante la musculatura y la energía eléctrica de la transformación y amortiguar el aterrizaje mediante una descarga. Requiere la Forma de gorila.
+
+**Puñetazo eléctrico (Rayo).** Concentra electricidad en el puño y la transmite al adversario al golpear. Requiere la Forma de gorila.
+
+**Técnicas de transformación:** Impulso muscular; Puñetazo eléctrico.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Impulso muscular; Puñetazo eléctrico. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ### Técnicas
 
 #### Aprende por nivel
-- Nivel 4: Semilla acerada
-- Nivel 10: Arraigo (exclusiva)
-- Nivel 11: Lluvia de espinas
-- Nivel 16: Renovar
-- Nivel 24: Presa de raíces
-- Nivel 28: Drenar
-- Nivel 33: Fruto explosivo
-- Nivel 42: Lanza de espinas
-- Nivel 78: Florecer
+- Nivel 1: Puñetazo
+- Nivel 1: Patada
+- Nivel 1: Embestida
+- Nivel 1: Mordisco
+- Nivel 1: Gancho ascendente
+- Nivel 1: Puño preciso
+- Nivel 1: Mordisco de presa
+- Nivel 1: Embestida pesada
+- Nivel 1: Patadón
+- Nivel 1: Pisotón
+- Nivel 1: Pisotón aplastante
+- Nivel 4: Chispa
+- Nivel 10: Electroestimulación (exclusiva)
+- Nivel 13: Cadena de chispas
+- Nivel 25: Calambre
+- Nivel 27: Arco eléctrico
+- Nivel 30: Placaje eléctrico (exclusiva)
+- Nivel 32: Relámpago
+- Nivel 45: Martillazo en picado (exclusiva)
+- Nivel 48: Lanza de plasma
+- Nivel 100: Rayo
+
 #### Aprende por entrenamiento
-- Puño preciso
-- Debilitar
-- Desconcentrar
-- Dispersar energía
+- Acelerar
+- Canalizar
 - Endurecer
 - Enfado
 - Resguardo
-- Polen urticante
-- Maraña
+- Romper guardia
+- Danza de combate
+- Afilar
+- Intimidar
+- Consumir el vínculo
+- Concentración intensa
+- Desconcentrar
+- Dispersar energía
+- Aceleración
+- Desestabilizar
+
+**Función táctica:** potenciar su Ataque físico con Electroestimulación, aprovechar su elevada Velocidad y producir un impacto físico que establezca Campo Magnético. Omukade sigue siendo el especialista mágico en magnetismo y reducción de Velocidad; Bajrang es el especialista físico en aceleración, impacto y despliegue del mismo campo. No se crea un segundo campo ni se extiende a Bajrang el odio natural de las parejas elementales/Míticas.
 
 ---
 
-## 145. Dariad
+## 117. Cornelín
 
-**Tipo:** Planta  
-**Categoría de poder:** Poco común  
-**Descripción:** Espíritu forestal de silueta humanoide alta y esbelta, formado por corteza flexible, fibras vegetales y pequeños brotes. Los dedos se prolongan como ramitas y de la cabeza cae una abundante cabellera de hojas que cambia con la estación. Puede orientar raíces y ramas cercanas sin necesidad de formar parte físicamente de ellas y aprovecha la luz como parte de su metabolismo. Los bordes del cuerpo pueden confundirse con la vegetación cuando permanece quieto.  
-**Tamaño:** 1,4–2 m de altura aparente.  
-**Peso:** Variable, normalmente 45–80 kg.  
-**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **La paciencia.** Dariad y su invocador deben afrontar una situación en la que su ánimo, deseo o preocupación los impulse a actuar, pero en la que intervenir antes de tiempo perjudicaría aquello que buscan conseguir. Ambos deben contener deliberadamente ese impulso y esperar el momento adecuado, comprendiendo que la paciencia no consiste en no querer actuar, sino en saber cuándo todavía no se debe hacerlo.  
+**Tipo:** Luz  
+**Categoría de poder:** Típica  
+**Descripción:** Potro de patas largas, cuerpo ligero, cabeza fina y pelaje muy claro. En el centro de la frente crece un pequeño brote córneo todavía redondeado, precursor del cuerno adulto, mientras la crin corta y los ojos emiten un brillo suave. Su presencia calma animales y parece purificar el aire. Puede condensar luminosidad en destellos, halos o haces breves, y muchos individuos utilizan esa capacidad también para comunicación.  
+**Tamaño:** 0,5–1 m en su dimensión principal.  
+**Peso:** 25–45 kg  
+**Transfiguración:** Nivel 18.  
 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 50 |
-| Ataque mágico | 105 |
-| Defensa | 90 |
-| Defensa mágica | 105 |
-| Velocidad | 50 |
-| Vitalidad | 585 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 4: Semilla acerada
-- Nivel 10: Arraigo (exclusiva)
-- Nivel 12: Lluvia de espinas
-- Nivel 16: Renovar
-- Nivel 19: Rebrotar
-- Nivel 26: Presa de raíces
-- Nivel 26: Maraña
-- Nivel 30: Aguardar (exclusiva)
-- Nivel 31: Drenar
-- Nivel 36: Fruto explosivo
-- Nivel 47: Lanza de espinas
-- Nivel 90: Florecer
-#### Aprende por entrenamiento
-- Puño preciso
-- Canalizar
-- Debilitar
-- Desconcentrar
-- Dispersar energía
-- Endurecer
-- Enfado
-- Resguardo
-- Látigo de lianas
-- Raíz de agarre
-- Polen urticante
-- Consumir el vínculo
-
----
-
-## 146. Mairahda
-
-**Tipo:** Planta  
-**Categoría de poder:** Excepcional  
-**Descripción:** Gran entidad vegetal cuya figura parece literalmente un árbol antiguo que hubiese adquirido capacidad de caminar. Un tronco grueso forma torso y cabeza, grandes ramas funcionan como brazos y masas de raíces entrelazadas forman piernas capaces de levantarse del suelo; sobre la parte superior se extiende una verdadera copa de hojas y ramas. Su presencia acelera germinación, crecimiento y recuperación de otras formas vegetales. Las estructuras vegetales de su cuerpo responden a humedad, estación y estado emocional, ofreciendo señales visibles de salud y temperamento. No necesita respirar ni alimentarse de la misma manera que un animal, pero sí alterna periodos de actividad y reposo y muestra preferencias muy definidas por ciertos lugares.  
-**Tamaño:** 5–6 m de altura.  
-**Peso:** 4–7 t  
-**Apoteósis:** **La paciencia.** Dariad y su invocador deben afrontar una situación en la que su ánimo, deseo o preocupación los impulse a actuar, pero en la que intervenir antes de tiempo perjudicaría aquello que buscan conseguir. Ambos deben contener deliberadamente ese impulso y esperar el momento adecuado, comprendiendo que la paciencia no consiste en no querer actuar, sino en saber cuándo todavía no se debe hacerlo.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 100 |
-| Ataque mágico | 210 |
-| Defensa | 180 |
-| Defensa mágica | 220 |
-| Velocidad | 90 |
-| Vitalidad | 1170 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 4: Semilla acerada
-- Nivel 10: Arraigo (exclusiva)
-- Nivel 13: Lluvia de espinas
-- Nivel 17: Renovar
-- Nivel 21: Rebrotar
-- Nivel 24: Maraña
-- Nivel 28: Presa de raíces
-- Nivel 29: Drenar
-- Nivel 30: Aguardar (exclusiva)
-- Nivel 35: Fruto explosivo
-- Nivel 47: Lanza de espinas
-- Nivel 100: Florecer
-- Al transfigurarse: Momento justo (exclusiva)
-#### Aprende por entrenamiento
-- Puño preciso
-- Canalizar
-- Debilitar
-- Desconcentrar
-- Dispersar energía
-- Endurecer
-- Enfado
-- Resguardo
-- Látigo de lianas
-- Raíz de agarre
-- Polen urticante
-- Concentración intensa
-- Disrupción
-- Intimidar
-- Romper concentración
-- Consumir el vínculo
-
----
-
-## 147. Aelio
-
-**Tipo:** Luz  
-**Categoría de poder:** Común  
-**Descripción:** Pequeño espíritu luminoso de cuerpo blanco y flotante, con una silueta redondeada que se estrecha hacia abajo hasta desaparecer sin formar piernas. Posee dos pequeños brazos y un rostro apenas definido, mientras una corona de partículas luminosas orbita permanentemente alrededor de la cabeza. La luz que produce puede ser cálida, fría o cegadora según su intención, y suele concentrarse en piel, ojos, cuernos, plumas o estructuras especializadas. Su anatomía no es del todo material: bordes, extremidades o rasgos pueden difuminarse cuando se altera, aunque conserva una identidad visual reconocible.  
-**Tamaño:** 0,5–0,9 m de altura aparente.  
-**Peso:** Indeterminado; su cuerpo es una manifestación luminosa semimaterial.  
-**Transfiguración:** Nivel 20.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 35 |
-| Ataque mágico | 95 |
+| Ataque mágico | 75 |
 | Defensa | 55 |
-| Defensa mágica | 105 |
-| Velocidad | 60 |
-| Vitalidad | 510 |
+| Defensa mágica | 70 |
+| Velocidad | 50 |
+| Vitalidad | 260 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Silvakeros**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Mordisco
+- Nivel 1: Embestida
+- Nivel 1: Patada
+- Nivel 1: Cornada
 - Nivel 4: Haz de luz
-- Nivel 10: Corona de motas (exclusiva)
+- Nivel 10: Cuerno sereno (exclusiva)
 - Nivel 11: Salva radiante
+- Nivel 19: Recomponer
 - Nivel 24: Centelleo
+- Nivel 24: Rayo purificador
 - Nivel 26: Corte espiritual
+- Nivel 29: Purificar
 - Nivel 33: Orbe del alba
 - Nivel 42: Lanza prismática
 - Nivel 78: Columna sagrada
 #### Aprende por entrenamiento
-- Debilitar
 - Desconcentrar
-- Dispersar energía
 - Endurecer
 - Enfado
-- Resguardo
-- Purificar
-- Recomponer
 - Oleada sagrada
-- Rayo purificador
+- Envite radiante
 
 ---
 
-## 148. Lefaries
+## 118. Unisylva
 
-**Tipo:** Luz  
-**Categoría de poder:** Poco común  
-**Descripción:** Espíritu alto y extremadamente esbelto, con un cuerpo central alargado, largos brazos y una parte inferior que nunca llega a tocar el suelo. Varios velos de luz flotan alrededor de él y atraviesan parcialmente la figura, ocultando alternativamente rostro, torso y extremidades. Carece de alas, pero nunca toca el suelo. Puede condensar luminosidad en destellos, halos o haces breves, y muchos individuos utilizan esa capacidad también para comunicación. Su forma responde parcialmente a su estado emocional, de modo que calma, miedo o hostilidad pueden percibirse antes de que actúe.  
-**Tamaño:** 1,4–2 m de altura aparente.  
-**Peso:** Indeterminado; su masa física no permanece constante.  
-**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **La luz no elige qué merece mostrar.** Lefaries y su invocador deben revelar voluntariamente una verdad que podrían mantener oculta y cuya revelación tenga un coste real para ellos. Parohim nace cuando aceptan que la luz verdadera también muestra aquello que preferirían mantener en sombra.  
+**Tipo:** Luz / Planta  
+**Categoría de poder:** Rara  
+**Descripción:** Unicornio joven de cuerpo equino esbelto, patas largas, cabeza fina y un único cuerno recto ya bien formado. Su pelaje es pálido y la crin se mezcla con hojas, flores y pequeños tallos que nacen directamente entre los pelos y cambian de aspecto con las estaciones. Prefiere claros de bosque y manantiales. Las estructuras vegetales de su cuerpo responden a humedad, estación y estado emocional, ofreciendo señales visibles de salud y temperamento. Sus patas y cuello están adaptados a esfuerzos breves y contundentes, y los individuos adultos pueden defender a un grupo entero si se sienten responsables de él.  
+**Tamaño:** 1,4–1,8 m hasta la cruz.  
+**Peso:** 180–280 kg  
+**Transfiguración:** Nivel 40.  
 
 | Stat | Valor a NV 50 |
 |---|---:|
-| Ataque físico | 40 |
-| Ataque mágico | 115 |
-| Defensa | 60 |
-| Defensa mágica | 120 |
-| Velocidad | 65 |
-| Vitalidad | 540 |
+| Ataque físico | 80 |
+| Ataque mágico | 145 |
+| Defensa | 85 |
+| Defensa mágica | 115 |
+| Velocidad | 75 |
+| Vitalidad | 450 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Silvakeros**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Mordisco
+- Nivel 1: Embestida
+- Nivel 1: Patada
+- Nivel 1: Cornada
+- Nivel 1: Taladrar
 - Nivel 4: Haz de luz
-- Nivel 10: Corona de motas (exclusiva)
+- Nivel 4: Semilla acerada
+- Nivel 10: Cuerno sereno (exclusiva)
+- Nivel 12: Lluvia de espinas
 - Nivel 12: Salva radiante
-- Nivel 20: Recomponer
+- Nivel 19: Recomponer
+- Nivel 21: Renovar
+- Nivel 24: Rebrotar
 - Nivel 26: Centelleo
+- Nivel 26: Corte espiritual
 - Nivel 26: Rayo purificador
-- Nivel 27: Corte espiritual
-- Nivel 30: Velo luminoso (exclusiva)
-- Nivel 31: Purificar
-- Nivel 36: Orbe del alba
-- Nivel 47: Lanza prismática
-- Nivel 54: Sacramento
-- Nivel 90: Columna sagrada
+- Nivel 28: Savia luminosa (exclusiva)
+- Nivel 29: Purificar
+- Nivel 32: Fruto explosivo
+- Nivel 32: Orbe del alba
+- Nivel 51: Sacramento
+- Nivel 84: Columna sagrada
+- Nivel 84: Lanza prismática
 #### Aprende por entrenamiento
-- Puño preciso
 - Canalizar
-- Debilitar
 - Desconcentrar
-- Dispersar energía
 - Endurecer
 - Enfado
-- Resguardo
+- Presa de raíces
 - Oleada sagrada
+- Polen urticante
+- Envite radiante
+- Maraña
+- Drenar
+- Filo del alba
+- Lanza de espinas
 - Consumir el vínculo
 
 ---
 
-## 149. Parohim
+## 119. Silvakeros
 
-**Tipo:** Luz  
-**Categoría de poder:** Excepcional  
-**Descripción:** Entidad luminosa organizada alrededor de un núcleo vertical muy estrecho cuya verdadera anatomía resulta difícil de distinguir. A su alrededor orbitan varios círculos, velos y decenas de puntos de luz a distintas distancias, de modo que nunca está claro qué parte constituye el cuerpo y qué parte es una manifestación de su poder. Algunas religiones consideran su contemplación una experiencia sagrada. Su presencia altera sombras y reflejos próximos sin convertir el entorno entero en pleno día; el efecto permanece claramente centrado en la criatura. Su forma responde parcialmente a su estado emocional, de modo que calma, miedo o hostilidad pueden percibirse antes de que actúe.  
-**Tamaño:** 2–3 m de diámetro aparente contando sus anillos luminosos.  
-**Peso:** Indeterminado; los anillos y velos visibles no corresponden a materia convencional.  
-**Apoteósis:** **La luz no elige qué merece mostrar.** Lefaries y su invocador deben revelar voluntariamente una verdad que podrían mantener oculta y cuya revelación tenga un coste real para ellos. Parohim nace cuando aceptan que la luz verdadera también muestra aquello que preferirían mantener en sombra.  
+**Tipo:** Luz / Planta  
+**Categoría de poder:** Súper rara  
+**Descripción:** Gran cuadrúpedo de cuerpo alto y esbelto, patas largas, cuello arqueado y cabeza fina, coronada por un único cuerno muy prolongado. La crin y la cola se mezclan con hojas, flores y filamentos luminosos, y el paso puede estimular brevemente el crecimiento de hierba y brotes cercanos. Su cuerno irradia luz viva y las estructuras vegetales del cuerpo responden a humedad, estación y estado emocional. La posición de orejas, cabeza y cuello comunica casi tanto como sus vocalizaciones.  
+**Tamaño:** 2,5–3 m de largo y unos 1,8 m hasta la cruz.  
+**Peso:** 350–500 kg  
 
 | Stat | Valor a NV 50 |
 |---|---:|
-| Ataque físico | 70 |
-| Ataque mágico | 230 |
+| Ataque físico | 120 |
+| Ataque mágico | 220 |
 | Defensa | 120 |
-| Defensa mágica | 240 |
-| Velocidad | 140 |
-| Vitalidad | 1085 |
+| Defensa mágica | 170 |
+| Velocidad | 120 |
+| Vitalidad | 400 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Luz restauradora (Luz).** Restaura la mitad de la Vitalidad máxima de un aliado viable mediante luz sanadora.
+
+**NV60 — poder mayor. Restauración vital (Planta, narrativa).** Repara tejidos y órganos viables por contacto sostenido y permite estabilizar heridas graves y completar reparaciones complejas. En combate la curación se resuelve mediante Luz restauradora.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Luz restauradora. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Mordisco
+- Nivel 1: Embestida
+- Nivel 1: Patada
+- Nivel 1: Cornada
+- Nivel 1: Pisotón
+- Nivel 1: Taladrar
+- Nivel 1: Patadón
+- Nivel 1: Embestida pesada
+- Nivel 1: Cornada poderosa
 - Nivel 4: Haz de luz
-- Nivel 10: Corona de motas (exclusiva)
+- Nivel 4: Semilla acerada
+- Nivel 10: Cuerno sereno (exclusiva)
+- Nivel 13: Lluvia de espinas
 - Nivel 13: Salva radiante
 - Nivel 22: Recomponer
-- Nivel 24: Centelleo
-- Nivel 24: Rayo purificador
+- Nivel 24: Renovar
+- Nivel 28: Rebrotar
+- Nivel 28: Savia luminosa (exclusiva)
+- Nivel 30: Centelleo
 - Nivel 30: Corte espiritual
-- Nivel 30: Velo luminoso (exclusiva)
+- Nivel 30: Rayo purificador
 - Nivel 34: Purificar
-- Nivel 35: Orbe del alba
-- Nivel 47: Lanza prismática
+- Nivel 38: Fruto explosivo
+- Nivel 38: Orbe del alba
+- Nivel 50: Lanza de espinas
+- Nivel 50: Lanza prismática
+- Nivel 50: Lanza vital (exclusiva)
 - Nivel 60: Sacramento
 - Nivel 100: Columna sagrada
-- Al transfigurarse: Revelar (exclusiva)
 #### Aprende por entrenamiento
-- Puño preciso
 - Acelerar
 - Canalizar
-- Debilitar
 - Desconcentrar
-- Dispersar energía
 - Endurecer
 - Enfado
-- Resguardo
+- Presa de raíces
 - Oleada sagrada
-- Aceleración
+- Polen urticante
+- Envite radiante
+- Maraña
+- Drenar
+- Filo del alba
 - Concentración intensa
 - Disrupción
 - Intimidar
 - Romper concentración
-- Consumir el vínculo
-- Zona antimagia
-- Anular prioridad
-
----
-
-## 150. Sargot
-
-**Tipo:** Oscuro  
-**Categoría de poder:** Común  
-**Descripción:** Pequeño humanoide nocturno de espalda encorvada, piernas cortas, brazos largos y manos de dedos finos. Posee enormes orejas, ojos pequeños y una boca demasiado ancha para el rostro, llena de numerosos dientes estrechos que permanecen visibles incluso cuando la mantiene cerrada. Inteligente, cobarde y extraordinariamente oportunista. Puede apagar reflejos y distorsionar contornos a corta distancia, una ventaja que utiliza tanto para cazar como para evitar conflictos. Su anatomía no es del todo material: bordes, extremidades o rasgos pueden difuminarse cuando se altera, aunque conserva una identidad visual reconocible.  
-**Tamaño:** 0,5–0,9 m de altura aparente.  
-**Peso:** 20–35 kg  
-**Transfiguración:** Nivel 18.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 65 |
-| Ataque mágico | 65 |
-| Defensa | 50 |
-| Defensa mágica | 60 |
-| Velocidad | 110 |
-| Vitalidad | 340 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Mordisco
-- Nivel 1: Puñetazo
-- Nivel 1: Patada
-- Nivel 6: Saeta umbría
-- Nivel 10: Aprovechar hueco (exclusiva)
-- Nivel 12: Salva de saetas
-- Nivel 26: Corte de vínculo
-- Nivel 29: Drenar vida
-- Nivel 34: Calavera maldita
-- Nivel 43: Mal de ojo
-- Nivel 78: Hueste espectral
-#### Aprende por entrenamiento
-- Puño preciso
-- Acelerar
-- Canalizar
-- Desconcentrar
-- Enfado
-- Frenar
-- Romper guardia
-- Absorber vida
-- Ectoplasma corrosivo
-- Desgarro maldito
-- Desvanecerse
-- Pisar la sombra
-
----
-
-## 151. Sedopan
-
-**Tipo:** Oscuro  
-**Categoría de poder:** Poco común  
-**Descripción:** Humanoide encorvado de brazos excesivamente largos, piernas cortas y arqueadas, enormes orejas y una mandíbula estrecha llena de dientes. La piel oscura se pega al cuerpo y acentúa unas proporciones deliberadamente incómodas de observar. Aprende a proyectar miedo y confusión y disfruta especialmente asustando a su propio invocador: a través del Vínculo busca recuerdos, asociaciones e inseguridades hasta encontrar aquello que provoca un miedo auténtico y aprende a darle forma. Con el tiempo puede convertir la convivencia en una sucesión de terrores cada vez más íntimos. Las sombras cercanas parecen adherirse a sus movimientos y vuelven todavía más difícil seguir la silueta con poca luz.  
-**Tamaño:** 1,5–2,5 m en su dimensión principal.  
-**Peso:** 90–160 kg  
-**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **Cuando ya no queda ningún miedo detrás.** Sedopan busca dentro de su invocador sus miedos más profundos y disfruta dándoles forma. El invocador debe enfrentarlos sucesivamente hasta que ninguno pueda gobernar sus decisiones. Cuando Sedopan ya no encuentra en él un miedo capaz de hacerlo retroceder, deja de necesitar darle forma al terror y surge la oscuridad pura de Amra.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 75 |
-| Ataque mágico | 85 |
-| Defensa | 60 |
-| Defensa mágica | 70 |
-| Velocidad | 110 |
-| Vitalidad | 405 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Mordisco
-- Nivel 1: Puñetazo
-- Nivel 1: Patada
-- Nivel 1: Gancho ascendente
-- Nivel 6: Saeta umbría
-- Nivel 10: Aprovechar hueco (exclusiva)
-- Nivel 14: Salva de saetas
-- Nivel 28: Corte de vínculo
-- Nivel 28: Desvanecerse
-- Nivel 30: Tu miedo (exclusiva)
-- Nivel 33: Drenar vida
-- Nivel 38: Calavera maldita
-- Nivel 49: Mal de ojo
-- Nivel 90: Hueste espectral
-#### Aprende por entrenamiento
-- Puño preciso
-- Acelerar
-- Canalizar
-- Desconcentrar
-- Enfado
-- Frenar
-- Romper guardia
-- Pacto de sangre
-- Absorber vida
-- Ectoplasma corrosivo
-- Desgarro maldito
-- Pisar la sombra
-- Consumir el vínculo
-- Anular prioridad
-
----
-
-## 152. Amra
-
-**Tipo:** Oscuro  
-**Categoría de poder:** Excepcional  
-**Descripción:** Espíritu alto cuya configuración basal conserva una anatomía vagamente humanoide: tronco extremadamente estrecho, brazos y dedos demasiado largos y un rostro liso y alargado. Esa forma nunca es completamente estable. Cuando percibe miedo en quienes lo rodean, altera proporciones, rasgos y detalles para aproximarse a aquello que esperan encontrar en la oscuridad. Su afinidad oscura amortigua luz, contraste y percepción alrededor del cuerpo, de modo que incluso la forma basal resulta difícil de fijar.  
-**Tamaño:** 2–2,5 m de altura aparente, aunque su silueta puede deformarse.  
-**Peso:** Indeterminado; su silueta no conserva una anatomía ni una masa constantes.  
-**Apoteósis:** **Cuando ya no queda ningún miedo detrás.** Sedopan busca dentro de su invocador sus miedos más profundos y disfruta dándoles forma. El invocador debe enfrentarlos sucesivamente hasta que ninguno pueda gobernar sus decisiones. Cuando Sedopan ya no encuentra en él un miedo capaz de hacerlo retroceder, deja de necesitar darle forma al terror y surge la oscuridad pura de Amra.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 130 |
-| Ataque mágico | 220 |
-| Defensa | 105 |
-| Defensa mágica | 155 |
-| Velocidad | 190 |
-| Vitalidad | 870 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 4: Saeta umbría
-- Nivel 10: Aprovechar hueco (exclusiva)
-- Nivel 13: Salva de saetas
-- Nivel 24: Desvanecerse
-- Nivel 29: Drenar vida
-- Nivel 30: Tu miedo (exclusiva)
-- Nivel 31: Corte de vínculo
-- Nivel 35: Calavera maldita
-- Nivel 47: Mal de ojo
-- Nivel 100: Hueste espectral
-- Al transfigurarse: Forma del miedo (exclusiva)
-#### Aprende por entrenamiento
-- Puño preciso
-- Acelerar
-- Canalizar
-- Debilitar
-- Desconcentrar
-- Dispersar energía
-- Endurecer
-- Enfado
-- Frenar
-- Resguardo
-- Romper guardia
-- Pacto de sangre
-- Absorber vida
-- Ectoplasma corrosivo
-- Desgarro maldito
-- Pisar la sombra
-- Aceleración
-- Concentración intensa
-- Disrupción
-- Intimidar
-- Romper concentración
+- Florecer
 - Consumir el vínculo
 
 ---
 
-## 153. Néspira
+## 120. Néspira
 
 **Tipo:** Oscuro  
 **Categoría de poder:** Típica  
@@ -8287,6 +8208,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 90 |
 | Velocidad | 40 |
 | Vitalidad | 390 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Aracnoir**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -8315,7 +8240,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 154. Deinarach
+## 121. Deinarach
 
 **Tipo:** Oscuro / Tierra  
 **Categoría de poder:** Rara  
@@ -8332,6 +8257,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 150 |
 | Velocidad | 55 |
 | Vitalidad | 650 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Aracnoir**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -8378,7 +8307,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 155. Aracnoir
+## 122. Aracnoir
 
 **Tipo:** Oscuro / Tierra  
 **Categoría de poder:** Súper rara  
@@ -8394,6 +8323,16 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 170 |
 | Velocidad | 180 |
 | Vitalidad | 360 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Telaraña (Tierra).** Conjura y proyecta desde las muñecas una telaraña de seda mineralizada, resistente y adherente, que se expande al alcanzar al adversario y lo sujeta al suelo o a las superficies próximas. Permite inmovilizar presas, sujetar objetos y asegurar a personas en peligro de caída.
+
+**NV60 — poder mayor. Hilos cortantes (Oscuridad).** Conjura filamentos de oscuridad casi imperceptibles que controla desde sus manos y puntos de anclaje. Al tensarlos puede producir cortes; su control permite suspender y transportar objetos, manipular herramientas, escalar, tender redes sensibles y atacar desde ángulos distintos. En combate los emplea como una técnica ofensiva de corte mágico. Ambas facultades de Aracnoir son hechizos independientes: no requieren anatomía arácnida ni transformación.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Telaraña; Hilos cortantes. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ### Técnicas
 
@@ -8455,7 +8394,3334 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 156. Nirdih
+## 123. Prunel
+
+**Tipo:** Fuego  
+**Categoría de poder:** Común  
+**Descripción:** Pequeño elemental de silueta humanoide rechoncha, formado alrededor de un torso redondeado de carbón incandescente. Brazos y piernas cortos sobresalen de esa masa y la cabeza queda casi fundida con los hombros; las grietas luminosas del carbón forman ojos y una abertura semejante a una boca. Las llamas recubren partes del cuerpo sin consumirlo y disminuyen cuando duerme. Se alimenta del calor ambiental y resiste humo, brasas y aire caliente con naturalidad.  
+**Tamaño:** 0,5–0,9 m de altura aparente.  
+**Peso:** Indeterminado; su núcleo físico es pequeño y el resto del cuerpo es fuego sostenido.  
+**Transfiguración:** Nivel 20.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 45 |
+| Ataque mágico | 105 |
+| Defensa | 55 |
+| Defensa mágica | 65 |
+| Velocidad | 80 |
+| Vitalidad | 325 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Riftari**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Puñetazo
+- Nivel 4: Llama
+- Nivel 10: Brasa desprendida (exclusiva)
+- Nivel 11: Proyectiles ígneos
+- Nivel 27: Prender
+- Nivel 33: Bomba de magma
+- Nivel 37: Bola de fuego
+- Nivel 42: Incinerar
+- Nivel 78: Conflagración
+#### Aprende por entrenamiento
+- Puño preciso
+- Desconcentrar
+- Endurecer
+- Enfado
+- Proyectil ígneo
+- Llamarada
+- Martillo magmático
+- Paso de ceniza
+
+---
+
+## 124. Ignar
+
+**Tipo:** Fuego  
+**Categoría de poder:** Poco común  
+**Descripción:** Elemental humanoide alto y delgado, con brazos largos, manos terminadas en dedos de llama y un pequeño núcleo sólido visible en el pecho. La cabeza es lisa y apenas presenta rasgos aparte de dos puntos incandescentes que funcionan como ojos. El resto de la silueta está formado por fuego contenido alrededor de ese núcleo y puede deformarse sin perder identidad. Manipula las llamas con mucha más precisión que una criatura ordinaria y no necesita respirar ni alimentarse de la misma manera que un animal. Ignar siente una inclinación natural a alimentar el fuego y contemplar cómo se propaga; a través del Vínculo, esa fascinación suele contagiar también a su invocador, que puede desarrollar un gusto difícil de ignorar por ver arder las cosas.  
+**Tamaño:** 1,4–2 m de altura aparente.  
+**Peso:** Indeterminado; su masa cambia con la cantidad de materia incandescente que incorpora.  
+**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **El fuego que aprende dónde detenerse.** Ignar, naturalmente atraído por alimentar y contemplar el fuego, debe enfrentarse junto a su invocador a un gran incendio y, en vez de avivarlo, absorberlo hasta extinguirlo. Riftari surge cuando ambos comprenden el equilibrio entre aquello que puede arder y aquello que no debe permitirse que arda.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 50 |
+| Ataque mágico | 125 |
+| Defensa | 60 |
+| Defensa mágica | 75 |
+| Velocidad | 90 |
+| Vitalidad | 405 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Riftari**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Puñetazo
+- Nivel 1: Gancho ascendente
+- Nivel 4: Llama
+- Nivel 10: Brasa desprendida (exclusiva)
+- Nivel 12: Proyectiles ígneos
+- Nivel 26: Martillo magmático
+- Nivel 29: Prender
+- Nivel 30: Fuego guiado (exclusiva)
+- Nivel 36: Bomba de magma
+- Nivel 42: Bola de fuego
+- Nivel 47: Incinerar
+- Nivel 90: Conflagración
+#### Aprende por entrenamiento
+- Puño preciso
+- Canalizar
+- Desconcentrar
+- Endurecer
+- Enfado
+- Proyectil ígneo
+- Llamarada
+- Paso de ceniza
+- Consumir el vínculo
+
+---
+
+## 125. Riftari
+
+**Tipo:** Fuego  
+**Categoría de poder:** Excepcional  
+**Descripción:** Gran espíritu ígneo de figura humanoide, hombros anchos y brazos largos, coronado por dos grandes cuernos dirigidos hacia atrás. El cuerpo parece formado por fuego contenido alrededor de una estructura oscura y agrietada; las fisuras brillan con intensidad y los pies dejan la piedra caliente o parcialmente fundida allí donde permanece. El aire vibra a su alrededor y la piedra puede empezar a fundirse bajo sus pies. Su afinidad con el fuego se manifiesta tanto en la temperatura corporal como en una resistencia extraordinaria al humo, las brasas y el aire caliente. Su anatomía no es del todo material: bordes, extremidades o rasgos pueden difuminarse cuando se altera, aunque conserva una identidad visual reconocible.  
+**Tamaño:** 3–3,5 m de altura aparente.  
+**Peso:** Indeterminado; gran parte de su volumen es fuego y gases sobrecalentados.  
+**Apoteósis:** **El fuego que aprende dónde detenerse.** Ignar, naturalmente atraído por alimentar y contemplar el fuego, debe enfrentarse junto a su invocador a un gran incendio y, en vez de avivarlo, absorberlo hasta extinguirlo. Riftari surge cuando ambos comprenden el equilibrio entre aquello que puede arder y aquello que no debe permitirse que arda.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 100 |
+| Ataque mágico | 250 |
+| Defensa | 135 |
+| Defensa mágica | 145 |
+| Velocidad | 170 |
+| Vitalidad | 765 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Propulsión ígnea (Fuego).** Genera pequeñas llamaradas dirigidas desde manos y pies, cuyo empuje le permite acelerar la carrera, elevarse en un salto, corregir la trayectoria y amortiguar el aterrizaje. Puede encadenar impulsos durante su desplazamiento. En combate un impulso decisivo se ejecuta mediante la técnica correspondiente, que concede Esquiva con 100% de probabilidad de éxito y potencia un 50% la siguiente técnica Mágica de Fuego del Invocador; el grado NV70 amplía esta propulsión y permite el vuelo sostenido.
+
+**NV60 — poder mayor. Cuerpo elemental (Fuego), pasiva.** Su sustancia corporal se convierte en fuego cohesionado y conserva su apariencia habitual. Recibe el 10% del daño de técnicas Físicas.
+
+**NV70 — transformación. Encarnación del fuego.** Genera y proyecta llamas; puede volar indefinidamente mediante propulsión ígnea. El escape de llamas produce calor real; agua, disponibilidad de aire y dispersión mágica condicionan su cohesión. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +300%; Ataque mágico +700%; Defensa +300%; Defensa mágica +300%; Velocidad +700%; Vitalidad +700%.
+
+**Repertorio fijo equipado de la Encarnación:** Cuerpo elemental (Fuego); Impulso de fuego; Lanza de fuego; Manto de llamas.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Propulsión ígnea; Impulso de fuego; Lanza de fuego; Manto de llamas. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Puñetazo
+- Nivel 1: Gancho ascendente
+- Nivel 1: Puño preciso
+- Nivel 4: Llama
+- Nivel 10: Brasa desprendida (exclusiva)
+- Nivel 13: Proyectiles ígneos
+- Nivel 24: Martillo magmático
+- Nivel 30: Fuego guiado (exclusiva)
+- Nivel 32: Prender
+- Nivel 35: Bomba de magma
+- Nivel 41: Bola de fuego
+- Nivel 47: Incinerar
+- Nivel 100: Conflagración
+- Al transfigurarse: Punto blanco (exclusiva)
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Desconcentrar
+- Endurecer
+- Enfado
+- Proyectil ígneo
+- Llamarada
+- Paso de ceniza
+- Aceleración
+- Concentración intensa
+- Romper concentración
+- Consumir el vínculo
+
+---
+
+## 126. Gútula
+
+**Tipo:** Agua  
+**Categoría de poder:** Común  
+**Descripción:** Espíritu acuático semitransparente cuya forma de reposo es redondeada: cabeza ancha, torso en forma de gota, dos brazos cortos y una parte inferior que se estrecha hasta confundirse con el agua sobre la que se mueve. Puede deformarse continuamente para atravesar pasos estrechos o acompañar una corriente, pero suele recuperar esa silueta cuando está tranquilo. Concentra agua en chorros, capas protectoras o impulsos breves y habita fuentes y pequeños cursos de agua.  
+**Tamaño:** 0,5–0,9 m de altura aparente.  
+**Peso:** Indeterminado; su cuerpo intercambia agua continuamente con el entorno.  
+**Transfiguración:** Nivel 19.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 35 |
+| Ataque mágico | 90 |
+| Defensa | 65 |
+| Defensa mágica | 100 |
+| Velocidad | 60 |
+| Vitalidad | 470 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Undaria**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 4: Chorro
+- Nivel 10: Ceder (exclusiva)
+- Nivel 11: Salva a presión
+- Nivel 22: Saturar
+- Nivel 28: Gelifracción
+- Nivel 33: Cavitación
+- Nivel 42: Lanza de hielo
+- Nivel 78: Helar
+#### Aprende por entrenamiento
+- Puño preciso
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Resguardo
+- Agua curativa
+- Depurar
+- Vapor abrasador
+- Descarga de presión
+
+---
+
+## 127. Náyara
+
+**Tipo:** Agua  
+**Categoría de poder:** Poco común  
+**Descripción:** Espíritu acuático de figura humanoide alta y esbelta, con extremidades alargadas y rostro liso. De la cabeza caen corrientes semejantes a cabello y los pies se deshacen en agua cuando se desplaza. Puede licuar parcialmente brazos, torso o piernas para atravesar espacios estrechos o evitar impactos. Su afinidad acuática le permite conservar humedad y orientarse por corrientes con una precisión extraordinaria.  
+**Tamaño:** 1,4–2 m de altura aparente.  
+**Peso:** Indeterminado; puede alterar la cantidad de agua que forma su cuerpo.  
+**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **El agua no guarda aquello que ama.** Náyara y su invocador deben dejar marchar voluntariamente algo que aman y que realmente podrían retener. No basta con perderlo: deben ser ellos quienes permitan su partida y comprendan que dejar fluir algo no elimina el valor que tuvo.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 40 |
+| Ataque mágico | 110 |
+| Defensa | 75 |
+| Defensa mágica | 110 |
+| Velocidad | 65 |
+| Vitalidad | 570 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Undaria**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 4: Chorro
+- Nivel 10: Ceder (exclusiva)
+- Nivel 12: Salva a presión
+- Nivel 20: Agua curativa
+- Nivel 26: Depurar
+- Nivel 26: Saturar
+- Nivel 26: Descarga de presión
+- Nivel 30: Licuar (exclusiva)
+- Nivel 31: Gelifracción
+- Nivel 36: Cavitación
+- Nivel 47: Lanza de hielo
+- Nivel 90: Helar
+#### Aprende por entrenamiento
+- Puño preciso
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Resguardo
+- Vapor abrasador
+- Consumir el vínculo
+
+---
+
+## 128. Undaria
+
+**Tipo:** Agua  
+**Categoría de poder:** Excepcional  
+**Descripción:** Espíritu acuático cuya forma de reposo recuerda a una mujer alta construida enteramente de agua. El rostro es liso, los brazos largos y una masa de corrientes cae desde la cabeza como cabello; desde la cintura hacia abajo la figura puede deshacerse en ola, remolino o corriente y reconstruirse después. Puede desplazar enormes cantidades de agua sin perder su propia cohesión. Puede concentrar agua en chorros, capas protectoras o impulsos breves; su control es más preciso cuanto más cerca está el líquido. No necesita respirar ni alimentarse de la misma manera que un animal, pero sí alterna periodos de actividad y reposo y muestra preferencias muy definidas por ciertos lugares.  
+**Tamaño:** 2–2,5 m de altura aparente, aunque puede estirar su cuerpo en corrientes más largas.  
+**Peso:** Indeterminado; su forma física es una corriente cohesionada más que un cuerpo de masa fija.  
+**Apoteósis:** **El agua no guarda aquello que ama.** Náyara y su invocador deben dejar marchar voluntariamente algo que aman y que realmente podrían retener. No basta con perderlo: deben ser ellos quienes permitan su partida y comprendan que dejar fluir algo no elimina el valor que tuvo.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 70 |
+| Ataque mágico | 220 |
+| Defensa | 150 |
+| Defensa mágica | 220 |
+| Velocidad | 140 |
+| Vitalidad | 1140 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Agua sanadora (Agua).** Aplica agua impregnada de magia sanadora que recupera Vitalidad de un aliado viable.
+
+**NV60 — poder mayor. Cuerpo elemental (Agua), pasiva.** Convierte la sustancia corporal en agua cohesionada y conserva su apariencia habitual. Recibe el 10% del daño de técnicas Físicas.
+
+**NV70 — transformación. Encarnación del agua.** Atraviesa huecos compatibles con su cohesión, se impulsa mediante corrientes y genera agua. Congelación, evaporación y dispersión condicionan su integridad. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +300%; Ataque mágico +700%; Defensa +300%; Defensa mágica +700%; Velocidad +300%; Vitalidad +700%.
+
+**Repertorio fijo equipado de la Encarnación:** Cuerpo elemental (Agua); Látigo de agua; Reflujo; Corriente envolvente.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Agua sanadora; Látigo de agua; Reflujo; Corriente envolvente. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 4: Chorro
+- Nivel 10: Ceder (exclusiva)
+- Nivel 13: Salva a presión
+- Nivel 22: Agua curativa
+- Nivel 24: Descarga de presión
+- Nivel 28: Depurar
+- Nivel 28: Saturar
+- Nivel 29: Gelifracción
+- Nivel 30: Licuar (exclusiva)
+- Nivel 35: Cavitación
+- Nivel 47: Lanza de hielo
+- Nivel 100: Helar
+- Al transfigurarse: Forma de ola (exclusiva)
+#### Aprende por entrenamiento
+- Puño preciso
+- Acelerar
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Resguardo
+- Vapor abrasador
+- Aceleración
+- Concentración intensa
+- Disrupción
+- Intimidar
+- Romper concentración
+- Consumir el vínculo
+
+---
+
+## 129. Talíade
+
+**Tipo:** Planta  
+**Categoría de poder:** Común  
+**Descripción:** Pequeño espíritu vegetal de figura humanoide, cuerpo estrecho de corteza flexible y extremidades delgadas semejantes a ramas jóvenes. El cabello está formado por hojas nuevas y los pies terminan en raíces cortas que puede introducir en el suelo cuando permanece quieto. Se esconde entre raíces cuando siente peligro. Las estructuras vegetales de su cuerpo responden a humedad, estación y estado emocional, ofreciendo señales visibles de salud y temperamento. Su anatomía no es del todo material: bordes, extremidades o rasgos pueden difuminarse cuando se altera, aunque conserva una identidad visual reconocible.  
+**Tamaño:** 0,5–0,9 m de altura aparente.  
+**Peso:** Variable, normalmente 12–25 kg.  
+**Transfiguración:** Nivel 19.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 45 |
+| Ataque mágico | 85 |
+| Defensa | 75 |
+| Defensa mágica | 95 |
+| Velocidad | 50 |
+| Vitalidad | 495 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Mairahda**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 4: Semilla acerada
+- Nivel 10: Arraigo (exclusiva)
+- Nivel 11: Lluvia de espinas
+- Nivel 16: Renovar
+- Nivel 24: Presa de raíces
+- Nivel 28: Drenar
+- Nivel 33: Fruto explosivo
+- Nivel 42: Lanza de espinas
+- Nivel 78: Florecer
+#### Aprende por entrenamiento
+- Puño preciso
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Resguardo
+- Polen urticante
+- Maraña
+
+---
+
+## 130. Dariad
+
+**Tipo:** Planta  
+**Categoría de poder:** Poco común  
+**Descripción:** Espíritu forestal de silueta humanoide alta y esbelta, formado por corteza flexible, fibras vegetales y pequeños brotes. Los dedos se prolongan como ramitas y de la cabeza cae una abundante cabellera de hojas que cambia con la estación. Puede orientar raíces y ramas cercanas sin necesidad de formar parte físicamente de ellas y aprovecha la luz como parte de su metabolismo. Los bordes del cuerpo pueden confundirse con la vegetación cuando permanece quieto.  
+**Tamaño:** 1,4–2 m de altura aparente.  
+**Peso:** Variable, normalmente 45–80 kg.  
+**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **La paciencia.** Dariad y su invocador deben afrontar una situación en la que su ánimo, deseo o preocupación los impulse a actuar, pero en la que intervenir antes de tiempo perjudicaría aquello que buscan conseguir. Ambos deben contener deliberadamente ese impulso y esperar el momento adecuado, comprendiendo que la paciencia no consiste en no querer actuar, sino en saber cuándo todavía no se debe hacerlo.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 50 |
+| Ataque mágico | 105 |
+| Defensa | 90 |
+| Defensa mágica | 105 |
+| Velocidad | 50 |
+| Vitalidad | 585 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Mairahda**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 4: Semilla acerada
+- Nivel 10: Arraigo (exclusiva)
+- Nivel 12: Lluvia de espinas
+- Nivel 16: Renovar
+- Nivel 19: Rebrotar
+- Nivel 26: Presa de raíces
+- Nivel 26: Maraña
+- Nivel 30: Aguardar (exclusiva)
+- Nivel 31: Drenar
+- Nivel 36: Fruto explosivo
+- Nivel 47: Lanza de espinas
+- Nivel 90: Florecer
+#### Aprende por entrenamiento
+- Puño preciso
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Resguardo
+- Látigo de lianas
+- Raíz de agarre
+- Polen urticante
+- Consumir el vínculo
+
+---
+
+## 131. Mairahda
+
+**Tipo:** Planta  
+**Categoría de poder:** Excepcional  
+**Descripción:** Gran entidad vegetal cuya figura parece literalmente un árbol antiguo que hubiese adquirido capacidad de caminar. Un tronco grueso forma torso y cabeza, grandes ramas funcionan como brazos y masas de raíces entrelazadas forman piernas capaces de levantarse del suelo; sobre la parte superior se extiende una verdadera copa de hojas y ramas. Su presencia acelera germinación, crecimiento y recuperación de otras formas vegetales. Las estructuras vegetales de su cuerpo responden a humedad, estación y estado emocional, ofreciendo señales visibles de salud y temperamento. No necesita respirar ni alimentarse de la misma manera que un animal, pero sí alterna periodos de actividad y reposo y muestra preferencias muy definidas por ciertos lugares.  
+**Tamaño:** 5–6 m de altura.  
+**Peso:** 4–7 t  
+**Apoteósis:** **La paciencia.** Dariad y su invocador deben afrontar una situación en la que su ánimo, deseo o preocupación los impulse a actuar, pero en la que intervenir antes de tiempo perjudicaría aquello que buscan conseguir. Ambos deben contener deliberadamente ese impulso y esperar el momento adecuado, comprendiendo que la paciencia no consiste en no querer actuar, sino en saber cuándo todavía no se debe hacerlo.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 100 |
+| Ataque mágico | 210 |
+| Defensa | 180 |
+| Defensa mágica | 220 |
+| Velocidad | 90 |
+| Vitalidad | 1170 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Prisión de espinas (Planta).** Hace brotar rápidamente raíces y enredaderas a partir de semillas que lleva consigo o de vegetación viable cercana. Las dirige alrededor de sus enemigos, cuyas extremidades quedan sujetas mientras las espinas penetran y desgarran. Puede formar amarres, cerrar pasos y establecer obstáculos vegetales con rapidez. En combate combina daño mágico de Planta y Enraizado en una misma técnica.
+
+**NV60 — poder mayor. Cuerpo elemental (Planta), pasiva.** Su sustancia se vuelve madera, fibras y raíces cohesionadas y conserva su apariencia habitual. Recibe el 10% del daño de técnicas Físicas.
+
+**NV70 — transformación. Encarnación vegetal.** Reorganiza sus fibras, se ancla mediante raíces y proyecta espinas o estructuras de vegetación viable. El agua, los nutrientes y la exposición al calor condicionan su integridad. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +300%; Ataque mágico +300%; Defensa +700%; Defensa mágica +700%; Velocidad +300%; Vitalidad +700%.
+
+**Repertorio fijo equipado de la Encarnación:** Cuerpo elemental (Planta); Impulso de raíces; Corteza reforzada; Bosque de espinas.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Prisión de espinas; Impulso de raíces; Corteza reforzada; Bosque de espinas. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 4: Semilla acerada
+- Nivel 10: Arraigo (exclusiva)
+- Nivel 13: Lluvia de espinas
+- Nivel 17: Renovar
+- Nivel 21: Rebrotar
+- Nivel 24: Maraña
+- Nivel 28: Presa de raíces
+- Nivel 29: Drenar
+- Nivel 30: Aguardar (exclusiva)
+- Nivel 35: Fruto explosivo
+- Nivel 47: Lanza de espinas
+- Nivel 100: Florecer
+- Al transfigurarse: Momento justo (exclusiva)
+#### Aprende por entrenamiento
+- Puño preciso
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Resguardo
+- Látigo de lianas
+- Raíz de agarre
+- Polen urticante
+- Concentración intensa
+- Disrupción
+- Intimidar
+- Romper concentración
+- Consumir el vínculo
+
+---
+
+## 132. Artelar
+
+**Tipo:** Tierra  
+**Categoría de poder:** Común  
+**Descripción:** Pequeña criatura terrestre semejante a una raya redondeada, de cuerpo plano, cabeza poco diferenciada y ojos situados cerca del borde superior. Dos grandes aletas delanteras funcionan como palas excavadoras y la cola corta termina en una estructura endurecida semejante a una pequeña pala. Vive justo bajo la superficie y nada por suelo blando como si fuese agua.  
+**Tamaño:** 0,5–1 m en su dimensión principal.  
+**Peso:** 15–30 kg  
+**Transfiguración:** Nivel 21.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 70 |
+| Ataque mágico | 55 |
+| Defensa | 90 |
+| Defensa mágica | 70 |
+| Velocidad | 65 |
+| Vitalidad | 455 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Tamegona**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Golpe de aleta
+- Nivel 8: Esquirla de cuarzo
+- Nivel 10: Aletazo de pala (exclusiva)
+- Nivel 15: Salva de esquirlas
+- Nivel 25: Fractura
+- Nivel 28: Maza de basalto
+- Nivel 32: Jabalina de hierro
+- Nivel 46: Bala de plata
+- Nivel 78: Prensa tectónica
+#### Aprende por entrenamiento
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Resguardo
+- Romper guardia
+- Granalla mineral
+
+---
+
+## 133. Litharra
+
+**Tipo:** Tierra  
+**Categoría de poder:** Poco común  
+**Descripción:** Gran criatura terrestre de cuerpo aplanado y alargado, cabeza en cuña y silueta general semejante a una raya que se desplazara bajo tierra. Posee cuatro aletas articuladas; las delanteras se han convertido en grandes cuchillas minerales, dos estructuras dorsales pétreas sobresalen del suelo al avanzar y la cola termina en un látigo segmentado. Fractura tierra compacta y roca mediante vibraciones antes de atravesarlas. La composición de sus placas y cuchillas conserva minerales del terreno en el que ha crecido.  
+**Tamaño:** 1,5–2,5 m en su dimensión principal.  
+**Peso:** 180–320 kg  
+**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **La piedra que encuentra el paso.** Litharra y su invocador deben enfrentarse a un obstáculo real que necesariamente tengan que salvar y que no pueda superarse mediante fuerza bruta. Deben comprender su estructura y encontrar una forma de atravesarlo, superarlo o abrirse paso trabajando con el terreno en lugar de imponerse ciegamente sobre él.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 80 |
+| Ataque mágico | 65 |
+| Defensa | 100 |
+| Defensa mágica | 75 |
+| Velocidad | 80 |
+| Vitalidad | 365 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Tamegona**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Golpe de aleta
+- Nivel 1: Aleta cortante
+- Nivel 6: Esquirla de cuarzo
+- Nivel 10: Aletazo de pala (exclusiva)
+- Nivel 14: Salva de esquirlas
+- Nivel 17: Granalla mineral
+- Nivel 26: Fractura
+- Nivel 28: Maza de basalto
+- Nivel 30: Cuchillas cruzadas (exclusiva)
+- Nivel 33: Jabalina de hierro
+- Nivel 90: Bala de plata
+- Nivel 90: Prensa tectónica
+#### Aprende por entrenamiento
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Resguardo
+- Romper guardia
+- Consumir el vínculo
+
+---
+
+## 134. Tamegona
+
+**Tipo:** Tierra  
+**Categoría de poder:** Excepcional  
+**Descripción:** Gran criatura de cuerpo ancho y aplanado, con la forma general de una manta recubierta por placas minerales. La cabeza apenas se diferencia del borde anterior, donde se sitúan los ojos, mientras cuatro grandes aletas articuladas se extienden a los lados y una cresta pétrea recorre el centro del dorso. Al desplazarse bajo tierra, esa cresta puede sobresalir como la aleta de una criatura marina. Sus cuatro aletas articuladas comprimen y aflojan el terreno a su alrededor, permitiéndole avanzar por arena, arcilla y roca fracturada como si atravesara un medio viscoso. No convierte continentes en líquido: modifica sólo una masa de terreno cercana a su cuerpo, suficiente para desplazarse con una fluidez desconcertante.  
+**Tamaño:** 16–22 m de largo y 18–24 m de envergadura mineral.  
+**Peso:** 45–75 t  
+**Apoteósis:** **La piedra que encuentra el paso.** Litharra y su invocador deben enfrentarse a un obstáculo real que necesariamente tengan que salvar y que no pueda superarse mediante fuerza bruta. Deben comprender su estructura y encontrar una forma de atravesarlo, superarlo o abrirse paso trabajando con el terreno en lugar de imponerse ciegamente sobre él.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 170 |
+| Ataque mágico | 130 |
+| Defensa | 190 |
+| Defensa mágica | 130 |
+| Velocidad | 180 |
+| Vitalidad | 780 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Surf terrestre (Tierra, narrativa).** Eleva una losa de roca sobre terreno mineral y la desplaza a gran velocidad como una tabla, haciendo fluir el suelo bajo ella. Puede mantener el desplazamiento mientras su fuente esté disponible y conserve el control. En combate el movimiento ordinario sobre la losa acompaña su acción.
+
+**NV60 — poder mayor. Cuerpo elemental (Tierra), pasiva.** Su cuerpo se compone de roca y tierra cohesionadas y conserva su apariencia habitual. Recibe el 10% del daño de técnicas Físicas.
+
+**NV70 — transformación. Encarnación terrestre.** Domina el movimiento de placas minerales, crea plataformas móviles y proyecta roca mediante su magia. Mantiene el surf terrestre y puede modificar la plataforma durante el desplazamiento. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +700%; Ataque mágico +300%; Defensa +700%; Defensa mágica +300%; Velocidad +300%; Vitalidad +700%.
+
+**Repertorio fijo equipado de la Encarnación:** Cuerpo elemental (Tierra); Deslizamiento terrestre; Coraza mineral; Salva de roca.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Deslizamiento terrestre; Coraza mineral; Salva de roca. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Golpe de aleta
+- Nivel 1: Aleta cortante
+- Nivel 1: Impacto acorazado
+- Nivel 9: Esquirla de cuarzo
+- Nivel 10: Aletazo de pala (exclusiva)
+- Nivel 18: Granalla mineral
+- Nivel 18: Salva de esquirlas
+- Nivel 29: Fractura
+- Nivel 30: Cuchillas cruzadas (exclusiva)
+- Nivel 31: Maza de basalto
+- Nivel 34: Jabalina de hierro
+- Nivel 52: Bala de plata
+- Nivel 76: Prensa tectónica
+- Nivel 82: Terremoto
+- Nivel 100: Avalancha
+- Al transfigurarse: Marea mineral (exclusiva)
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Resguardo
+- Romper guardia
+- Aceleración
+- Afilar
+- Disrupción
+- Fortificar
+- Intimidar
+- Quebrar postura
+- Consumir el vínculo
+
+---
+
+## 135. Filsin
+
+**Tipo:** Aire  
+**Categoría de poder:** Común  
+**Descripción:** Pequeño espíritu formado alrededor de un núcleo fusiforme de polvo suspendido, con una cabeza apenas diferenciada, dos corrientes laterales que funcionan como brazos y una cola de aire en espiral. Nunca toca voluntariamente el suelo y los bordes del cuerpo se deshacen y recomponen mientras se mueve. Las corrientes que genera favorecen velocidad y maniobra antes que fuerza bruta.  
+**Tamaño:** 0,5–0,9 m de altura aparente.  
+**Peso:** Indeterminado; está compuesto principalmente por aire y partículas suspendidas.  
+**Transfiguración:** Nivel 18.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 35 |
+| Ataque mágico | 80 |
+| Defensa | 40 |
+| Defensa mágica | 70 |
+| Velocidad | 125 |
+| Vitalidad | 385 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Anemarca**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 4: Ráfaga
+- Nivel 10: Sin inercia (exclusiva)
+- Nivel 11: Cortes de viento
+- Nivel 23: Desorientar
+- Nivel 24: Corrientes cambiantes
+- Nivel 28: Hoja de viento
+- Nivel 42: Vendaval cortante
+- Nivel 78: Tornado
+#### Aprende por entrenamiento
+- Puño preciso
+- Acelerar
+- Desconcentrar
+- Endurecer
+- Enfado
+- Frenar
+- Onda sónica
+- Turbulencia
+
+---
+
+## 136. Foceri
+
+**Tipo:** Aire  
+**Categoría de poder:** Poco común  
+**Descripción:** Espíritu de silueta vagamente humanoide y muy estilizada, con cabeza sin rostro y torso estrecho. A ambos lados se forman dos grandes remolinos que ocupan la posición de alas sin llegar a convertirse en estructuras sólidas; al desplazarse, brazos, torso y esas falsas alas pueden deshacerse y recomponerse. Su afinidad con el aire reduce el esfuerzo de cualquier cambio de dirección y le permite sentir variaciones atmosféricas con gran sensibilidad.  
+**Tamaño:** 1,4–2 m de altura aparente.  
+**Peso:** Indeterminado; no mantiene una masa corporal estable.  
+**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **Contra el viento.** Foceri y su invocador deben atravesar un periodo de circunstancias persistentemente adversas en el que todo parezca empujarlos en dirección contraria a su objetivo. No deben esperar a que las condiciones mejoren ni abandonar el rumbo por resultar más difícil; deben aprender a avanzar dentro de la adversidad, aceptando retrocesos sin permitir que las circunstancias decidan hacia dónde van.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 40 |
+| Ataque mágico | 95 |
+| Defensa | 45 |
+| Defensa mágica | 80 |
+| Velocidad | 140 |
+| Vitalidad | 470 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Anemarca**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 4: Ráfaga
+- Nivel 10: Sin inercia (exclusiva)
+- Nivel 12: Cortes de viento
+- Nivel 25: Desorientar
+- Nivel 26: Corrientes cambiantes
+- Nivel 30: Retorno (exclusiva)
+- Nivel 31: Hoja de viento
+- Nivel 47: Vendaval cortante
+- Nivel 90: Tornado
+#### Aprende por entrenamiento
+- Puño preciso
+- Acelerar
+- Canalizar
+- Desconcentrar
+- Endurecer
+- Enfado
+- Frenar
+- Onda sónica
+- Turbulencia
+- Consumir el vínculo
+- Estela
+- Velocidad invertida
+
+---
+
+## 137. Anemarca
+
+**Tipo:** Aire  
+**Categoría de poder:** Excepcional  
+**Descripción:** Espíritu mayor del aire cuyo cuerpo está formado por corrientes en rotación continua. Su silueta recuerda a una figura humanoide de cabeza diferenciada y torso ancho, estrechado hacia la cintura. Cada uno de sus dos brazos es un remolino alargado que puede curvarse, extenderse o contraerse independientemente; sus extremos se abren en espirales más pequeñas sin manos anatómicas permanentes. Carece de piernas y pies. La parte inferior del torso se prolonga en un gran vórtice vertical que se estrecha progresivamente hacia el suelo, de modo que toda la criatura recuerda a un tornado que ha adquirido una mitad superior humana. El aire que la compone es translúcido, y son el polvo, las hojas y otras partículas suspendidas los que revelan el sentido y la velocidad de cada corriente. No necesita apoyar el cuerpo en el terreno ni dar pasos: se desplaza trasladando y reorientando el vórtice inferior y variando la presión de sus corrientes. Puede alterar el aire en un radio amplio, aunque su control más preciso se concentra cerca de su cuerpo, donde desvía proyectiles y cambia de dirección sin inercia aparente. Percibe el entorno a través de las variaciones de presión y del movimiento del aire. Cuando se enfurece, los contornos humanoides pueden perderse temporalmente dentro del vendaval.  
+**Tamaño:** 2,5–3 m de altura aparente; el vendaval que lo rodea puede ocupar varias decenas de metros.  
+**Peso:** Indeterminado; el cuerpo visible es sólo el núcleo de un sistema de corrientes.  
+**Apoteósis:** **Contra el viento.** Foceri y su invocador deben atravesar un periodo de circunstancias persistentemente adversas en el que todo parezca empujarlos en dirección contraria a su objetivo. No deben esperar a que las condiciones mejoren ni abandonar el rumbo por resultar más difícil; deben aprender a avanzar dentro de la adversidad, aceptando retrocesos sin permitir que las circunstancias decidan hacia dónde van.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 75 |
+| Ataque mágico | 190 |
+| Defensa | 85 |
+| Defensa mágica | 150 |
+| Velocidad | 300 |
+| Vitalidad | 965 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Paso aéreo (Aire).** Crea bajo sus pies corrientes de aire comprimido que actúan como puntos de apoyo. Puede caminar por el aire, subir mediante pasos sucesivos, saltar desde una corriente a otra e impulsarse en distintas direcciones. Mantiene cada apoyo mientras lo pisa y crea el siguiente con su movimiento, de modo que puede recorrer espacios elevados mientras conserva el control. En combate el desplazamiento decisivo utiliza la técnica Paso aéreo, que concede Esquiva con 100% de probabilidad de éxito.
+
+**NV60 — poder mayor. Cuerpo elemental (Aire), pasiva.** Convierte su sustancia corporal en aire cohesionado y conserva su apariencia habitual. Recibe el 10% del daño de técnicas Físicas.
+
+**NV70 — transformación. Encarnación del aire.** Se sostiene y desplaza mediante corrientes propias, modifica trayectorias externas y dirige ráfagas. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +300%; Ataque mágico +700%; Defensa +300%; Defensa mágica +700%; Velocidad +700%; Vitalidad +300%.
+
+**Repertorio fijo equipado de la Encarnación:** Cuerpo elemental (Aire); Cuchilla de viento; Quiebro de viento; Viento a favor.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Paso aéreo; Cuchilla de viento; Quiebro de viento; Viento a favor. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 4: Ráfaga
+- Nivel 10: Sin inercia (exclusiva)
+- Nivel 13: Cortes de viento
+- Nivel 24: Corrientes cambiantes
+- Nivel 24: Turbulencia
+- Nivel 27: Desorientar
+- Nivel 29: Hoja de viento
+- Nivel 30: Retorno (exclusiva)
+- Nivel 47: Vendaval cortante
+- Nivel 100: Tornado
+- Al transfigurarse: Cizalla (exclusiva)
+#### Aprende por entrenamiento
+- Puño preciso
+- Acelerar
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Frenar
+- Resguardo
+- Onda sónica
+- Aceleración
+- Concentración intensa
+- Desestabilizar
+- Disrupción
+- Impulso mágico
+- Intimidar
+- Romper concentración
+- Consumir el vínculo
+- Estela
+- Velocidad invertida
+
+---
+
+## 138. Cistra
+
+**Tipo:** Rayo  
+**Categoría de poder:** Común  
+**Descripción:** Pequeño felino de cuerpo compacto, patas ligeras, orejas triangulares y cola larga. El pelaje se mantiene permanentemente algo erizado por la electricidad acumulada y cada salto hace que los pelos del lomo se separen todavía más antes de producir un pequeño chasquido. Puede conducir descargas por superficies húmedas o minerales, pero evita desperdiciar energía y reserva los arcos mayores para situaciones de peligro. Utiliza cola, orejas y postura para comunicarse con gran claridad, y forma vínculos intensos aunque no siempre obedientes.  
+**Tamaño:** 0,5–0,8 m de largo.  
+**Peso:** 8–14 kg  
+**Transfiguración:** Nivel 20.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 70 |
+| Ataque mágico | 80 |
+| Defensa | 45 |
+| Defensa mágica | 45 |
+| Velocidad | 110 |
+| Vitalidad | 360 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Vajrakar**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Arañazo
+- Nivel 1: Mordisco
+- Nivel 1: Coletazo
+- Nivel 1: Embestida
+- Nivel 1: Patada
+- Nivel 6: Chispa
+- Nivel 10: Salto estático (exclusiva)
+- Nivel 12: Cadena de chispas
+- Nivel 22: Calambre
+- Nivel 26: Carga excesiva
+- Nivel 29: Relámpago
+- Nivel 43: Lanza de plasma
+- Nivel 78: Rayo
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Desconcentrar
+- Enfado
+- Frenar
+- Romper guardia
+- Arco eléctrico
+- Garra de tormenta
+- Salto de voltaje
+
+---
+
+## 139. Raigral
+
+**Tipo:** Rayo  
+**Categoría de poder:** Poco común  
+**Descripción:** Gran felino musculoso de cabeza estrecha, patas potentes y cuerpo construido para aceleraciones bruscas. Del cuello, hombros y lomo nacen largas púas rígidas y conductoras que se separan entre sí cuando acumula electricidad, formando una silueta espinosa alrededor del cuerpo. Sus movimientos son tan rápidos que suelen percibirse antes sus descargas que su cuerpo. Acumula carga en tejidos especializados y la libera en pulsos controlados; la electricidad suele anunciarse mediante olor a ozono, pelo erizado o pequeños chasquidos. Combina curiosidad, territorialidad y una marcada preferencia por observar antes de actuar; incluso los ejemplares grandes conservan movimientos silenciosos.  
+**Tamaño:** 1,5–2,2 m de largo.  
+**Peso:** 60–100 kg  
+**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **El rayo no puede cambiar de idea a mitad del cielo.** Raigral y su invocador deben tomar juntos una decisión importante con información incompleta y sin tiempo para garantizar que sea correcta. Deben actuar sin vacilar a mitad del movimiento y aceptar después todas sus consecuencias, incluso si se equivocaron.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 80 |
+| Ataque mágico | 95 |
+| Defensa | 50 |
+| Defensa mágica | 50 |
+| Velocidad | 125 |
+| Vitalidad | 445 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Vajrakar**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Arañazo
+- Nivel 1: Ráfaga de zarpazos
+- Nivel 1: Mordisco
+- Nivel 1: Coletazo
+- Nivel 1: Embestida
+- Nivel 1: Patada
+- Nivel 1: Desgarrar
+- Nivel 1: Zarpazo
+- Nivel 1: Mordisco de presa
+- Nivel 6: Chispa
+- Nivel 10: Salto estático (exclusiva)
+- Nivel 14: Cadena de chispas
+- Nivel 23: Calambre
+- Nivel 28: Carga excesiva
+- Nivel 28: Salto de voltaje
+- Nivel 30: Púas cargadas (exclusiva)
+- Nivel 33: Relámpago
+- Nivel 49: Lanza de plasma
+- Nivel 90: Rayo
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Desconcentrar
+- Enfado
+- Frenar
+- Romper guardia
+- Arco eléctrico
+- Garra de tormenta
+- Consumir el vínculo
+
+---
+
+## 140. Vajrakar
+
+**Tipo:** Rayo  
+**Categoría de poder:** Excepcional  
+**Descripción:** Enorme tigre de cuerpo largo, cabeza ancha y extremidades delanteras desproporcionadamente musculosas respecto a unos cuartos traseros más ligeros. La potencia se concentra en pecho, hombros y patas anteriores, dándole una silueta inclinada hacia delante. Su pelaje está recorrido por bandas oscuras entre las que nacen largos filamentos conductores que producen arcos eléctricos, y una cola pesada ayuda a equilibrar las cargas y los cambios violentos de dirección. Las descargas recorren continuamente su cuerpo incluso cuando está en reposo. Puede conducir descargas por superficies húmedas o minerales, pero evita desperdiciar energía y reserva los arcos mayores para situaciones de peligro. En libertad desarrolla rutinas territoriales muy marcadas y suele reaccionar de manera distinta ante amenazas, alimento y criaturas conocidas.  
+**Tamaño:** 3,5–4,5 m de largo.  
+**Peso:** 350–550 kg  
+**Apoteósis:** **El rayo no puede cambiar de idea a mitad del cielo.** Raigral y su invocador deben tomar juntos una decisión importante con información incompleta y sin tiempo para garantizar que sea correcta. Deben actuar sin vacilar a mitad del movimiento y aceptar después todas sus consecuencias, incluso si se equivocaron.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 160 |
+| Ataque mágico | 195 |
+| Defensa | 95 |
+| Defensa mágica | 100 |
+| Velocidad | 250 |
+| Vitalidad | 910 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Instante dilatado (Rayo).** Acelera extraordinariamente la percepción, el pensamiento y la respuesta nerviosa. El entorno parece avanzar a cámara lenta: puede distinguir movimientos, trayectorias y gestos que habitualmente pasarían inadvertidos, y dispone de una sensación de tiempo prolongado para decidir cómo responder. El tiempo exterior conserva su ritmo y el cuerpo responde de acuerdo con su capacidad física. En combate mejora temporalmente la Precisión y aumenta la Velocidad.
+
+**NV60 — poder mayor. Cuerpo elemental (Rayo), pasiva.** Su sustancia se convierte en electricidad cohesionada y conserva su apariencia habitual. Recibe el 10% del daño de técnicas Físicas.
+
+**NV70 — transformación. Encarnación del rayo.** Recorre trayectorias conductoras o aire ionizado y proyecta descargas dirigidas. La puesta a tierra y el aislamiento condicionan las rutas. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +300%; Ataque mágico +700%; Defensa +300%; Defensa mágica +300%; Velocidad +700%; Vitalidad +700%.
+
+**Repertorio fijo equipado de la Encarnación:** Cuerpo elemental (Rayo); Respuesta nerviosa; Percepción acelerada; Arco conductor.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Instante dilatado; Respuesta nerviosa; Percepción acelerada; Arco conductor. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Arañazo
+- Nivel 1: Ráfaga de zarpazos
+- Nivel 1: Mordisco
+- Nivel 1: Coletazo
+- Nivel 1: Embestida
+- Nivel 1: Patada
+- Nivel 1: Desgarrar
+- Nivel 1: Zarpazo
+- Nivel 1: Mordisco de presa
+- Nivel 1: Patadón
+- Nivel 1: Embestida pesada
+- Nivel 1: Garra brutal
+- Nivel 1: Mordida brutal
+- Nivel 6: Chispa
+- Nivel 10: Salto estático (exclusiva)
+- Nivel 15: Cadena de chispas
+- Nivel 22: Garra de tormenta
+- Nivel 25: Calambre
+- Nivel 26: Carga excesiva
+- Nivel 26: Salto de voltaje
+- Nivel 30: Púas cargadas (exclusiva)
+- Nivel 31: Relámpago
+- Nivel 49: Lanza de plasma
+- Nivel 100: Rayo
+- Al transfigurarse: Asalto del rayo (exclusiva)
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Frenar
+- Resguardo
+- Romper guardia
+- Arco eléctrico
+- Aceleración
+- Afilar
+- Concentración intensa
+- Desestabilizar
+- Disrupción
+- Intimidar
+- Consumir el vínculo
+
+---
+
+## 141. Aelio
+
+**Tipo:** Luz  
+**Categoría de poder:** Común  
+**Descripción:** Pequeño espíritu luminoso de cuerpo blanco y flotante, con una silueta redondeada que se estrecha hacia abajo hasta desaparecer sin formar piernas. Posee dos pequeños brazos y un rostro apenas definido, mientras una corona de partículas luminosas orbita permanentemente alrededor de la cabeza. La luz que produce puede ser cálida, fría o cegadora según su intención, y suele concentrarse en piel, ojos, cuernos, plumas o estructuras especializadas. Su anatomía no es del todo material: bordes, extremidades o rasgos pueden difuminarse cuando se altera, aunque conserva una identidad visual reconocible.  
+**Tamaño:** 0,5–0,9 m de altura aparente.  
+**Peso:** Indeterminado; su cuerpo es una manifestación luminosa semimaterial.  
+**Transfiguración:** Nivel 20.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 35 |
+| Ataque mágico | 95 |
+| Defensa | 55 |
+| Defensa mágica | 105 |
+| Velocidad | 60 |
+| Vitalidad | 510 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Parohim**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 4: Haz de luz
+- Nivel 10: Corona de motas (exclusiva)
+- Nivel 11: Salva radiante
+- Nivel 24: Centelleo
+- Nivel 26: Corte espiritual
+- Nivel 33: Orbe del alba
+- Nivel 42: Lanza prismática
+- Nivel 78: Columna sagrada
+#### Aprende por entrenamiento
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Resguardo
+- Purificar
+- Recomponer
+- Oleada sagrada
+- Rayo purificador
+
+---
+
+## 142. Lefaries
+
+**Tipo:** Luz  
+**Categoría de poder:** Poco común  
+**Descripción:** Espíritu alto y extremadamente esbelto, con un cuerpo central alargado, largos brazos y una parte inferior que nunca llega a tocar el suelo. Varios velos de luz flotan alrededor de él y atraviesan parcialmente la figura, ocultando alternativamente rostro, torso y extremidades. Carece de alas, pero nunca toca el suelo. Puede condensar luminosidad en destellos, halos o haces breves, y muchos individuos utilizan esa capacidad también para comunicación. Su forma responde parcialmente a su estado emocional, de modo que calma, miedo o hostilidad pueden percibirse antes de que actúe.  
+**Tamaño:** 1,4–2 m de altura aparente.  
+**Peso:** Indeterminado; su masa física no permanece constante.  
+**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **La luz no elige qué merece mostrar.** Lefaries y su invocador deben revelar voluntariamente una verdad que podrían mantener oculta y cuya revelación tenga un coste real para ellos. Parohim nace cuando aceptan que la luz verdadera también muestra aquello que preferirían mantener en sombra.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 40 |
+| Ataque mágico | 115 |
+| Defensa | 60 |
+| Defensa mágica | 120 |
+| Velocidad | 65 |
+| Vitalidad | 540 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Parohim**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 4: Haz de luz
+- Nivel 10: Corona de motas (exclusiva)
+- Nivel 12: Salva radiante
+- Nivel 20: Recomponer
+- Nivel 26: Centelleo
+- Nivel 26: Rayo purificador
+- Nivel 27: Corte espiritual
+- Nivel 30: Velo luminoso (exclusiva)
+- Nivel 31: Purificar
+- Nivel 36: Orbe del alba
+- Nivel 47: Lanza prismática
+- Nivel 54: Sacramento
+- Nivel 90: Columna sagrada
+#### Aprende por entrenamiento
+- Puño preciso
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Resguardo
+- Oleada sagrada
+- Consumir el vínculo
+
+---
+
+## 143. Parohim
+
+**Tipo:** Luz  
+**Categoría de poder:** Excepcional  
+**Descripción:** Entidad luminosa organizada alrededor de un núcleo vertical muy estrecho cuya verdadera anatomía resulta difícil de distinguir. A su alrededor orbitan varios círculos, velos y decenas de puntos de luz a distintas distancias, de modo que nunca está claro qué parte constituye el cuerpo y qué parte es una manifestación de su poder. Algunas religiones consideran su contemplación una experiencia sagrada. Su presencia altera sombras y reflejos próximos sin convertir el entorno entero en pleno día; el efecto permanece claramente centrado en la criatura. Su forma responde parcialmente a su estado emocional, de modo que calma, miedo o hostilidad pueden percibirse antes de que actúe.  
+**Tamaño:** 2–3 m de diámetro aparente contando sus anillos luminosos.  
+**Peso:** Indeterminado; los anillos y velos visibles no corresponden a materia convencional.  
+**Apoteósis:** **La luz no elige qué merece mostrar.** Lefaries y su invocador deben revelar voluntariamente una verdad que podrían mantener oculta y cuya revelación tenga un coste real para ellos. Parohim nace cuando aceptan que la luz verdadera también muestra aquello que preferirían mantener en sombra.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 70 |
+| Ataque mágico | 230 |
+| Defensa | 120 |
+| Defensa mágica | 240 |
+| Velocidad | 140 |
+| Vitalidad | 1085 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Visión verdadera (Luz, narrativa).** Percibe patrones mágicos, ilusiones y alteraciones perceptivas dentro de su línea de percepción. Reconoce también la mentira deliberada en las afirmaciones que escucha y comprende de una persona presente: percibe la discrepancia entre lo que esa persona afirma y aquello que ella misma cree cierto. La interpretación de patrones mágicos y la reconstrucción de los hechos dependen del conocimiento y las pruebas del usuario. La facultad puede sustentar investigaciones, interrogatorios, procesos judiciales, comprobaciones de testimonios y tradiciones inquisitoriales; su alcance corresponde a las declaraciones percibidas y a la intención consciente de quien las formula.
+
+**NV60 — poder mayor. Cuerpo elemental (Luz), pasiva.** Su sustancia se convierte en luz cohesionada y conserva su apariencia habitual. Recibe el 10% del daño de técnicas Físicas.
+
+**NV70 — transformación. Encarnación de la luz.** Se desplaza a través de medios transparentes y aberturas con salida, se traslada instantáneamente a puntos visibles mediante Teletransporte, proyecta luz concentrada y mantiene su percepción clarificadora. La materia opaca delimita su trayectoria. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +300%; Ataque mágico +700%; Defensa +300%; Defensa mágica +700%; Velocidad +300%; Vitalidad +700%.
+
+**Repertorio fijo equipado de la Encarnación:** Cuerpo elemental (Luz); Teletransporte; Pilar de luz; Luz interior.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Teletransporte; Pilar de luz; Luz interior. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 4: Haz de luz
+- Nivel 10: Corona de motas (exclusiva)
+- Nivel 13: Salva radiante
+- Nivel 22: Recomponer
+- Nivel 24: Centelleo
+- Nivel 24: Rayo purificador
+- Nivel 30: Corte espiritual
+- Nivel 30: Velo luminoso (exclusiva)
+- Nivel 34: Purificar
+- Nivel 35: Orbe del alba
+- Nivel 47: Lanza prismática
+- Nivel 60: Sacramento
+- Nivel 100: Columna sagrada
+- Al transfigurarse: Revelar (exclusiva)
+#### Aprende por entrenamiento
+- Puño preciso
+- Acelerar
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Resguardo
+- Oleada sagrada
+- Aceleración
+- Concentración intensa
+- Disrupción
+- Intimidar
+- Romper concentración
+- Consumir el vínculo
+- Zona antimagia
+- Anular prioridad
+
+---
+
+## 144. Sargot
+
+**Tipo:** Oscuro  
+**Categoría de poder:** Común  
+**Descripción:** Pequeño humanoide nocturno de espalda encorvada, piernas cortas, brazos largos y manos de dedos finos. Posee enormes orejas, ojos pequeños y una boca demasiado ancha para el rostro, llena de numerosos dientes estrechos que permanecen visibles incluso cuando la mantiene cerrada. Inteligente, cobarde y extraordinariamente oportunista. Puede apagar reflejos y distorsionar contornos a corta distancia, una ventaja que utiliza tanto para cazar como para evitar conflictos. Su anatomía no es del todo material: bordes, extremidades o rasgos pueden difuminarse cuando se altera, aunque conserva una identidad visual reconocible.  
+**Tamaño:** 0,5–0,9 m de altura aparente.  
+**Peso:** 20–35 kg  
+**Transfiguración:** Nivel 18.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 65 |
+| Ataque mágico | 65 |
+| Defensa | 50 |
+| Defensa mágica | 60 |
+| Velocidad | 110 |
+| Vitalidad | 340 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Amra**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Mordisco
+- Nivel 1: Puñetazo
+- Nivel 1: Patada
+- Nivel 6: Saeta umbría
+- Nivel 10: Aprovechar hueco (exclusiva)
+- Nivel 12: Salva de saetas
+- Nivel 26: Corte de vínculo
+- Nivel 29: Drenar vida
+- Nivel 34: Calavera maldita
+- Nivel 43: Mal de ojo
+- Nivel 78: Hueste espectral
+#### Aprende por entrenamiento
+- Puño preciso
+- Acelerar
+- Canalizar
+- Desconcentrar
+- Enfado
+- Frenar
+- Romper guardia
+- Absorber vida
+- Ectoplasma corrosivo
+- Desgarro maldito
+- Desvanecerse
+- Pisar la sombra
+
+---
+
+## 145. Sedopan
+
+**Tipo:** Oscuro  
+**Categoría de poder:** Poco común  
+**Descripción:** Humanoide encorvado de brazos excesivamente largos, piernas cortas y arqueadas, enormes orejas y una mandíbula estrecha llena de dientes. La piel oscura se pega al cuerpo y acentúa unas proporciones deliberadamente incómodas de observar. Aprende a proyectar miedo y confusión y disfruta especialmente asustando a su propio invocador: a través del Vínculo busca recuerdos, asociaciones e inseguridades hasta encontrar aquello que provoca un miedo auténtico y aprende a darle forma. Con el tiempo puede convertir la convivencia en una sucesión de terrores cada vez más íntimos. Las sombras cercanas parecen adherirse a sus movimientos y vuelven todavía más difícil seguir la silueta con poca luz.  
+**Tamaño:** 1,5–2,5 m en su dimensión principal.  
+**Peso:** 90–160 kg  
+**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **Cuando ya no queda ningún miedo detrás.** Sedopan busca dentro de su invocador sus miedos más profundos y disfruta dándoles forma. El invocador debe enfrentarlos sucesivamente hasta que ninguno pueda gobernar sus decisiones. Cuando Sedopan ya no encuentra en él un miedo capaz de hacerlo retroceder, deja de necesitar darle forma al terror y surge la oscuridad pura de Amra.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 75 |
+| Ataque mágico | 85 |
+| Defensa | 60 |
+| Defensa mágica | 70 |
+| Velocidad | 110 |
+| Vitalidad | 405 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Amra**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Mordisco
+- Nivel 1: Puñetazo
+- Nivel 1: Patada
+- Nivel 1: Gancho ascendente
+- Nivel 6: Saeta umbría
+- Nivel 10: Aprovechar hueco (exclusiva)
+- Nivel 14: Salva de saetas
+- Nivel 28: Corte de vínculo
+- Nivel 28: Desvanecerse
+- Nivel 30: Tu miedo (exclusiva)
+- Nivel 33: Drenar vida
+- Nivel 38: Calavera maldita
+- Nivel 49: Mal de ojo
+- Nivel 90: Hueste espectral
+#### Aprende por entrenamiento
+- Puño preciso
+- Acelerar
+- Canalizar
+- Desconcentrar
+- Enfado
+- Frenar
+- Romper guardia
+- Pacto de sangre
+- Absorber vida
+- Ectoplasma corrosivo
+- Desgarro maldito
+- Pisar la sombra
+- Consumir el vínculo
+- Anular prioridad
+
+---
+
+## 146. Amra
+
+**Tipo:** Oscuro  
+**Categoría de poder:** Excepcional  
+**Descripción:** Espíritu de oscuridad cuya configuración basal recuerda a una figura humanoide extremadamente alta y delgada, con tronco estrecho, dos piernas largas y brazos y dedos desproporcionados. Su superficie es negra, lisa y carente de detalles, como un volumen al que la luz no consigue dar relieve. La cabeza, alargada, carece de ojos, boca y otras facciones permanentes. Cuando percibe miedo en quienes lo rodean, su anatomía puede deformarse: desarrolla mandíbulas, extremidades adicionales, dientes, garras o proporciones que evocan aquello que provoca terror en quien lo contempla. Estas configuraciones no son órganos permanentes y, una vez cesa el estímulo, recupera su silueta habitual. Su afinidad oscura amortigua la luz, el contraste y la percepción de sus bordes. A diferencia de Lacumbra, no necesita ocultar constantemente su presencia: puede exponerse deliberadamente y observar las reacciones que suscita, adaptando su apariencia al miedo que percibe.  
+**Tamaño:** 2–2,5 m de altura aparente, aunque su silueta puede deformarse.  
+**Peso:** Indeterminado; su silueta no conserva una anatomía ni una masa constantes.  
+**Apoteósis:** **Cuando ya no queda ningún miedo detrás.** Sedopan busca dentro de su invocador sus miedos más profundos y disfruta dándoles forma. El invocador debe enfrentarlos sucesivamente hasta que ninguno pueda gobernar sus decisiones. Cuando Sedopan ya no encuentra en él un miedo capaz de hacerlo retroceder, deja de necesitar darle forma al terror y surge la oscuridad pura de Amra.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 130 |
+| Ataque mágico | 220 |
+| Defensa | 105 |
+| Defensa mágica | 155 |
+| Velocidad | 190 |
+| Vitalidad | 870 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Paso Umbrío (Oscuridad).** Salta instantáneamente entre dos sombras visibles con espacio libre. El traslado personal se repite a voluntad; en combate cada salto que otorgue ventaja utiliza esta técnica equipada, que concede Esquiva con 100% de probabilidad de éxito.
+
+**NV60 — poder mayor. Cuerpo elemental (Oscuridad), pasiva.** Su sustancia se convierte en oscuridad cohesionada y conserva su apariencia habitual. Recibe el 10% del daño de técnicas Físicas.
+
+**NV70 — transformación. Encarnación de la oscuridad.** Se dispersa y recompone en penumbra, atraviesa aberturas oscuras compatibles con su cohesión, concentra sombras para reforzar sus defensas y comprime la oscuridad en proyectiles de presión gravitatoria y altera momentáneamente la atracción sobre su cuerpo para impulsarse. La iluminación intensa revela su contorno. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +300%; Ataque mágico +700%; Defensa +700%; Defensa mágica +700%; Velocidad +300%; Vitalidad +300%. El Paso Umbrío sigue disponible como técnica menor independiente del repertorio humano; no se añade a las tres técnicas de esta forma.
+
+**Repertorio fijo equipado de la Encarnación:** Cuerpo elemental (Oscuridad); Bala del vacío; Manto de oscuridad; Salto del vacío.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Paso Umbrío; Bala del vacío; Manto de oscuridad; Salto del vacío. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 4: Saeta umbría
+- Nivel 10: Aprovechar hueco (exclusiva)
+- Nivel 13: Salva de saetas
+- Nivel 24: Desvanecerse
+- Nivel 29: Drenar vida
+- Nivel 30: Tu miedo (exclusiva)
+- Nivel 31: Corte de vínculo
+- Nivel 35: Calavera maldita
+- Nivel 47: Mal de ojo
+- Nivel 100: Hueste espectral
+- Al transfigurarse: Forma del miedo (exclusiva)
+#### Aprende por entrenamiento
+- Puño preciso
+- Acelerar
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Frenar
+- Resguardo
+- Romper guardia
+- Pacto de sangre
+- Absorber vida
+- Ectoplasma corrosivo
+- Desgarro maldito
+- Pisar la sombra
+- Aceleración
+- Concentración intensa
+- Disrupción
+- Intimidar
+- Romper concentración
+- Consumir el vínculo
+
+---
+
+## 147. Pirarín
+
+**Tipo:** Fuego  
+**Categoría de poder:** Típica  
+**Descripción:** Ave ígnea juvenil de la línea de los fénix, de cuerpo pequeño pero perfectamente funcional y una cabeza ligeramente mayor de lo que exigirían sus proporciones adultas. El plumaje rojizo y anaranjado permanece caliente incluso en reposo, y las alas ya le permiten volar con solvencia, aunque sus maniobras son menos precisas y elegantes que las de sus formas posteriores. No es un polluelo indefenso: puede graduar su temperatura desde un calor confortable hasta ráfagas breves capaces de calcinar materiales secos. En libertad alterna vigilancia con estallidos de actividad y utiliza las plumas también para expresar su estado de ánimo.  
+**Tamaño:** 20–35 cm de cuerpo.  
+**Peso:** 250–500 g  
+**Transfiguración:** Nivel 18.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 35 |
+| Ataque mágico | 80 |
+| Defensa | 45 |
+| Defensa mágica | 55 |
+| Velocidad | 85 |
+| Vitalidad | 170 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Fényrax**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Picoteo frenético
+- Nivel 1: Picotazo
+- Nivel 1: Golpe de ala
+- Nivel 4: Llama
+- Nivel 7: Proyectil ígneo
+- Nivel 10: Pluma ígnea (exclusiva)
+- Nivel 11: Proyectiles ígneos
+- Nivel 14: Llamarada
+- Nivel 24: Paso de ceniza
+- Nivel 27: Prender
+- Nivel 78: Incinerar
+#### Aprende por entrenamiento
+- Desconcentrar
+- Endurecer
+- Enfado
+
+---
+
+## 148. Faresban
+
+**Tipo:** Fuego / Aire  
+**Categoría de poder:** Rara  
+**Descripción:** Fénix joven de silueta esbelta, pecho estrecho, alas largas y puntiagudas y cabeza relativamente pequeña. Su pico es casi recto y sólo se curva en el extremo, mientras una cola de plumas prolongadas se abre detrás del cuerpo durante el vuelo. El plumaje parece arder sin consumirse y aprovecha las corrientes térmicas para mantenerse suspendido, ascender o girar entre ceniza y remolinos. Controla diferencias de presión a corta distancia como una extensión de su propio movimiento y combina esa maniobrabilidad con ráfagas de calor.  
+**Tamaño:** 0,8–1,3 m de cuerpo y 1,5–2,5 m de envergadura.  
+**Peso:** 4,3–7,2 kg  
+**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **El renacer de las cenizas.** Faresban debe morir en combate y su cuerpo reducirse a cenizas. Su invocador debe permanecer junto a ellas y velar su muerte durante tres días completos, sin abandonar la vigilia. Al concluir el tercer día, Fényrax nace de las cenizas del Faresban muerto.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 60 |
+| Ataque mágico | 140 |
+| Defensa | 70 |
+| Defensa mágica | 90 |
+| Velocidad | 140 |
+| Vitalidad | 295 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Fényrax**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Picoteo frenético
+- Nivel 1: Picotazo
+- Nivel 1: Golpe de ala
+- Nivel 1: Taladrar
+- Nivel 4: Llama
+- Nivel 4: Ráfaga
+- Nivel 8: Proyectil ígneo
+- Nivel 10: Pluma ígnea (exclusiva)
+- Nivel 12: Cortes de viento
+- Nivel 12: Proyectiles ígneos
+- Nivel 16: Llamarada
+- Nivel 25: Desorientar
+- Nivel 25: Paso de ceniza
+- Nivel 29: Hoja de viento
+- Nivel 29: Prender
+- Nivel 30: Lágrimas de fénix (exclusiva)
+- Nivel 90: Incinerar
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Desconcentrar
+- Endurecer
+- Enfado
+- Onda sónica
+- Corrientes cambiantes
+- Turbulencia
+- Bola de fuego
+- Vendaval cortante
+- Consumir el vínculo
+- Estela
+
+---
+
+## 149. Fényrax
+
+**Tipo:** Fuego / Aire  
+**Categoría de poder:** Súper rara  
+**Descripción:** Ave de tamaño enorme, pecho poderoso, alas muy anchas y cola larga, perteneciente a la forma madura de la línea del fénix. Sus plumas presentan un efecto cromático muy particular: cuando reciben la luz de lleno parecen rojo-anaranjadas, mientras desde el reverso, la sombra o ciertos ángulos adquieren un brillo metálico de oro auténtico. En vuelo, el cambio continuo de orientación hace que alas y cola alternen entre llamaradas rojizas y superficies doradas. Cada batir combina fuego y viento, y su afinidad con el aire reduce el esfuerzo necesario para sostener un cuerpo tan grande. Los individuos vinculados conservan temperamentos muy personales pese a la solemnidad que suele atribuirles quien los observa.  
+**Tamaño:** 2,5–3 m de cuerpo y 6–7 m de envergadura.  
+**Peso:** 70–110 kg  
+**Apoteósis:** **El renacer de las cenizas.** Faresban debe morir en combate y su cuerpo reducirse a cenizas. Su invocador debe permanecer junto a ellas y velar su muerte durante tres días completos, sin abandonar la vigilia. Al concluir el tercer día, Fényrax nace de las cenizas del Faresban muerto.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 100 |
+| Ataque mágico | 220 |
+| Defensa | 120 |
+| Defensa mágica | 140 |
+| Velocidad | 170 |
+| Vitalidad | 400 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Onda ígnea (Fuego).** Proyecta una amplia corriente de aire abrasador que alcanza a todos los enemigos dentro de su alcance y puede Quemarlos.
+
+**NV60 — poder mayor. Renacimiento (Fuego, narrativa).** El Invocador retorna de su muerte real una única vez en toda su existencia, tres días después, junto a la mayor parte de sus cenizas. Fényrax debe figurar en la Preparación al morir; la facultad opera incluso si Fényrax está derrotado o muerto. El Vínculo se conserva excepcionalmente durante ese intervalo. La edad biológica se conserva; el retorno restaura el cuerpo vivo. La segunda vida constituye una oportunidad única del individuo.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Onda ígnea. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Picoteo frenético
+- Nivel 1: Picotazo
+- Nivel 1: Golpe de ala
+- Nivel 1: Taladrar
+- Nivel 1: Descenso aéreo
+- Nivel 4: Llama
+- Nivel 4: Ráfaga
+- Nivel 8: Proyectil ígneo
+- Nivel 10: Pluma ígnea (exclusiva)
+- Nivel 13: Cortes de viento
+- Nivel 13: Proyectiles ígneos
+- Nivel 17: Llamarada
+- Nivel 27: Desorientar
+- Nivel 27: Paso de ceniza
+- Nivel 30: Lágrimas de fénix (exclusiva)
+- Nivel 32: Hoja de viento
+- Nivel 32: Prender
+- Nivel 50: Incinerar
+- Nivel 50: Vendaval cortante
+- Nivel 100: Conflagración
+- Al transfigurarse: Canto final (exclusiva)
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Desconcentrar
+- Endurecer
+- Enfado
+- Onda sónica
+- Corrientes cambiantes
+- Turbulencia
+- Bola de fuego
+- Aceleración
+- Concentración intensa
+- Romper concentración
+- Tornado
+- Consumir el vínculo
+- Estela
+
+---
+
+## 150. Murlín
+
+**Tipo:** Agua  
+**Categoría de poder:** Típica  
+**Descripción:** Pequeño pez de cuerpo estrecho y oscuro, con ojos desproporcionadamente grandes adaptados a aguas donde apenas penetra la luz. Sus aletas son largas y finas, casi transparentes, y la coloración azul negruzca del cuerpo hace que desaparezca con facilidad cuando se aleja de la superficie. Suele desaparecer donde el agua se vuelve negra. Puede concentrar agua en chorros, capas protectoras o impulsos breves; su control es más preciso cuanto más cerca está el líquido. Los movimientos de aletas y cuerpo transmiten señales sutiles que otros ejemplares reconocen incluso a cierta distancia.  
+**Tamaño:** 20–40 cm de largo.  
+**Peso:** 243–405 g  
+**Transfiguración:** Nivel 19.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 30 |
+| Ataque mágico | 85 |
+| Defensa | 55 |
+| Defensa mágica | 80 |
+| Velocidad | 50 |
+| Vitalidad | 345 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Naugrima**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Coletazo
+- Nivel 1: Golpe de aleta
+- Nivel 4: Chorro
+- Nivel 10: Pulso abisal (exclusiva)
+- Nivel 11: Salva a presión
+- Nivel 22: Saturar
+- Nivel 24: Descarga de presión
+- Nivel 28: Gelifracción
+- Nivel 33: Cavitación
+- Nivel 78: Lanza de hielo
+#### Aprende por entrenamiento
+- Puño preciso
+- Desconcentrar
+- Endurecer
+- Enfado
+- Agua curativa
+- Depurar
+- Vapor abrasador
+- Cola de agua
+
+---
+
+## 151. Abisalia
+
+**Tipo:** Agua / Oscuro  
+**Categoría de poder:** Rara  
+**Descripción:** Gran pez de cuerpo alargado y oscuro, cabeza ancha y aplanada, grandes aletas laterales y una cola poderosa. Las escamas son mates y reflejan muy poca luz, lo que vuelve difícil distinguirlo en aguas turbias. Su afinidad acuática le permite concentrar agua en impulsos, capas protectoras o chorros cercanos al cuerpo y navegar por corrientes que otros animales apenas perciben. Prefiere zonas profundas o de visibilidad reducida y puede permanecer inmóvil antes de moverse con una aceleración repentina.  
+**Tamaño:** 1,5–2,5 m en su dimensión principal.  
+**Peso:** Variable, normalmente 30–70 kg.  
+**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **El monstruo que nunca llega.** Abisalia debe conseguir, junto con su invocador, que un adversario real abandone, huya o se rinda sin ser derrotado mediante daño directo, utilizando incertidumbre, presencia y miedo hasta que el enemigo tema más lo que podría ocurrir que lo que ya está ocurriendo.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 60 |
+| Ataque mágico | 150 |
+| Defensa | 90 |
+| Defensa mágica | 130 |
+| Velocidad | 70 |
+| Vitalidad | 580 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Naugrima**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Mordisco
+- Nivel 1: Coletazo
+- Nivel 1: Golpe de aleta
+- Nivel 4: Chorro
+- Nivel 4: Saeta umbría
+- Nivel 10: Pulso abisal (exclusiva)
+- Nivel 12: Salva a presión
+- Nivel 12: Salva de saetas
+- Nivel 20: Agua curativa
+- Nivel 26: Depurar
+- Nivel 26: Saturar
+- Nivel 27: Descarga de presión
+- Nivel 30: Acecho (exclusiva)
+- Nivel 32: Gelifracción
+- Nivel 34: Calavera maldita
+- Nivel 34: Cavitación
+- Nivel 90: Lanza de hielo
+#### Aprende por entrenamiento
+- Puño preciso
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Resguardo
+- Corte de vínculo
+- Pacto de sangre
+- Absorber vida
+- Ectoplasma corrosivo
+- Vapor abrasador
+- Cola de agua
+- Desgarro maldito
+- Desvanecerse
+- Pisar la sombra
+- Drenar vida
+- Mal de ojo
+- Consumir el vínculo
+
+---
+
+## 152. Naugrima
+
+**Tipo:** Agua / Oscuro  
+**Categoría de poder:** Súper rara  
+**Descripción:** Espíritu acuático oscuro de figura vagamente humanoide, formado por una mezcla de agua, lodo y penumbra. Posee un torso alargado y brazos largos, pero las piernas nunca llegan a definirse completamente y terminan fundiéndose con el agua bajo él. El rostro apenas tiene rasgos y puede borrarse todavía más cuando entra en aguas oscuras. Se manifiesta cerca de remansos, pozos y lugares de naufragio. Las sombras cercanas parecen adherirse a sus movimientos, y su presencia resulta más difícil de seguir cuanto menor es la iluminación ambiental. No necesita respirar ni alimentarse de la misma manera que un animal, pero sí alterna periodos de actividad y reposo y muestra preferencias muy definidas por ciertos lugares. Siente odio natural y recíproco hacia Maraviel, su contraparte.  
+**Tamaño:** 2–2,5 m de altura aparente cuando adopta forma humanoide.  
+**Peso:** Indeterminado; su cuerpo no mantiene una masa física estable.  
+**Apoteósis:** **El monstruo que nunca llega.** Abisalia debe conseguir, junto con su invocador, que un adversario real abandone, huya o se rinda sin ser derrotado mediante daño directo, utilizando incertidumbre, presencia y miedo hasta que el enemigo tema más lo que podría ocurrir que lo que ya está ocurriendo.
+
+**Contraparte — Maraviel (6):** Gran serpiente marina cuyo Vínculo se transforma al completar una ruta entre dos orillas. El conocimiento del trayecto se contrapone al temor ante lo que podría suceder. Siente un odio natural hacia Maraviel por representar su antítesis; el odio es mutuo.
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 95 |
+| Ataque mágico | 235 |
+| Defensa | 130 |
+| Defensa mágica | 170 |
+| Velocidad | 120 |
+| Vitalidad | 645 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Espejismo sensorial (Agua).** Cubre el campo con falsos contornos y movimientos, reduciendo la puntería enemiga.
+
+**NV60 — poder mayor. Ilusión sensorial (Agua, narrativa).** Construye escenas ilusorias que reproducen imágenes, voces, olores, temperaturas aparentes y sensaciones superficiales. La escena posee naturaleza perceptiva; contrastarla con sus efectos materiales permite descubrirla. Sus aplicaciones son tanto narrativas como de combate, donde las acciones regladas se resuelven mediante su técnica.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Espejismo sensorial. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Mordisco
+- Nivel 1: Coletazo
+- Nivel 1: Golpe de aleta
+- Nivel 4: Chorro
+- Nivel 4: Saeta umbría
+- Nivel 10: Pulso abisal (exclusiva)
+- Nivel 13: Salva a presión
+- Nivel 13: Salva de saetas
+- Nivel 15: Agua curativa
+- Nivel 21: Depurar
+- Nivel 28: Saturar
+- Nivel 30: Descarga de presión
+- Nivel 30: Acecho (exclusiva)
+- Nivel 35: Gelifracción
+- Nivel 38: Calavera maldita
+- Nivel 38: Cavitación
+- Nivel 50: Lanza de hielo
+- Nivel 50: Mal de ojo
+- Nivel 100: Helar
+- Al transfigurarse: Pavor abisal (exclusiva)
+#### Aprende por entrenamiento
+- Puño preciso
+- Acelerar
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Resguardo
+- Corte de vínculo
+- Pacto de sangre
+- Absorber vida
+- Ectoplasma corrosivo
+- Vapor abrasador
+- Cola de agua
+- Desgarro maldito
+- Desvanecerse
+- Pisar la sombra
+- Drenar vida
+- Concentración intensa
+- Disrupción
+- Intimidar
+- Romper concentración
+- Hueste espectral
+- Consumir el vínculo
+- Anular impulso
+
+---
+
+## 153. Gelarín
+
+**Tipo:** Agua  
+**Categoría de poder:** Típica  
+**Descripción:** Pequeña criatura acuática de aspecto quelonio, con un cuerpo bajo y redondeado protegido por un caparazón ovalado, ligeramente abombado, formado por placas córneas resistentes de tonalidades azul oscuro y grisáceas que crecen junto con el resto del organismo. Su cabeza es relativamente grande, con ojos expresivos y un hocico estrecho que termina en un pico duro, pronunciado y ligeramente curvado. Posee dos aletas anteriores anchas y musculosas, dos extremidades posteriores más pequeñas adaptadas a la natación y una cola corta. La piel es azulada, más clara alrededor del cuello y en la parte inferior del cuerpo.
+
+Gelarín presenta una afinidad particularmente desarrollada hacia la solidificación del agua. Puede generar pequeños cristales de hielo alrededor de su boca, sobre el caparazón o en el agua que lo rodea, concentrándolos posteriormente para proyectarlos. Es un nadador competente y en tierra se desplaza con movimientos cortos y pausados.
+
+Habita preferentemente en costas frías, lagos de montaña, ríos de aguas claras y regiones donde la temperatura del agua permanece relativamente baja. Suele mostrar un temperamento tranquilo y curioso. Cuando se siente amenazado recoge las extremidades bajo el caparazón y puede reforzar temporalmente su superficie mediante una fina capa de hielo.
+
+**Tamaño:** 45–65 cm de longitud total.  
+**Peso:** 12–25 kg  
+**Transfiguración:** Nivel 18.
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 40 |
+| Ataque mágico | 85 |
+| Defensa | 95 |
+| Defensa mágica | 90 |
+| Velocidad | 30 |
+| Vitalidad | 320 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Gelápagos**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Mordisco
+- Nivel 1: Golpe de aleta
+- Nivel 1: Impacto de caparazón
+- Nivel 4: Chorro
+- Nivel 10: Salva cristalina (exclusiva)
+- Nivel 17: Agua curativa
+- Nivel 24: Saturar
+- Nivel 30: Gelifracción
+- Nivel 42: Lanza de hielo
+- Nivel 78: Helar
+
+#### Aprende por entrenamiento
+- Canalizar
+- Debilitar
+- Endurecer
+- Resguardo
+- Dispersar energía
+- Depurar
+
+---
+
+## 154. Gelarion
+
+**Tipo:** Agua / Luz  
+**Categoría de poder:** Rara  
+**Descripción:** Criatura quelonia de constitución robusta y postura predominantemente bípeda. Sus extremidades posteriores se han desarrollado hasta convertirse en dos patas gruesas y musculosas, capaces de sostener todo el peso del cuerpo. Las extremidades anteriores conservan la forma de grandes aletas, ahora considerablemente más fuertes y articuladas, con pequeñas estructuras córneas en sus extremos.
+
+Su cabeza presenta un pico prominente, mandíbulas poderosas, una pequeña cresta dorsal y ojos de tonalidades azul claro. La piel es gruesa y escamosa, de color gris azulado, con zonas más claras en el cuello, el vientre y las extremidades.
+
+El rasgo más extraordinario de Gelarion es su caparazón, constituido íntegramente por hielo mágico de extraordinaria densidad. Sus placas presentan tonalidades azul oscuro, casi negras en las regiones más gruesas, mientras sus bordes son translúcidos y permiten distinguir complejas estructuras cristalinas interiores.
+
+La afinidad de Luz de Gelarion le permite generar luminiscencia desde el interior de su propio cuerpo. Esta luz penetra en el caparazón y se refracta entre sus diferentes estratos, produciendo patrones luminosos móviles que recuerdan a constelaciones, auroras y reflejos sobre aguas profundas. La disposición y la intensidad de estos patrones cambian según su actividad, estado emocional y concentración.
+
+Gelarion puede controlar con precisión la forma, densidad y estructura del hielo que genera, construyendo superficies, proyectiles y grandes estructuras protectoras. Su propia actividad elemental mantiene el caparazón sólido y estable incluso a temperaturas templadas.
+
+Conserva una excelente capacidad natatoria y su anatomía le permite desenvolverse con considerable soltura en tierra firme. Es una criatura paciente, observadora y protectora, especialmente inclinada a interponer su cuerpo o sus construcciones de hielo entre aquello que considera vulnerable y una amenaza.
+
+**Tamaño:** 1,8–2,4 m de altura en posición erguida.  
+**Peso:** 350–650 kg  
+**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **Refugio cristalino.** Gelarion y su invocador deben pasar juntos una noche a la intemperie bajo condiciones de frío intenso. Gelarion debe construir voluntariamente una cúpula de hielo que los proteja a ambos y mantenerla hasta el amanecer. Durante la noche debe distribuir su propia luz a través de la estructura cristalina, convirtiendo toda la cúpula en una extensión luminiscente de su caparazón y creando un espacio protegido y habitable en medio de las condiciones exteriores adversas.
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 85 |
+| Ataque mágico | 145 |
+| Defensa | 155 |
+| Defensa mágica | 145 |
+| Velocidad | 45 |
+| Vitalidad | 590 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Gelápagos**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Mordisco
+- Nivel 1: Golpe de aleta
+- Nivel 1: Embestida
+- Nivel 1: Impacto de caparazón
+- Nivel 1: Patada
+- Nivel 1: Impacto acorazado
+- Nivel 5: Chorro
+- Nivel 7: Haz de luz
+- Nivel 10: Salva cristalina (exclusiva)
+- Nivel 17: Agua curativa
+- Nivel 22: Salva radiante
+- Nivel 25: Gelifracción
+- Nivel 28: Bóveda cristalina (exclusiva)
+- Nivel 32: Lanza de hielo
+- Nivel 36: Saturar
+- Nivel 42: Recomponer
+- Nivel 48: Orbe del alba
+- Nivel 55: Lanza prismática
+- Nivel 68: Sacramento
+- Nivel 85: Helar
+
+#### Aprende por entrenamiento
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Resguardo
+- Depurar
+- Purificar
+- Fortificar
+- Corte espiritual
+- Rayo purificador
+- Consumir el vínculo
+
+---
+
+## 155. Gelápagos
+
+**Tipo:** Agua / Luz  
+**Categoría de poder:** Súper rara  
+**Descripción:** Criatura colosal de anatomía dracónica y quelonia, dotada de cuatro extremidades gruesas y extraordinariamente musculosas, un cuello largo y poderoso, una cabeza acorazada y una cola considerablemente desarrollada. Durante la Transfiguración, las aletas y las patas de Gelarion se transforman en cuatro patas robustas terminadas en grandes dedos y garras curvas. Su postura cuadrúpeda distribuye el enorme peso del caparazón y sus garras le permiten caminar sobre superficies heladas, aferrarse a terrenos abruptos y soportar el peso de su cuerpo incluso sobre pendientes pronunciadas. Siente odio natural y recíproco hacia Vhalgrim, su contraparte.  
+La cabeza presenta grandes mandíbulas, un pico córneo afilado que se integra en su estructura facial, dientes posteriores poderosos y varias placas óseas que protegen el cráneo y la parte superior del cuello. Dos pequeñas prolongaciones córneas se elevan sobre los ojos, acentuando su apariencia dracónica. Su cuerpo está cubierto por escamas gruesas de tonalidades blancas, grisáceas y azul pálido.
+
+El caparazón constituye una enorme formación de hielo mágico de gran densidad, integrada orgánicamente en el cuerpo. Sobre su superficie se levantan placas cristalinas irregulares y grandes agujas de hielo azul profundo, semejantes a las crestas y fracturas de un glaciar. Estas estructuras se distribuyen de forma asimétrica y pueden variar considerablemente entre individuos.
+
+En el interior del caparazón circula la luz producida por Gelápagos, atravesando estratos y canales cristalinos de enorme complejidad. Durante la noche, su silueta puede distinguirse a gran distancia debido a los patrones luminosos que recorren sus placas. Cuando concentra su poder elemental, las crestas del caparazón se iluminan progresivamente desde su base hasta sus extremos, mientras la luz se refracta en numerosas direcciones.
+
+Gelápagos puede extraer calor de grandes cantidades de agua mediante su dominio elemental, congelar superficies extensas y generar estructuras de hielo de dimensiones extraordinarias. Su capacidad para controlar simultáneamente múltiples formaciones cristalinas le permite transformar las condiciones físicas del terreno que lo rodea. Regula voluntariamente la extensión y la intensidad de este fenómeno, manteniendo su entorno a temperaturas habituales durante la convivencia ordinaria.
+
+Conserva la capacidad de desenvolverse bajo el agua gracias a su afinidad elemental. Se desplaza mediante la manipulación de las corrientes y el impulso de sus patas y su cola.
+
+Su enorme masa determina un ritmo de marcha lento y firme. En combate destaca por su resistencia extraordinaria, sus ataques mágicos de amplio alcance y su capacidad de transformar el entorno en su principal herramienta defensiva y ofensiva.
+
+Gelápagos conserva el temperamento paciente y protector de sus formas anteriores. Su aparente serenidad contrasta con la violencia que puede alcanzar cuando decide defender a quienes considera bajo su protección.
+
+**Tamaño:** 22–30 m de longitud total; aproximadamente 8–11 m de altura hasta las crestas superiores del caparazón y 9–13 m de anchura máxima.  
+**Peso:** 60–100 t  
+**Despertar especial del Vínculo:** Al completarse la Apoteosis, el invocador adquiere necesariamente la Manifestación del Vínculo de Agua **Corazón Glacial**, de rareza Súper rara. Este despertar es independiente de los despertares ordinarios asociados al Nivel de Vínculo y no concede espacios adicionales de equipamiento.
+
+**Contraparte — Vhalgrim (158):** Cefalópodo de aspecto encapuchado, capaz de construir prisiones de hielo. Su Apoteosis nace de encerrar a un ser querido para conservarlo para siempre, convirtiendo el afecto en posesión. Se opone al refugio protector de Gelápagos. Siente odio natural hacia Vhalgrim por representar su antítesis; el odio es mutuo.
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 150 |
+| Ataque mágico | 210 |
+| Defensa | 235 |
+| Defensa mágica | 210 |
+| Velocidad | 50 |
+| Vitalidad | 1050 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Esquirlas de hielo (Hielo).** Proyecta fragmentos de hielo contra el adversario. El tipo de la técnica es Hielo aunque el Invocador conserve su forma humana.
+
+**NV60 — poder mayor. Caparazón de hielo (Hielo/Luz, transformación media).** Sobre la espalda del Invocador nace un caparazón de hielo mágico, semejante al de una tortuga, compuesto por vetas cristalinas y rematado en puntas. Se lleva como una mochila protectora, sin peso para su usuario. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +100%; Ataque mágico +100%; Defensa +300%; Defensa mágica +300%; Velocidad +100%; Vitalidad +100%. La forma adquiere tipo Hielo/Luz.
+
+**Cúpula de hielo (Hielo).** Levanta una cúpula de hielo alrededor de sí mismo que impide por completo el daño recibido durante la ronda de activación. La creación y mantenimiento de la cúpula constituyen su acción. Requiere el Caparazón de hielo. No establece Campo Helado.
+
+**Técnicas de transformación:** Cúpula de hielo.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Esquirlas de hielo; Cúpula de hielo. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Arañazo
+- Nivel 1: Mordisco
+- Nivel 1: Coletazo
+- Nivel 1: Embestida
+- Nivel 1: Impacto de caparazón
+- Nivel 1: Pisotón
+- Nivel 1: Zarpazo
+- Nivel 1: Impacto acorazado
+- Nivel 1: Embestida pesada
+- Nivel 1: Garra brutal
+- Nivel 1: Mordida brutal
+- Nivel 1: Pisotón aplastante
+- Nivel 6: Chorro
+- Nivel 8: Haz de luz
+- Nivel 10: Salva cristalina (exclusiva)
+- Nivel 17: Agua curativa
+- Nivel 23: Salva radiante
+- Nivel 27: Gelifracción
+- Nivel 28: Bóveda cristalina (exclusiva)
+- Nivel 35: Lanza de hielo
+- Nivel 40: Saturar
+- Nivel 45: Recomponer
+- Nivel 50: Orbe del alba
+- Nivel 60: Lanza prismática
+- Nivel 70: Sacramento
+- Nivel 85: Columna sagrada
+- Nivel 100: Helar
+- Al transfigurarse: Cataclismo glacial (exclusiva)
+
+#### Aprende por entrenamiento
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Resguardo
+- Depurar
+- Purificar
+- Corte espiritual
+- Rayo purificador
+- Oleada sagrada
+- Fortificar
+- Intimidar
+- Concentración intensa
+- Romper concentración
+- Consumir el vínculo
+- Barrera de fuerza
+
+---
+
+## 156. Vhal
+
+**Tipo:** Agua  
+**Categoría de poder:** Típica  
+**Descripción:** Pequeño cefalópodo de cuerpo compacto, blando y ovalado, con una cabeza grande y redondeada que se prolonga ligeramente hacia atrás. La piel es lisa, de color azul petróleo oscuro. Posee dos ojos luminosos de color azul glacial, sin pupilas visibles, y una boca situada en la parte inferior, oculta entre los ocho tentáculos. Estos son finos, flexibles y mucho más largos que el cuerpo, con pequeñas ventosas en su cara interna. Fuera del agua se sostiene a escasa altura mediante su propia actividad mágica y deja caer los tentáculos, que utiliza para tantear superficies y manipular objetos. Puede nadar y manipular el agua cercana. Es capaz de condensar oscuridad alrededor de sus tentáculos, anticipando su futura afinidad sin adquirir todavía el tipo Oscuro. No presenta rasgos humanoides ni capacidades glaciales en esta forma. Es curioso, reservado y sensible a las vibraciones del agua.  
+**Tamaño:** 25–40 cm de cuerpo; tentáculos de 50–80 cm.  
+**Peso:** 2–5 kg.  
+**Transfiguración:** Nivel 19.  
+
+**Estado de integración:** dimensiones, niveles, estadísticas y parámetros de exclusivas propuestos; Factor de Profundización de la línea Difícil (×1,50) propuesto, no aprobado. Véase ISS-016.
+
+| Stat | Valor propuesto a NV50 |
+|---|---:|
+| Ataque físico | 20 |
+| Ataque mágico | 85 |
+| Defensa | 55 |
+| Defensa mágica | 80 |
+| Velocidad | 75 |
+| Vitalidad | 320 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Vhalgrim**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Golpe tentáculo
+- Nivel 1: Latigazo
+- Nivel 4: Chorro
+- Nivel 10: Tentáculos umbríos (exclusiva)
+- Nivel 12: Salva a presión
+- Nivel 17: Agua curativa
+- Nivel 24: Saturar
+- Nivel 28: Descarga de presión
+- Nivel 42: Cavitación
+
+#### Aprende por entrenamiento
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Endurecer
+- Resguardo
+- Dispersar energía
+- Depurar
+
+---
+
+## 157. Vhalok
+
+**Tipo:** Agua / Oscuro  
+**Categoría de poder:** Rara  
+**Descripción:** Cefalópodo de silueta vertical, con torso humanoide estilizado, esbelto y musculado, cubierto por placas orgánicas que forman una armadura natural. Su cabeza es alargada, ligeramente triangular, y varios tentáculos faciales descienden sobre el pecho. Sus ojos pequeños, intensamente luminosos y sin pupilas visibles contrastan con la piel negro azulada, las zonas grisáceas y las finas líneas bioluminiscentes de color cian. Posee dos brazos largos terminados en manos de dedos finos y puntiagudos; carece de piernas y de la cintura nacen largos tentáculos móviles. Se sostiene flotando y conserva una excelente movilidad bajo el agua. Manipula agua y oscuridad, empleando los tentáculos para sujetar y explorar; empieza a desarrollar afinidad hacia la solidificación del agua. Es observador, paciente y difícil de interpretar.  
+**Tamaño:** 1,6–2,1 m de altura aparente; tentáculos de hasta 2 m.  
+**Peso:** 45–75 kg.  
+**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **Conservar para siempre.** Vhalok y su invocador deben encerrar deliberadamente en hielo a un ser querido por el invocador, con la intención de preservarlo para siempre exactamente en el estado en que lo conoce. Vhalok debe construir la prisión y participar en esa decisión. No basta con proteger temporalmente a alguien del frío: el acto nace del deseo egoísta de impedir que el ser querido cambie, envejezca, se marche o deje de ser aquello que el invocador ama. Ambos deben aceptar el encierro como la forma de conservarlo. La antítesis de Refugio cristalino es que Gelápagos protege la vida para que pueda continuar, mientras Vhalgrim la convierte en objeto de posesión. La intención de preservación perpetua es condición de la Apoteosis; no establece por sí sola una regla general de inmortalidad, suspensión temporal ni supervivencia indefinida en hielo. El destino físico del cautivo y las propiedades de esa prisión quedan pendientes de definición.  
+
+**Estado de integración:** dimensiones, niveles, estadísticas y parámetros de exclusivas propuestos; Factor de Profundización de la línea Difícil (×1,50) propuesto, no aprobado. Véase ISS-016.
+
+| Stat | Valor propuesto a NV50 |
+|---|---:|
+| Ataque físico | 35 |
+| Ataque mágico | 145 |
+| Defensa | 90 |
+| Defensa mágica | 130 |
+| Velocidad | 105 |
+| Vitalidad | 510 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Vhalgrim**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Golpe tentáculo
+- Nivel 1: Latigazo
+- Nivel 1: Puño preciso
+- Nivel 4: Chorro
+- Nivel 4: Saeta umbría
+- Nivel 10: Tentáculos umbríos (exclusiva)
+- Nivel 13: Salva a presión
+- Nivel 13: Salva de saetas
+- Nivel 17: Agua curativa
+- Nivel 24: Saturar
+- Nivel 26: Descarga de presión
+- Nivel 28: Gelifracción
+- Nivel 30: Látigo de hielo (exclusiva)
+- Nivel 31: Corte de vínculo
+- Nivel 35: Cavitación
+- Nivel 38: Calavera maldita
+- Nivel 48: Lanza de hielo
+- Nivel 55: Mal de ojo
+- Nivel 90: Helar
+
+#### Aprende por entrenamiento
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Endurecer
+- Resguardo
+- Dispersar energía
+- Depurar
+- Pacto de sangre
+- Absorber vida
+- Ectoplasma corrosivo
+- Desvanecerse
+- Pisar la sombra
+- Drenar vida
+- Concentración intensa
+- Consumir el vínculo
+
+---
+
+## 158. Vhalgrim
+
+**Tipo:** Agua / Oscuro  
+**Categoría de poder:** Súper rara  
+**Descripción:** Cefalópodo humanoide de aspecto majestuoso, semejante a un hechicero encapuchado sin vestimenta ni objetos artificiales. Una prolongación de tejido orgánico oscuro protege la cabeza formando una capucha natural. Bajo ella brillan los ojos glaciales, y largos tentáculos faciales de color blanco ceniciento ocultan parcialmente el rostro. Su torso delgado y erguido está protegido por placas orgánicas endurecidas y cristalizadas. Los brazos son extremadamente largos y terminan en manos de apariencia esquelética, con dedos afilados cubiertos de escarcha. Carece de piernas: los tentáculos inferiores se ensanchan y superponen hasta recordar una túnica desgarrada. Membranas orgánicas oscuras nacen de los hombros y descienden alrededor del cuerpo como un manto, sin constituir prendas ni alas. Su piel combina negro obsidiana, azul medianoche y blanco glacial; cristales de hielo translúcido emergen de hombros, antebrazos y tentáculos. Levitando, puede mantener pequeñas partículas de escarcha y motas oscuras suspendidas cerca de su cuerpo. El frío corporal y la capacidad natural de formar hielo no implican que posea una Manifestación estando libre. No necesita bastones, libros ni artefactos para canalizar sus técnicas. Emplea el hielo para cercar objetivos y cerrar salidas. Siente odio natural hacia Gelápagos por representar su antítesis; el odio es mutuo.  
+**Tamaño:** 2,8–3,5 m de altura aparente; tentáculos inferiores de hasta 4 m.  
+**Peso:** 100–180 kg.
+
+**Despertar especial del Vínculo:** al completarse la Apoteosis, el invocador adquiere necesariamente **Corazón Glacial**, nombre utilizado en la ficha canónica de Gelápagos (el autor se refiere a ella también como Corazón Helado). Como en Gelápagos, es independiente de los despertares ordinarios y no concede espacios adicionales de equipamiento. Mientras esté activa, sustituye Agua por Hielo y Vhalgrim pasa a ser Hielo/Oscuro; Oscuro se conserva. No cambia los tipos de las técnicas ni la compatibilidad de Manifestaciones, determinada por los tipos naturales. Conserva inmunidad a Saturado y Desvinculado según el tipo actual. No es una transformación permanente, ni un poder natural de una criatura libre. Véase CANON-MANIFESTATIONS > Corazón Glacial; su definición vigente se conserva.
+
+**Estado de integración:** dimensiones, niveles, estadísticas y parámetros de exclusivas propuestos; Factor de Profundización de la línea Difícil (×1,50) propuesto, no aprobado. Véase ISS-016.
+
+**Contraparte — Gelápagos (155):** Gran criatura dracónica y quelonia de caparazón glacial luminoso, cuyo despertar nace de construir y mantener un refugio contra el frío. Se opone al uso egoísta del hielo para impedir que un ser querido cambie o se marche. Siente odio natural hacia Gelápagos por representar su antítesis; el odio es mutuo.
+
+| Stat | Valor propuesto a NV50 |
+|---|---:|
+| Ataque físico | 50 |
+| Ataque mágico | 250 |
+| Defensa | 120 |
+| Defensa mágica | 185 |
+| Velocidad | 165 |
+| Vitalidad | 700 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Lanza glacial (Hielo).** Genera y proyecta una lanza de hielo contra el adversario. Su tipo es Hielo incluso en forma humana.
+
+**NV60 — poder mayor. Rostro tentacular (Hielo/Oscuridad, transformación media).** La cabeza del Invocador se alarga y adquiere rasgos de cefalópodo, con tentáculos alrededor de la boca y un aliento helador. El resto del cuerpo conserva su anatomía humana. La forma tiene el aspecto de un hechicero esotérico y expresa el dominio del hielo, la preservación y la inmovilidad. Adquiere tipo Hielo/Oscuridad. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +100%; Ataque mágico +300%; Defensa +100%; Defensa mágica +300%; Velocidad +100%; Vitalidad +100%.
+
+**Prisión glacial (Hielo).** Encierra al rival en una prisión de hielo, le causa daño de Hielo e impide que abandone voluntariamente el campo durante sus próximos dos turnos. Requiere el Rostro tentacular. No establece Campo Helado.
+
+**Técnicas de transformación:** Prisión glacial.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Lanza glacial; Prisión glacial. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Golpe tentáculo
+- Nivel 1: Latigazo
+- Nivel 1: Puño preciso
+- Nivel 4: Chorro
+- Nivel 4: Saeta umbría
+- Nivel 10: Tentáculos umbríos (exclusiva)
+- Nivel 13: Salva a presión
+- Nivel 13: Salva de saetas
+- Nivel 17: Agua curativa
+- Nivel 24: Saturar
+- Nivel 26: Descarga de presión
+- Nivel 28: Gelifracción
+- Nivel 30: Látigo de hielo (exclusiva)
+- Nivel 31: Corte de vínculo
+- Nivel 35: Cavitación
+- Nivel 38: Calavera maldita
+- Nivel 48: Lanza de hielo
+- Nivel 55: Mal de ojo
+- Nivel 65: Hueste espectral
+- Nivel 100: Helar
+- Al transfigurarse: Prisión de hielo (exclusiva)
+
+#### Aprende por entrenamiento
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Endurecer
+- Resguardo
+- Dispersar energía
+- Depurar
+- Pacto de sangre
+- Absorber vida
+- Ectoplasma corrosivo
+- Desvanecerse
+- Pisar la sombra
+- Drenar vida
+- Concentración intensa
+- Consumir el vínculo
+- Romper concentración
+- Barrera de fuerza
+
+**Perfil táctico:** atacante mágico de control, más rápido y menos resistente físicamente que Gelápagos. Mantiene una buena Defensa mágica, Vitalidad considerable y acceso a Hielo y Oscuro. Factor de Profundización propuesto: Difícil (×1,50). Sus técnicas de Hielo son de ese tipo incluso sin Corazón Glacial; Vhal carece de ellas. Prisión de hielo establece Campo Helado y restringe la retirada del objetivo, sin crear un nuevo Problema de estado ni alterar automáticamente Bóveda cristalina. Corazón Glacial no ocupa un espacio de técnica, pero sí uno de Manifestación cuando está equipada.
+
+---
+
+## 159. Karún
+
+**Tipo:** Aire  
+**Categoría de poder:** Típica  
+**Descripción:** Pequeña ave de aspecto corvídeo, cuerpo compacto, cabeza redondeada y pico corto y robusto. Su plumaje negro y gris ceniza presenta pequeñas plumas levantadas sobre la cabeza; los ojos son azulados. Controla pequeñas corrientes alrededor de las alas para frenar, corregir su trayectoria y recoger objetos ligeros sin aterrizar. Es curiosa y observadora, reconoce individuos, memoriza recorridos y suele seguir desde las alturas a aquellos que despiertan su interés.  
+**Tamaño:** 30–40 cm de longitud.  
+**Peso:** 0,7–1,3 kg.  
+**Transfiguración:** Nivel 18.  
+**Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
+
+| Stat | Valor a NV 50 (pendiente) |
+|---|---:|
+| Ataque físico | — |
+| Ataque mágico | — |
+| Defensa | — |
+| Defensa mágica | — |
+| Velocidad | — |
+| Vitalidad | — |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Tenguro**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Picotazo
+- Nivel 1: Picoteo frenético
+- Nivel 1: Golpe de ala
+- Nivel 4: Ráfaga
+- Nivel 10: Remolino de plumas (exclusiva)
+- Nivel 12: Cortes de viento
+- Nivel 22: Desorientar
+- Nivel 25: Onda sónica
+- Nivel 28: Turbulencia
+- Nivel 32: Hoja de viento
+- Nivel 42: Vendaval cortante
+- Nivel 78: Tornado
+
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Desconcentrar
+- Frenar
+- Resguardo
+
+---
+
+## 160. Karasén
+
+**Tipo:** Aire / Oscuro  
+**Categoría de poder:** Rara  
+**Descripción:** Gran córvido negro de cuerpo esbelto, cuello robusto, pico alargado y poderosas garras. Las plumas de alas y cola se vuelven largas y angulares; los ojos adquieren una tonalidad violeta. Manipula el aire para reducir el ruido del vuelo y puede oscurecer parcialmente su silueta. Es paciente, territorial e inteligente, capaz de memorizar rutinas y observar durante horas antes de intervenir.  
+**Tamaño:** 1–1,4 m de longitud y hasta 3 m de envergadura.  
+**Peso:** 12–20 kg.  
+**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **La jaula invisible.** Karasén y su invocador deben conseguir que un individuo que dispone de una posibilidad real de marcharse decida permanecer bajo su dominio por miedo o dependencia deliberadamente provocados por ambos. La permanencia debe dejar de depender de una barrera física inmediata. Se opone al regreso libre de Nimbaro en la Apoteosis de Nimburai.  
+
+**Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
+
+| Stat | Valor a NV 50 (pendiente) |
+|---|---:|
+| Ataque físico | — |
+| Ataque mágico | — |
+| Defensa | — |
+| Defensa mágica | — |
+| Velocidad | — |
+| Vitalidad | — |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Tenguro**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Arañazo
+- Nivel 1: Picotazo
+- Nivel 1: Picoteo frenético
+- Nivel 1: Golpe de ala
+- Nivel 1: Zarpazo
+- Nivel 1: Taladrar
+- Nivel 1: Descenso aéreo
+- Nivel 4: Ráfaga
+- Nivel 4: Saeta umbría
+- Nivel 10: Remolino de plumas (exclusiva)
+- Nivel 13: Cortes de viento
+- Nivel 13: Salva de saetas
+- Nivel 23: Onda sónica
+- Nivel 25: Desorientar
+- Nivel 27: Turbulencia
+- Nivel 28: Pisar la sombra
+- Nivel 30: Salva de plumas (exclusiva)
+- Nivel 31: Corte de vínculo
+- Nivel 32: Hoja de viento
+- Nivel 38: Calavera maldita
+- Nivel 45: Vendaval cortante
+- Nivel 50: Mal de ojo
+- Nivel 90: Tornado
+- Nivel 90: Hueste espectral
+
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Desconcentrar
+- Frenar
+- Resguardo
+- Debilitar
+- Desvanecerse
+- Absorber vida
+- Drenar vida
+- Concentración intensa
+- Intimidar
+- Desestabilizar
+- Consumir el vínculo
+
+---
+
+## 161. Tenguro
+
+**Tipo:** Aire / Oscuro  
+**Categoría de poder:** Súper rara  
+**Descripción:** Cuervo gigantesco de plumaje negro profundo, cuello poderoso, pico grueso ligeramente curvado y ojos violetas. Una corona irregular de plumas largas rodea la cabeza; la gola se eriza cuando adopta una actitud amenazante. Su anatomía es enteramente aviar: dos alas, dos patas y cola, sin brazos, manos ni postura humanoide. Las plumas primarias se prolongan en estelas de aire oscuro; las de la cola se separan en largos filamentos sensibles a las corrientes. Puede planear silenciosamente, sostenerse mediante corrientes y alterar el viento alrededor de otros seres para dificultar sus trayectorias y orientar sus movimientos. Tiende a vigilar desde las alturas y a controlar el espacio que otros necesitan atravesar. Sus capacidades concretas de combate dependen de su repertorio preparado; no bloquea automáticamente toda retirada por su mera presencia. Odia naturalmente a Nimburai, que encarna la libertad y el regreso voluntario allí donde Tenguro busca imponer su dominio. Nimburai le corresponde con el mismo odio. Siente odio natural y recíproco hacia Nimburai, su contraparte.  
+**Tamaño:** 2,5–3,5 m de longitud y 7–9 m de envergadura.  
+**Peso:** 90–140 kg.  
+
+**Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
+
+**Contraparte — Nimburai (15):** Gran zorro blanco de nueve colas que transfigura tras recuperar su libertad y elegir por sí mismo regresar junto a su invocador. Representa la libertad que Tenguro pretende restringir. Siente un odio natural hacia Nimburai por representar su antítesis; el odio es mutuo.
+
+| Stat | Valor a NV 50 (pendiente) |
+|---|---:|
+| Ataque físico | — |
+| Ataque mágico | — |
+| Defensa | — |
+| Defensa mágica | — |
+| Velocidad | — |
+| Vitalidad | — |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Vista y oído (narrativa).** El Invocador adquiere una agudeza visual y auditiva extraordinaria.
+
+**NV60 — poder mayor. Alas de cuervo (Aire/Oscuridad, transformación media).** El Invocador adquiere cabeza de cuervo, plumaje negro que desciende por la espalda y dos grandes alas negras que le permiten volar. El resto del cuerpo conserva anatomía humana. Sus plumas endurecidas se desprenden y pueden dirigirse mágicamente como proyectiles. Genera vendavales con las alas. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +100%; Ataque mágico +300%; Defensa +100%; Defensa mágica +100%; Velocidad +300%; Vitalidad +100%.
+
+**Plumas cortantes (Aire).** Lanza y dirige mágicamente las plumas endurecidas de sus alas contra sus adversarios, como una lluvia de proyectiles. Requiere las Alas de cuervo.
+
+**Técnicas de transformación:** Plumas cortantes.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Plumas cortantes. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Arañazo
+- Nivel 1: Picotazo
+- Nivel 1: Picoteo frenético
+- Nivel 1: Golpe de ala
+- Nivel 1: Zarpazo
+- Nivel 1: Taladrar
+- Nivel 1: Descenso aéreo
+- Nivel 1: Garra brutal
+- Nivel 4: Ráfaga
+- Nivel 4: Saeta umbría
+- Nivel 10: Remolino de plumas (exclusiva)
+- Nivel 13: Cortes de viento
+- Nivel 13: Salva de saetas
+- Nivel 23: Onda sónica
+- Nivel 25: Desorientar
+- Nivel 27: Turbulencia
+- Nivel 28: Pisar la sombra
+- Nivel 30: Salva de plumas (exclusiva)
+- Nivel 31: Corte de vínculo
+- Nivel 32: Hoja de viento
+- Nivel 38: Calavera maldita
+- Nivel 45: Vendaval cortante
+- Nivel 50: Mal de ojo
+- Nivel 90: Tornado
+- Nivel 90: Hueste espectral
+- Al transfigurarse: Ciclón envolvente (exclusiva)
+
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Desconcentrar
+- Frenar
+- Resguardo
+- Debilitar
+- Desvanecerse
+- Absorber vida
+- Drenar vida
+- Concentración intensa
+- Intimidar
+- Desestabilizar
+- Consumir el vínculo
+- Romper concentración
+- Disrupción
+- Anular impulso
+- Anular prioridad
+
+**Función táctica:** control de Intercambios voluntarios y castigo a objetivos cuya retirada esté impedida, especialmente en combates dobles.
+
+**Exclusión de aprendizaje:** no se añade Estela; se privilegia la restricción del movimiento enemigo frente al apoyo de Velocidad de Nimburai.
+
+---
+
+## 162. Mukiri
+
+**Tipo:** Rayo  
+**Categoría de poder:** Típica  
+**Descripción:** Pequeño ciempiés de cuerpo alargado y segmentado, con placas lisas gris oscuro, numerosas patas cortas, dos antenas sensitivas y pequeñas mandíbulas curvas. Entre los segmentos aparecen líneas violetas al acumular electricidad. Detecta alteraciones electromagnéticas cercanas y puede atraer partículas pequeñas de hierro. Se refugia bajo piedras, entre raíces y en grietas minerales. Muestra predilección por objetos ferromagnéticos pequeños.  
+**Tamaño:** 40–70 cm de longitud.  
+**Peso:** 1,5–3 kg.  
+**Transfiguración:** Nivel 20.  
+**Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
+
+| Stat | Valor a NV 50 (pendiente) |
+|---|---:|
+| Ataque físico | — |
+| Ataque mágico | — |
+| Defensa | — |
+| Defensa mágica | — |
+| Velocidad | — |
+| Vitalidad | — |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Omukade**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Mordisco
+- Nivel 1: Embestida
+- Nivel 1: Impacto de caparazón
+- Nivel 4: Chispa
+- Nivel 10: Atracción magnética (exclusiva)
+- Nivel 12: Cadena de chispas
+- Nivel 22: Calambre
+- Nivel 26: Arco eléctrico
+- Nivel 28: Carga excesiva
+- Nivel 32: Relámpago
+- Nivel 43: Lanza de plasma
+- Nivel 78: Rayo
+
+#### Aprende por entrenamiento
+- Canalizar
+- Endurecer
+- Resguardo
+- Frenar
+- Desconcentrar
+- Romper guardia
+
+---
+
+## 163. Mukarón
+
+**Tipo:** Rayo / Oscuro  
+**Categoría de poder:** Rara  
+**Descripción:** Gran ciempiés acorazado y flexible, con numerosas patas articuladas terminadas en puntas oscuras. Las placas dorsales adquieren una tonalidad negra; las articulaciones y el vientre son morados. Tiene cabeza ancha, poderosas mandíbulas y largas antenas entre las que saltan descargas. Genera campos magnéticos localizados para atraer y repeler materiales ferromagnéticos, y puede acelerarlos hasta convertirlos en proyectiles. Puede trepar por paredes y techos mediante sus patas y reforzar su adherencia sobre superficies apropiadas. Prefiere grietas rocosas y espacios subterráneos.  
+**Tamaño:** 2,5–4 m de longitud.  
+**Peso:** 65–120 kg.  
+**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **El cielo encadenado.** Mukarón y su invocador deben derribar y mantener sometido a un adversario poderoso que domina las alturas, privándolo deliberadamente de su capacidad de escapar por el cielo. Es un acontecimiento real y excepcional que exige un objetivo concreto; no concede una regla universal para derribar criaturas voladoras ni exige que ya exista Campo Magnético antes de transfigurarse.  
+
+**Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
+
+| Stat | Valor a NV 50 (pendiente) |
+|---|---:|
+| Ataque físico | — |
+| Ataque mágico | — |
+| Defensa | — |
+| Defensa mágica | — |
+| Velocidad | — |
+| Vitalidad | — |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Omukade**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Mordisco
+- Nivel 1: Embestida
+- Nivel 1: Impacto de caparazón
+- Nivel 1: Mordisco de presa
+- Nivel 1: Impacto acorazado
+- Nivel 4: Chispa
+- Nivel 4: Saeta umbría
+- Nivel 10: Atracción magnética (exclusiva)
+- Nivel 13: Cadena de chispas
+- Nivel 13: Salva de saetas
+- Nivel 18: Absorber vida
+- Nivel 22: Arco eléctrico
+- Nivel 25: Calambre
+- Nivel 27: Carga excesiva
+- Nivel 30: Cañón de inducción (exclusiva)
+- Nivel 31: Corte de vínculo
+- Nivel 32: Relámpago
+- Nivel 38: Calavera maldita
+- Nivel 45: Lanza de plasma
+- Nivel 50: Mal de ojo
+- Nivel 90: Rayo
+- Nivel 90: Hueste espectral
+
+#### Aprende por entrenamiento
+- Canalizar
+- Endurecer
+- Resguardo
+- Frenar
+- Desconcentrar
+- Romper guardia
+- Fortificar
+- Dispersar energía
+- Pisar la sombra
+- Drenar vida
+- Concentración intensa
+- Desestabilizar
+- Consumir el vínculo
+
+---
+
+## 164. Omukade
+
+**Tipo:** Rayo / Oscuro  
+**Categoría de poder:** Súper rara  
+**Descripción:** Ciempiés colosal de cuerpo extraordinariamente largo, cubierto por placas negras de quitina semejantes a obsidiana. Entre los segmentos discurren franjas de tejido violeta luminoso; las descargas moradas se extienden a lo largo de todo el cuerpo cuando acumula energía. Posee numerosos pares de patas articuladas, negras y puntiagudas, una cabeza ancha acorazada, grandes mandíbulas curvas y dos antenas largas sensibles a las alteraciones electromagnéticas. Repta y trepa mediante el movimiento coordinado de sus patas, siguiendo el relieve con el cuerpo flexible; puede rodear torres, escalar acantilados y aferrarse a paredes rocosas. No vuela. Su poder distintivo es el magnetismo: los objetos ferromagnéticos pueden vibrar, atraerse o repelerse cuando concentra energía, y las brújulas pueden perder orientación. Su control de la electricidad alcanza una escala capaz de alterar las condiciones del combate mediante Campo Magnético. No manipula la gravedad ni impide por defecto el vuelo de otras criaturas. Siente un odio natural hacia Nerakous: su unión entre cielo y tierra representa la antítesis del dominio que Omukade ejerce desde el suelo. Nerakous siente hacia Omukade la misma hostilidad.  
+**Tamaño:** 18–25 m de longitud.  
+**Peso:** 4–8 t.  
+
+**Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
+
+**Contraparte — Nerakous (18):** Gran dragón oriental eléctrico, azul y serpentiforme, sin alas, capaz de surcar el cielo. Su Apoteosis une a criatura e invocador pese a su separación física, frente al dominio desde el suelo de Omukade. Siente un odio natural hacia Nerakous por representar su antítesis; el odio es mutuo.
+
+| Stat | Valor a NV 50 (pendiente) |
+|---|---:|
+| Ataque físico | — |
+| Ataque mágico | — |
+| Defensa | — |
+| Defensa mágica | — |
+| Velocidad | — |
+| Vitalidad | — |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Magnetismo (Rayo, narrativa).** Genera y controla campos magnéticos para atraer, repeler, suspender y manipular metales.
+
+**NV60 — poder mayor. Forma de ciempiés (Rayo/Oscuridad, transformación media).** Mantiene la parte superior del cuerpo humano y, desde la cintura hacia abajo, adquiere el cuerpo segmentado de un ciempiés semejante a Omukade. Sus numerosas patas le proporcionan gran movilidad. La forma le permite proyectar rayos. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +100%; Ataque mágico +300%; Defensa +100%; Defensa mágica +100%; Velocidad +100%; Vitalidad +300%.
+
+**Descarga eléctrica (Rayo).** Proyecta una descarga de electricidad contra un adversario. Requiere la Forma de ciempiés.
+
+**Técnicas de transformación:** Descarga eléctrica.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Descarga eléctrica. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Mordisco
+- Nivel 1: Embestida
+- Nivel 1: Impacto de caparazón
+- Nivel 1: Mordisco de presa
+- Nivel 1: Impacto acorazado
+- Nivel 1: Embestida pesada
+- Nivel 1: Mordida brutal
+- Nivel 4: Chispa
+- Nivel 4: Saeta umbría
+- Nivel 10: Atracción magnética (exclusiva)
+- Nivel 13: Cadena de chispas
+- Nivel 13: Salva de saetas
+- Nivel 18: Absorber vida
+- Nivel 22: Arco eléctrico
+- Nivel 25: Calambre
+- Nivel 27: Carga excesiva
+- Nivel 30: Cañón de inducción (exclusiva)
+- Nivel 31: Corte de vínculo
+- Nivel 32: Relámpago
+- Nivel 38: Calavera maldita
+- Nivel 45: Lanza de plasma
+- Nivel 50: Mal de ojo
+- Nivel 90: Rayo
+- Nivel 90: Hueste espectral
+- Al transfigurarse: Pulso magnético (exclusiva)
+
+#### Aprende por entrenamiento
+- Canalizar
+- Endurecer
+- Resguardo
+- Frenar
+- Desconcentrar
+- Romper guardia
+- Fortificar
+- Dispersar energía
+- Pisar la sombra
+- Drenar vida
+- Concentración intensa
+- Desestabilizar
+- Consumir el vínculo
+- Mente firme
+- Postura firme
+- Disrupción
+- Anular impulso
+- Velocidad invertida
+
+**Función táctica:** resistencia, ataque mágico y control magnético. Las dos primeras exclusivas conservan la sinergia de reducción de Velocidad y daño condicionado; la última crea un campo que favorece a Rayo frente a Tierra. No reduce Velocidad por sí misma. Omukade favorece el desarrollo de Preparaciones de Rayo sin exigir que toda su estrategia dependa de la ralentización enemiga.
+
+---
+
+## 165. Grotín
+
+**Tipo:** Oscuro  
+**Categoría de poder:** Típica  
+**Descripción:** Pequeño gremlin de postura encorvada, brazos desproporcionadamente largos, piernas cortas, grandes manos y enormes ojos adaptados a la oscuridad. Las orejas son puntiagudas y la piel grisácea, y sus largos dedos le permiten introducirse en grietas o alcanzar objetos aparentemente inaccesibles. Roba objetos brillantes y los esconde en grietas imposibles. Las sombras cercanas parecen adherirse a sus movimientos, y su presencia resulta más difícil de seguir cuanto menor es la iluminación ambiental. Su forma responde parcialmente a su estado emocional, de modo que calma, miedo o hostilidad pueden percibirse antes de que actúe.  
+**Tamaño:** 0,5–0,9 m de altura aparente.  
+**Peso:** 12–25 kg  
+**Transfiguración:** Nivel 18.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 75 |
+| Ataque mágico | 35 |
+| Defensa | 90 |
+| Defensa mágica | 65 |
+| Velocidad | 35 |
+| Vitalidad | 420 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Gremorak**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Puñetazo
+- Nivel 1: Patada
+- Nivel 8: Saeta umbría
+- Nivel 10: Mano larga (exclusiva)
+- Nivel 15: Absorber vida
+- Nivel 18: Ectoplasma corrosivo
+- Nivel 26: Corte de vínculo
+- Nivel 78: Arremetida suicida
+#### Aprende por entrenamiento
+- Canalizar
+- Debilitar
+- Dispersar energía
+- Endurecer
+- Resguardo
+- Romper guardia
+
+---
+
+## 166. Corvexan
+
+**Tipo:** Oscuro / Tierra  
+**Categoría de poder:** Rara  
+**Descripción:** Gremlin corpulento de espalda ancha, cuello corto, brazos largos y piernas relativamente pequeñas. Piedra, metal, hueso y chatarra quedan incrustados en la piel y los músculos como placas improvisadas, de modo que la forma exacta del cuerpo depende parcialmente de aquello que haya encontrado y utilizado para reforzarse. Utiliza piedra, chatarra y hueso para reforzar su cuerpo. Puede compactar, fracturar o mover material mineral cercano, pero su alcance sigue ligado al espacio inmediato que ocupa. Su forma responde parcialmente a su estado emocional, de modo que calma, miedo o hostilidad pueden percibirse antes de que actúe.  
+**Tamaño:** 1,4–2 m de altura aparente.  
+**Peso:** 80–135 kg  
+**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **Robar lo que no cabe en un saco.** Corvexan y su invocador deben apropiarse deliberadamente de un lugar que pertenezca a otro —una casa, terreno, torre, taller u otro espacio— y mantener su posesión hasta que, en términos prácticos, sólo pueda utilizarse con su permiso. Al completarse la transfiguración, Corvexan incorpora físicamente una parte de ese lugar.  
+
+**Objetos e Intermedio:** las piezas y objetos integrados en Corvexan pueden pasar con él al Intermedio. Forman parte de la criatura y de su relación metafísica con el invocador; la incorporación de parte de un lugar al transfigurarse sigue ese mismo principio.
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 140 |
+| Ataque mágico | 55 |
+| Defensa | 150 |
+| Defensa mágica | 105 |
+| Velocidad | 50 |
+| Vitalidad | 715 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Gremorak**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Puñetazo
+- Nivel 1: Patada
+- Nivel 1: Gancho ascendente
+- Nivel 1: Impacto acorazado
+- Nivel 8: Esquirla de cuarzo
+- Nivel 8: Saeta umbría
+- Nivel 10: Mano larga (exclusiva)
+- Nivel 17: Absorber vida
+- Nivel 19: Ectoplasma corrosivo
+- Nivel 19: Granalla mineral
+- Nivel 25: Salto de arena
+- Nivel 28: Corte de vínculo
+- Nivel 30: Blindaje de despojos (exclusiva)
+- Nivel 58: Pacto de sangre
+- Nivel 90: Arremetida suicida
+#### Aprende por entrenamiento
+- Canalizar
+- Debilitar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Resguardo
+- Romper guardia
+- Fractura
+- Sacudida
+- Consumir el vínculo
+- Barrera de fuerza
+- Zona antimagia
+
+---
+
+## 167. Gremorak
+
+**Tipo:** Oscuro / Tierra  
+**Categoría de poder:** Súper rara  
+**Descripción:** Gremlin gigantesco, encorvado y deliberadamente asimétrico, con brazos enormes, manos anchas y piernas cortas capaces de sostener una masa enorme. Décadas de metal, piedra, huesos y objetos robados forman una armadura adherida al cuerpo en capas desiguales, haciendo que cada Gremorak posea una silueta distinta y reconocible. Es sorprendentemente inteligente y dirige grupos de gremlins menores como pequeñas bandas organizadas. Puede compactar, fracturar o mover material mineral cercano, pero su alcance sigue ligado al espacio inmediato que ocupa. Su forma responde parcialmente a su estado emocional, de modo que calma, miedo o hostilidad pueden percibirse antes de que actúe. Siente odio natural y recíproco hacia Numegor, su contraparte.  
+**Tamaño:** 2,5–4 m de altura aparente.  
+**Peso:** 350–600 kg  
+**Apoteósis:** **Robar lo que no cabe en un saco.** Corvexan y su invocador deben apropiarse deliberadamente de un lugar que pertenezca a otro —una casa, terreno, torre, taller u otro espacio— y mantener su posesión hasta que, en términos prácticos, sólo pueda utilizarse con su permiso. Al completarse la transfiguración, Corvexan incorpora físicamente una parte de ese lugar.  
+
+**Facultad oculta — conocimiento de autor:** Umbral de la Guarida es el poder mayor de Gremorak (NV60; véase Capacidades del Vínculo). El caso explícitamente documentado es Etienne de Versants y el Castillo de Mentón (CANON-NOVELS > Facultad oculta de Gremorak; CANON-WORLD > Castillo de Mentón).
+
+**Contraparte — Numegor (12):** Gólem monumental cuya forma conserva la memoria material y afectiva de un lugar. Se opone a la apropiación deliberada de un espacio ajeno que caracteriza a Gremorak. Siente un odio natural hacia Numegor por representar su antítesis; el odio es mutuo.
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 180 |
+| Ataque mágico | 100 |
+| Defensa | 190 |
+| Defensa mágica | 150 |
+| Velocidad | 130 |
+| Vitalidad | 940 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Trampa de barro (Tierra).** Levanta un cepo de lodo mineral que golpea y puede Agrietar al enemigo.
+
+**NV60 — poder mayor. Umbral de la Guarida (Oscuridad, narrativa).** Abre un túnel espacial de lodo y oscuridad entre la guarida de Gremorak y el punto alcanzado físicamente por el usuario. Mantiene un único portal por Vínculo; ambos miembros pueden cruzarlo repetidamente con sus pertenencias personales. El nuevo extremo exterior se establece cerrando el anterior y llegando al nuevo lugar. En combate, abrir o cruzar ocupa una acción. Quien haya iniciado un cruce completa el trayecto al cerrarse el paso. La guarida debe conservarse como ancla.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Trampa de barro. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Puñetazo
+- Nivel 1: Patada
+- Nivel 1: Gancho ascendente
+- Nivel 1: Puño preciso
+- Nivel 1: Embestida pesada
+- Nivel 1: Impacto acorazado
+- Nivel 9: Esquirla de cuarzo
+- Nivel 9: Saeta umbría
+- Nivel 10: Mano larga (exclusiva)
+- Nivel 18: Absorber vida
+- Nivel 18: Salva de esquirlas
+- Nivel 18: Salva de saetas
+- Nivel 21: Ectoplasma corrosivo
+- Nivel 21: Granalla mineral
+- Nivel 27: Salto de arena
+- Nivel 30: Blindaje de despojos (exclusiva)
+- Nivel 31: Corte de vínculo
+- Nivel 43: Calavera maldita
+- Nivel 50: Sacudida
+- Nivel 55: Mal de ojo
+- Nivel 64: Pacto de sangre
+- Nivel 100: Arremetida suicida
+- Nivel 100: Hueste espectral
+- Al transfigurarse: Saqueo (exclusiva)
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Debilitar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Resguardo
+- Romper guardia
+- Fractura
+- Desvanecerse
+- Maza de basalto
+- Pisar la sombra
+- Drenar vida
+- Jabalina de hierro
+- Bala de plata
+- Afilar
+- Disrupción
+- Fortificar
+- Intimidar
+- Quebrar postura
+- Prensa tectónica
+- Avalancha
+- Terremoto
+- Consumir el vínculo
+- Barrera de fuerza
+- Zona antimagia
+
+---
+
+## 168. Mícora
+
+**Tipo:** Oscuro  
+**Categoría de poder:** Típica  
+**Descripción:** Pequeño organismo fúngico compuesto por un cuerpo blando semejante a un tallo corto y grueso, coronado por un sombrero oscuro y húmedo. Bajo el borde del sombrero aparecen dos ojos brillantes, mientras pequeñas raíces móviles en la base le permiten desplazarse lentamente sobre madera, suelo o restos orgánicos. No es agresivo por naturaleza, pero su ciclo vital explica por qué las formas evolucionadas de la especie resultan tan inquietantes.  
+**Tamaño:** 0,3–0,6 m de altura.  
+**Peso:** 1,2–2,1 kg  
+**Transfiguración:** Nivel 19.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 30 |
+| Ataque mágico | 85 |
+| Defensa | 55 |
+| Defensa mágica | 80 |
+| Velocidad | 50 |
+| Vitalidad | 345 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Holómicor**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 4: Saeta umbría
+- Nivel 10: Infección (exclusiva)
+- Nivel 11: Salva de saetas
+- Nivel 24: Desvanecerse
+- Nivel 26: Corte de vínculo
+- Nivel 28: Drenar vida
+- Nivel 33: Calavera maldita
+- Nivel 42: Mal de ojo
+- Nivel 78: Hueste espectral
+#### Aprende por entrenamiento
+- Desconcentrar
+- Endurecer
+- Enfado
+- Absorber vida
+- Ectoplasma corrosivo
+- Pisar la sombra
+
+---
+
+## 169. Somícor
+
+**Tipo:** Oscuro / Planta  
+**Categoría de poder:** Rara  
+**Descripción:** Colonia de hongos oscuros que utiliza un cadáver como cuerpo móvil. El huésped puede proceder de una persona, un animal o una criatura y conserva su anatomía original, por lo que Somícor no posee una silueta única; lo constante es el entramado de micelio que sustituye o refuerza músculos, atraviesa articulaciones y emerge en forma de cuerpos fúngicos visibles. El cadáver forma parte real de la criatura mientras está ocupado y continúa deteriorándose, de modo que la colonia lo refuerza con tejido fúngico, corteza y raíces. Un invocador puede escoger deliberadamente cadáveres útiles o poderosos para proporcionar a la colonia cuerpos con capacidades físicas distintas.  
+**Tamaño:** Variable; depende por completo del cadáver huésped.  
+**Peso:** Variable; corresponde al huésped más la masa de la colonia fúngica.  
+**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **El conjunto sobre el individuo.** Tras la muerte de un ser amado por el invocador, este debe permitir que Somícor lo incorpore a la colonia y aceptar la lógica del conjunto sobre el individuo.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 85 |
+| Ataque mágico | 120 |
+| Defensa | 110 |
+| Defensa mágica | 105 |
+| Velocidad | 80 |
+| Vitalidad | 405 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Holómicor**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 4: Saeta umbría
+- Nivel 4: Semilla acerada
+- Nivel 10: Infección (exclusiva)
+- Nivel 12: Lluvia de espinas
+- Nivel 12: Salva de saetas
+- Nivel 22: Renovar
+- Nivel 26: Presa de raíces
+- Nivel 26: Rebrotar
+- Nivel 27: Desvanecerse
+- Nivel 28: Corte de vínculo
+- Nivel 30: Regeneración micelial (exclusiva)
+- Nivel 32: Drenar vida
+- Nivel 34: Calavera maldita
+- Nivel 34: Fruto explosivo
+- Nivel 90: Hueste espectral
+- Nivel 90: Mal de ojo
+#### Aprende por entrenamiento
+- Canalizar
+- Desconcentrar
+- Endurecer
+- Enfado
+- Absorber vida
+- Ectoplasma corrosivo
+- Maraña
+- Pisar la sombra
+- Drenar
+- Lanza de espinas
+- Consumir el vínculo
+
+---
+
+## 170. Holómicor
+
+**Tipo:** Oscuro / Planta  
+**Categoría de poder:** Súper rara  
+**Descripción:** Colonia fúngica distribuida entre varios cadáveres que funcionan juntos como un único organismo. Los huéspedes pueden ser personas, animales o criaturas de especies y tamaños diferentes, de modo que tampoco existe una silueta corporal fija: la identidad visual reside en el micelio oscuro, los nódulos y cuerpos fúngicos que invaden cada cadáver y en la coordinación imposible entre todos ellos. Al ser invocada puede manifestar simultáneamente varios de los cuerpos que la colonia ha incorporado a lo largo del tiempo; para quien la observa desde fuera puede parecer un grupo entero de criaturas, aunque el Vínculo corresponde a una sola entidad. Los invocadores experimentados buscan cadáveres especialmente poderosos para ampliar ese repertorio. La colonia no siente apego por cada huésped y redistribuye esporas y materia cuando uno queda inutilizado. Siente odio natural y recíproco hacia Vercosalvi, su contraparte.  
+**Tamaño:** Variable; depende del número, tamaño y especie de los cadáveres que la colonia haya incorporado.  
+**Peso:** Variable; depende del conjunto de cuerpos controlados y de la masa fúngica que los conecta.  
+**Apoteósis:** **El conjunto sobre el individuo.** Tras la muerte de un ser amado por el invocador, este debe permitir que Somícor lo incorpore a la colonia y aceptar la lógica del conjunto sobre el individuo.
+
+**Contraparte — Vercosalvi (9):** Gran ciervo de cornamenta arbolada que favorece la organización de un ecosistema. Frente a la apropiación de cuerpos por una colonia, simboliza el crecimiento y la continuidad de la vida. Siente un odio natural hacia Vercosalvi por representar su antítesis; el odio es mutuo.
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 120 |
+| Ataque mágico | 210 |
+| Defensa | 170 |
+| Defensa mágica | 150 |
+| Velocidad | 100 |
+| Vitalidad | 800 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Percepción vital (narrativa).** Percibe la presencia y ubicación de seres vivos, incluso sin verlos. El alcance y el grado de detalle dependen del personaje y de la situación narrativa.
+
+**NV60 — poder mayor. Forma micelial (Oscuridad/Planta, transformación media).** Filamentos negros recorren el cuerpo del Invocador y sus ojos se vuelven completamente negros. Conserva su anatomía humana y adquiere la capacidad de ejecutar Drenaje micelial y Polen parasitario mediante los filamentos fúngicos. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +100%; Ataque mágico +300%; Defensa +100%; Defensa mágica +100%; Velocidad +100%; Vitalidad +300%.
+
+**Drenaje micelial (Oscuridad).** Absorbe Vitalidad de un enemigo mediante filamentos mágicos y recupera parte del daño causado.
+
+**Polen parasitario (Planta).** Dispersa polen fúngico que puede aplicar Enraizado y Desvinculado a varios adversarios. La anatomía colonial de Holómicor conserva sus propias funciones biológicas.
+
+**Técnicas de transformación:** Drenaje micelial; Polen parasitario.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Drenaje micelial; Polen parasitario. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 4: Saeta umbría
+- Nivel 4: Semilla acerada
+- Nivel 10: Infección (exclusiva)
+- Nivel 13: Lluvia de espinas
+- Nivel 13: Salva de saetas
+- Nivel 24: Renovar
+- Nivel 28: Presa de raíces
+- Nivel 28: Rebrotar
+- Nivel 30: Desvanecerse
+- Nivel 30: Regeneración micelial (exclusiva)
+- Nivel 31: Corte de vínculo
+- Nivel 35: Drenar vida
+- Nivel 38: Calavera maldita
+- Nivel 38: Fruto explosivo
+- Nivel 50: Lanza de espinas
+- Nivel 50: Mal de ojo
+- Nivel 100: Hueste espectral
+- Al transfigurarse: Horda (exclusiva)
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Resguardo
+- Absorber vida
+- Ectoplasma corrosivo
+- Maraña
+- Pisar la sombra
+- Drenar
+- Concentración intensa
+- Disrupción
+- Intimidar
+- Romper concentración
+- Florecer
+- Consumir el vínculo
+
+---
+
+## 171. Nilloh
+
+**Tipo:** Oscuro  
+**Categoría de poder:** Típica  
+**Descripción:** Pequeño felino de cuerpo largo y flexible, enormes orejas triangulares, hocico corto y una cola desproporcionadamente larga. El pelaje negro, corto y mate recuerda al hollín y permite que el cuerpo desaparezca visualmente entre chimeneas, hornos y edificios abandonados. Puede apagar reflejos y distorsionar contornos a corta distancia. Su musculatura favorece aceleraciones cortas y potentes seguidas de largos periodos de descanso.  
+**Tamaño:** 0,5–0,8 m de largo.  
+**Peso:** 5–10 kg  
+**Transfiguración:** Nivel 17.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 80 |
+| Ataque mágico | 35 |
+| Defensa | 55 |
+| Defensa mágica | 45 |
+| Velocidad | 85 |
+| Vitalidad | 170 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Manticorax**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Arañazo
+- Nivel 1: Mordisco
+- Nivel 1: Coletazo
+- Nivel 1: Embestida
+- Nivel 1: Patada
+- Nivel 8: Saeta umbría
+- Nivel 10: Salto de hollín (exclusiva)
+- Nivel 15: Absorber vida
+- Nivel 17: Desgarro maldito
+- Nivel 18: Ectoplasma corrosivo
+- Nivel 26: Corte de vínculo
+- Nivel 78: Arremetida suicida
+#### Aprende por entrenamiento
+- Canalizar
+- Resguardo
+- Romper guardia
+
+---
+
+## 172. Cinthera
+
+**Tipo:** Oscuro / Fuego  
+**Categoría de poder:** Rara  
+**Descripción:** Gran felino de pecho ancho y poderosas extremidades delanteras, con una espesa gola de pelo oscuro alrededor del cuello y una cola gruesa cuyo extremo parece conservar brasas. Cuando se eriza durante una pelea, el pelaje expulsa humo negro y pequeñas chispas, y puede elevar su temperatura hasta producir ráfagas de calor intenso. Su musculatura está adaptada a aceleraciones breves y embestidas más que a persecuciones largas.  
+**Tamaño:** 1,5–2,2 m de largo.  
+**Peso:** 45–70 kg  
+**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **El tributo.** Cinthera y su invocador deben conseguir que un individuo les entregue deliberadamente una posesión de enorme valor material o emocional, no como regalo libre, sino como tributo exigido por miedo, sometimiento o reconocimiento forzado de su superioridad. La Transfiguración se completa cuando Cinthera acepta esa posesión como algo que le es debido y decide reclamarla como propia. No basta encontrar un objeto, robarlo sin más ni recibir un regalo auténtico.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 140 |
+| Ataque mágico | 60 |
+| Defensa | 90 |
+| Defensa mágica | 70 |
+| Velocidad | 140 |
+| Vitalidad | 295 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Manticorax**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Arañazo
+- Nivel 1: Ráfaga de zarpazos
+- Nivel 1: Mordisco
+- Nivel 1: Coletazo
+- Nivel 1: Embestida
+- Nivel 1: Patada
+- Nivel 1: Desgarrar
+- Nivel 1: Zarpazo
+- Nivel 1: Mordisco de presa
+- Nivel 9: Llama
+- Nivel 9: Saeta umbría
+- Nivel 10: Salto de hollín (exclusiva)
+- Nivel 18: Absorber vida
+- Nivel 20: Desgarro maldito
+- Nivel 20: Fauces en llamas
+- Nivel 21: Ectoplasma corrosivo
+- Nivel 30: Asalto ahumado (exclusiva)
+- Nivel 31: Corte de vínculo
+- Nivel 64: Pacto de sangre
+- Nivel 73: Envite ardiente
+- Nivel 100: Arremetida suicida
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Enfado
+- Resguardo
+- Romper guardia
+- Prender
+- Proyectil ígneo
+- Llamarada
+- Aceleración
+- Afilar
+- Consumir el vínculo
+
+---
+
+## 173. Manticorax
+
+**Tipo:** Oscuro / Fuego  
+**Categoría de poder:** Súper rara  
+**Descripción:** Pantera gigantesca de cuerpo bajo y musculoso, hombros elevados, pecho profundo y poderosas extremidades delanteras. Su pelaje es de un negro absoluto, mate y sin manchas visibles; incluso bajo luz directa cuesta distinguir los detalles de su musculatura. La cabeza conserva una anatomía inequívocamente felina, sin rasgos humanos. Alrededor del cuello y de la parte superior del lomo arde una espesa melena de fuego, de rojo profundo y brasas anaranjadas en su interior, envuelta en humo negro. Carece de alas. Los ojos ambarinos destacan sobre la cabeza oscura. La larga cola se transforma en una estructura segmentada, acorazada y negra, rematada por un gran aguijón curvo de escorpión. Puede golpear con la cola por encima del lomo sin abandonar su apoyo sobre las cuatro patas. El aguijón permite canalizar su afinidad oscura y absorber fuerza vital mediante su técnica exclusiva. Cuando se irrita, la melena se levanta, el calor deforma el aire y el humo se extiende alrededor de las patas. Es territorial, posesiva y propensa a custodiar aquello que ha reclamado como suyo. Siente un odio natural hacia Valdrakar, cuya custodia del tesoro entregado libremente representa la antítesis de su propia naturaleza posesiva. La hostilidad es mutua.  
+**Tamaño:** 3,5–4,5 m de cuerpo, más 2–3 m de cola.  
+**Peso:** 280–480 kg.  
+
+**Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
+
+**Función táctica:** atacante físico de Fuego y Oscuro con recuperación propia de Vitalidad.
+
+**Contraparte — Valdrakar (3):** Dragón occidental de escamas oscuras, blindaje dorsal dorado y grandes alas. Representa la custodia de un tesoro libremente entregado, frente a la apropiación mediante tributo. Siente un odio natural hacia Valdrakar por representar su antítesis; el odio es mutuo.
+
+| Stat | Valor a NV 50 (pendiente) |
+|---|---:|
+| Ataque físico | — |
+| Ataque mágico | — |
+| Defensa | — |
+| Defensa mágica | — |
+| Velocidad | — |
+| Vitalidad | — |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Rastreo por olor (narrativa).** El Invocador adquiere un olfato extraordinario que le permite seguir rastros de olores. Cinthera es una forma intermedia y no despierta esta facultad.
+
+**NV60 — poder mayor. Forma de manticora (Oscuridad/Fuego, transformación media).** Conserva rostro y torso humanos, adquiere garras en las manos, piernas de pantera y una cola de escorpión terminada en aguijón. Su propio cabello se convierte en filamentos de fuego, formando una melena ardiente. Esta anatomía le proporciona gran movilidad, carrera y saltos extraordinarios. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +300%; Ataque mágico +100%; Defensa +100%; Defensa mágica +100%; Velocidad +300%; Vitalidad +100%.
+
+**Zarpazo de fuego (Fuego).** Envuelve las garras en llamas y golpea al enemigo. Requiere la Forma de manticora.
+
+**Aguijón drenante (Oscuridad).** Ataca con el aguijón de su cola y absorbe Vitalidad del adversario. Requiere la Forma de manticora.
+
+**Técnicas de transformación:** Zarpazo de fuego; Aguijón drenante.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Zarpazo de fuego; Aguijón drenante. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Arañazo
+- Nivel 1: Ráfaga de zarpazos
+- Nivel 1: Mordisco
+- Nivel 1: Coletazo
+- Nivel 1: Embestida
+- Nivel 1: Patada
+- Nivel 1: Desgarrar
+- Nivel 1: Zarpazo
+- Nivel 1: Mordisco de presa
+- Nivel 1: Taladrar
+- Nivel 1: Garra brutal
+- Nivel 1: Mordida brutal
+- Nivel 1: Embestida pesada
+- Nivel 9: Llama
+- Nivel 9: Saeta umbría
+- Nivel 10: Salto de hollín (exclusiva)
+- Nivel 18: Absorber vida
+- Nivel 20: Desgarro maldito
+- Nivel 20: Fauces en llamas
+- Nivel 21: Ectoplasma corrosivo
+- Nivel 30: Asalto ahumado (exclusiva)
+- Nivel 31: Corte de vínculo
+- Nivel 42: Drenar vida
+- Nivel 50: Calavera maldita
+- Nivel 55: Mal de ojo
+- Nivel 64: Pacto de sangre
+- Nivel 73: Envite ardiente
+- Nivel 100: Arremetida suicida
+- Al transfigurarse: Aguijón drenante (exclusiva)
+
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Enfado
+- Resguardo
+- Romper guardia
+- Prender
+- Proyectil ígneo
+- Llamarada
+- Aceleración
+- Afilar
+- Consumir el vínculo
+- Danza de combate
+- Intimidar
+- Quebrar postura
+- Paso de ceniza
+
+---
+
+## 174. Telnice
+
+**Tipo:** Rayo / Mítico  
+**Categoría de poder:** Común  
+**Rareza:** Muy rara  
+**Descripción:** Colibrí diminuto de cuerpo compacto, pico largo y fino y patas tan pequeñas que casi desaparecen bajo el plumaje. Las plumas son iridiscentes y cambian entre azul, violeta y verde al variar el ángulo, mientras las alas dejan pequeños arcos eléctricos durante el vuelo. Sus alas dejan pequeños arcos eléctricos en el aire y, cuando se posa, parece una criatura frágil e inofensiva. Es una especie excepcionalmente escasa: en una gran región suelen existir apenas uno o dos ejemplares conocidos a la vez. Su rareza no procede de una gran fuerza en esta etapa, sino de la naturaleza extraordinaria de su linaje y de lo difícil que resulta que nazca un individuo.  
+**Tamaño:** 8–10 cm de cuerpo.  
+**Peso:** 4–7 g  
+**Transfiguración:** Nivel 25.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 35 |
+| Ataque mágico | 95 |
+| Defensa | 40 |
+| Defensa mágica | 55 |
+| Velocidad | 125 |
+| Vitalidad | 200 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Keraulí**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Picoteo frenético
+- Nivel 1: Picotazo
+- Nivel 4: Chispa
+- Nivel 11: Chispa fugaz (exclusiva)
+- Nivel 12: Cadena de chispas
+- Nivel 23: Calambre
+- Nivel 24: Proyectil arcano
+- Nivel 30: Relámpago
+- Nivel 32: Ruptura primordial
+- Nivel 36: Salva arcana
+- Nivel 45: Lanza de plasma
+- Nivel 84: Rayo
+#### Aprende por entrenamiento
+- Acelerar
+- Desconcentrar
+- Endurecer
+- Enfado
+- Frenar
+- Pulso primordial
+- Arco eléctrico
+- Carga excesiva
+- Paso imposible
+- Salto de voltaje
+
+---
+
+## 175. Astrapí
+
+**Tipo:** Rayo / Mítico  
+**Categoría de poder:** Poco común  
+**Rareza:** Extremadamente rara  
+**Descripción:** Colibrí algo mayor y más estilizado que Telnice, con pico largo, alas estrechas y una cola claramente bifurcada. El plumaje posee un brillo metálico semejante a metal mojado y las plumas de alas y cola adquieren reflejos eléctricos durante las tormentas. Puede permanecer inmóvil bajo una tormenta y atraer descargas hacia su cuerpo sin sufrir daño. Muy pocos Telnices alcanzan esta forma; algunos estudiosos conocen la especie únicamente por restos de plumas, registros antiguos o testimonios de invocadores.  
+**Tamaño:** 15–18 cm de cuerpo.  
+**Peso:** 18–30 g  
+**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **Atravesar la tormenta.** Astrapí e invocador deben afrontar juntos un problema real de suficiente magnitud que no pueda resolverse simplemente esquivándolo. Ambos deben atravesar el proceso de frente, aceptar la posibilidad de equivocarse y asumir las consecuencias de esos errores sin flaquear ni abandonar. No se trata de proteger a otro, sino de comprender que ciertos problemas sólo pueden superarse entrando en ellos con todo el ser y continuando hasta salir al otro lado. Cuando invocador y Astrapí logran atravesar juntos una prueba de esa magnitud y sobreponerse a ella, la transfiguración se completa y aparece Keraulí.  
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 40 |
+| Ataque mágico | 110 |
+| Defensa | 45 |
+| Defensa mágica | 60 |
+| Velocidad | 145 |
+| Vitalidad | 280 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Keraulí**, con Amplitud del Invocador ≥250 y los NV de su ficha.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Picoteo frenético
+- Nivel 1: Picotazo
+- Nivel 1: Taladrar
+- Nivel 4: Chispa
+- Nivel 11: Chispa fugaz (exclusiva)
+- Nivel 12: Cadena de chispas
+- Nivel 23: Calambre
+- Nivel 26: Proyectil arcano
+- Nivel 30: Cruce relámpago (exclusiva)
+- Nivel 31: Relámpago
+- Nivel 34: Ruptura primordial
+- Nivel 38: Salva arcana
+- Nivel 47: Lanza de plasma
+- Nivel 90: Rayo
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Desconcentrar
+- Endurecer
+- Enfado
+- Frenar
+- Pulso primordial
+- Arco eléctrico
+- Carga excesiva
+- Paso imposible
+- Salto de voltaje
+- Golpe soberano
+- Consumir el vínculo
+
+---
+
+## 176. Keraulí
+
+**Tipo:** Rayo / Mítico  
+**Categoría de poder:** Legendaria  
+**Rareza:** Legendaria  
+**Descripción:** Ave Rayo/Mítico no mayor que un cuervo que conserva el cuerpo compacto, las diminutas patas y el pico largo y fino propios de un colibrí. Las plumas de la cola se prolongan en filamentos extraordinariamente largos que terminan confundiéndose con descargas eléctricas, mientras el plumaje azul, violeta y oro cambia constantemente con la luz y parece contener una tormenta en miniatura. Puede permanecer absolutamente inmóvil mientras el cielo truena a su alrededor y, cuando acelera, desaparece de la vista dejando sólo una línea de relámpago. Su forma final se conoce casi exclusivamente por leyendas, iconografía antigua y relatos contradictorios; no existen avistamientos modernos aceptados de forma unánime. Para la mayoría de Somundar, Keraulí es menos una especie conocida que una criatura legendaria cuya existencia sigue siendo discutida.  
+**Tamaño:** 35–45 cm de cuerpo; nunca mayor que un cuervo grande.  
+**Peso:** 350–550 g  
+**Apoteósis:** **Atravesar la tormenta.** Astrapí e invocador deben afrontar juntos un problema real de suficiente magnitud que no pueda resolverse simplemente esquivándolo. Ambos deben atravesar el proceso de frente, aceptar la posibilidad de equivocarse y asumir las consecuencias de esos errores sin flaquear ni abandonar. No se trata de proteger a otro, sino de comprender que ciertos problemas sólo pueden superarse entrando en ellos con todo el ser y continuando hasta salir al otro lado. Cuando invocador y Astrapí logran atravesar juntos una prueba de esa magnitud y sobreponerse a ella, la transfiguración se completa y aparece Keraulí.
+
+**Condición especial — Preprimordial (conocimiento de autor):** Keraulí es una entidad que estuvo a punto de alcanzar la condición de Primordial, pero no llegó a adquirirla. Su naturaleza singular explica que no pertenezca al sistema de contrapartes de las criaturas elementales/Míticas. Conserva su categoría de poder Legendaria, su tipo Rayo/Mítico y la Apoteosis Atravesar la tormenta. No posee por esta condición las facultades, escala ni excepciones mecánicas reservadas a los Primordiales.
+
+No se ha definido causa, fecha, posibilidad de alcanzar la condición Primordial ni conocedores. No se presupone que todas las criaturas de la línea hayan pasado individualmente por el acontecimiento.
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 80 |
+| Ataque mágico | 230 |
+| Defensa | 95 |
+| Defensa mágica | 135 |
+| Velocidad | 260 |
+| Vitalidad | 470 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Impulso eléctrico (Rayo).** Se impulsa mediante una breve descarga eléctrica hacia un punto visible y libre. En combate concede Esquiva con 100% de probabilidad de éxito y potencia un 50% la siguiente técnica Mágica de Rayo del Invocador.
+
+**NV60 — poder mayor. Alas de centella (Rayo, narrativa).** Genera dos alas de luz eléctrica que sostienen al usuario en vuelo.
+
+**NV70 — transformación. Ascensión del relámpago (Rayo; tipo de la forma: Rayo/Mítico).** Adopta forma de hada de cuerpo humano: las alas de ave se convierten en alas feéricas ligeras y translúcidas; los colores iridiscentes azul, violeta y oro pasan al cabello y a la piel, que brilla mágicamente. Vuela a gran velocidad y puede convertirse momentáneamente en relámpago durante su tránsito personal hacia un espacio visible y libre por una trayectoria conductora o aire ionizado. En combate utiliza Embestida relámpago. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +300%; Ataque mágico +700%; Defensa +300%; Defensa mágica +300%; Velocidad +700%; Vitalidad +700%.
+
+**Técnicas de transformación:** Embestida relámpago; Lluvia de centellas; Vuelo relámpago.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Impulso eléctrico; Embestida relámpago; Lluvia de centellas; Vuelo relámpago. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Picoteo frenético
+- Nivel 1: Picotazo
+- Nivel 1: Taladrar
+- Nivel 4: Chispa
+- Nivel 11: Chispa fugaz (exclusiva)
+- Nivel 13: Cadena de chispas
+- Nivel 25: Calambre
+- Nivel 28: Proyectil arcano
+- Nivel 29: Relámpago
+- Nivel 30: Cruce relámpago (exclusiva)
+- Nivel 37: Ruptura primordial
+- Nivel 42: Salva arcana
+- Nivel 47: Lanza de plasma
+- Nivel 52: Golpe soberano
+- Nivel 100: Rayo
+- Al transfigurarse: Línea de relámpago (exclusiva)
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Desconcentrar
+- Endurecer
+- Enfado
+- Frenar
+- Pulso primordial
+- Arco eléctrico
+- Carga excesiva
+- Paso imposible
+- Salto de voltaje
+- Aceleración
+- Concentración intensa
+- Romper concentración
+- Desborde mítico
+- Retorno arcano
+- Ruptura absoluta
+- Consumir el vínculo
+
+---
+
+## 177. Nirdih
 
 **Tipo:** Mítico  
 **Categoría de poder:** Común  
@@ -8472,6 +11738,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 75 |
 | Velocidad | 55 |
 | Vitalidad | 280 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Lernyra**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -8500,7 +11770,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 157. Karydha
+## 178. Karydha
 
 **Tipo:** Mítico  
 **Categoría de poder:** Poco común  
@@ -8517,6 +11787,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 90 |
 | Velocidad | 55 |
 | Vitalidad | 520 |
+
+### Capacidades del Vínculo
+
+No despierta capacidades en esta forma. La línea las concede en su forma final **Lernyra**, con Amplitud del Invocador ≥250 y los NV de su ficha.
 
 ### Técnicas
 
@@ -8553,7 +11827,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 158. Lernyra
+## 179. Lernyra
 
 **Tipo:** Mítico  
 **Categoría de poder:** Excepcional  
@@ -8570,6 +11844,20 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 170 |
 | Velocidad | 80 |
 | Vitalidad | 1070 |
+
+### Capacidades del Vínculo
+
+**Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — poder menor. Regeneración reptiliana (Mítico).** Acelera la cicatrización del cuerpo propio y recupera parte de su Vitalidad.
+
+**NV60 — poder mayor. Regeneración de hidra (Mítico, narrativa).** Regenera tejidos vivos, órganos viables y extremidades perdidas. Su organismo dirige la regeneración. La reparación de combate se representa mediante técnicas equipadas.
+
+**NV70 — transformación. Ascensión de la hidra (Mítico).** Adopta torso humano, tres cabezas de dragón sobre cuellos serpentiformes, dos piernas terminadas en garras reptilianas, escamas azuladas y poderosa cola. Las cabezas comparten una conciencia y una acción; su percepción conjunta amplía la vigilancia. Regenera cabezas perdidas conforme a su facultad de regeneración. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +700%; Ataque mágico +700%; Defensa +300%; Defensa mágica +300%; Velocidad +300%; Vitalidad +700%.
+
+**Técnicas de transformación:** Triple mordida; Renovación de la hidra; Guardia de tres cabezas.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Regeneración reptiliana; Triple mordida; Renovación de la hidra; Guardia de tres cabezas. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ### Técnicas
 
@@ -8620,168 +11908,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 159. Telnice
-
-**Tipo:** Rayo / Mítico  
-**Categoría de poder:** Común  
-**Rareza:** Muy rara  
-**Descripción:** Colibrí diminuto de cuerpo compacto, pico largo y fino y patas tan pequeñas que casi desaparecen bajo el plumaje. Las plumas son iridiscentes y cambian entre azul, violeta y verde al variar el ángulo, mientras las alas dejan pequeños arcos eléctricos durante el vuelo. Sus alas dejan pequeños arcos eléctricos en el aire y, cuando se posa, parece una criatura frágil e inofensiva. Es una especie excepcionalmente escasa: en una gran región suelen existir apenas uno o dos ejemplares conocidos a la vez. Su rareza no procede de una gran fuerza en esta etapa, sino de la naturaleza extraordinaria de su linaje y de lo difícil que resulta que nazca un individuo.  
-**Tamaño:** 8–10 cm de cuerpo.  
-**Peso:** 4–7 g  
-**Transfiguración:** Nivel 25.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 35 |
-| Ataque mágico | 95 |
-| Defensa | 40 |
-| Defensa mágica | 55 |
-| Velocidad | 125 |
-| Vitalidad | 200 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Picoteo frenético
-- Nivel 1: Picotazo
-- Nivel 4: Chispa
-- Nivel 11: Chispa fugaz (exclusiva)
-- Nivel 12: Cadena de chispas
-- Nivel 23: Calambre
-- Nivel 24: Proyectil arcano
-- Nivel 30: Relámpago
-- Nivel 32: Ruptura primordial
-- Nivel 36: Salva arcana
-- Nivel 45: Lanza de plasma
-- Nivel 84: Rayo
-#### Aprende por entrenamiento
-- Acelerar
-- Desconcentrar
-- Endurecer
-- Enfado
-- Frenar
-- Pulso primordial
-- Arco eléctrico
-- Carga excesiva
-- Paso imposible
-- Salto de voltaje
-
----
-
-## 160. Astrapí
-
-**Tipo:** Rayo / Mítico  
-**Categoría de poder:** Poco común  
-**Rareza:** Extremadamente rara  
-**Descripción:** Colibrí algo mayor y más estilizado que Telnice, con pico largo, alas estrechas y una cola claramente bifurcada. El plumaje posee un brillo metálico semejante a metal mojado y las plumas de alas y cola adquieren reflejos eléctricos durante las tormentas. Puede permanecer inmóvil bajo una tormenta y atraer descargas hacia su cuerpo sin sufrir daño. Muy pocos Telnices alcanzan esta forma; algunos estudiosos conocen la especie únicamente por restos de plumas, registros antiguos o testimonios de invocadores.  
-**Tamaño:** 15–18 cm de cuerpo.  
-**Peso:** 18–30 g  
-**Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **Atravesar la tormenta.** Astrapí e invocador deben afrontar juntos un problema real de suficiente magnitud que no pueda resolverse simplemente esquivándolo. Ambos deben atravesar el proceso de frente, aceptar la posibilidad de equivocarse y asumir las consecuencias de esos errores sin flaquear ni abandonar. No se trata de proteger a otro, sino de comprender que ciertos problemas sólo pueden superarse entrando en ellos con todo el ser y continuando hasta salir al otro lado. Cuando invocador y Astrapí logran atravesar juntos una prueba de esa magnitud y sobreponerse a ella, la transfiguración se completa y aparece Keraulí.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 40 |
-| Ataque mágico | 110 |
-| Defensa | 45 |
-| Defensa mágica | 60 |
-| Velocidad | 145 |
-| Vitalidad | 280 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Picoteo frenético
-- Nivel 1: Picotazo
-- Nivel 1: Taladrar
-- Nivel 4: Chispa
-- Nivel 11: Chispa fugaz (exclusiva)
-- Nivel 12: Cadena de chispas
-- Nivel 23: Calambre
-- Nivel 26: Proyectil arcano
-- Nivel 30: Cruce relámpago (exclusiva)
-- Nivel 31: Relámpago
-- Nivel 34: Ruptura primordial
-- Nivel 38: Salva arcana
-- Nivel 47: Lanza de plasma
-- Nivel 90: Rayo
-#### Aprende por entrenamiento
-- Acelerar
-- Canalizar
-- Desconcentrar
-- Endurecer
-- Enfado
-- Frenar
-- Pulso primordial
-- Arco eléctrico
-- Carga excesiva
-- Paso imposible
-- Salto de voltaje
-- Golpe soberano
-- Consumir el vínculo
-
----
-
-## 161. Keraulí
-
-**Tipo:** Rayo / Mítico  
-**Categoría de poder:** Legendaria  
-**Rareza:** Legendaria  
-**Descripción:** Ave Rayo/Mítico no mayor que un cuervo que conserva el cuerpo compacto, las diminutas patas y el pico largo y fino propios de un colibrí. Las plumas de la cola se prolongan en filamentos extraordinariamente largos que terminan confundiéndose con descargas eléctricas, mientras el plumaje azul, violeta y oro cambia constantemente con la luz y parece contener una tormenta en miniatura. Puede permanecer absolutamente inmóvil mientras el cielo truena a su alrededor y, cuando acelera, desaparece de la vista dejando sólo una línea de relámpago. Su forma final se conoce casi exclusivamente por leyendas, iconografía antigua y relatos contradictorios; no existen avistamientos modernos aceptados de forma unánime. Para la mayoría de Somundar, Keraulí es menos una especie conocida que una criatura legendaria cuya existencia sigue siendo discutida.  
-**Tamaño:** 35–45 cm de cuerpo; nunca mayor que un cuervo grande.  
-**Peso:** 350–550 g  
-**Apoteósis:** **Atravesar la tormenta.** Astrapí e invocador deben afrontar juntos un problema real de suficiente magnitud que no pueda resolverse simplemente esquivándolo. Ambos deben atravesar el proceso de frente, aceptar la posibilidad de equivocarse y asumir las consecuencias de esos errores sin flaquear ni abandonar. No se trata de proteger a otro, sino de comprender que ciertos problemas sólo pueden superarse entrando en ellos con todo el ser y continuando hasta salir al otro lado. Cuando invocador y Astrapí logran atravesar juntos una prueba de esa magnitud y sobreponerse a ella, la transfiguración se completa y aparece Keraulí.  
-
-| Stat | Valor a NV 50 |
-|---|---:|
-| Ataque físico | 80 |
-| Ataque mágico | 230 |
-| Defensa | 95 |
-| Defensa mágica | 135 |
-| Velocidad | 260 |
-| Vitalidad | 470 |
-
-### Técnicas
-
-#### Aprende por nivel
-- Nivel 1: Picoteo frenético
-- Nivel 1: Picotazo
-- Nivel 1: Taladrar
-- Nivel 4: Chispa
-- Nivel 11: Chispa fugaz (exclusiva)
-- Nivel 13: Cadena de chispas
-- Nivel 25: Calambre
-- Nivel 28: Proyectil arcano
-- Nivel 29: Relámpago
-- Nivel 30: Cruce relámpago (exclusiva)
-- Nivel 37: Ruptura primordial
-- Nivel 42: Salva arcana
-- Nivel 47: Lanza de plasma
-- Nivel 52: Golpe soberano
-- Nivel 100: Rayo
-- Al transfigurarse: Línea de relámpago (exclusiva)
-#### Aprende por entrenamiento
-- Acelerar
-- Canalizar
-- Desconcentrar
-- Endurecer
-- Enfado
-- Frenar
-- Pulso primordial
-- Arco eléctrico
-- Carga excesiva
-- Paso imposible
-- Salto de voltaje
-- Aceleración
-- Concentración intensa
-- Romper concentración
-- Desborde mítico
-- Retorno arcano
-- Ruptura absoluta
-- Consumir el vínculo
-
----
-
-## 162. Photerion
+## 180. Photerion
 
 **Tipo:** Luz / Mítico  
 **Categoría de poder:** Primordial  
@@ -8798,6 +11925,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 345 |
 | Velocidad | 145 |
 | Vitalidad | 3000 |
+
+### Capacidades del Vínculo
+
+No concede Capacidades del Vínculo: Primordial de existencia independiente; sus facultades pertenecen a su naturaleza propia.
 
 ### Técnicas
 
@@ -8854,7 +11985,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ---
 
-## 163. Skoterion
+## 181. Skoterion
 
 **Tipo:** Oscuro / Mítico  
 **Categoría de poder:** Primordial  
@@ -8871,6 +12002,10 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Defensa mágica | 210 |
 | Velocidad | 145 |
 | Vitalidad | 3200 |
+
+### Capacidades del Vínculo
+
+No concede Capacidades del Vínculo: Primordial de existencia independiente; sus facultades pertenecen a su naturaleza propia.
 
 ### Técnicas
 
@@ -8933,5 +12068,83 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 - Consumir el vínculo
 
 ---
+
+## 182. Chronoboros
+
+**Tipo:** Mítico  
+**Categoría de poder:** Primordial  
+**Rareza:** Única  
+**Descripción:** Serpiente blanca de cuerpo extraordinariamente largo y esbelto, sin extremidades, cubierta de escamas marfileñas con reflejos nacarados. Su cabeza estrecha, ligeramente triangular, posee ojos rojos de pupila vertical y una gema violeta integrada en la frente, el Cristal del Tiempo. Sus ondulaciones parecen continuar incluso cuando permanece inmóvil; las curvas del cuerpo se desplazan sin que sus escamas parezcan cambiar de lugar. Su longitud es finita, pero resulta difícil seguirla visualmente hasta el extremo de la cola. Distintas partes de su anatomía no parecen ocupar necesariamente el mismo instante. Chronoboros encarna el tiempo sin estar enteramente sometido a su sucesión. No se conoce su origen ni puede establecerse si ha existido siempre.  
+**Tamaño:** Aproximadamente 1,8–2,2 km de longitud plenamente manifestada, suficiente para rodear el núcleo habitado de Versants, al pie de la Aguja del Mediodía; diámetro máximo de 3–4 m y cabeza de unos 5 m. No necesita manifestar todo el cuerpo simultáneamente.  
+**Peso:** Indeterminado; su presencia material no mantiene una relación constante con su volumen aparente.  
+**Transfiguración:** Ninguna.  
+**Hábitat — conocimiento de autor:** Aguja del Mediodía, Corona Azur.
+
+### Cristal del Tiempo
+
+La gema es una estructura orgánica inseparable de Chronoboros. Quien la mira fijamente percibe simultáneamente imágenes de su propio pasado, presente y futuros posibles, sin indicaciones que permitan distinguir su procedencia temporal. No ofrece profecías inequívocas ni garantiza que un futuro observado llegue a producirse. Una exposición prolongada puede desorientar al observador.
+
+### Alimentación y constricción temporal
+
+Chronoboros se alimenta del tiempo vivido por otros seres vivos. Repta alrededor de una región hasta cerrar un perímetro con su cuerpo y establece una constricción temporal. Durante el intervalo los afectados actúan normalmente; cuando concluye la alimentación, la criatura consume la continuidad de la experiencia vivida en su interior. Los afectados no recuerdan ese intervalo, aunque sus cuerpos, objetos y entorno conservan las consecuencias materiales de sus acciones. No se trata de una simple alteración de recuerdos ni de una reversión del pasado.
+
+En la Aguja del Mediodía este fenómeno afecta aproximadamente una jornada al año al núcleo habitado de Versants, situado a sus pies, habitualmente durante la Vigilia de las Candelas. La razón de esa coincidencia no está establecida. Una discontinuidad espacial auténtica que permita abandonar el perímetro antes de consumarse la alimentación puede preservar la experiencia del individuo que escapa. La facultad es natural, no una Manifestación del Vínculo; no implica resurrección, omnisciencia ni capacidad ilimitada de reescribir acontecimientos históricos.
+
+Chronoboros puede refugiarse en espacios menores que su longitud aparente porque no toda su anatomía necesita coexistir en un instante. No se trata del Intermedio ni de Materialización parcial. Su comportamiento no es necesariamente hostil: la constricción constituye su forma de alimentación. Su inteligencia, edad e intenciones permanecen indeterminadas.
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 140 |
+| Ataque mágico | 330 |
+| Defensa | 240 |
+| Defensa mágica | 320 |
+| Velocidad | 180 |
+| Vitalidad | 3100 |
+
+### Capacidades del Vínculo
+
+No concede Capacidades del Vínculo: Primordial de existencia independiente; sus facultades pertenecen a su naturaleza propia.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Mordisco
+- Nivel 1: Coletazo
+- Nivel 1: Embestida
+- Nivel 1: Mordisco de presa
+- Nivel 1: Embestida pesada
+- Nivel 1: Mordida brutal
+- Nivel 10: Proyectil arcano
+- Nivel 25: Pulso primordial
+- Nivel 35: Embate primordial
+- Nivel 40: Ruptura primordial
+- Nivel 45: Salva arcana
+- Nivel 52: Golpe soberano
+- Nivel 65: Impacto soberano
+- Nivel 80: Desborde mítico
+- Nivel 90: Retorno arcano
+- Nivel 94: Cristal del Tiempo (exclusiva)
+- Nivel 95: Ruptura absoluta
+- Nivel 100: Devorar el tiempo (exclusiva)
+
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Resguardo
+- Recomponer
+- Paso imposible
+- Aceleración
+- Concentración intensa
+- Disrupción
+- Romper concentración
+- Mente firme
+- Anular impulso
+- Anular prioridad
+- Velocidad invertida
+
 FIN_FUENTE: CANON-CREATURES
 
