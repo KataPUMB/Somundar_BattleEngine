@@ -310,7 +310,7 @@ export function afterHpLoss(ctx: EngineCtx, c: Combatant, before: number, cause?
 }
 
 export function damageImmune(c: Combatant): boolean {
-  return c.marks.some(m => m.params.tag === 'immune_damage');
+  return c.marks.some(m => m.params.tag === 'immune_damage' || m.params.preventsDamage === true);
 }
 
 export function loseHp(ctx: EngineCtx, c: Combatant, amount: number, source: string, cause?: number, kind = 'self_damage', partialUser = false): number {

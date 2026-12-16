@@ -19,7 +19,7 @@ export interface HitScope extends EvalScope {
   target: Combatant;
   technique: Technique;
   redirectPct?: number;
-  bondBoost?: boolean;
+  bondBoost?: number;
   attackOverride?: number;
   bonuses: DamageModifier[];
   consumed: Set<Mark>;
@@ -178,7 +178,7 @@ export function computeHit(ctx: EngineCtx, h: HitScope, perHit: number): HitCalc
     const cap = ctx.data.capabilities.get(id);
     return cap && sideOf(ctx.st, target.side).combatants.some(c => c.creature.speciesId === cap.sourceSpecies && c.hp > 0 && c.creature.nv >= cap.level);
   });
-  const raw = (h.bondBoost ? 1.5 : 1) * (elementalBody ? 0.1 : 1) * rawDamage({ power: perHit, attack, defense, damagePcts: mods.map((m) => m.pct), typeMult, halvings, ignoreDefense, constant: ctx.st.config.damageConstant, stab });
+  const raw = (h.bondBoost ?? 1) * (elementalBody ? 0.1 : 1) * rawDamage({ power: perHit, attack, defense, damagePcts: mods.map((m) => m.pct), typeMult, halvings, ignoreDefense, constant: ctx.st.config.damageConstant, stab });
   const attackParts: StatParts | null = attackFrom
     ? { stat: attackFrom.key, stage: attackFrom.c.stages[attackFrom.key], mods: statMods(ctx, attackFrom.c, attackFrom.key).map((m) => ({ source: m.source, pct: m.pct })) }
     : null;

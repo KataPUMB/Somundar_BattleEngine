@@ -471,7 +471,7 @@ function endOfRoundMarks(ctx: EngineCtx): void {
         c.stages[stat] = clampStage(c.stages[stat] - Number(m.params.applied ?? 0));
         emit(st, { type: 'stage', targets: [c.uid], data: { stat, to: c.stages[stat], source: m.source, reverted: true, gap: 'GAP-TEMP-STAGE' } });
       }
-      emit(st, { type: 'mark_expired', targets: [c.uid], data: { kind: m.kind, source: m.source } });
+      emit(st, { type: 'mark_expired', targets: [c.uid], data: { kind: m.kind, source: m.source, tag: m.params.tag } });
     }
   }
   const f = st.field;

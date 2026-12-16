@@ -49,7 +49,7 @@ function autoTargets(ctx: EngineCtx, t: Technique, user: Combatant): Position[] 
 }
 
 interface TechRun {
-  bondBoost?: boolean;
+  bondBoost?: number;
   t: Technique;
   user: Combatant;
   partial: boolean;
@@ -219,7 +219,7 @@ function resolveHitOn(ctx: EngineCtx, run: TechRun, target: Combatant, hitIndex:
     actor: user.uid,
     targets: [target.uid],
     data: {
-      technique: t.id, hitIndex, attack: calc.attack, defense: calc.defense, typeMult: calc.typeMult, modifiers: calc.mods, halvings: calc.halvings,
+      technique: t.id, hitIndex, bondMultiplier: run.bondBoost, attack: calc.attack, defense: calc.defense, typeMult: calc.typeMult, modifiers: calc.mods, halvings: calc.halvings,
       ignoreDefense: calc.ignoreDefense, raw: out.raw, calculated: out.calculated, loss, before, after: target.hp,
       sharedWith: share?.uid, attackParts: calc.attackParts, defenseParts: calc.defenseParts,
     },
@@ -309,7 +309,9 @@ export function executeTechnique(ctx: EngineCtx, t: Technique, user: Combatant, 
   const boost = user.marks.find(m => m.params.tag === 'bond_boost' && (!m.params.element ||
     (t.class === 'magical' && t.type === m.params.element)));
   if (boost && t.class !== 'status') {
-    run.bondBoost = true;
+    run.bondBoost = 1.5;
+    emit(ctx.st, { type: 'bond_boost_consumed', actor: user.uid,
+      data: { source: boost.source, technique: t.id, multiplier: run.bondBoost }, cause });
     removeMark(user, boost);
   }
   const n = t.class === 'status' ? 1 : ov?.handler === 'horda' ? 0 : hitCount(ctx, t, user, partial, cause);

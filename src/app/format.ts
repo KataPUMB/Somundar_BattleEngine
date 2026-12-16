@@ -121,6 +121,7 @@ export function formatEvent(data: GameData, st: BattleState, e: BattleEvent): st
     case 'flinch': return `  ${tgt} retrocede: no podra actuar este turno`;
     case 'flinch_no_effect': return `  ${tgt} no retrocede (${String(d.reason)})`;
     case 'technique_failed': return `  la tecnica falla: no se cumple su condicion de uso (${String(d.source)})`;
+    case 'bond_boost_consumed': return '  ' + techName(data, d.source) + ' potencia ' + techName(data, d.technique) + ': daño ×' + String(d.multiplier).replace('.', ',') + ' (bonificación consumida)';
     case 'bonus_consumed': return `  ${String(d.manifestation)} potencia esta tecnica (+${String(d.pct)}%)`;
     case 'impact': return `  -> impacta a ${tgt}`;
     case 'stage': return d.reverted ? `  ${tgt}: ${String(d.stat)} vuelve a ${String(d.to)}` : `  ${tgt}: ${String(d.stat)} ${String(d.from)} -> ${String(d.to)}${d.stolen ? ' (robada)' : ''}`;
@@ -134,8 +135,16 @@ export function formatEvent(data: GameData, st: BattleState, e: BattleEvent): st
     case 'horde_corpse': return `  cadaver ${Number(d.hitIndex) + 1}: ${String(d.species)} usa ${techName(data, d.technique)} (Ataque ${String(d.attack)})`;
     case 'stage_inverted': return `  ${tgt}: el cambio de ${String(d.stat)} se invierte (${String(d.source)})`;
     case 'retaliation': return `  ${who} castiga el contacto de ${tgt} (${String(d.source)})`;
-    case 'mark': return `  ${tgt}: ${String(d.source)} (${String(d.kind)})`;
-    case 'mark_expired': case 'mark_consumed': return null;
+    case 'mark':
+      if (d.source === 'vinculo_noctivelo_velo_de_invisibilidad') {
+        const tag = (d.params as { tag?: string } | undefined)?.tag;
+        if (tag === 'bond_dodge') return '  ' + tgt + ' se vuelve invisible hasta el final de la ronda.';
+        if (tag === 'bond_boost') return '  Su próxima técnica de daño infligirá un 50 % más.';
+      }
+      return `  ${tgt}: ${String(d.source)} (${String(d.kind)})`;
+    case 'mark_expired':
+      return d.source === 'vinculo_noctivelo_velo_de_invisibilidad' && d.tag === 'bond_dodge' ? '  ' + tgt + ' reaparece.' : null;
+    case 'mark_consumed': return null;
     case 'mark_blocked': return `  ${tgt}: ${String(d.source)} no tiene efecto (${String(d.reason)})`;
     case 'marks_removed': return `  ${tgt} pierde ${String(d.removed)} efecto(s) (${String(d.source)})`;
     case 'side_effect_added': return `  ${String(d.id)} se establece en el lado ${String(d.side)} (${typeof d.rounds === 'number' ? `${d.rounds} rondas` : String(d.rounds)})`;

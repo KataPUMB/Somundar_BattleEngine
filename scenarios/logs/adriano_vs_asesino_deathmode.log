@@ -1,0 +1,1281 @@
+Combate (semilla 1, modo strict, constante de dano 0.9375). Supuestos activos: 76 (ver "cli gaps")
+Noctivelo (Asesino) se materializa en S1P0
+Mota (Adriano Valerio) se materializa en S0P1
+Risco (Adriano Valerio) se materializa en S0P0
+Litófis (Asesino) se materializa en S1P1
+Asesino (Asesino) se materializa en S1H
+Adriano Valerio (Adriano Valerio) se materializa en S0H
+  Manifestacion golpe_desorientador de Noctivelo (Asesino)
+  Risco (Adriano Valerio) queda desorientado (golpe_desorientador)
+  Mota (Adriano Valerio) es inmune a desorientado
+Despliegue inicial completo
+
+=== Ronda 1 ===
+
+--- Adriano Valerio: ronda 1 ---
+  S1P0 (rival): Noctivelo (Asesino) 518/518
+  S1P1 (rival): Litófis (Asesino) 627/627
+  S1H (rival): Asesino (Asesino) 158/158
+  S0P0 (tuya): Risco (Adriano Valerio) 293/293 [desorientado(accuracy -25%; no puede repetir tecnica: 5 turnos)]
+  S0P1 (tuya): Mota (Adriano Valerio) 515/515
+  S0H (tuya): Adriano Valerio (Adriano Valerio) 206/206
+  Intermedio: Brumarina 589/589 | Náyara 536/536
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+
+  S0P0: Risco (Adriano Valerio)
+    1) Ariete dracónico [physical, fuego, PB 95, prio 0, single]
+    2) Proyectil ígneo [magical, fuego, PB 40, prio 0, single]
+    3) Zarpazo [physical, sin tipo, PB 60, prio 0, single]
+    4) Coletazo [physical, sin tipo, PB 55, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brumarina (Adriano Valerio)
+    7) Intercambio -> Náyara (Adriano Valerio)
+    8) Rendirse
+  Accion: 1
+    Dracendra concentra su fuego alrededor del torso y lo libera hacia atrás en el momento de atacar, impulsando todo su cuerpo contra el adversario como un ariete. La combustión aumenta enormemente la velocidad y la fuerza de la embestida. Sin efecto adicional.
+    1) S1P0 (rival): Noctivelo (Asesino)
+    2) S1P1 (rival): Litófis (Asesino)
+    3) S1H (rival): Asesino (Asesino)
+    4) S0P0 (tuya): Risco (Adriano Valerio)
+    5) S0P1 (tuya): Mota (Adriano Valerio)
+    6) S0H (tuya): Adriano Valerio (Adriano Valerio)
+  Objetivo: 1
+
+  S0P1: Mota (Adriano Valerio)
+    1) Estela [status, sin tipo, PB -, prio 0, all]
+    2) Rebufo [magical, aire, PB 55, prio 1, single]
+    3) Desorientar [status, aire, PB -, prio 0, single]
+    4) Zarpazo [physical, sin tipo, PB 60, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brumarina (Adriano Valerio)
+    7) Intercambio -> Náyara (Adriano Valerio)
+    8) Rendirse
+  Accion: 1
+    Permanece 4 rondas en el lado aliado. La Velocidad de las criaturas aliadas se duplica.
+
+  S0H: Adriano Valerio (Adriano Valerio)
+    1) Esperar  [aviso: sin acción personal]
+    2) Protegerse con la criatura de S0P0
+    3) Protegerse con la criatura de S0P1
+    4) Rendirse
+  Accion: 1
+
+--- Asesino: ronda 1 ---
+  S0P0 (rival): Risco (Adriano Valerio) 293/293 [desorientado(accuracy -25%; no puede repetir tecnica: 5 turnos)]
+  S0P1 (rival): Mota (Adriano Valerio) 515/515
+  S0H (rival): Adriano Valerio (Adriano Valerio) 206/206
+  S1P0 (tuya): Noctivelo (Asesino) 518/518
+  S1P1 (tuya): Litófis (Asesino) 627/627
+  S1H (tuya): Asesino (Asesino) 158/158
+  Intermedio: Bramentor 511/511 | Sedopan 405/405
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+
+  S1P0: Noctivelo (Asesino)
+    1) Silencio de alas [physical, oscuridad, PB 100, prio 0, single]
+    2) Ráfaga [magical, aire, PB 30, prio 0, single]
+    3) Mordisco [physical, sin tipo, PB 50, prio 0, single]
+    4) Golpe de ala [physical, sin tipo, PB 55, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Bramentor (Asesino)
+    7) Intercambio -> Sedopan (Asesino)
+    8) Rendirse
+  Accion: 1
+    Ataca desde una trayectoria silenciosa. Si el objetivo falló su última técnica de daño, causa +75% de daño.
+    1) S0P0 (rival): Risco (Adriano Valerio)
+    2) S0P1 (rival): Mota (Adriano Valerio)
+    3) S0H (rival): Adriano Valerio (Adriano Valerio)
+    4) S1P0 (tuya): Noctivelo (Asesino)
+    5) S1P1 (tuya): Litófis (Asesino)
+    6) S1H (tuya): Asesino (Asesino)
+  Objetivo: 2
+
+  S1P1: Litófis (Asesino)
+    1) Muralla quebrada [physical, tierra, PB 105, prio 0, single]
+    2) Corte de vínculo [status, oscuridad, PB -, prio 0, single]
+    3) Mordisco de presa [physical, sin tipo, PB 70, prio 0, single]
+    4) Impacto acorazado [physical, sin tipo, PB 80, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Bramentor (Asesino)
+    7) Intercambio -> Sedopan (Asesino)
+    8) Rendirse
+  Accion: 4
+    Usa la Defensa del usuario en lugar de su Ataque físico para calcular el daño.
+    1) S0P0 (rival): Risco (Adriano Valerio)
+    2) S0P1 (rival): Mota (Adriano Valerio)
+    3) S0H (rival): Adriano Valerio (Adriano Valerio)
+    4) S1P0 (tuya): Noctivelo (Asesino)
+    5) S1P1 (tuya): Litófis (Asesino)
+    6) S1H (tuya): Asesino (Asesino)
+  Objetivo: 1
+
+  S1H: Asesino (Asesino)
+    1) Velo de invisibilidad [status, aire, PB 0, prio 2, single]
+    2) Saeta oscura [magical, oscuridad, PB 25, prio 0, single]
+    3) Toque eléctrico [magical, rayo, PB 25, prio 0, single]
+    4) Puño de piedra [physical, tierra, PB 25, prio 0, single]
+    5) Esperar  [aviso: sin acción personal]
+    6) Protegerse con la criatura de S1P0
+    7) Protegerse con la criatura de S1P1
+    8) Rendirse
+  Accion: 1
+    Desvía la luz alrededor de su cuerpo y adquiere invisibilidad visual. Durante la ronda de activación, desde que se resuelve la técnica, el usuario realiza una Esquiva con 100% de probabilidad de éxito. La siguiente técnica de daño del Invocador causa +50% de daño.
+Asesino (Asesino) usa Velo de invisibilidad
+  -> impacta a Asesino (Asesino)
+  Asesino (Asesino) se vuelve invisible hasta el final de la ronda.
+  Su próxima técnica de daño infligirá un 50 % más.
+Mota (Adriano Valerio) usa Estela
+  estela se establece en el lado 0 (4 rondas)
+  (empate exacto resuelto al azar: Noctivelo (Asesino) > Risco (Adriano Valerio))
+Noctivelo (Asesino) usa Silencio de alas
+  -> Mota (Adriano Valerio) pierde 112 (515 -> 403)
+  Manifestacion sed_carmesi de Litófis (Asesino)
+  Noctivelo (Asesino) recupera 0 (518 -> 518)
+Risco (Adriano Valerio) usa Ariete dracónico
+  -> Noctivelo (Asesino) pierde 518 (518 -> 0) x4 [mundano +100%, baluarte -25%] {usa Ataque: formacion_de_caza +25%}
+  Noctivelo (Asesino) es derrotado
+Litófis (Asesino) usa Impacto acorazado
+  -> Risco (Adriano Valerio) pierde 102 (293 -> 191)
+  Manifestacion sed_carmesi de Litófis (Asesino)
+  Litófis (Asesino) recupera 0 (627 -> 627)
+
+  Reemplazo forzado en S1P0:
+    1) Bramentor (Asesino)
+    2) Sedopan (Asesino)
+  Criatura: 1
+  Bramentor (Asesino) entra en S1P0 (Reemplazo forzado)
+Bramentor (Asesino) se materializa en S1P0
+  Asesino (Asesino) reaparece.
+
+=== Ronda 2 ===
+
+--- Adriano Valerio: ronda 2 ---
+  S1P0 (rival): Bramentor (Asesino) 511/511
+  S1P1 (rival): Litófis (Asesino) 627/627
+  S1H (rival): Asesino (Asesino) 158/158
+  S0P0 (tuya): Risco (Adriano Valerio) 191/293 [desorientado(accuracy -25%; no puede repetir tecnica: 4 turnos)]
+  S0P1 (tuya): Mota (Adriano Valerio) 403/515
+  S0H (tuya): Adriano Valerio (Adriano Valerio) 206/206
+  Intermedio: Brumarina 589/589 | Náyara 536/536
+  Reservas viables del rival: 1
+  Tu lado: Estela (quedan 3 rondas)
+
+  S0P0: Risco (Adriano Valerio)
+    1) Proyectil ígneo [magical, fuego, PB 40, prio 0, single]
+    2) Zarpazo [physical, sin tipo, PB 60, prio 0, single]
+    3) Coletazo [physical, sin tipo, PB 55, prio 0, single]
+    4) Esquiva (100% de exito)
+    5) Intercambio -> Brumarina (Adriano Valerio)
+    6) Intercambio -> Náyara (Adriano Valerio)
+    7) Rendirse
+     -  Ariete dracónico [physical, fuego, PB 95, prio 0, single]: no disponible (desorientado: no puede repetir la tecnica del turno anterior (24.8); CANON-MECHANICS 14.3)
+  Accion: 5
+
+  S0P1: Mota (Adriano Valerio)
+    1) Estela [status, sin tipo, PB -, prio 0, all]
+    2) Rebufo [magical, aire, PB 55, prio 1, single]
+    3) Desorientar [status, aire, PB -, prio 0, single]
+    4) Zarpazo [physical, sin tipo, PB 60, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brumarina (Adriano Valerio)
+    7) Intercambio -> Náyara (Adriano Valerio)
+    8) Rendirse
+  Accion: 2
+    Golpea con una corriente generada por sus dos colas. Después de resolver el ataque puede retirarse voluntariamente y ser sustituido.
+    1) S1P0 (rival): Bramentor (Asesino)
+    2) S1P1 (rival): Litófis (Asesino)
+    3) S1H (rival): Asesino (Asesino)
+    4) S0P0 (tuya): Risco (Adriano Valerio)
+    5) S0P1 (tuya): Mota (Adriano Valerio)
+    6) S0H (tuya): Adriano Valerio (Adriano Valerio)
+  Objetivo: 2
+
+  S0H: Adriano Valerio (Adriano Valerio)
+    1) Esperar  [aviso: sin acción personal]
+    2) Protegerse con la criatura de S0P0
+    3) Protegerse con la criatura de S0P1
+    4) Rendirse
+  Accion: 2
+
+--- Asesino: ronda 2 ---
+  S0P0 (rival): Risco (Adriano Valerio) 191/293 [desorientado(accuracy -25%; no puede repetir tecnica: 4 turnos)]
+  S0P1 (rival): Mota (Adriano Valerio) 403/515
+  S0H (rival): Adriano Valerio (Adriano Valerio) 206/206
+  S1P0 (tuya): Bramentor (Asesino) 511/511
+  S1P1 (tuya): Litófis (Asesino) 627/627
+  S1H (tuya): Asesino (Asesino) 158/158
+  Intermedio: Noctivelo (derrotada) | Sedopan 405/405
+  Reservas viables del rival: 2
+  Lado rival: Estela (quedan 3 rondas)
+
+  S1P0: Bramentor (Asesino)
+    1) Apagón [status, oscuridad, PB -, prio 2, single]
+    2) Salto de voltaje [magical, rayo, PB 70, prio 0, single]
+    3) Zarpazo [physical, sin tipo, PB 60, prio 0, single]
+    4) Mordisco [physical, sin tipo, PB 50, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Sedopan (Asesino)
+    7) Rendirse
+     -  Intercambio -> Noctivelo (Asesino): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 2
+    Tras causar daño, el usuario es sustituido. Ignora restricciones de retirada.
+    1) S0P0 (rival): Risco (Adriano Valerio)
+    2) S0P1 (rival): Mota (Adriano Valerio)
+    3) S0H (rival): Adriano Valerio (Adriano Valerio)
+    4) S1P0 (tuya): Bramentor (Asesino)
+    5) S1P1 (tuya): Litófis (Asesino)
+    6) S1H (tuya): Asesino (Asesino)
+  Objetivo: 2
+
+  S1P1: Litófis (Asesino)
+    1) Muralla quebrada [physical, tierra, PB 105, prio 0, single]
+    2) Corte de vínculo [status, oscuridad, PB -, prio 0, single]
+    3) Mordisco de presa [physical, sin tipo, PB 70, prio 0, single]
+    4) Impacto acorazado [physical, sin tipo, PB 80, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Sedopan (Asesino)
+    7) Rendirse
+     -  Intercambio -> Noctivelo (Asesino): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 4
+    Usa la Defensa del usuario en lugar de su Ataque físico para calcular el daño.
+    1) S0P0 (rival): Risco (Adriano Valerio)
+    2) S0P1 (rival): Mota (Adriano Valerio)
+    3) S0H (rival): Adriano Valerio (Adriano Valerio)
+    4) S1P0 (tuya): Bramentor (Asesino)
+    5) S1P1 (tuya): Litófis (Asesino)
+    6) S1H (tuya): Asesino (Asesino)
+  Objetivo: 3
+
+  S1H: Asesino (Asesino)
+    1) Saeta oscura [magical, oscuridad, PB 25, prio 0, single]
+    2) Toque eléctrico [magical, rayo, PB 25, prio 0, single]
+    3) Puño de piedra [physical, tierra, PB 25, prio 0, single]
+    4) Esperar  [aviso: sin acción personal]
+    5) Protegerse con la criatura de S1P0
+    6) Protegerse con la criatura de S1P1
+    7) Rendirse
+     -  Velo de invisibilidad [status, aire, PB 0, prio 2, single]: no disponible (fuente del vínculo derrotada; CANON-MECHANICS 14.3)
+  Accion: 1
+    Proyecta una saeta de oscuridad contra un enemigo; daño mágico de Oscuridad.
+    1) S0P0 (rival): Risco (Adriano Valerio)
+    2) S0P1 (rival): Mota (Adriano Valerio)
+    3) S0H (rival): Adriano Valerio (Adriano Valerio)
+    4) S1P0 (tuya): Bramentor (Asesino)
+    5) S1P1 (tuya): Litófis (Asesino)
+    6) S1H (tuya): Asesino (Asesino)
+  Objetivo: 3
+Risco (Adriano Valerio) se retira; entra Brumarina (Adriano Valerio)
+Brumarina (Adriano Valerio) se materializa en S0P0
+Adriano Valerio (Adriano Valerio) se protege con la posición S0P0
+Mota (Adriano Valerio) usa Rebufo
+  -> Litófis (Asesino) pierde 168 (627 -> 459) x2 [noche_protectora -25%] {usa Ataque magico: formacion_de_caza +25%}
+
+  Mota (Adriano Valerio) puede retirarse voluntariamente y ser sustituida:
+    1) Risco (Adriano Valerio)
+    2) Náyara (Adriano Valerio)
+  Criatura (0 = quedarse): 1
+  Mota (Adriano Valerio) es sustituido por Risco (Adriano Valerio) (rebufo)
+Risco (Adriano Valerio) se materializa en S0P1
+Bramentor (Asesino) usa Salto de voltaje
+  -> Risco (Adriano Valerio) pierde 119 (191 -> 72)
+  Manifestacion sed_carmesi de Litófis (Asesino)
+  Bramentor (Asesino) recupera 0 (511 -> 511)
+
+  Reemplazo forzado en S1P0:
+    1) Sedopan (Asesino)
+  Criatura: 1
+  Bramentor (Asesino) es sustituido por Sedopan (Asesino) (salto_de_voltaje)
+Sedopan (Asesino) se materializa en S1P0
+  Manifestacion ruptura_del_vinculo de Sedopan (Asesino)
+  Risco (Adriano Valerio) queda desvinculado (ruptura_del_vinculo)
+  Brumarina (Adriano Valerio) queda desvinculado (ruptura_del_vinculo)
+Litófis (Asesino) usa Impacto acorazado
+Brumarina (Adriano Valerio) se interpone por Adriano Valerio (Adriano Valerio)
+  -> Brumarina (Adriano Valerio) pierde 106 (589 -> 483)
+  Manifestacion sed_carmesi de Litófis (Asesino)
+  Litófis (Asesino) recupera 13 (459 -> 472)
+Asesino (Asesino) usa Saeta oscura
+  Velo de invisibilidad potencia Saeta oscura: daño ×1,5 (bonificación consumida)
+Brumarina (Adriano Valerio) se interpone por Adriano Valerio (Adriano Valerio)
+  -> Brumarina (Adriano Valerio) pierde 9 (483 -> 474) x0.5
+  Manifestacion sed_carmesi de Litófis (Asesino)
+  Asesino (Asesino) recupera 0 (158 -> 158)
+  Manifestacion hambre_del_abismo de Sedopan (Asesino)
+  Risco (Adriano Valerio) pierde 18 por hambre_del_abismo (72 -> 54)
+  Manifestacion hambre_del_abismo de Sedopan (Asesino)
+  Adriano Valerio (Adriano Valerio) pierde 13 por hambre_del_abismo (206 -> 193)
+
+=== Ronda 3 ===
+
+--- Adriano Valerio: ronda 3 ---
+  S1P0 (rival): Sedopan (Asesino) 405/405
+  S1P1 (rival): Litófis (Asesino) 472/627
+  S1H (rival): Asesino (Asesino) 158/158
+  S0P0 (tuya): Brumarina (Adriano Valerio) 474/589 [desvinculado(healingReceived -25%; Manifestaciones desactivadas: 5 turnos; comunicacion cortada: 5 turnos)]
+  S0P1 (tuya): Risco (Adriano Valerio) 54/293 [desorientado(accuracy -25%; no puede repetir tecnica: 3 turnos) desvinculado(healingReceived -25%; Manifestaciones desactivadas: 4 turnos; comunicacion cortada: 4 turnos)]
+  S0H (tuya): Adriano Valerio (Adriano Valerio) 193/206
+  Intermedio: Mota 403/515 | Náyara 536/536
+  Reservas viables del rival: 1
+  Tu lado: Estela (quedan 2 rondas)
+
+  S0P0: Brumarina (Adriano Valerio)
+    1) Hoja de viento [magical, aire, PB 75, prio 0, single]
+    2) Corrientes cambiantes [magical, aire, PB 70, prio 0, single]
+    3) Ráfaga [magical, aire, PB 30, prio 0, single]
+    4) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Mota (Adriano Valerio)
+    7) Intercambio -> Náyara (Adriano Valerio)
+    8) Rendirse
+  Accion: 4
+    La criatura lanza un puñetazo rápido contra un punto vulnerable del oponente. Si impacta, causa daño y, si el objetivo todavía no ha actuado, lo hace retroceder y le impide actuar durante ese turno. Solo funciona en el primer turno tras cada materialización; en los turnos posteriores falla, aunque no se haya utilizado antes. Para volver a usarla, la criatura debe retirarse al Intermedio y materializarse de nuevo.
+    1) S1P0 (rival): Sedopan (Asesino)
+    2) S1P1 (rival): Litófis (Asesino)
+    3) S1H (rival): Asesino (Asesino)
+    4) S0P0 (tuya): Brumarina (Adriano Valerio)
+    5) S0P1 (tuya): Risco (Adriano Valerio)
+    6) S0H (tuya): Adriano Valerio (Adriano Valerio)
+  Objetivo: 2
+
+  S0P1: Risco (Adriano Valerio)
+    1) Ariete dracónico [physical, fuego, PB 95, prio 0, single]
+    2) Proyectil ígneo [magical, fuego, PB 40, prio 0, single]
+    3) Zarpazo [physical, sin tipo, PB 60, prio 0, single]
+    4) Coletazo [physical, sin tipo, PB 55, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Mota (Adriano Valerio)
+    7) Intercambio -> Náyara (Adriano Valerio)
+    8) Rendirse
+  Accion: 1
+    Dracendra concentra su fuego alrededor del torso y lo libera hacia atrás en el momento de atacar, impulsando todo su cuerpo contra el adversario como un ariete. La combustión aumenta enormemente la velocidad y la fuerza de la embestida. Sin efecto adicional.
+    1) S1P0 (rival): Sedopan (Asesino)
+    2) S1P1 (rival): Litófis (Asesino)
+    3) S1H (rival): Asesino (Asesino)
+    4) S0P0 (tuya): Brumarina (Adriano Valerio)
+    5) S0P1 (tuya): Risco (Adriano Valerio)
+    6) S0H (tuya): Adriano Valerio (Adriano Valerio)
+  Objetivo: 1
+
+  S0H: Adriano Valerio (Adriano Valerio)
+    1) Esperar  [aviso: sin acción personal]
+    2) Protegerse con la criatura de S0P0
+    3) Protegerse con la criatura de S0P1
+    4) Rendirse
+  Accion: 2
+
+--- Asesino: ronda 3 ---
+  S0P0 (rival): Brumarina (Adriano Valerio) 474/589 [desvinculado(healingReceived -25%; Manifestaciones desactivadas: 5 turnos; comunicacion cortada: 5 turnos)]
+  S0P1 (rival): Risco (Adriano Valerio) 54/293 [desorientado(accuracy -25%; no puede repetir tecnica: 3 turnos) desvinculado(healingReceived -25%; Manifestaciones desactivadas: 4 turnos; comunicacion cortada: 4 turnos)]
+  S0H (rival): Adriano Valerio (Adriano Valerio) 193/206
+  S1P0 (tuya): Sedopan (Asesino) 405/405
+  S1P1 (tuya): Litófis (Asesino) 472/627
+  S1H (tuya): Asesino (Asesino) 158/158
+  Intermedio: Noctivelo (derrotada) | Bramentor 511/511
+  Reservas viables del rival: 2
+  Lado rival: Estela (quedan 2 rondas)
+
+  S1P0: Sedopan (Asesino)
+    1) Anular prioridad [status, sin tipo, PB -, prio 3, all]
+    2) Tu miedo [status, oscuridad, PB -, prio 0, single]
+    3) Puñetazo [physical, sin tipo, PB 50, prio 0, single]
+    4) Patada [physical, sin tipo, PB 55, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Bramentor (Asesino)
+    7) Rendirse
+     -  Intercambio -> Noctivelo (Asesino): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 2
+    Compara Ataque y Ataque mágico del objetivo y baja 2 etapas la característica que tenga el valor actual más alto.
+    1) S0P0 (rival): Brumarina (Adriano Valerio)
+    2) S0P1 (rival): Risco (Adriano Valerio)
+    3) S0H (rival): Adriano Valerio (Adriano Valerio)
+    4) S1P0 (tuya): Sedopan (Asesino)
+    5) S1P1 (tuya): Litófis (Asesino)
+    6) S1H (tuya): Asesino (Asesino)
+  Objetivo: 1
+
+  S1P1: Litófis (Asesino)
+    1) Muralla quebrada [physical, tierra, PB 105, prio 0, single]
+    2) Corte de vínculo [status, oscuridad, PB -, prio 0, single]
+    3) Mordisco de presa [physical, sin tipo, PB 70, prio 0, single]
+    4) Impacto acorazado [physical, sin tipo, PB 80, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Bramentor (Asesino)
+    7) Rendirse
+     -  Intercambio -> Noctivelo (Asesino): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 4
+    Usa la Defensa del usuario en lugar de su Ataque físico para calcular el daño.
+    1) S0P0 (rival): Brumarina (Adriano Valerio)
+    2) S0P1 (rival): Risco (Adriano Valerio)
+    3) S0H (rival): Adriano Valerio (Adriano Valerio)
+    4) S1P0 (tuya): Sedopan (Asesino)
+    5) S1P1 (tuya): Litófis (Asesino)
+    6) S1H (tuya): Asesino (Asesino)
+  Objetivo: 3
+
+  S1H: Asesino (Asesino)
+    1) Saeta oscura [magical, oscuridad, PB 25, prio 0, single]
+    2) Toque eléctrico [magical, rayo, PB 25, prio 0, single]
+    3) Puño de piedra [physical, tierra, PB 25, prio 0, single]
+    4) Esperar  [aviso: sin acción personal]
+    5) Protegerse con la criatura de S1P0
+    6) Protegerse con la criatura de S1P1
+    7) Rendirse
+     -  Velo de invisibilidad [status, aire, PB 0, prio 2, single]: no disponible (fuente del vínculo derrotada; CANON-MECHANICS 14.3)
+  Accion: 1
+    Proyecta una saeta de oscuridad contra un enemigo; daño mágico de Oscuridad.
+    1) S0P0 (rival): Brumarina (Adriano Valerio)
+    2) S0P1 (rival): Risco (Adriano Valerio)
+    3) S0H (rival): Adriano Valerio (Adriano Valerio)
+    4) S1P0 (tuya): Sedopan (Asesino)
+    5) S1P1 (tuya): Litófis (Asesino)
+    6) S1H (tuya): Asesino (Asesino)
+  Objetivo: 3
+Adriano Valerio (Adriano Valerio) se protege con la posición S0P0
+Brumarina (Adriano Valerio) usa Puño preciso
+  -> Litófis (Asesino) pierde 3 (472 -> 469) [baluarte -25%]
+  Litófis (Asesino) retrocede: no podra actuar este turno
+Risco (Adriano Valerio) usa Ariete dracónico
+  -> Sedopan (Asesino) pierde 373 (405 -> 32) x2 [baluarte -25%]
+Sedopan (Asesino) usa Tu miedo
+  -> impacta a Brumarina (Adriano Valerio)
+  Brumarina (Adriano Valerio): matk 0 -> -2
+Litófis (Asesino): la accion falla (retrocede y no puede actuar este turno)
+Asesino (Asesino) usa Saeta oscura
+Brumarina (Adriano Valerio) se interpone por Adriano Valerio (Adriano Valerio)
+  -> Brumarina (Adriano Valerio) pierde 6 (474 -> 468) x0.5
+  Manifestacion sed_carmesi de Litófis (Asesino)
+  Asesino (Asesino) recupera 0 (158 -> 158)
+  Manifestacion hambre_del_abismo de Sedopan (Asesino)
+  Risco (Adriano Valerio) pierde 18 por hambre_del_abismo (54 -> 36)
+  Manifestacion hambre_del_abismo de Sedopan (Asesino)
+  Adriano Valerio (Adriano Valerio) pierde 13 por hambre_del_abismo (193 -> 180)
+  Manifestacion hambre_del_abismo de Sedopan (Asesino)
+  Brumarina (Adriano Valerio) pierde 37 por hambre_del_abismo (468 -> 431)
+
+=== Ronda 4 ===
+
+--- Adriano Valerio: ronda 4 ---
+  S1P0 (rival): Sedopan (Asesino) 32/405
+  S1P1 (rival): Litófis (Asesino) 469/627
+  S1H (rival): Asesino (Asesino) 158/158
+  S0P0 (tuya): Brumarina (Adriano Valerio) 431/589 [desvinculado(healingReceived -25%; Manifestaciones desactivadas: 4 turnos; comunicacion cortada: 4 turnos) matk-2]
+  S0P1 (tuya): Risco (Adriano Valerio) 36/293 [desorientado(accuracy -25%; no puede repetir tecnica: 2 turnos) desvinculado(healingReceived -25%; Manifestaciones desactivadas: 3 turnos; comunicacion cortada: 3 turnos)]
+  S0H (tuya): Adriano Valerio (Adriano Valerio) 180/206
+  Intermedio: Mota 403/515 | Náyara 536/536
+  Reservas viables del rival: 1
+  Tu lado: Estela (queda 1 ronda)
+
+  S0P0: Brumarina (Adriano Valerio)
+    1) Hoja de viento [magical, aire, PB 75, prio 0, single]
+    2) Corrientes cambiantes [magical, aire, PB 70, prio 0, single]
+    3) Ráfaga [magical, aire, PB 30, prio 0, single]
+    4) Puño preciso [physical, sin tipo, PB 15, prio 3, single]  [aviso: fallara al usarse (CANON-TECHNIQUES Puno preciso / GAP-PARTIAL-FIRST-TURN)]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Mota (Adriano Valerio)
+    7) Intercambio -> Náyara (Adriano Valerio)
+    8) Rendirse
+  Accion: 2
+    Tras causar daño, el usuario es sustituido. Ignora restricciones de retirada.
+    1) S1P0 (rival): Sedopan (Asesino)
+    2) S1P1 (rival): Litófis (Asesino)
+    3) S1H (rival): Asesino (Asesino)
+    4) S0P0 (tuya): Brumarina (Adriano Valerio)
+    5) S0P1 (tuya): Risco (Adriano Valerio)
+    6) S0H (tuya): Adriano Valerio (Adriano Valerio)
+  Objetivo: 2
+
+  S0P1: Risco (Adriano Valerio)
+    1) Proyectil ígneo [magical, fuego, PB 40, prio 0, single]
+    2) Zarpazo [physical, sin tipo, PB 60, prio 0, single]
+    3) Coletazo [physical, sin tipo, PB 55, prio 0, single]
+    4) Esquiva (100% de exito)
+    5) Intercambio -> Mota (Adriano Valerio)
+    6) Intercambio -> Náyara (Adriano Valerio)
+    7) Rendirse
+     -  Ariete dracónico [physical, fuego, PB 95, prio 0, single]: no disponible (desorientado: no puede repetir la tecnica del turno anterior (24.8); CANON-MECHANICS 14.3)
+  Accion: 4
+
+  S0H: Adriano Valerio (Adriano Valerio)
+    1) Esperar  [aviso: sin acción personal]
+    2) Protegerse con la criatura de S0P0
+    3) Protegerse con la criatura de S0P1
+    4) Rendirse
+  Accion: 2
+
+--- Asesino: ronda 4 ---
+  S0P0 (rival): Brumarina (Adriano Valerio) 431/589 [desvinculado(healingReceived -25%; Manifestaciones desactivadas: 4 turnos; comunicacion cortada: 4 turnos) matk-2]
+  S0P1 (rival): Risco (Adriano Valerio) 36/293 [desorientado(accuracy -25%; no puede repetir tecnica: 2 turnos) desvinculado(healingReceived -25%; Manifestaciones desactivadas: 3 turnos; comunicacion cortada: 3 turnos)]
+  S0H (rival): Adriano Valerio (Adriano Valerio) 180/206
+  S1P0 (tuya): Sedopan (Asesino) 32/405
+  S1P1 (tuya): Litófis (Asesino) 469/627
+  S1H (tuya): Asesino (Asesino) 158/158
+  Intermedio: Noctivelo (derrotada) | Bramentor 511/511
+  Reservas viables del rival: 2
+  Lado rival: Estela (queda 1 ronda)
+
+  S1P0: Sedopan (Asesino)
+    1) Anular prioridad [status, sin tipo, PB -, prio 3, all]
+    2) Tu miedo [status, oscuridad, PB -, prio 0, single]
+    3) Puñetazo [physical, sin tipo, PB 50, prio 0, single]
+    4) Patada [physical, sin tipo, PB 55, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Bramentor (Asesino)
+    7) Rendirse
+     -  Intercambio -> Noctivelo (Asesino): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Toda técnica con Prioridad positiva, incluidas las Prioridades excepcionales, pasa a Prioridad normal (+0). Cancela Velocidad invertida.
+
+  S1P1: Litófis (Asesino)
+    1) Muralla quebrada [physical, tierra, PB 105, prio 0, single]
+    2) Corte de vínculo [status, oscuridad, PB -, prio 0, single]
+    3) Mordisco de presa [physical, sin tipo, PB 70, prio 0, single]
+    4) Impacto acorazado [physical, sin tipo, PB 80, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Bramentor (Asesino)
+    7) Rendirse
+     -  Intercambio -> Noctivelo (Asesino): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 4
+    Usa la Defensa del usuario en lugar de su Ataque físico para calcular el daño.
+    1) S0P0 (rival): Brumarina (Adriano Valerio)
+    2) S0P1 (rival): Risco (Adriano Valerio)
+    3) S0H (rival): Adriano Valerio (Adriano Valerio)
+    4) S1P0 (tuya): Sedopan (Asesino)
+    5) S1P1 (tuya): Litófis (Asesino)
+    6) S1H (tuya): Asesino (Asesino)
+  Objetivo: 3
+
+  S1H: Asesino (Asesino)
+    1) Saeta oscura [magical, oscuridad, PB 25, prio 0, single]
+    2) Toque eléctrico [magical, rayo, PB 25, prio 0, single]
+    3) Puño de piedra [physical, tierra, PB 25, prio 0, single]
+    4) Esperar  [aviso: sin acción personal]
+    5) Protegerse con la criatura de S1P0
+    6) Protegerse con la criatura de S1P1
+    7) Rendirse
+     -  Velo de invisibilidad [status, aire, PB 0, prio 2, single]: no disponible (fuente del vínculo derrotada; CANON-MECHANICS 14.3)
+  Accion: 3
+    Envuelve el puño en piedra y golpea al enemigo mediante contacto; daño físico de Tierra.
+    1) S0P0 (rival): Brumarina (Adriano Valerio)
+    2) S0P1 (rival): Risco (Adriano Valerio)
+    3) S0H (rival): Adriano Valerio (Adriano Valerio)
+    4) S1P0 (tuya): Sedopan (Asesino)
+    5) S1P1 (tuya): Litófis (Asesino)
+    6) S1H (tuya): Asesino (Asesino)
+  Objetivo: 3
+Adriano Valerio (Adriano Valerio) se protege con la posición S0P0
+Risco (Adriano Valerio) esquiva (uso 1, 100%): exito
+Sedopan (Asesino) usa Anular prioridad
+  anular_prioridad: priority_nullified
+Brumarina (Adriano Valerio) usa Corrientes cambiantes
+  -> Litófis (Asesino) pierde 78 (469 -> 391) x2 {usa Ataque magico: etapa -2}
+
+  Reemplazo forzado en S0P0:
+    1) Mota (Adriano Valerio)
+    2) Náyara (Adriano Valerio)
+  Criatura: 2
+  Brumarina (Adriano Valerio) es sustituido por Náyara (Adriano Valerio) (corrientes_cambiantes)
+Náyara (Adriano Valerio) se materializa en S0P0
+  Manifestacion marea_reparadora de Náyara (Adriano Valerio)
+  Risco (Adriano Valerio) recupera 55 (36 -> 91) x0.75
+  Náyara (Adriano Valerio) recupera 0 (536 -> 536)
+Litófis (Asesino) usa Impacto acorazado
+Náyara (Adriano Valerio) se interpone por Adriano Valerio (Adriano Valerio)
+  -> Náyara (Adriano Valerio) pierde 120 (536 -> 416)
+  Manifestacion sed_carmesi de Litófis (Asesino)
+  Litófis (Asesino) recupera 15 (391 -> 406)
+Asesino (Asesino) usa Puño de piedra
+Náyara (Adriano Valerio) se interpone por Adriano Valerio (Adriano Valerio)
+  -> Náyara (Adriano Valerio) pierde 12 (416 -> 404)
+  Manifestacion sed_carmesi de Litófis (Asesino)
+  Asesino (Asesino) recupera 0 (158 -> 158)
+  Manifestacion hambre_del_abismo de Sedopan (Asesino)
+  Risco (Adriano Valerio) pierde 18 por hambre_del_abismo (91 -> 73)
+  Manifestacion hambre_del_abismo de Sedopan (Asesino)
+  Adriano Valerio (Adriano Valerio) pierde 13 por hambre_del_abismo (180 -> 167)
+estela se disipa en el lado 0
+
+=== Ronda 5 ===
+
+--- Adriano Valerio: ronda 5 ---
+  S1P0 (rival): Sedopan (Asesino) 32/405
+  S1P1 (rival): Litófis (Asesino) 406/627
+  S1H (rival): Asesino (Asesino) 158/158
+  S0P0 (tuya): Náyara (Adriano Valerio) 404/536
+  S0P1 (tuya): Risco (Adriano Valerio) 73/293 [desorientado(accuracy -25%; no puede repetir tecnica: 1 turno) desvinculado(healingReceived -25%; Manifestaciones desactivadas: 2 turnos; comunicacion cortada: 2 turnos)]
+  S0H (tuya): Adriano Valerio (Adriano Valerio) 167/206
+  Intermedio: Mota 403/515 | Brumarina 431/589 [desvinculado(healingReceived -25%; Manifestaciones desactivadas: 4 turnos; comunicacion cortada: 4 turnos)]
+  Reservas viables del rival: 1
+  Sin efectos de campo activos
+
+  S0P0: Náyara (Adriano Valerio)
+    1) Agua curativa [status, agua, PB -, prio 0, single]
+    2) Licuar [status, agua, PB -, prio 1, single]
+    3) Chorro [magical, agua, PB 30, prio 0, single]
+    4) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Mota (Adriano Valerio)
+    7) Intercambio -> Brumarina (Adriano Valerio)
+    8) Rendirse
+  Accion: 4
+    La criatura lanza un puñetazo rápido contra un punto vulnerable del oponente. Si impacta, causa daño y, si el objetivo todavía no ha actuado, lo hace retroceder y le impide actuar durante ese turno. Solo funciona en el primer turno tras cada materialización; en los turnos posteriores falla, aunque no se haya utilizado antes. Para volver a usarla, la criatura debe retirarse al Intermedio y materializarse de nuevo.
+    1) S1P0 (rival): Sedopan (Asesino)
+    2) S1P1 (rival): Litófis (Asesino)
+    3) S1H (rival): Asesino (Asesino)
+    4) S0P0 (tuya): Náyara (Adriano Valerio)
+    5) S0P1 (tuya): Risco (Adriano Valerio)
+    6) S0H (tuya): Adriano Valerio (Adriano Valerio)
+  Objetivo: 2
+
+  S0P1: Risco (Adriano Valerio)
+    1) Ariete dracónico [physical, fuego, PB 95, prio 0, single]
+    2) Proyectil ígneo [magical, fuego, PB 40, prio 0, single]
+    3) Zarpazo [physical, sin tipo, PB 60, prio 0, single]
+    4) Coletazo [physical, sin tipo, PB 55, prio 0, single]
+    5) Esquiva (50% de exito)
+    6) Intercambio -> Mota (Adriano Valerio)
+    7) Intercambio -> Brumarina (Adriano Valerio)
+    8) Rendirse
+  Accion: 1
+    Dracendra concentra su fuego alrededor del torso y lo libera hacia atrás en el momento de atacar, impulsando todo su cuerpo contra el adversario como un ariete. La combustión aumenta enormemente la velocidad y la fuerza de la embestida. Sin efecto adicional.
+    1) S1P0 (rival): Sedopan (Asesino)
+    2) S1P1 (rival): Litófis (Asesino)
+    3) S1H (rival): Asesino (Asesino)
+    4) S0P0 (tuya): Náyara (Adriano Valerio)
+    5) S0P1 (tuya): Risco (Adriano Valerio)
+    6) S0H (tuya): Adriano Valerio (Adriano Valerio)
+  Objetivo: 2
+
+  S0H: Adriano Valerio (Adriano Valerio)
+    1) Esperar  [aviso: sin acción personal]
+    2) Protegerse con la criatura de S0P0
+    3) Protegerse con la criatura de S0P1
+    4) Rendirse
+  Accion: 2
+
+--- Asesino: ronda 5 ---
+  S0P0 (rival): Náyara (Adriano Valerio) 404/536
+  S0P1 (rival): Risco (Adriano Valerio) 73/293 [desorientado(accuracy -25%; no puede repetir tecnica: 1 turno) desvinculado(healingReceived -25%; Manifestaciones desactivadas: 2 turnos; comunicacion cortada: 2 turnos)]
+  S0H (rival): Adriano Valerio (Adriano Valerio) 167/206
+  S1P0 (tuya): Sedopan (Asesino) 32/405
+  S1P1 (tuya): Litófis (Asesino) 406/627
+  S1H (tuya): Asesino (Asesino) 158/158
+  Intermedio: Noctivelo (derrotada) | Bramentor 511/511
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+
+  S1P0: Sedopan (Asesino)
+    1) Anular prioridad [status, sin tipo, PB -, prio 3, all]
+    2) Tu miedo [status, oscuridad, PB -, prio 0, single]
+    3) Puñetazo [physical, sin tipo, PB 50, prio 0, single]
+    4) Patada [physical, sin tipo, PB 55, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Bramentor (Asesino)
+    7) Rendirse
+     -  Intercambio -> Noctivelo (Asesino): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 2
+    Compara Ataque y Ataque mágico del objetivo y baja 2 etapas la característica que tenga el valor actual más alto.
+    1) S0P0 (rival): Náyara (Adriano Valerio)
+    2) S0P1 (rival): Risco (Adriano Valerio)
+    3) S0H (rival): Adriano Valerio (Adriano Valerio)
+    4) S1P0 (tuya): Sedopan (Asesino)
+    5) S1P1 (tuya): Litófis (Asesino)
+    6) S1H (tuya): Asesino (Asesino)
+  Objetivo: 1
+
+  S1P1: Litófis (Asesino)
+    1) Muralla quebrada [physical, tierra, PB 105, prio 0, single]
+    2) Corte de vínculo [status, oscuridad, PB -, prio 0, single]
+    3) Mordisco de presa [physical, sin tipo, PB 70, prio 0, single]
+    4) Impacto acorazado [physical, sin tipo, PB 80, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Bramentor (Asesino)
+    7) Rendirse
+     -  Intercambio -> Noctivelo (Asesino): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 3
+    Tras impactar, el objetivo no puede ser sustituido durante el siguiente turno.
+    1) S0P0 (rival): Náyara (Adriano Valerio)
+    2) S0P1 (rival): Risco (Adriano Valerio)
+    3) S0H (rival): Adriano Valerio (Adriano Valerio)
+    4) S1P0 (tuya): Sedopan (Asesino)
+    5) S1P1 (tuya): Litófis (Asesino)
+    6) S1H (tuya): Asesino (Asesino)
+  Objetivo: 3
+
+  S1H: Asesino (Asesino)
+    1) Saeta oscura [magical, oscuridad, PB 25, prio 0, single]
+    2) Toque eléctrico [magical, rayo, PB 25, prio 0, single]
+    3) Puño de piedra [physical, tierra, PB 25, prio 0, single]
+    4) Esperar  [aviso: sin acción personal]
+    5) Protegerse con la criatura de S1P0
+    6) Protegerse con la criatura de S1P1
+    7) Rendirse
+     -  Velo de invisibilidad [status, aire, PB 0, prio 2, single]: no disponible (fuente del vínculo derrotada; CANON-MECHANICS 14.3)
+  Accion: 1
+    Proyecta una saeta de oscuridad contra un enemigo; daño mágico de Oscuridad.
+    1) S0P0 (rival): Náyara (Adriano Valerio)
+    2) S0P1 (rival): Risco (Adriano Valerio)
+    3) S0H (rival): Adriano Valerio (Adriano Valerio)
+    4) S1P0 (tuya): Sedopan (Asesino)
+    5) S1P1 (tuya): Litófis (Asesino)
+    6) S1H (tuya): Asesino (Asesino)
+  Objetivo: 3
+Adriano Valerio (Adriano Valerio) se protege con la posición S0P0
+Náyara (Adriano Valerio) usa Puño preciso
+  -> Litófis (Asesino) pierde 2 (406 -> 404) [baluarte -25%]
+  Litófis (Asesino) retrocede: no podra actuar este turno
+Sedopan (Asesino) usa Tu miedo
+  -> impacta a Náyara (Adriano Valerio)
+  Náyara (Adriano Valerio): matk 0 -> -2
+Risco (Adriano Valerio) usa Ariete dracónico
+  -> falla contra Litófis (Asesino) (precision 75.0%)
+Litófis (Asesino): la accion falla (retrocede y no puede actuar este turno)
+Asesino (Asesino) usa Saeta oscura
+Náyara (Adriano Valerio) se interpone por Adriano Valerio (Adriano Valerio)
+  -> Náyara (Adriano Valerio) pierde 7 (404 -> 397) x0.5
+  Manifestacion sed_carmesi de Litófis (Asesino)
+  Asesino (Asesino) recupera 0 (158 -> 158)
+  Manifestacion hambre_del_abismo de Sedopan (Asesino)
+  Risco (Adriano Valerio) pierde 18 por hambre_del_abismo (73 -> 55)
+  Manifestacion hambre_del_abismo de Sedopan (Asesino)
+  Adriano Valerio (Adriano Valerio) pierde 13 por hambre_del_abismo (167 -> 154)
+  Manifestacion hambre_del_abismo de Sedopan (Asesino)
+  Náyara (Adriano Valerio) pierde 34 por hambre_del_abismo (397 -> 363)
+
+=== Ronda 6 ===
+
+--- Adriano Valerio: ronda 6 ---
+  S1P0 (rival): Sedopan (Asesino) 32/405
+  S1P1 (rival): Litófis (Asesino) 404/627
+  S1H (rival): Asesino (Asesino) 158/158
+  S0P0 (tuya): Náyara (Adriano Valerio) 363/536 [matk-2]
+  S0P1 (tuya): Risco (Adriano Valerio) 55/293 [desorientado(accuracy -25%) desvinculado(healingReceived -25%; Manifestaciones desactivadas: 1 turno; comunicacion cortada: 1 turno)]
+  S0H (tuya): Adriano Valerio (Adriano Valerio) 154/206
+  Intermedio: Mota 403/515 | Brumarina 431/589 [desvinculado(healingReceived -25%; Manifestaciones desactivadas: 4 turnos; comunicacion cortada: 4 turnos)]
+  Reservas viables del rival: 1
+  Sin efectos de campo activos
+
+  S0P0: Náyara (Adriano Valerio)
+    1) Agua curativa [status, agua, PB -, prio 0, single]
+    2) Licuar [status, agua, PB -, prio 1, single]
+    3) Chorro [magical, agua, PB 30, prio 0, single]
+    4) Puño preciso [physical, sin tipo, PB 15, prio 3, single]  [aviso: fallara al usarse (CANON-TECHNIQUES Puno preciso / GAP-PARTIAL-FIRST-TURN)]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Mota (Adriano Valerio)
+    7) Intercambio -> Brumarina (Adriano Valerio)
+    8) Rendirse
+  Accion: 6
+
+  S0P1: Risco (Adriano Valerio)
+    1) Ariete dracónico [physical, fuego, PB 95, prio 0, single]
+    2) Proyectil ígneo [magical, fuego, PB 40, prio 0, single]
+    3) Zarpazo [physical, sin tipo, PB 60, prio 0, single]
+    4) Coletazo [physical, sin tipo, PB 55, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Mota (Adriano Valerio)
+    7) Intercambio -> Brumarina (Adriano Valerio)
+    8) Rendirse
+  Accion: 1
+    Dracendra concentra su fuego alrededor del torso y lo libera hacia atrás en el momento de atacar, impulsando todo su cuerpo contra el adversario como un ariete. La combustión aumenta enormemente la velocidad y la fuerza de la embestida. Sin efecto adicional.
+    1) S1P0 (rival): Sedopan (Asesino)
+    2) S1P1 (rival): Litófis (Asesino)
+    3) S1H (rival): Asesino (Asesino)
+    4) S0P0 (tuya): Náyara (Adriano Valerio)
+    5) S0P1 (tuya): Risco (Adriano Valerio)
+    6) S0H (tuya): Adriano Valerio (Adriano Valerio)
+  Objetivo: 2
+
+  S0H: Adriano Valerio (Adriano Valerio)
+    1) Esperar  [aviso: sin acción personal]
+    2) Protegerse con la criatura de S0P0
+    3) Protegerse con la criatura de S0P1
+    4) Rendirse
+  Accion: 2
+
+--- Asesino: ronda 6 ---
+  S0P0 (rival): Náyara (Adriano Valerio) 363/536 [matk-2]
+  S0P1 (rival): Risco (Adriano Valerio) 55/293 [desorientado(accuracy -25%) desvinculado(healingReceived -25%; Manifestaciones desactivadas: 1 turno; comunicacion cortada: 1 turno)]
+  S0H (rival): Adriano Valerio (Adriano Valerio) 154/206
+  S1P0 (tuya): Sedopan (Asesino) 32/405
+  S1P1 (tuya): Litófis (Asesino) 404/627
+  S1H (tuya): Asesino (Asesino) 158/158
+  Intermedio: Noctivelo (derrotada) | Bramentor 511/511
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+
+  S1P0: Sedopan (Asesino)
+    1) Anular prioridad [status, sin tipo, PB -, prio 3, all]
+    2) Tu miedo [status, oscuridad, PB -, prio 0, single]
+    3) Puñetazo [physical, sin tipo, PB 50, prio 0, single]
+    4) Patada [physical, sin tipo, PB 55, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Bramentor (Asesino)
+    7) Rendirse
+     -  Intercambio -> Noctivelo (Asesino): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 3
+    Golpe con el puño.
+    1) S0P0 (rival): Náyara (Adriano Valerio)
+    2) S0P1 (rival): Risco (Adriano Valerio)
+    3) S0H (rival): Adriano Valerio (Adriano Valerio)
+    4) S1P0 (tuya): Sedopan (Asesino)
+    5) S1P1 (tuya): Litófis (Asesino)
+    6) S1H (tuya): Asesino (Asesino)
+  Objetivo: 3
+
+  S1P1: Litófis (Asesino)
+    1) Muralla quebrada [physical, tierra, PB 105, prio 0, single]
+    2) Corte de vínculo [status, oscuridad, PB -, prio 0, single]
+    3) Mordisco de presa [physical, sin tipo, PB 70, prio 0, single]
+    4) Impacto acorazado [physical, sin tipo, PB 80, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Bramentor (Asesino)
+    7) Rendirse
+     -  Intercambio -> Noctivelo (Asesino): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Se pliega y se despliega contra el objetivo como una sección de muralla en movimiento. Con 75% o más de Vitalidad causa +50% de daño.
+    1) S0P0 (rival): Náyara (Adriano Valerio)
+    2) S0P1 (rival): Risco (Adriano Valerio)
+    3) S0H (rival): Adriano Valerio (Adriano Valerio)
+    4) S1P0 (tuya): Sedopan (Asesino)
+    5) S1P1 (tuya): Litófis (Asesino)
+    6) S1H (tuya): Asesino (Asesino)
+  Objetivo: 3
+
+  S1H: Asesino (Asesino)
+    1) Saeta oscura [magical, oscuridad, PB 25, prio 0, single]
+    2) Toque eléctrico [magical, rayo, PB 25, prio 0, single]
+    3) Puño de piedra [physical, tierra, PB 25, prio 0, single]
+    4) Esperar  [aviso: sin acción personal]
+    5) Protegerse con la criatura de S1P0
+    6) Protegerse con la criatura de S1P1
+    7) Rendirse
+     -  Velo de invisibilidad [status, aire, PB 0, prio 2, single]: no disponible (fuente del vínculo derrotada; CANON-MECHANICS 14.3)
+  Accion: 1
+    Proyecta una saeta de oscuridad contra un enemigo; daño mágico de Oscuridad.
+    1) S0P0 (rival): Náyara (Adriano Valerio)
+    2) S0P1 (rival): Risco (Adriano Valerio)
+    3) S0H (rival): Adriano Valerio (Adriano Valerio)
+    4) S1P0 (tuya): Sedopan (Asesino)
+    5) S1P1 (tuya): Litófis (Asesino)
+    6) S1H (tuya): Asesino (Asesino)
+  Objetivo: 3
+Náyara (Adriano Valerio) se retira; entra Mota (Adriano Valerio)
+Mota (Adriano Valerio) se materializa en S0P0
+Adriano Valerio (Adriano Valerio) se protege con la posición S0P0
+Sedopan (Asesino) usa Puñetazo
+Mota (Adriano Valerio) se interpone por Adriano Valerio (Adriano Valerio)
+  -> Mota (Adriano Valerio) pierde 38 (403 -> 365)
+  Manifestacion sed_carmesi de Litófis (Asesino)
+  Sedopan (Asesino) recupera 5 (32 -> 37)
+Risco (Adriano Valerio) usa Ariete dracónico
+  -> falla contra Litófis (Asesino) (precision 75.0%)
+Litófis (Asesino) usa Muralla quebrada
+Mota (Adriano Valerio) se interpone por Adriano Valerio (Adriano Valerio)
+  -> Mota (Adriano Valerio) pierde 117 (365 -> 248) x0.5
+  Manifestacion sed_carmesi de Litófis (Asesino)
+  Litófis (Asesino) recupera 15 (404 -> 419)
+Asesino (Asesino) usa Saeta oscura
+Mota (Adriano Valerio) se interpone por Adriano Valerio (Adriano Valerio)
+  -> Mota (Adriano Valerio) pierde 15 (248 -> 233)
+  Manifestacion sed_carmesi de Litófis (Asesino)
+  Asesino (Asesino) recupera 0 (158 -> 158)
+  Manifestacion hambre_del_abismo de Sedopan (Asesino)
+  Risco (Adriano Valerio) pierde 18 por hambre_del_abismo (55 -> 37)
+  Manifestacion hambre_del_abismo de Sedopan (Asesino)
+  Adriano Valerio (Adriano Valerio) pierde 13 por hambre_del_abismo (154 -> 141)
+
+=== Ronda 7 ===
+
+--- Adriano Valerio: ronda 7 ---
+  S1P0 (rival): Sedopan (Asesino) 37/405
+  S1P1 (rival): Litófis (Asesino) 419/627
+  S1H (rival): Asesino (Asesino) 158/158
+  S0P0 (tuya): Mota (Adriano Valerio) 233/515
+  S0P1 (tuya): Risco (Adriano Valerio) 37/293 [desorientado(accuracy -25%) desvinculado(healingReceived -25%)]
+  S0H (tuya): Adriano Valerio (Adriano Valerio) 141/206
+  Intermedio: Brumarina 431/589 [desvinculado(healingReceived -25%; Manifestaciones desactivadas: 4 turnos; comunicacion cortada: 4 turnos)] | Náyara 363/536
+  Reservas viables del rival: 1
+  Sin efectos de campo activos
+
+  S0P0: Mota (Adriano Valerio)
+    1) Estela [status, sin tipo, PB -, prio 0, all]
+    2) Rebufo [magical, aire, PB 55, prio 1, single]
+    3) Desorientar [status, aire, PB -, prio 0, single]
+    4) Zarpazo [physical, sin tipo, PB 60, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brumarina (Adriano Valerio)
+    7) Intercambio -> Náyara (Adriano Valerio)
+    8) Rendirse
+  Accion: 1
+    Permanece 4 rondas en el lado aliado. La Velocidad de las criaturas aliadas se duplica.
+
+  S0P1: Risco (Adriano Valerio)
+    1) Ariete dracónico [physical, fuego, PB 95, prio 0, single]
+    2) Proyectil ígneo [magical, fuego, PB 40, prio 0, single]
+    3) Zarpazo [physical, sin tipo, PB 60, prio 0, single]
+    4) Coletazo [physical, sin tipo, PB 55, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brumarina (Adriano Valerio)
+    7) Intercambio -> Náyara (Adriano Valerio)
+    8) Rendirse
+  Accion: 1
+    Dracendra concentra su fuego alrededor del torso y lo libera hacia atrás en el momento de atacar, impulsando todo su cuerpo contra el adversario como un ariete. La combustión aumenta enormemente la velocidad y la fuerza de la embestida. Sin efecto adicional.
+    1) S1P0 (rival): Sedopan (Asesino)
+    2) S1P1 (rival): Litófis (Asesino)
+    3) S1H (rival): Asesino (Asesino)
+    4) S0P0 (tuya): Mota (Adriano Valerio)
+    5) S0P1 (tuya): Risco (Adriano Valerio)
+    6) S0H (tuya): Adriano Valerio (Adriano Valerio)
+  Objetivo: 2
+
+  S0H: Adriano Valerio (Adriano Valerio)
+    1) Esperar  [aviso: sin acción personal]
+    2) Protegerse con la criatura de S0P0
+    3) Protegerse con la criatura de S0P1
+    4) Rendirse
+  Accion: 1
+
+--- Asesino: ronda 7 ---
+  S0P0 (rival): Mota (Adriano Valerio) 233/515
+  S0P1 (rival): Risco (Adriano Valerio) 37/293 [desorientado(accuracy -25%) desvinculado(healingReceived -25%)]
+  S0H (rival): Adriano Valerio (Adriano Valerio) 141/206
+  S1P0 (tuya): Sedopan (Asesino) 37/405
+  S1P1 (tuya): Litófis (Asesino) 419/627
+  S1H (tuya): Asesino (Asesino) 158/158
+  Intermedio: Noctivelo (derrotada) | Bramentor 511/511
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+
+  S1P0: Sedopan (Asesino)
+    1) Anular prioridad [status, sin tipo, PB -, prio 3, all]
+    2) Tu miedo [status, oscuridad, PB -, prio 0, single]
+    3) Puñetazo [physical, sin tipo, PB 50, prio 0, single]
+    4) Patada [physical, sin tipo, PB 55, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Bramentor (Asesino)
+    7) Rendirse
+     -  Intercambio -> Noctivelo (Asesino): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Toda técnica con Prioridad positiva, incluidas las Prioridades excepcionales, pasa a Prioridad normal (+0). Cancela Velocidad invertida.
+
+  S1P1: Litófis (Asesino)
+    1) Muralla quebrada [physical, tierra, PB 105, prio 0, single]
+    2) Corte de vínculo [status, oscuridad, PB -, prio 0, single]
+    3) Mordisco de presa [physical, sin tipo, PB 70, prio 0, single]
+    4) Impacto acorazado [physical, sin tipo, PB 80, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Bramentor (Asesino)
+    7) Rendirse
+     -  Intercambio -> Noctivelo (Asesino): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 3
+    Tras impactar, el objetivo no puede ser sustituido durante el siguiente turno.
+    1) S0P0 (rival): Mota (Adriano Valerio)
+    2) S0P1 (rival): Risco (Adriano Valerio)
+    3) S0H (rival): Adriano Valerio (Adriano Valerio)
+    4) S1P0 (tuya): Sedopan (Asesino)
+    5) S1P1 (tuya): Litófis (Asesino)
+    6) S1H (tuya): Asesino (Asesino)
+  Objetivo: 1
+
+  S1H: Asesino (Asesino)
+    1) Saeta oscura [magical, oscuridad, PB 25, prio 0, single]
+    2) Toque eléctrico [magical, rayo, PB 25, prio 0, single]
+    3) Puño de piedra [physical, tierra, PB 25, prio 0, single]
+    4) Esperar  [aviso: sin acción personal]
+    5) Protegerse con la criatura de S1P0
+    6) Protegerse con la criatura de S1P1
+    7) Rendirse
+     -  Velo de invisibilidad [status, aire, PB 0, prio 2, single]: no disponible (fuente del vínculo derrotada; CANON-MECHANICS 14.3)
+  Accion: 1
+    Proyecta una saeta de oscuridad contra un enemigo; daño mágico de Oscuridad.
+    1) S0P0 (rival): Mota (Adriano Valerio)
+    2) S0P1 (rival): Risco (Adriano Valerio)
+    3) S0H (rival): Adriano Valerio (Adriano Valerio)
+    4) S1P0 (tuya): Sedopan (Asesino)
+    5) S1P1 (tuya): Litófis (Asesino)
+    6) S1H (tuya): Asesino (Asesino)
+  Objetivo: 3
+Sedopan (Asesino) usa Anular prioridad
+  anular_prioridad: priority_nullified
+Mota (Adriano Valerio) usa Estela
+  estela se establece en el lado 0 (4 rondas)
+Risco (Adriano Valerio) usa Ariete dracónico
+  -> Litófis (Asesino) pierde 419 (419 -> 0) x2 [mundano +100%, baluarte -25%] {usa Ataque: formacion_de_caza +25%}
+  Litófis (Asesino) es derrotado
+Litófis (Asesino): la accion falla (el usuario ya no esta activo; la accion se pierde)
+Asesino (Asesino) usa Saeta oscura
+  -> Adriano Valerio (Adriano Valerio) pierde 21 (141 -> 120)
+
+  Reemplazo forzado en S1P1:
+    1) Bramentor (Asesino)
+  Criatura: 1
+  Bramentor (Asesino) entra en S1P1 (Reemplazo forzado)
+Bramentor (Asesino) se materializa en S1P1
+  Manifestacion hambre_del_abismo de Sedopan (Asesino)
+  Mota (Adriano Valerio) pierde 32 por hambre_del_abismo (233 -> 201)
+  Manifestacion hambre_del_abismo de Sedopan (Asesino)
+  Risco (Adriano Valerio) pierde 18 por hambre_del_abismo (37 -> 19)
+  Manifestacion hambre_del_abismo de Sedopan (Asesino)
+  Adriano Valerio (Adriano Valerio) pierde 13 por hambre_del_abismo (120 -> 107)
+
+=== Ronda 8 ===
+
+--- Adriano Valerio: ronda 8 ---
+  S1P0 (rival): Sedopan (Asesino) 37/405
+  S1P1 (rival): Bramentor (Asesino) 511/511
+  S1H (rival): Asesino (Asesino) 158/158
+  S0P0 (tuya): Mota (Adriano Valerio) 201/515
+  S0P1 (tuya): Risco (Adriano Valerio) 19/293 [desorientado(accuracy -25%) desvinculado(healingReceived -25%)]
+  S0H (tuya): Adriano Valerio (Adriano Valerio) 107/206
+  Intermedio: Brumarina 431/589 [desvinculado(healingReceived -25%; Manifestaciones desactivadas: 4 turnos; comunicacion cortada: 4 turnos)] | Náyara 363/536
+  Reservas viables del rival: 0
+  Tu lado: Estela (quedan 3 rondas)
+
+  S0P0: Mota (Adriano Valerio)
+    1) Estela [status, sin tipo, PB -, prio 0, all]
+    2) Rebufo [magical, aire, PB 55, prio 1, single]
+    3) Desorientar [status, aire, PB -, prio 0, single]
+    4) Zarpazo [physical, sin tipo, PB 60, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brumarina (Adriano Valerio)
+    7) Intercambio -> Náyara (Adriano Valerio)
+    8) Rendirse
+  Accion: 2
+    Golpea con una corriente generada por sus dos colas. Después de resolver el ataque puede retirarse voluntariamente y ser sustituido.
+    1) S1P0 (rival): Sedopan (Asesino)
+    2) S1P1 (rival): Bramentor (Asesino)
+    3) S1H (rival): Asesino (Asesino)
+    4) S0P0 (tuya): Mota (Adriano Valerio)
+    5) S0P1 (tuya): Risco (Adriano Valerio)
+    6) S0H (tuya): Adriano Valerio (Adriano Valerio)
+  Objetivo: 1
+
+  S0P1: Risco (Adriano Valerio)
+    1) Ariete dracónico [physical, fuego, PB 95, prio 0, single]
+    2) Proyectil ígneo [magical, fuego, PB 40, prio 0, single]
+    3) Zarpazo [physical, sin tipo, PB 60, prio 0, single]
+    4) Coletazo [physical, sin tipo, PB 55, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brumarina (Adriano Valerio)
+    7) Intercambio -> Náyara (Adriano Valerio)
+    8) Rendirse
+  Accion: 6
+
+  S0H: Adriano Valerio (Adriano Valerio)
+    1) Esperar  [aviso: sin acción personal]
+    2) Protegerse con la criatura de S0P0
+    3) Protegerse con la criatura de S0P1
+    4) Rendirse
+  Accion: 3
+
+--- Asesino: ronda 8 ---
+  S0P0 (rival): Mota (Adriano Valerio) 201/515
+  S0P1 (rival): Risco (Adriano Valerio) 19/293 [desorientado(accuracy -25%) desvinculado(healingReceived -25%)]
+  S0H (rival): Adriano Valerio (Adriano Valerio) 107/206
+  S1P0 (tuya): Sedopan (Asesino) 37/405
+  S1P1 (tuya): Bramentor (Asesino) 511/511
+  S1H (tuya): Asesino (Asesino) 158/158
+  Intermedio: Noctivelo (derrotada) | Litófis (derrotada)
+  Reservas viables del rival: 2
+  Lado rival: Estela (quedan 3 rondas)
+
+  S1P0: Sedopan (Asesino)
+    1) Anular prioridad [status, sin tipo, PB -, prio 3, all]
+    2) Tu miedo [status, oscuridad, PB -, prio 0, single]
+    3) Puñetazo [physical, sin tipo, PB 50, prio 0, single]
+    4) Patada [physical, sin tipo, PB 55, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Rendirse
+     -  Intercambio -> Noctivelo (Asesino): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+     -  Intercambio -> Litófis (Asesino): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 3
+    Golpe con el puño.
+    1) S0P0 (rival): Mota (Adriano Valerio)
+    2) S0P1 (rival): Risco (Adriano Valerio)
+    3) S0H (rival): Adriano Valerio (Adriano Valerio)
+    4) S1P0 (tuya): Sedopan (Asesino)
+    5) S1P1 (tuya): Bramentor (Asesino)
+    6) S1H (tuya): Asesino (Asesino)
+  Objetivo: 3
+
+  S1P1: Bramentor (Asesino)
+    1) Apagón [status, oscuridad, PB -, prio 2, single]
+    2) Salto de voltaje [magical, rayo, PB 70, prio 0, single]
+    3) Zarpazo [physical, sin tipo, PB 60, prio 0, single]
+    4) Mordisco [physical, sin tipo, PB 50, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Rendirse
+     -  Intercambio -> Noctivelo (Asesino): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+     -  Intercambio -> Litófis (Asesino): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 2
+    Tras causar daño, el usuario es sustituido. Ignora restricciones de retirada.
+    1) S0P0 (rival): Mota (Adriano Valerio)
+    2) S0P1 (rival): Risco (Adriano Valerio)
+    3) S0H (rival): Adriano Valerio (Adriano Valerio)
+    4) S1P0 (tuya): Sedopan (Asesino)
+    5) S1P1 (tuya): Bramentor (Asesino)
+    6) S1H (tuya): Asesino (Asesino)
+  Objetivo: 3
+
+  S1H: Asesino (Asesino)
+    1) Saeta oscura [magical, oscuridad, PB 25, prio 0, single]
+    2) Toque eléctrico [magical, rayo, PB 25, prio 0, single]
+    3) Esperar  [aviso: sin acción personal]
+    4) Protegerse con la criatura de S1P0
+    5) Protegerse con la criatura de S1P1
+    6) Rendirse
+     -  Velo de invisibilidad [status, aire, PB 0, prio 2, single]: no disponible (fuente del vínculo derrotada; CANON-MECHANICS 14.3)
+     -  Puño de piedra [physical, tierra, PB 25, prio 0, single]: no disponible (fuente del vínculo derrotada; CANON-MECHANICS 14.3)
+  Accion: 1
+    Proyecta una saeta de oscuridad contra un enemigo; daño mágico de Oscuridad.
+    1) S0P0 (rival): Mota (Adriano Valerio)
+    2) S0P1 (rival): Risco (Adriano Valerio)
+    3) S0H (rival): Adriano Valerio (Adriano Valerio)
+    4) S1P0 (tuya): Sedopan (Asesino)
+    5) S1P1 (tuya): Bramentor (Asesino)
+    6) S1H (tuya): Asesino (Asesino)
+  Objetivo: 3
+Risco (Adriano Valerio) se retira; entra Brumarina (Adriano Valerio)
+Brumarina (Adriano Valerio) se materializa en S0P1
+Adriano Valerio (Adriano Valerio) se protege con la posición S0P1
+Mota (Adriano Valerio) usa Rebufo
+  -> Sedopan (Asesino) pierde 37 (37 -> 0) [noche_protectora -25%] {usa Ataque magico: formacion_de_caza +25%}
+  Sedopan (Asesino) es derrotado
+
+  Mota (Adriano Valerio) puede retirarse voluntariamente y ser sustituida:
+    1) Risco (Adriano Valerio)
+    2) Náyara (Adriano Valerio)
+  Criatura (0 = quedarse): 1
+  Mota (Adriano Valerio) es sustituido por Risco (Adriano Valerio) (rebufo)
+Risco (Adriano Valerio) se materializa en S0P0
+Bramentor (Asesino) usa Salto de voltaje
+Brumarina (Adriano Valerio) se interpone por Adriano Valerio (Adriano Valerio)
+  -> Brumarina (Adriano Valerio) pierde 171 (431 -> 260) x2
+  Bramentor (Asesino) no puede ser sustituido (no hay reservas viables)
+Sedopan (Asesino): la accion falla (el usuario ya no esta activo; la accion se pierde)
+Asesino (Asesino) usa Saeta oscura
+Brumarina (Adriano Valerio) se interpone por Adriano Valerio (Adriano Valerio)
+  -> Brumarina (Adriano Valerio) pierde 6 (260 -> 254) x0.5
+  S1P0 queda vacia: no hay reservas
+
+=== Ronda 9 ===
+
+--- Adriano Valerio: ronda 9 ---
+  S1P0 (rival): vacia
+  S1P1 (rival): Bramentor (Asesino) 511/511
+  S1H (rival): Asesino (Asesino) 158/158
+  S0P0 (tuya): Risco (Adriano Valerio) 19/293 [desorientado(accuracy -25%) desvinculado(healingReceived -25%)]
+  S0P1 (tuya): Brumarina (Adriano Valerio) 254/589 [desvinculado(healingReceived -25%; Manifestaciones desactivadas: 4 turnos; comunicacion cortada: 4 turnos)]
+  S0H (tuya): Adriano Valerio (Adriano Valerio) 107/206
+  Intermedio: Mota 201/515 | Náyara 363/536
+  Reservas viables del rival: 0
+  Tu lado: Estela (quedan 2 rondas)
+
+  S0P0: Risco (Adriano Valerio)
+    1) Ariete dracónico [physical, fuego, PB 95, prio 0, single]
+    2) Proyectil ígneo [magical, fuego, PB 40, prio 0, single]
+    3) Zarpazo [physical, sin tipo, PB 60, prio 0, single]
+    4) Coletazo [physical, sin tipo, PB 55, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Mota (Adriano Valerio)
+    7) Intercambio -> Náyara (Adriano Valerio)
+    8) Rendirse
+  Accion: 1
+    Dracendra concentra su fuego alrededor del torso y lo libera hacia atrás en el momento de atacar, impulsando todo su cuerpo contra el adversario como un ariete. La combustión aumenta enormemente la velocidad y la fuerza de la embestida. Sin efecto adicional.
+    1) S1P0 (rival): vacia
+    2) S1P1 (rival): Bramentor (Asesino)
+    3) S1H (rival): Asesino (Asesino)
+    4) S0P0 (tuya): Risco (Adriano Valerio)
+    5) S0P1 (tuya): Brumarina (Adriano Valerio)
+    6) S0H (tuya): Adriano Valerio (Adriano Valerio)
+  Objetivo: 2
+
+  S0P1: Brumarina (Adriano Valerio)
+    1) Hoja de viento [magical, aire, PB 75, prio 0, single]
+    2) Corrientes cambiantes [magical, aire, PB 70, prio 0, single]
+    3) Ráfaga [magical, aire, PB 30, prio 0, single]
+    4) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Mota (Adriano Valerio)
+    7) Intercambio -> Náyara (Adriano Valerio)
+    8) Rendirse
+  Accion: 4
+    La criatura lanza un puñetazo rápido contra un punto vulnerable del oponente. Si impacta, causa daño y, si el objetivo todavía no ha actuado, lo hace retroceder y le impide actuar durante ese turno. Solo funciona en el primer turno tras cada materialización; en los turnos posteriores falla, aunque no se haya utilizado antes. Para volver a usarla, la criatura debe retirarse al Intermedio y materializarse de nuevo.
+    1) S1P0 (rival): vacia
+    2) S1P1 (rival): Bramentor (Asesino)
+    3) S1H (rival): Asesino (Asesino)
+    4) S0P0 (tuya): Risco (Adriano Valerio)
+    5) S0P1 (tuya): Brumarina (Adriano Valerio)
+    6) S0H (tuya): Adriano Valerio (Adriano Valerio)
+  Objetivo: 2
+
+  S0H: Adriano Valerio (Adriano Valerio)
+    1) Esperar  [aviso: sin acción personal]
+    2) Protegerse con la criatura de S0P0
+    3) Protegerse con la criatura de S0P1
+    4) Rendirse
+  Accion: 3
+
+--- Asesino: ronda 9 ---
+  S0P0 (rival): Risco (Adriano Valerio) 19/293 [desorientado(accuracy -25%) desvinculado(healingReceived -25%)]
+  S0P1 (rival): Brumarina (Adriano Valerio) 254/589 [desvinculado(healingReceived -25%; Manifestaciones desactivadas: 4 turnos; comunicacion cortada: 4 turnos)]
+  S0H (rival): Adriano Valerio (Adriano Valerio) 107/206
+  S1P0 (tuya): vacia
+  S1P1 (tuya): Bramentor (Asesino) 511/511
+  S1H (tuya): Asesino (Asesino) 158/158
+  Intermedio: Noctivelo (derrotada) | Litófis (derrotada) | Sedopan (derrotada)
+  Reservas viables del rival: 2
+  Lado rival: Estela (quedan 2 rondas)
+
+  S1P1: Bramentor (Asesino)
+    1) Apagón [status, oscuridad, PB -, prio 2, single]
+    2) Salto de voltaje [magical, rayo, PB 70, prio 0, single]
+    3) Zarpazo [physical, sin tipo, PB 60, prio 0, single]
+    4) Mordisco [physical, sin tipo, PB 50, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Rendirse
+     -  Intercambio -> Noctivelo (Asesino): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+     -  Intercambio -> Litófis (Asesino): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+     -  Intercambio -> Sedopan (Asesino): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 2
+    Tras causar daño, el usuario es sustituido. Ignora restricciones de retirada.
+    1) S0P0 (rival): Risco (Adriano Valerio)
+    2) S0P1 (rival): Brumarina (Adriano Valerio)
+    3) S0H (rival): Adriano Valerio (Adriano Valerio)
+    4) S1P0 (tuya): vacia
+    5) S1P1 (tuya): Bramentor (Asesino)
+    6) S1H (tuya): Asesino (Asesino)
+  Objetivo: 1
+
+  S1H: Asesino (Asesino)
+    1) Saeta oscura [magical, oscuridad, PB 25, prio 0, single]
+    2) Toque eléctrico [magical, rayo, PB 25, prio 0, single]
+    3) Esperar  [aviso: sin acción personal]
+    4) Protegerse con la criatura de S1P0
+    5) Protegerse con la criatura de S1P1
+    6) Rendirse
+     -  Velo de invisibilidad [status, aire, PB 0, prio 2, single]: no disponible (fuente del vínculo derrotada; CANON-MECHANICS 14.3)
+     -  Puño de piedra [physical, tierra, PB 25, prio 0, single]: no disponible (fuente del vínculo derrotada; CANON-MECHANICS 14.3)
+  Accion: 1
+    Proyecta una saeta de oscuridad contra un enemigo; daño mágico de Oscuridad.
+    1) S0P0 (rival): Risco (Adriano Valerio)
+    2) S0P1 (rival): Brumarina (Adriano Valerio)
+    3) S0H (rival): Adriano Valerio (Adriano Valerio)
+    4) S1P0 (tuya): vacia
+    5) S1P1 (tuya): Bramentor (Asesino)
+    6) S1H (tuya): Asesino (Asesino)
+  Objetivo: 3
+Adriano Valerio (Adriano Valerio) se protege con la posición S0P1
+Brumarina (Adriano Valerio) usa Puño preciso
+  -> Bramentor (Asesino) pierde 6 (511 -> 505)
+  Bramentor (Asesino) retrocede: no podra actuar este turno
+Bramentor (Asesino): la accion falla (retrocede y no puede actuar este turno)
+Risco (Adriano Valerio) usa Ariete dracónico
+  -> Bramentor (Asesino) pierde 505 (505 -> 0) x2 [mundano +100%]
+  Bramentor (Asesino) es derrotado
+Asesino (Asesino) pierde la consciencia al caer su última criatura.
+Asesino (Asesino): la accion falla (el usuario ya no esta activo; la accion se pierde)
+  S1P1 queda vacia: no hay reservas
+
+Fin: {"kind":"victory","winner":0,"reason":"todas las criaturas de la Preparacion derrotadas (26.2)"}
+Resultado: {"kind":"victory","winner":0,"reason":"todas las criaturas de la Preparacion derrotadas (26.2)"}
