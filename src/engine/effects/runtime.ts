@@ -33,20 +33,29 @@ export function hasAdditionalEffects(t: Technique): boolean {
   return (ov?.effects ?? []).some((e) => e.ops.some((o) => o.op !== 'recoil'));
 }
 
-export function evalCondition(ctx: EngineCtx, c: Condition | undefined, s: EvalScope): boolean {
+export function combatTypes(ctx: EngineCtx, c: Combatant) {
+  const natural = c.creature.types;
+  if (!natural.includes('agua') || !c.creature.equippedManifestations.includes('corazon_glacial')) return natural;
+  const heart = ctx.data.manifestations.get('corazon_glacial');
+  return heart && !manifestationInactiveReason(ctx, c, heart)
+    ? natural.map(type => type === 'agua' ? 'hielo' as const : type) : natural;
+}
+
+export function evalCondition(ctx: EngineCtx, c: Condition | undefined, s: EvalScope, naturalTypes = false): boolean {
   if (!c) return true;
+  if (c.directSunlight && !ctx.st.config.directSunlight) return false;
   const t = s.technique;
   const tg = s.target;
   const u = s.user ?? s.subject;
   if (c.techniqueType && !(t?.type && c.techniqueType.includes(t.type))) return false;
   if (c.techniqueClass && !(t && c.techniqueClass.includes(t.class))) return false;
   if (c.techniqueCategory && !(t && c.techniqueCategory.includes(t.category))) return false;
-  if (c.techniqueTypeNotOwn !== undefined && !!(t?.type && !u.creature.types.includes(t.type)) !== c.techniqueTypeNotOwn) return false;
+  if (c.techniqueTypeNotOwn !== undefined && !!(t?.type && !combatTypes(ctx, u).includes(t.type)) !== c.techniqueTypeNotOwn) return false;
   if (c.techniqueHasAdditionalEffects !== undefined && !!t && hasAdditionalEffects(t) !== c.techniqueHasAdditionalEffects) return false;
   if (c.techniqueFirstUseEver !== undefined && !!t && !u.everUsed.includes(t.id) !== c.techniqueFirstUseEver) return false;
   if (c.techniqueCharged !== undefined && (s.charged === true) !== c.techniqueCharged) return false;
-  if (c.subjectTypes && !s.subject.creature.types.some((x) => c.subjectTypes!.includes(x))) return false;
-  if (c.subjectNotTypes && s.subject.creature.types.some((x) => c.subjectNotTypes!.includes(x))) return false;
+  if (c.subjectTypes && !(naturalTypes ? s.subject.creature.types : combatTypes(ctx, s.subject)).some((x) => c.subjectTypes!.includes(x))) return false;
+  if (c.subjectNotTypes && (naturalTypes ? s.subject.creature.types : combatTypes(ctx, s.subject)).some((x) => c.subjectNotTypes!.includes(x))) return false;
   if (c.subjectHasStatus && !s.subject.statuses.some((x) => c.subjectHasStatus!.includes(x.id))) return false;
   if (c.subjectCharging !== undefined && (s.subject.charging !== null) !== c.subjectCharging) return false;
   if (c.subjectCanTransfigure !== undefined && (s.subject.creature.canTransfigure === true) !== c.subjectCanTransfigure) return false;
@@ -54,6 +63,10 @@ export function evalCondition(ctx: EngineCtx, c: Condition | undefined, s: EvalS
   if (c.targetHasStatus && !(tg && tg.statuses.some((x) => c.targetHasStatus!.includes(x.id)))) return false;
   if (c.targetHpBelowPct !== undefined && !(tg && pctHp(tg) < c.targetHpBelowPct)) return false;
   if (c.targetHasNotActed !== undefined && (tg ? !tg.actedThisRound : false) !== c.targetHasNotActed) return false;
+  if (c.targetFaster && !(tg && speedOf(ctx, tg) > speedOf(ctx, u))) return false;
+  if (c.targetSpeedReduced && !(tg && tg.stages.spe < 0)) return false;
+  if (c.targetWithdrawalBlocked && !(tg && (restrictionActive(tg, 'no_voluntary_withdraw') ||
+      tg.marks.some(m => m.kind === 'no_withdraw' && m.params.voluntary)))) return false;
   if (c.targetHasPositiveStage !== undefined && (tg ? hasStage(tg, 1) : false) !== c.targetHasPositiveStage) return false;
   if (c.targetHasNegativeStage !== undefined && (tg ? hasStage(tg, -1) : false) !== c.targetHasNegativeStage) return false;
   if (c.targetMissedLastDamaging !== undefined && (tg ? tg.lastDamagingMissed : false) !== c.targetMissedLastDamaging) return false;
@@ -96,6 +109,17 @@ export function environmentManifestation(ctx: EngineCtx): Manifestation | null {
 }
 
 export function environmentEffects(ctx: EngineCtx, trigger: Trigger): Effect[] {
+  const field = ctx.st.environment?.id;
+  if (trigger === 'environment' && (field === 'campo_helado' || field === 'campo_magnetico')) {
+    if (field === 'campo_helado') return [
+      { trigger, target: 'all_present', condition: { techniqueType: ['hielo'] }, ops: [{ op: 'modifyDamage', pct: 50 }] },
+      { trigger, target: 'all_present', condition: { subjectTypes: ['hielo'] }, ops: [{ op: 'modifyStat', stat: 'mdef', pct: 50 }] },
+    ];
+    return [
+      { trigger, target: 'all_present', condition: { techniqueType: ['rayo'] }, ops: [{ op: 'modifyDamage', pct: 50 }] },
+      { trigger, target: 'all_present', condition: { techniqueType: ['tierra'] }, ops: [{ op: 'modifyDamage', pct: -50 }] },
+    ];
+  }
   return (environmentManifestation(ctx)?.override?.effects ?? []).filter((e) => e.trigger === trigger);
 }
 
@@ -107,7 +131,7 @@ export function manifestationInactiveReason(ctx: EngineCtx, c: Combatant, m: Man
   if (c.colony && c.colony.materialized < availableCorpses(c.colony)) return `la colonia no esta completa (${c.colony.materialized} / ${availableCorpses(c.colony)} cadaveres)`;
   if (restrictionActive(c, 'manifestations_disabled') && !m.override?.worksWhileDesvinculado) return 'Desvinculado (24.10)';
   for (const e of environmentEffects(ctx, 'environment')) {
-    if (e.ops.some((o) => o.op === 'disableManifestations') && evalCondition(ctx, e.condition, { subject: c })) {
+    if (e.ops.some((o) => o.op === 'disableManifestations') && evalCondition(ctx, e.condition, { subject: c }, true)) {
       return `desactivada por ${ctx.st.environment!.id}`;
     }
   }
@@ -210,7 +234,10 @@ export function addMark(ctx: EngineCtx, owner: Combatant, mark: Mark, cause?: nu
     return;
   }
   // GAP-HEAL-MODS: una marca del mismo tipo y origen sustituye a la anterior
-  owner.marks = owner.marks.filter((m) => !(m.kind === mark.kind && m.source === mark.source));
+  owner.marks = owner.marks.filter(m => {
+    if (mark.params.tag === 'bond_boost' && m.params.tag === 'bond_boost') return false;
+    return !(m.kind === mark.kind && m.source === mark.source && m.params.tag === mark.params.tag);
+  });
   owner.marks.push(mark);
   emit(ctx.st, { type: 'mark', actor: mark.by, targets: [owner.uid], data: { kind: mark.kind, source: mark.source, expires: mark.expires, params: mark.params }, cause });
 }
@@ -282,9 +309,13 @@ export function afterHpLoss(ctx: EngineCtx, c: Combatant, before: number, cause?
   runAuras(ctx, c, 'on_hp_threshold', { cause, hpBefore: before });
 }
 
+export function damageImmune(c: Combatant): boolean {
+  return c.marks.some(m => m.params.tag === 'immune_damage');
+}
+
 export function loseHp(ctx: EngineCtx, c: Combatant, amount: number, source: string, cause?: number, kind = 'self_damage', partialUser = false): number {
   if ((c.location !== 'field' && !(partialUser && c.location === 'intermedio')) || c.hp <= 0) return 0;
-  const loss = Math.min(c.hp, Math.max(0, Math.round(amount)));
+  const loss = damageImmune(c) ? 0 : Math.min(c.hp, Math.max(0, Math.round(amount)));
   const before = c.hp;
   c.hp -= loss;
   if (loss > 0) c.damagedThisRound = true;

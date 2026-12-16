@@ -4,7 +4,7 @@ import type { BattleEvent } from '../log/events.js';
 import type { EffectsMode } from '../effects/availability.js';
 
 export type SideIndex = 0 | 1;
-export type Location = 'intermedio' | 'field' | 'defeated';
+export type Location = 'intermedio' | 'field' | 'defeated' | 'out';
 
 export interface ChargeState {
   techniqueId: string;
@@ -12,6 +12,9 @@ export interface ChargeState {
 }
 
 export interface Combatant {
+  protectorPositionId?: string;
+  personalPassives?: string[];
+  personal?: boolean;
   uid: string;
   side: SideIndex;
   creature: BondedCreature;
@@ -85,6 +88,7 @@ export type SideMod =
   | { kind: 'healing'; pct: number };
 
 export interface Position {
+  personal?: boolean;
   id: string;
   side: SideIndex;
   slot: number;
@@ -123,6 +127,7 @@ export interface EnvironmentState {
   id: string;
   sourceUid: string | null;
   sinceRound: number;
+  expiresAfterRound?: number;
 }
 
 export interface FieldState {
@@ -132,6 +137,8 @@ export interface FieldState {
 }
 
 export interface BattleConfig {
+  directSunlight?: boolean;
+  hpPerHealingPower?: number;
   effectsMode: EffectsMode;
   /** decreasing: pesos 30/25/20/15/10 en 1-5 impactos (media 2,5, decision del autor) */
   multiHitDistribution: 'decreasing' | 'uniform';
@@ -181,6 +188,8 @@ export type TargetDecl =
 
 export type Action =
   | { kind: 'technique'; techniqueId: string; target: TargetDecl; choice?: string }
+  | { kind: 'protect'; positionId: string }
+  | { kind: 'wait' }
   | { kind: 'dodge' }
   | { kind: 'switch'; incomingId: string }
   | { kind: 'withdraw' }

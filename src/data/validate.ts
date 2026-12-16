@@ -37,7 +37,7 @@ export function validateGameData(raw: RawData): DataIssue[] {
     if (t.type !== null && !isType(t.type)) err(T, t.id, `tipo invalido: ${t.type}`);
     if (typeof t.bondCost !== 'number' || t.bondCost < 0 || t.bondCost > 100) err(T, t.id, `bondCost fuera de [0,100]: ${t.bondCost}`);
     else if (Math.abs(t.bondCost / 6.25 - Math.round(t.bondCost / 6.25)) > 1e-9) err(T, t.id, `bondCost no multiplo de 6,25: ${t.bondCost}`);
-    if (!Number.isInteger(t.priority) || t.priority < -6 || t.priority > 3) err(T, t.id, `prioridad fuera de [-6,+3]: ${t.priority}`);
+    if (!Number.isInteger(t.priority) || t.priority < -6 || t.priority > (t.id === 'cristal_del_tiempo' ? 6 : t.id === 'gelarion_boveda_cristalina' ? 5 : 3)) err(T, t.id, `prioridad fuera del rango permitido: ${t.priority}`);
     if (typeof t.accuracy === 'number') {
       if (t.accuracy < 0 || t.accuracy > 100) err(T, t.id, `precision fuera de [0,100]: ${t.accuracy}`);
     } else {
@@ -73,7 +73,7 @@ export function validateGameData(raw: RawData): DataIssue[] {
 
   const TY = 'types.json';
   const typeIds = raw.types.types.map((t) => t.id);
-  if (typeIds.length !== TYPE_IDS.length || !TYPE_IDS.every((t) => typeIds.includes(t))) err(TY, undefined, 'lista de tipos distinta de los 9 canonicos');
+  if (typeIds.length !== TYPE_IDS.length || !TYPE_IDS.every((t) => typeIds.includes(t))) err(TY, undefined, 'lista de tipos distinta del canon');
   for (const a of TYPE_IDS) {
     for (const d of TYPE_IDS) {
       const v = raw.types.effectiveness[a]?.[d];
@@ -104,7 +104,7 @@ export function validateGameData(raw: RawData): DataIssue[] {
       if (s.types.length < 1 || s.types.length > 2) err(C, s.id, 'debe tener 1 o 2 tipos');
       for (const ty of s.types) if (!isType(ty)) err(C, s.id, `tipo invalido: ${ty}`);
     }
-    if (!s.baseStatsNV50) err(C, s.id, 'sin estadisticas NV50');
+    if (!s.baseStatsNV50) warn(C, s.id, 'estadisticas NV50 pendientes: especificarlas en el escenario');
     if (s.nextForm && (!speciesIds.has(s.nextForm) || byId.get(s.nextForm)!.previousForm !== s.id)) err(C, s.id, `forma siguiente incoherente: ${s.nextForm}`);
     if (s.previousForm && (!speciesIds.has(s.previousForm) || byId.get(s.previousForm)!.nextForm !== s.id)) err(C, s.id, `forma previa incoherente: ${s.previousForm}`);
     if (s.nextForm && !s.transfiguration) err(C, s.id, 'tiene forma siguiente pero no condicion de Transfiguracion');

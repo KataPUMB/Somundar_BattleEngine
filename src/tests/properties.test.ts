@@ -1,3 +1,4 @@
+import { techniqueAvailability } from '../engine/effects/availability.js';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { runBattle, legalMap } from '../app/simulate.js';
@@ -11,7 +12,7 @@ import { learnableTechniques, minimumFormLevel } from '../engine/legality/specie
 import { creature, loadData, summoner } from './helpers.js';
 
 const data = loadData();
-const executable = [...data.techniques.values()];
+const executable = [...data.techniques.values()].filter(t => techniqueAvailability(t, 'strict').executable);
 const corpseTechniques = executable.filter((t) => t.category === 'anatomical' && t.class === 'physical' && typeof t.power?.perHit === 'number');
 const special = executable.filter((t) => t.category === 'special');
 const speciesByNumber = new Map([...data.species.values()].map((s) => [s.number, s]));
@@ -47,7 +48,7 @@ function randomSetup(rng: RngState, tag: string): SideSetup {
       types,
       nv,
       instinct: (['atk', 'def', 'spe'] as const)[nextInt(rng, 0, 2)],
-      baseStatsNV50: { ...sp.baseStatsNV50! },
+      baseStatsNV50: sp.baseStatsNV50 ?? { hp: stat(), atk: stat(), def: stat(), matk: stat(), mdef: stat(), spe: stat() },
       equippedTechniques: [...techs.keys()],
       equippedManifestations: mani,
       horde: techs.has('horda')

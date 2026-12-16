@@ -1,7 +1,7 @@
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import type {
-  DataIssue, GameData, Manifestation, ManifestationData, OverrideFile, SpeciesData, StatusData, Technique,
+  BondCapability, DataIssue, GameData, Manifestation, ManifestationData, OverrideFile, SpeciesData, StatusData, Technique,
   TechniqueData, TypesData,
 } from './schema.js';
 import type { StatusId } from '../engine/model/types.js';
@@ -27,6 +27,12 @@ export function loadGameData(dataDir: string): LoadResult {
 
   const techniques = new Map<string, Technique>();
   for (const t of techniquesRaw) techniques.set(t.id, { ...t, override: null, overrideSource: null });
+  const catalogPath = join(dataDir, 'bond_capabilities.json');
+  const catalog = existsSync(catalogPath) ? readJson<{ capabilities: BondCapability[] }>(catalogPath).capabilities : [];
+  const capabilities = new Map(catalog.map(c => [c.id, c]));
+  for (const c of catalog) {
+    if (c.kind === 'technique') techniques.set(c.id, { ...c, override: null, overrideSource: null });
+  }
   const manifestations = new Map<string, Manifestation>();
   for (const m of manifestationsRaw) manifestations.set(m.id, { ...m, override: null, overrideSource: null });
   const statuses = new Map<StatusId, StatusData>(statusesRaw.map((s) => [s.id, s]));
@@ -67,5 +73,16 @@ export function loadGameData(dataDir: string): LoadResult {
     }
   }
 
-  return { data: { techniques, manifestations, types, statuses, species }, issues };
+  // Los destinatarios proceden del compendio incluso si faltan efectos curados.
+  for (const c of catalog) {
+    if (c.kind !== 'technique') continue;
+    const t = techniques.get(c.id)!;
+    if (c.sourceSpeciesList) {
+      t.override = { effects: c.healingPower === undefined ? [] : [
+        { trigger: 'on_hit', target: 'target', ops: [{ op: 'heal', healingPower: c.healingPower }] },
+      ], ...t.override };
+    }
+    t.override = { ...c.targetRules, ...t.override };
+  }
+  return { data: { capabilities, techniques, manifestations, types, statuses, species }, issues };
 }

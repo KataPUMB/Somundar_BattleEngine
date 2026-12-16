@@ -1,0 +1,82 @@
+{
+  "_nota": "Emboscada: Adriano Valerio contra el Asesino. Preparaciones segun ficha; tipos y estadisticas NV50 segun la ficha de cada especie (CANON-CREATURES) y sin Fortaleza entrenada declarada.",
+  "mode": "death",
+  "seed": 1,
+  "config": { "effectsMode": "strict", "maxRounds": 30 },
+  "sides": [
+    {
+      "summoner": {
+        "id": "adriano", "name": "Adriano Valerio", "estamento": "invocador", "amplitude": 290,
+        "baseStats": { "hp": 65, "atk": 25, "matk": 15, "def": 15, "mdef": 15, "spe": 20 },
+        "equippedTechniques": [],
+        "fortalezaCapacity": 40, "fortalezaMaxPerStat": 20, "simultaneity": "stable",
+        "partialMaterialization": true,
+        "manifestationRepertoire": ["mundano", "oportunista", "formacion_de_caza", "filo_del_viento", "marea_reparadora"]
+      },
+      "preparation": {
+        "creatures": [
+          { "id": "risco", "nickname": "Risco", "speciesId": "dracendra", "nv": 49,
+            "fortaleza": {}, "orientations": ["atk", "spe"],
+            "equippedTechniques": ["ariete_draconico", "proyectil_igneo", "zarpazo", "coletazo"],
+            "equippedManifestations": ["mundano"],
+            "persistentStatuses": [] },
+          { "id": "mota", "nickname": "Mota", "speciesId": "nimbaro", "priorForms": ["nimburu"], "nv": 50,
+            "fortaleza": {}, "orientations": ["matk", "spe"],
+            "equippedTechniques": ["estela", "rebufo", "desorientar", "zarpazo"],
+            "equippedManifestations": ["oportunista", "formacion_de_caza"],
+            "persistentStatuses": [] },
+          { "id": "brumarina", "speciesId": "brumarina", "nv": 36,
+            "fortaleza": {}, "orientations": ["matk", "mdef"],
+            "equippedTechniques": ["hoja_de_viento", "corrientes_cambiantes", "rafaga", "puno_preciso"],
+            "equippedManifestations": ["filo_del_viento"],
+            "persistentStatuses": [] },
+          { "id": "nayara", "speciesId": "nayara", "nv": 41,
+            "fortaleza": {}, "orientations": ["def", "hp"],
+            "equippedTechniques": ["agua_curativa", "licuar", "chorro", "puno_preciso"],
+            "equippedManifestations": ["marea_reparadora"],
+            "persistentStatuses": [] }
+        ]
+      },
+      "initialDeployment": ["risco", "mota"]
+    },
+    {
+      "summoner": {
+        "id": "asesino", "name": "Asesino", "estamento": "invocador", "amplitude": 250,
+        "baseStats": { "hp": 55, "atk": 20, "matk": 25, "def": 10, "mdef": 10, "spe": 25 },
+        "equippedTechniques": ["vinculo_noctivelo_velo_de_invisibilidad", "basica_oscuridad_saeta_oscura", "basica_rayo_toque_electrico", "basica_tierra_puno_de_piedra"],
+        "_notaVinculo": "Litófis concede Paso mural (NV50), una facultad narrativa por contacto que no ocupa un espacio de técnica.",
+        "fortalezaCapacity": 40, "fortalezaMaxPerStat": 20, "simultaneity": "stable",
+        "partialMaterialization": true,
+        "manifestationRepertoire": [
+          "golpe_desorientador", "reflujo_umbrio", "reflejos_electricos", "noche_protectora",
+          "baluarte", "sed_carmesi", "ruptura_del_vinculo", "hambre_del_abismo"
+        ]
+      },
+      "preparation": {
+        "creatures": [
+          { "id": "noctivelo", "speciesId": "noctivelo", "nv": 57,
+            "fortaleza": {}, "orientations": ["atk", "spe"],
+            "equippedTechniques": ["silencio_de_alas", "rafaga", "mordisco", "golpe_de_ala"],
+            "equippedManifestations": ["golpe_desorientador", "reflujo_umbrio"],
+            "persistentStatuses": [] },
+          { "id": "bramentor", "speciesId": "bramentor", "nv": 55,
+            "fortaleza": {}, "orientations": ["matk", "spe"],
+            "equippedTechniques": ["apagon", "salto_de_voltaje", "zarpazo", "mordisco"],
+            "equippedManifestations": ["reflejos_electricos", "noche_protectora"],
+            "persistentStatuses": [] },
+          { "id": "litofis", "speciesId": "litofis", "nv": 53,
+            "fortaleza": {}, "orientations": ["atk", "def"],
+            "equippedTechniques": ["muralla_quebrada", "corte_de_vinculo", "mordisco_de_presa", "impacto_acorazado"],
+            "equippedManifestations": ["baluarte", "sed_carmesi"],
+            "persistentStatuses": [] },
+          { "id": "sedopan", "speciesId": "sedopan", "nv": 50,
+            "fortaleza": {}, "orientations": ["spe", "hp"],
+            "equippedTechniques": ["anular_prioridad", "tu_miedo", "punetazo", "patada"],
+            "equippedManifestations": ["ruptura_del_vinculo", "hambre_del_abismo"],
+            "persistentStatuses": [] }
+        ]
+      },
+      "initialDeployment": ["noctivelo", "litofis"]
+    }
+  ]
+}

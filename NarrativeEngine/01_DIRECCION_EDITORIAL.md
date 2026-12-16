@@ -1,7 +1,7 @@
 # Dirección editorial de Somundar
 
 SOURCE_ID: EDITORIAL-HANDBOOK
-REVISION: 16
+REVISION: 19
 FECHA_ACTUALIZACION: 2026-12-16
 TIPO: contenedor de normativa editorial y protocolos
 
@@ -1971,7 +1971,7 @@ INICIO_BLOQUE: SOURCE-ISSUES
 # Incidencias y criterios de autoridad
 
 SOURCE_ID: SOURCE-ISSUES
-REVISION: 12
+REVISION: 14
 ESTADO: registro inicial; no auditoría exhaustiva de canon
 
 ## ISS-001 · Manuscritos íntegros ausentes
@@ -2100,6 +2100,10 @@ Decisión y pasajes/índices afectados:
 
 Este registro no otorga autoridad a una interpretación. Si una incidencia se resuelve, conservar origen, criterio y cambios afectados; no convertir hipótesis de reconciliación en hechos.
 
+## ISS-019 · Conversión de potencia curativa de Agua (PARCIALMENTE RESUELTA — DEC-027)
+
+DEC-027 resuelve la propuesta de Planta: Zarza espinosa, Mágica, PB25, daño directo sin Enraizado ni inmovilización. El autor confirma los poderes y accesos de Bramentor, Fulguilla, Litófis, Gelápagos y Vhalgrim, y la Esquiva de Mairahda. Toque sanador se confirma como Estado por coherencia con Agua sanadora, Sutura vegetal y Luz restauradora; PB de daño 0 y potencia curativa 25. El simulador resuelve la curación, pero no se ha fijado la conversión exacta de esa potencia a Vitalidad. No se presupone que sean 25 puntos ni 25% de la Vitalidad máxima. Éste es el único detalle que permanece abierto en ISS-019.
+
 FIN_BLOQUE: SOURCE-ISSUES
 
 INICIO_BLOQUE: CANON-DECISIONS
@@ -2107,7 +2111,7 @@ INICIO_BLOQUE: CANON-DECISIONS
 # Decisiones explícitas del autor
 
 SOURCE_ID: CANON-DECISIONS
-REVISION: 16
+REVISION: 19
 FECHA_APLICACION: 2026-12-16
 RESPONSABILIDAD: conservar cambios inequívocos y su alcance; no sustituir las fuentes
 
@@ -2507,6 +2511,22 @@ Una decisión inequívoca no necesita una segunda aceptación ritual. Su aplicac
 
 **Origen:** decisión expresa del autor. Riftari: Ataque mágico, Velocidad y Vitalidad; Anemarca: Ataque mágico, Velocidad y Defensa mágica; Vajrakar: Ataque mágico, Velocidad y Vitalidad; Vercosalvi: Defensa mágica, Defensa y Vitalidad; Nimburai: Ataque mágico, Velocidad y Defensa mágica; Nerakous: Ataque mágico, Velocidad y Vitalidad; Archelia: Ataque mágico, Defensa mágica y Vitalidad; Umbrafen: Ataque físico, Velocidad y Vitalidad. Cada estadística indicada recibe +700% sobre su semilla; las otras tres, +300%. Se cierra ISS-018. Las diez formas completas restantes, las cuatro menores, las nueve medias, la progresión de Amplitud, la curva de Vitalidad, técnicas y repertorios permanecen intactos. No se asigna equipamiento ni se altera ningún hecho narrado.
 
+## DEC-025 · Bramentor y Litófis: facultades narrativas y técnica de contacto
+
+**Origen:** decisión expresa del autor. Bramentor (NV50): Adherencia eléctrica pasa a facultad narrativa de locomoción, sin ocupar espacio equipable ni conceder una protección mecánica automática. La técnica de Estado anterior se sustituye por una descarga mágica de Rayo por contacto, 55 PB. Nombre editorial Choque eléctrico, para distinguirla de Toque eléctrico de Fulguilla; parámetros ordinarios 100% de Precisión, +0 de Prioridad, objetivo único enemigo, Coste 0 y sin efecto secundario añadido. Litófis (NV50): la facultad de unir superficies minerales se sustituye por atravesar cualquier construcción como si sus paredes fueran de tela, sin abrir huecos ni destruirlas. Nombre editorial Paso mural; se conserva Tierra como afinidad de la facultad narrativa. No se concede Esquiva automática ni tránsito a otra realidad. Se conservan las 71 líneas, las 123 técnicas de acción, las 31 transformaciones, ocho pasivas y las 182 exclusivas. No se altera ningún perfil ni equipamiento individual. La revisión de otras técnicas no constituye aprobación de cambios.
+
+## DEC-026 · Magia elemental básica y ajustes de poderes menores
+
+**Origen:** decisiones explícitas del autor. Todas las 71 líneas vinculables, al reunir forma final, NV50 y Amplitud ≥250, conceden magia elemental básica además de su único poder menor propio. Se interpretan los duotipos como acceso a ambos elementos naturales; Gelápagos y Vhalgrim conceden además Toque helador, no otras criaturas por equipar Corazón Glacial. Se conservan cuatro espacios humanos, disponibilidad por fuente y repertorios cerrados. Fuego: Toque de fuego; Agua: Toque sanador; Tierra: Puño de piedra (Física); Aire: Cuchilla de aire; Rayo: Toque eléctrico; Luz: Saeta de luz; Oscuridad: Saeta oscura; Mítico: Proyectil arcano; Hielo: Toque helador. Las ofensivas tienen 25 PB, Precisión 100%, Prioridad +0, Coste 0, sin efectos secundarios. Los parámetros ordinarios y el nombre Puño de piedra son concreciones editoriales; Agua tiene potencia curativa 25, sin daño, y su conversión queda pendiente. Planta se incorpora provisionalmente como Espina vegetal, PB25, pendiente de aprobación (ISS-019).
+
+Mairahda: Impulso de raíces concede Esquiva 100% durante la ronda de activación, desde su resolución, Prioridad +2; conserva requisitos de desplazamiento. Fulguilla: Toque eléctrico propio pasa a Pulso eléctrico, sin cambiar sus parámetros. Bramentor: se interpreta el nuevo sistema como conservación de Adherencia eléctrica como único poder menor propio narrativo y retirada de Choque eléctrico (55 PB); recibe Toque eléctrico y Saeta oscura como básicas de Rayo y Oscuridad. Se sustituye en este alcance DEC-025; Paso mural de Litófis queda intacto. No se modifica Velo de silencio de Lacumbra. No se asigna equipamiento ni se crean hechos narrados. La propuesta de Planta y conversión curativa no son canon cerrado; consultar ISS-019.
+
+## DEC-027 · Cierre del diseño básico de Planta y confirmación de magia elemental
+
+**Origen:** instrucciones explícitas del autor del 16/12/2026. La básica de Planta pasa a Zarza espinosa (nombre concretado editorialmente): Mágica, PB25, Precisión 100%, Prioridad +0, Coste de Vínculo 0, objetivo único enemigo. Hace crecer enredaderas y malas hierbas espinosas que causan daño al contacto y al desprenderlas, sin Enraizado, inmovilización, daño persistente ni efectos secundarios reglados. Se mantiene la Precisión 100% de DEC-026, interpretando la mención oral de «precisión cero» como un lapsus en la confirmación de los parámetros. Toque sanador conserva potencia curativa 25, PB de daño 0 y clase Estado, como las técnicas de curación directa del compendio; la conversión exacta queda pendiente (ISS-019), sin alterar la autoridad del simulador.
+
+El autor confirma las básicas de ambos tipos naturales, el Hielo adicional exclusivo de Gelápagos y Vhalgrim, Adherencia eléctrica narrativa como único poder menor propio de Bramentor, Pulso eléctrico de Fulguilla, Paso mural de Litófis y la Esquiva 100% de Impulso de raíces de Mairahda. Se precisa descriptivamente el crecimiento de raíces, sin alterar sus requisitos ni efectos. No se asigna equipamiento ni se modifican las exclusivas ordinarias, las especializaciones ni las otras mecánicas. Se sustituye únicamente la propuesta provisional de Planta de DEC-026; las restantes decisiones se conservan.
+
 FIN_BLOQUE: CANON-DECISIONS
 
 INICIO_BLOQUE: SOURCE-MANIFEST
@@ -2514,7 +2534,7 @@ INICIO_BLOQUE: SOURCE-MANIFEST
 # Manifiesto de fuentes de Somundar
 
 SOURCE_ID: SOURCE-MANIFEST
-REVISION: 17
+REVISION: 20
 FECHA: 2026-12-16
 RESPONSABILIDAD: identidad, procedencia, autoridad, versión y destino
 UBICACION_OPERATIVA: bloque SOURCE-MANIFEST de EDITORIAL-HANDBOOK
@@ -2548,14 +2568,14 @@ Los nombres siguientes identifican los documentos de origen. Las copias operativ
 | SOURCE_ID | Versión / relación comprobable | Rango o responsabilidad |
 |---|---|---|
 | CORE-LEGACY | Sin revisión interna declarada; el nuevo encargo sustituye su alcance de una única novela. Conservado íntegro. | Coordinación y pautas previas |
-| CANON-TECHNIQUES | Activa r14 (DEC-024); 182 posiciones; interna 13; técnicas de Capacidad del Vínculo y transformaciones. | Repertorio completo del documento |
+| CANON-TECHNIQUES | Activa r17 (DEC-027); 182 posiciones; interna 16; técnicas de Capacidad del Vínculo y transformaciones. | Repertorio completo del documento |
 | CANON-MANIFESTATIONS | Activa r6 (DEC-020); Distinción de capacidades y Manifestaciones; Corazón Glacial intacto. | Existencia de autor; conocimiento distribuido |
-| CANON-CREATURES | Activa r14 (DEC-024); 182 fichas; grados de las 71 líneas y exclusión primordial. | 182 fichas de especie y criterios generales |
+| CANON-CREATURES | Activa r17 (DEC-027); 182 fichas; grados de las 71 líneas y exclusión primordial. | 182 fichas de especie y criterios generales |
 | STYLE-GUIDE | Sin revisión interna numerada. Contenido íntegro; el encargo amplía tareas/escala sin reescribir la guía. Ver ISS-006. | Criterios locales y estructurales |
 | CANON-SOLMER | Activa r2 por corrección del encabezado de Ciro (DEC-009). Propósito y estado temporal: segunda novela. No se extiende automáticamente a III o posteriores. | Presente narrativo de novela II y antecedentes indicados |
-| CANON-MECHANICS | Activa r12 (DEC-024); Capacidades del Vínculo, combate personal y autoridad del log. | Reglas generales; aplicación según estado narrativo |
+| CANON-MECHANICS | Activa r13 (DEC-026); Capacidades del Vínculo, combate personal y autoridad del log. | Reglas generales; aplicación según estado narrativo |
 | CANON-TEACHERS-LEGACY | Sustituido expresamente por CANON-NOVELS > PROFESORES; comparación de los ocho bloques confirma la relación. Ver ISS-003. | Antecedente íntegro; propuestas no canónicas |
-| CANON-WORLD | Activa r10 (DEC-021); Magia personal y repercusiones de mundo; canon previo preservado. | Marco de mundo y regiones; periodos señalados en el contenido |
+| CANON-WORLD | Activa r11 (DEC-026); Magia personal y repercusiones de mundo; canon previo preservado. | Marco de mundo y regiones; periodos señalados en el contenido |
 | CANON-NOVELS | Activa r15 (DEC-021); Control de estado y remisión de Etienne; Preparaciones intactas. | Partes PERSONAJES / PROFESORES / PROGRESIÓN; estados I–III y planes IV–VIII; anexo 349–350 EI |
 | BRIEF-ARCHITECTURE | Aportado como prompt base de la petición actual. No se ejecuta de nuevo al consultarlo. | Arquitectura editorial general y presupuesto de archivos |
 
@@ -2566,20 +2586,20 @@ La sustitución de profesores se acredita por el propio texto y por sus diferenc
 | SOURCE_ID | Tipo / autoridad | Versión | Destino operativo |
 |---|---|---|---|
 | CORE-PROJECT | Coordinador editorial, derivado del encargo y garantías de fuentes | 1 | Campo de Instrucciones; copia en INSTRUCCIONES_PROYECTO.md |
-| GLOBAL-INDEX | Índice único; localización, no canon | 17 | 00_INDICE_GLOBAL.md |
-| EDITORIAL-HANDBOOK | Contenedor; autoridad de cada bloque | 16 | 01_DIRECCION_EDITORIAL.md |
+| GLOBAL-INDEX | Índice único; localización, no canon | 20 | 00_INDICE_GLOBAL.md |
+| EDITORIAL-HANDBOOK | Contenedor; autoridad de cada bloque | 19 | 01_DIRECCION_EDITORIAL.md |
 | EDITORIAL-PROCEDURES | Coordinación por tarea/escala y mantenimiento | 2 | Bloque en EDITORIAL-HANDBOOK |
-| SOURCE-MANIFEST | Registro de procedencia y versiones | 17 | Bloque en EDITORIAL-HANDBOOK; copia externa de instalación |
-| SOURCE-ISSUES | Incidencias y límites de verificación | 12 | Bloque en EDITORIAL-HANDBOOK |
-| CANON-DECISIONS | DEC-001 a DEC-024 documentadas; alcance y trazabilidad | 16 | Bloque en EDITORIAL-HANDBOOK |
+| SOURCE-MANIFEST | Registro de procedencia y versiones | 20 | Bloque en EDITORIAL-HANDBOOK; copia externa de instalación |
+| SOURCE-ISSUES | Incidencias y límites de verificación | 14 | Bloque en EDITORIAL-HANDBOOK |
+| CANON-DECISIONS | DEC-001 a DEC-027 documentadas; alcance y trazabilidad | 19 | Bloque en EDITORIAL-HANDBOOK |
 | CONTINUITY-STANDARD | Protocolo estable de evidencia y referencias | 1 | Bloque en EDITORIAL-HANDBOOK; copia externa de instalación |
 | INDEXING-PROMPT | Encargo reutilizable; no se ejecuta por mera lectura | 1 | Bloque en EDITORIAL-HANDBOOK; copia externa |
-| WORLD-CORPUS | Contenedor, no una nueva síntesis del mundo | 11 | 02_MUNDO_Y_SOLMER.md |
+| WORLD-CORPUS | Contenedor, no una nueva síntesis del mundo | 12 | 02_MUNDO_Y_SOLMER.md |
 | CHARACTER-CORPUS | Contenedor del dossier íntegro, incluido anexo de Preparaciones 349–350 | 15 | 03_PERSONAJES_Y_TRAYECTORIAS.md |
-| CREATURE-CORPUS | Contenedor de fichas de especie | 14 | 04_CRIATURAS.md |
-| SYSTEM-CORPUS | Contenedor de los tres especialistas mecánicos | 14 | 05_SISTEMA_DE_INVOCACION.md |
+| CREATURE-CORPUS | Contenedor de fichas de especie | 17 | 04_CRIATURAS.md |
+| SYSTEM-CORPUS | Contenedor de los tres especialistas mecánicos | 17 | 05_SISTEMA_DE_INVOCACION.md |
 | NARRATIVE-CORPUS | Contenedor preparado; sin cuerpos narrativos iniciales | 1 | 06_MANUSCRITOS_ACEPTADOS.md |
-| CONTINUITY-INDEX | Índice especializado; cobertura SIN_INDEXAR | 14 | 07_CONTINUIDAD_NARRATIVA.md |
+| CONTINUITY-INDEX | Índice especializado; cobertura SIN_INDEXAR | 17 | 07_CONTINUIDAD_NARRATIVA.md |
 | PROJECT-ARCHITECTURE | Documentación de instalación; no ocupa plaza permanente | 1 | ARQUITECTURA_PROYECTO.md, fuera de la carga habitual |
 
 ## Archivos operativos modificados — revisiones vigentes
@@ -2588,16 +2608,16 @@ Los sufijos físicos entre paréntesis no determinan la revisión. Cada archivo 
 
 | Archivo operativo observado | SOURCE_ID | Revisión | Contenido actualizado |
 |---|---|---:|---|
-| 00_INDICE_GLOBAL.md | GLOBAL-INDEX | 17 | DEC-024; véase registro de decisión y fuentes vigentes. |
-| 01_DIRECCION_EDITORIAL.md | EDITORIAL-HANDBOOK | 16 | DEC-024; véase registro de decisión y fuentes vigentes. |
-| 02_MUNDO_Y_SOLMER.md | WORLD-CORPUS | 11 | DEC-021; véase registro de decisión y fuentes vigentes. |
+| 00_INDICE_GLOBAL.md | GLOBAL-INDEX | 20 | DEC-027; véase registro de decisión y fuentes vigentes. |
+| 01_DIRECCION_EDITORIAL.md | EDITORIAL-HANDBOOK | 19 | DEC-027; véase registro de decisión y fuentes vigentes. |
+| 02_MUNDO_Y_SOLMER.md | WORLD-CORPUS | 12 | DEC-026; véase registro de decisión y fuentes vigentes. |
 | 03_PERSONAJES_Y_TRAYECTORIAS.md | CHARACTER-CORPUS | 15 | DEC-021; véase registro de decisión y fuentes vigentes. |
-| 04_CRIATURAS.md | CREATURE-CORPUS | 14 | DEC-024; véase registro de decisión y fuentes vigentes. |
-| 05_SISTEMA_DE_INVOCACION.md | SYSTEM-CORPUS | 14 | DEC-024; véase registro de decisión y fuentes vigentes. |
+| 04_CRIATURAS.md | CREATURE-CORPUS | 17 | DEC-027; véase registro de decisión y fuentes vigentes. |
+| 05_SISTEMA_DE_INVOCACION.md | SYSTEM-CORPUS | 17 | DEC-027; véase registro de decisión y fuentes vigentes. |
 | 06_MANUSCRITOS_ACEPTADOS.md | NARRATIVE-CORPUS | 1 | Sin cambios; manuscritos ausentes. |
-| 07_CONTINUIDAD_NARRATIVA.md | CONTINUITY-INDEX | 14 | DEC-024; véase registro de decisión y fuentes vigentes. |
+| 07_CONTINUIDAD_NARRATIVA.md | CONTINUITY-INDEX | 17 | DEC-027; véase registro de decisión y fuentes vigentes. |
 
-La tabla recoge las revisiones vigentes tras DEC-024; las decisiones previas conservan su historial y alcance. Las Instrucciones del Proyecto no se alteran. Las copias externas de instalación conservan su condición de instantáneas r1; la autoridad de mantenimiento reside en estos archivos operativos.
+La tabla recoge las revisiones vigentes tras DEC-027; las decisiones previas conservan su historial y alcance. Las Instrucciones del Proyecto no se alteran. Las copias externas de instalación conservan su condición de instantáneas r1; la autoridad de mantenimiento reside en estos archivos operativos.
 
 ## Actualizaciones recibidas el 10/12/2026
 
@@ -2711,6 +2731,33 @@ Cierre de ISS-018: ocho perfiles NV70 confirmados por el autor. Las 18 transform
 |---|---|---|
 | ficha_completa_de_criaturas.md | CANON-CREATURES r14 | `c8ea986bef089069577abbd75565d2cda10bee02f23034e021cb417aba3ca0ae` |
 | compendio_de_tecnicas_somundar.md | CANON-TECHNIQUES r14 | `e2ef88fbbc4101c24c712ab4ecd2500033d21d41e47b84f96e0711f0ff43c50a` |
+
+## Actualización DEC-025
+
+Bramentor y Litófis: cambio de facultades narrativas y sustitución de una técnica de Estado por Choque eléctrico (55 PB). Los parámetros de las demás técnicas quedan intactos.
+
+| Copia sincronizada | Identidad | SHA-256 |
+|---|---|---|
+| ficha_completa_de_criaturas.md | CANON-CREATURES r15 | `387c47bebd7ee02a7814fb46f53b15abd09bc0309e249c8dd8c6120b84917686` |
+| compendio_de_tecnicas_somundar.md | CANON-TECHNIQUES r15 | `2c64bf94d9c359ce79c9fb996e527ef05f39485bc20d03d1db3376faa28a353b` |
+
+## Actualización DEC-026
+
+Magia elemental básica NV50, Mairahda, Fulguilla y Bramentor. Propuestas de Planta y conversión curativa de Agua: ISS-019. Se conservan 182 fichas, 182 exclusivas, 31 transformaciones y ocho pasivas.
+
+| Copia sincronizada | Identidad | SHA-256 |
+|---|---|---|
+| ficha_completa_de_criaturas.md | CANON-CREATURES r16 | `a8d6385fc982bd8b3f6bd77399b6a072347f1c5c090813cd5a844988be96dd69` |
+| compendio_de_tecnicas_somundar.md | CANON-TECHNIQUES r16 | `03e01ba040ba1f0e7c3f1f6c982c5f7ae5c02ba4c30d319dc016e066468837cf` |
+
+## Actualización DEC-027
+
+Zarza espinosa definitiva, clase Estado de Toque sanador, confirmación de los accesos elementales y precisión narrativa de Impulso de raíces. ISS-019 queda parcialmente resuelta: sólo conversión curativa pendiente.
+
+| Copia sincronizada | Identidad | SHA-256 |
+|---|---|---|
+| ficha_completa_de_criaturas.md | CANON-CREATURES r17 | `777cd521695a9f8f13321605d94c1cb85895a9498440e27e34f2d2ece4708c1c` |
+| compendio_de_tecnicas_somundar.md | CANON-TECHNIQUES r17 | `4cccbaa7e6793f4805878da31880967e1be64ad392337596fa3972a7116b6837` |
 
 ## Referencias mencionadas pero no suministradas
 

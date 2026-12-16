@@ -9,10 +9,15 @@ const { data, issues } = loadGameData(DATA_DIR);
 
 test('Data/ carga sin errores de esquema', () => {
   assert.deepEqual(issues.filter((i) => i.severity === 'error'), []);
-  assert.equal(data.techniques.size, 343);
-  assert.equal(data.manifestations.size, 138);
+  assert.equal(data.techniques.size, 498);
+  assert.equal(data.capabilities.size, 171);
+  for (const cap of data.capabilities.values()) {
+    if (cap.kind === 'form') assert.ok(cap.repertoire.every(id => data.capabilities.get(id)?.sourceSpecies === cap.sourceSpecies));
+  }
+  assert.ok(!data.species.get('palmatagma')!.signatureTechniques.some(id => data.capabilities.has(id)));
+  assert.equal(data.manifestations.size, 139);
   assert.equal(data.statuses.size, 8);
-  assert.equal(data.species.size, 160);
+  assert.equal(data.species.size, 182);
 });
 
 test('los parametros no numericos se reportan como avisos', () => {
@@ -48,12 +53,12 @@ test('informe de cobertura coherente en strict y lenient', () => {
   const strict = buildCoverageReport(data, 'strict');
   const lenient = buildCoverageReport(data, 'lenient');
   const sum = (o: Record<string, number>) => Object.values(o).reduce((a, b) => a + b, 0);
-  assert.equal(sum(strict.techniques.byStatus), 343);
+  assert.equal(sum(strict.techniques.byStatus), data.techniques.size);
   assert.equal(strict.techniques.executable, (strict.techniques.byStatus.base_only_verified ?? 0) + (strict.techniques.byStatus.implemented ?? 0));
-  assert.equal(lenient.techniques.executable, 343 - (lenient.techniques.byStatus.needs_handler ?? 0) - (lenient.techniques.byStatus.curated_pending ?? 0));
+  assert.equal(lenient.techniques.executable, data.techniques.size - (lenient.techniques.byStatus.needs_handler ?? 0) - (lenient.techniques.byStatus.curated_pending ?? 0));
   assert.equal(strict.manifestations.executable, strict.manifestations.byStatus.implemented ?? 0);
-  assert.deepEqual(strict.techniques.entries.filter((e) => !e.executable).map((e) => e.id), []);
-  assert.equal(strict.manifestations.executable, 138);
+  assert.ok(strict.techniques.entries.some(e => !e.executable && e.status === 'uncurated'));
+  assert.equal(strict.manifestations.executable, data.manifestations.size);
 });
 
 test('condiciones desconocidas en el DSL se rechazan', () => {

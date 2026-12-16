@@ -1,3 +1,5 @@
+import { STAT_KEYS } from '../model/types.js';
+import { availableForms, setPersonalForm } from './summoner.js';
 import type { Technique } from '../../data/schema.js';
 import type { Combatant, Mark, Position, TargetDecl } from '../model/battle.js';
 import type { Effect, Op } from '../effects/dsl.js';
@@ -5,7 +7,7 @@ import { emit } from '../log/events.js';
 import { nextInt } from '../rng.js';
 import { finalizeDamage } from '../rules/combat.js';
 import { techniqueAvailability } from '../effects/availability.js';
-import { afterHpLoss, auraOps, environmentEffects, loseHp, marksOf, removeMark } from '../effects/runtime.js';
+import { damageImmune, changeStage, afterHpLoss, auraOps, environmentEffects, loseHp, marksOf, removeMark } from '../effects/runtime.js';
 import { runAuras, runEffects, type RunScope } from '../effects/interpreter.js';
 import { findPosition, occupantOf, roll, sideOf, type EngineCtx } from './context.js';
 import { applyStatus } from './combatant.js';
@@ -47,6 +49,7 @@ function autoTargets(ctx: EngineCtx, t: Technique, user: Combatant): Position[] 
 }
 
 interface TechRun {
+  bondBoost?: boolean;
   t: Technique;
   user: Combatant;
   partial: boolean;
@@ -69,11 +72,34 @@ export function defeatIfZero(ctx: EngineCtx, c: Combatant, cause?: number): void
   if (c.location === 'field') {
     c.hp = 0;
     const pid = c.positionId!;
-    exitField(ctx, c, 'defeat', cause);
-    (ctx.pendingReplacements ??= []).push(pid);
+    const allies = c.personal ? sideOf(ctx.st, c.side).combatants.filter(x => !x.personal && x.hp > 0) : [];
+    exitField(ctx, c, allies.length ? 'out' : 'defeat', cause);
+    if (c.personal) {
+      if (allies.length) {
+        c.hp = 1;
+        for (const ally of allies) {
+          const ratio = ally.hp / ally.maxHp;
+          for (const k of STAT_KEYS) ally.stable[k] = Math.max(1, Math.round(ally.stable[k] * 0.9));
+          ally.maxHp = ally.stable.hp;
+          ally.hp = Math.max(1, Math.round(ratio * ally.maxHp));
+        }
+        emit(ctx.st, { type: 'summoner_out', actor: c.uid, targets: allies.map(x => x.uid), data: { hp: 1, penaltyPct: 10 }, cause });
+      }
+    } else {
+      (ctx.pendingReplacements ??= []).push(pid);
+    }
   } else if (c.location === 'intermedio') {
     c.location = 'defeated';
     emit(ctx.st, { type: 'defeat', actor: c.uid, data: { kind: 'defeat', partial: true }, cause, ruleRef: 'CANON-MECHANICS 26.1' });
+  }
+  const side = sideOf(ctx.st, c.side);
+  const human = side.combatants.find(x => x.personal && x.location === 'field');
+  if (human && side.combatants.every(x => x.personal || x.location === 'defeated')) {
+    exitField(ctx, human, 'out', cause);
+    emit(ctx.st, { type: 'summoner_collapse', actor: human.uid, cause, ruleRef: 'CANON-MECHANICS 38.9' });
+  } else if (human?.creature.form && !availableForms(ctx.data, side).includes(human.creature.form)) {
+    setPersonalForm(ctx.data, side, human, null);
+    emit(ctx.st, { type: 'summoner_form', actor: human.uid, data: { form: null }, cause });
   }
 }
 
@@ -89,6 +115,14 @@ function targetAt(ctx: EngineCtx, pos: Position, techniqueId: string, user: Comb
   const target = occupantOf(ctx.st, alt.id)!;
   emit(ctx.st, { type: 'retargeted', actor: user.uid, targets: [target.uid], data: { technique: techniqueId, from: pos.id, to: alt.id, hitIndex, gap: 'GAP-EMPTY-TARGET' }, cause, ruleRef: 'CANON-MECHANICS 14.2' });
   return target;
+}
+
+function protectedTarget(ctx: EngineCtx, run: TechRun, target: Combatant): Combatant {
+  if (!target.protectorPositionId || run.user.side === target.side || run.t.class === 'status') return target;
+  const guard = occupantOf(ctx.st, target.protectorPositionId);
+  if (!guard) return target;
+  emit(ctx.st, { type: 'protection_hit', actor: guard.uid, targets: [target.uid], data: { technique: run.t.id }, cause: run.cause });
+  return guard;
 }
 
 function redirectTarget(ctx: EngineCtx, t: Technique, user: Combatant, target: Combatant, single: boolean): { target: Combatant; pct: number } | null {
@@ -119,6 +153,7 @@ function resolveHit(ctx: EngineCtx, run: TechRun, pos: Position, hitIndex: numbe
   const { t, user, cause } = run;
   let target = targetAt(ctx, pos, t.id, user, hitIndex, cause);
   if (!target) return false;
+  if (target.protectorPositionId && t.class !== 'status') return resolveHitOn(ctx, run, target, hitIndex, primary);
   const redirect = redirectTarget(ctx, t, user, target, single);
   if (redirect) {
     emit(ctx.st, { type: 'redirected', actor: user.uid, targets: [redirect.target.uid], data: { from: target.uid, technique: t.id }, cause });
@@ -129,9 +164,22 @@ function resolveHit(ctx: EngineCtx, run: TechRun, pos: Position, hitIndex: numbe
 
 function resolveHitOn(ctx: EngineCtx, run: TechRun, target: Combatant, hitIndex: number, primary: boolean, redirectPct?: number, perHitOverride?: number): boolean {
   const { t, user, cause } = run;
-  const h: HitScope = { subject: user, user, target, technique: t, partial: run.partial, choice: run.choice, phase: run.phase, charged: run.charged, attackOverride: run.attackOverride, bonuses: run.bonuses, consumed: run.consumed, redirectPct };
+  target = protectedTarget(ctx, run, target);
+  const h: HitScope = { subject: user, user, target, technique: t, partial: run.partial, choice: run.choice, phase: run.phase, charged: run.charged, attackOverride: run.attackOverride, bonuses: run.bonuses, bondBoost: run.bondBoost, consumed: run.consumed, redirectPct };
   const acc = computeAccuracy(ctx, h);
-  if (target.dodgingThisRound && target.side !== user.side && !acc.bypassDodge) {
+  const crystal = target.marks.find(m => m.source === 'cristal_del_tiempo' || m.params.tag === 'dodge_one');
+  if (crystal && target.side !== user.side && !acc.bypassDodge &&
+      (crystal.params.techniqueEvent === undefined || crystal.params.techniqueEvent === run.cause)) {
+    if (crystal.params.techniqueEvent === undefined) {
+      crystal.params.techniqueEvent = run.cause;
+      if (crystal.source === 'cristal_del_tiempo') {
+        for (const stat of ['def', 'mdef', 'matk'] as const) changeStage(ctx, target, stat, 1, crystal.source, cause);
+      }
+    }
+    emit(ctx.st, { type: 'dodged', actor: user.uid, targets: [target.uid], data: { technique: t.id, hitIndex, source: crystal.source }, cause });
+    return false;
+  }
+  if ((target.dodgingThisRound || target.marks.some(m => m.params.tag === 'bond_dodge')) && target.side !== user.side && !acc.bypassDodge) {
     emit(ctx.st, { type: 'dodged', actor: user.uid, targets: [target.uid], data: { technique: t.id, hitIndex }, cause, ruleRef: 'CANON-MECHANICS 17' });
     return false;
   }
@@ -149,8 +197,11 @@ function resolveHitOn(ctx: EngineCtx, run: TechRun, target: Combatant, hitIndex:
   }
   const calc = computeHit(ctx, h, perHitOverride ?? (t.power!.perHit as number));
   const share = sharedDamageCarrier(ctx, target);
-  const out = finalizeDamage(share ? calc.raw / 2 : calc.raw, target.maxHp, target.hp);
-  let loss = out.loss;
+  const dome = target.side !== user.side && target.marks.some(m => m.source === 'gelarion_boveda_cristalina');
+  const incoming = share ? calc.raw / 2 : calc.raw;
+  const out = finalizeDamage(dome ? Math.min(target.maxHp, incoming) * 0.25 : incoming, target.maxHp, target.hp);
+  const reflected = dome ? computeHit(ctx, { ...h, target: user, redirectPct: undefined, consumed: new Set() }, perHitOverride ?? (t.power!.perHit as number)) : null;
+  let loss = damageImmune(target) ? 0 : out.loss;
   const survival = loss > 0 && loss >= target.hp && target.hp === target.maxHp
     ? auraOps(ctx, target, 'survivesAt1Hp', { subject: target, user, target, technique: t }, 'would_be_defeated')[0]
     : undefined;
@@ -187,11 +238,15 @@ function resolveHitOn(ctx: EngineCtx, run: TechRun, target: Combatant, hitIndex:
     loseHp(ctx, share, calc.raw / 4, 'raiz_compartida', dmgEv, 'shared_damage');
     defeatIfZero(ctx, share, dmgEv);
   }
+  if (reflected) {
+    loseHp(ctx, user, Math.min(user.maxHp, reflected.raw) * 0.5, 'gelarion_boveda_cristalina', dmgEv, 'reflected_damage', run.partial);
+    defeatIfZero(ctx, user, dmgEv);
+  }
   onDamageTaken(ctx, run, target, calc.damageTakenMarks, loss, dmgEv);
   afterHpLoss(ctx, target, before, dmgEv);
   const wasField = target.location === 'field';
   defeatIfZero(ctx, target, dmgEv);
-  return wasField && target.location === 'defeated';
+  return wasField && (target.location === 'defeated' || target.location === 'out');
 }
 
 function sharedDamageCarrier(ctx: EngineCtx, target: Combatant): Combatant | null {
@@ -251,12 +306,18 @@ export function executeTechnique(ctx: EngineCtx, t: Technique, user: Combatant, 
     emit(ctx.st, { type: 'bonus_consumed', actor: user.uid, data: { manifestation: b.source, technique: t.id, pct: b.pct }, cause, ruleRef: 'CANON-MANIFESTATIONS' });
   }
   const run: TechRun = { t, user, partial, choice, phase, charged, cause, bonuses, impacted: [], damageDealt: 0, primaryCalculated: null, consumed: new Set(), anyImpact: false };
+  const boost = user.marks.find(m => m.params.tag === 'bond_boost' && (!m.params.element ||
+    (t.class === 'magical' && t.type === m.params.element)));
+  if (boost && t.class !== 'status') {
+    run.bondBoost = true;
+    removeMark(user, boost);
+  }
   const n = t.class === 'status' ? 1 : ov?.handler === 'horda' ? 0 : hitCount(ctx, t, user, partial, cause);
   const declared = positionsForTarget(ctx, target);
   const side = ov?.targetSide;
   const targeting = ov?.declareAs ?? t.targeting;
   // un usuario derrotado a mitad de tecnica (reflejo) no realiza mas impactos
-  const active = () => user.location !== 'defeated';
+  const active = () => user.location !== 'defeated' && user.location !== 'out';
 
   if (ov?.handler === 'horda') {
     hordeHits(ctx, run, declared);
@@ -285,8 +346,9 @@ export function executeTechnique(ctx: EngineCtx, t: Technique, user: Combatant, 
   // GAP-SPLASH: la segunda criatura activa enemiga recibe un % del dano calculado contra el objetivo principal, sin efectos secundarios
   if (ov?.splashPct && run.primaryCalculated !== null) {
     const primary = run.impacted[0];
-    const second = sideOf(ctx.st, user.side === 0 ? 1 : 0).combatants.find((c) => c.location === 'field' && c !== primary);
+    let second = sideOf(ctx.st, user.side === 0 ? 1 : 0).combatants.find((c) => c.location === 'field' && c !== primary);
     if (second) {
+      second = protectedTarget(ctx, run, second);
       if (second.dodgingThisRound) emit(ctx.st, { type: 'dodged', actor: user.uid, targets: [second.uid], data: { technique: t.id, splash: true }, cause });
       else {
         const amount = Math.min(second.maxHp, Math.round((run.primaryCalculated * ov.splashPct) / 100));

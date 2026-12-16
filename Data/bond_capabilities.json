@@ -1,0 +1,5709 @@
+{
+  "capabilities": [
+    {
+      "id": "basica_fuego_toque_de_fuego",
+      "name": "Toque de fuego",
+      "sourceSpecies": null,
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 6979
+      },
+      "description": "Transmite calor ígneo por contacto directo al enemigo; daño mágico de Fuego.",
+      "sourceSpeciesList": [
+        "valdrakar",
+        "vetamur",
+        "cervolasto",
+        "zarpiroza",
+        "solandra",
+        "aurascuil",
+        "palmatagma",
+        "heliacris",
+        "calignis",
+        "kairathor",
+        "brontocerno",
+        "riftari",
+        "fenyrax",
+        "manticorax"
+      ],
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "fuego",
+      "requiresForm": false,
+      "power": {
+        "base": 25,
+        "perHit": 25,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 25
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "basica_agua_toque_sanador",
+      "name": "Toque sanador",
+      "sourceSpecies": null,
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 6987
+      },
+      "description": "Aplica agua sanadora por contacto a sí mismo o a un aliado viable. No causa daño ni aplica Saturado. El simulador resuelve la curación a partir de su potencia curativa 25; la conversión exacta no está fijada (ISS-019).",
+      "sourceSpeciesList": [
+        "maraviel",
+        "darnalo",
+        "batrioma",
+        "belusamunda",
+        "fulguilla",
+        "camabara",
+        "zularem",
+        "palutra",
+        "kairathor",
+        "pelagon",
+        "undaria",
+        "naugrima",
+        "gelapagos",
+        "vhalgrim"
+      ],
+      "healingPower": 25,
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario o aliado)",
+      "type": "agua",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "ally"
+      },
+      "class": "status"
+    },
+    {
+      "id": "basica_planta_zarza_espinosa",
+      "name": "Zarza espinosa",
+      "sourceSpecies": null,
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 6995
+      },
+      "description": "Hace crecer malas hierbas y enredaderas espinosas alrededor del enemigo; las espinas se clavan y causan daño mágico de Planta, también al arrancarlas durante la resolución del impacto. Son fáciles de desprender y no inmovilizan al objetivo: no aplican Enraizado, no impiden el movimiento ni la Retirada y no causan daño persistente ni impactos adicionales.",
+      "sourceSpeciesList": [
+        "vercosalvi",
+        "zarpiroza",
+        "batrioma",
+        "rizabal",
+        "camabara",
+        "nerponterre",
+        "flarosol",
+        "raflegor",
+        "musgarma",
+        "verdalula",
+        "velaflora",
+        "silvakeros",
+        "mairahda",
+        "holomicor"
+      ],
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "planta",
+      "requiresForm": false,
+      "power": {
+        "base": 25,
+        "perHit": 25,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 25
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "basica_tierra_puno_de_piedra",
+      "name": "Puño de piedra",
+      "sourceSpecies": null,
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7003
+      },
+      "description": "Envuelve el puño en piedra y golpea al enemigo mediante contacto; daño físico de Tierra.",
+      "sourceSpeciesList": [
+        "numegor",
+        "vetamur",
+        "darnalo",
+        "rizabal",
+        "musgarma",
+        "palmatagma",
+        "litofis",
+        "luminax",
+        "fulgurom",
+        "talifano",
+        "brelatadire",
+        "megales",
+        "aracnoir",
+        "tamegona",
+        "gremorak"
+      ],
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "tierra",
+      "requiresForm": false,
+      "power": {
+        "base": 25,
+        "perHit": 25,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 25
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "physical"
+    },
+    {
+      "id": "basica_aire_cuchilla_de_aire",
+      "name": "Cuchilla de aire",
+      "sourceSpecies": null,
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7011
+      },
+      "description": "Proyecta una pequeña cuchilla de aire contra un enemigo; daño mágico de Aire.",
+      "sourceSpeciesList": [
+        "nimburai",
+        "belusamunda",
+        "torvalan",
+        "verdalula",
+        "zanolah",
+        "noctivelo",
+        "centelox",
+        "halaria",
+        "lacumbra",
+        "velaflora",
+        "brelatadire",
+        "tempestral",
+        "anemarca",
+        "fenyrax",
+        "tenguro"
+      ],
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "aire",
+      "requiresForm": false,
+      "power": {
+        "base": 25,
+        "perHit": 25,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 25
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "basica_rayo_toque_electrico",
+      "name": "Toque eléctrico",
+      "sourceSpecies": null,
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7019
+      },
+      "description": "Transmite una descarga eléctrica básica mediante contacto; daño mágico de Rayo.",
+      "sourceSpeciesList": [
+        "nerakous",
+        "cervolasto",
+        "fulguilla",
+        "torvalan",
+        "centelox",
+        "fulgurom",
+        "valdoroi",
+        "bramentor",
+        "tempestral",
+        "brontocerno",
+        "bajrang",
+        "vajrakar",
+        "omukade",
+        "kerauli"
+      ],
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "rayo",
+      "requiresForm": false,
+      "power": {
+        "base": 25,
+        "perHit": 25,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 25
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "basica_luz_saeta_de_luz",
+      "name": "Saeta de luz",
+      "sourceSpecies": null,
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7027
+      },
+      "description": "Proyecta una saeta de luz contra un enemigo; daño mágico de Luz.",
+      "sourceSpeciesList": [
+        "archelia",
+        "solandra",
+        "aurascuil",
+        "flarosol",
+        "luminax",
+        "zanolah",
+        "valdoroi",
+        "heliacris",
+        "halaria",
+        "zularem",
+        "talifano",
+        "leucauro",
+        "silvakeros",
+        "parohim",
+        "gelapagos"
+      ],
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "luz",
+      "requiresForm": false,
+      "power": {
+        "base": 25,
+        "perHit": 25,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 25
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "basica_oscuridad_saeta_oscura",
+      "name": "Saeta oscura",
+      "sourceSpecies": null,
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7035
+      },
+      "description": "Proyecta una saeta de oscuridad contra un enemigo; daño mágico de Oscuridad.",
+      "sourceSpeciesList": [
+        "umbrafen",
+        "nerponterre",
+        "litofis",
+        "noctivelo",
+        "bramentor",
+        "palutra",
+        "lacumbra",
+        "calignis",
+        "aracnoir",
+        "amra",
+        "naugrima",
+        "vhalgrim",
+        "tenguro",
+        "omukade",
+        "gremorak",
+        "holomicor",
+        "manticorax"
+      ],
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "oscuridad",
+      "requiresForm": false,
+      "power": {
+        "base": 25,
+        "perHit": 25,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 25
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "basica_mitico_proyectil_arcano",
+      "name": "Proyectil arcano",
+      "sourceSpecies": null,
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7043
+      },
+      "description": "Proyecta magia arcana inespecífica contra un enemigo; daño mágico de Mítico.",
+      "sourceSpeciesList": [
+        "valdrakar",
+        "maraviel",
+        "vercosalvi",
+        "numegor",
+        "nimburai",
+        "nerakous",
+        "archelia",
+        "umbrafen",
+        "kerauli",
+        "lernyra"
+      ],
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "mitico",
+      "requiresForm": false,
+      "power": {
+        "base": 25,
+        "perHit": 25,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 25
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "basica_hielo_toque_helador",
+      "name": "Toque helador",
+      "sourceSpecies": null,
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7051
+      },
+      "description": "Transmite frío glacial mediante contacto; daño mágico de Hielo, sin establecer Campo Helado.",
+      "sourceSpeciesList": [
+        "gelapagos",
+        "vhalgrim"
+      ],
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "hielo",
+      "requiresForm": false,
+      "power": {
+        "base": 25,
+        "perHit": 25,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 25
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_cervolasto_arco_de_descarga",
+      "name": "Arco de descarga",
+      "sourceSpecies": "cervolasto",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7061
+      },
+      "description": "Descarga eléctrica dirigida; 25% de probabilidad de Paralizar.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "rayo",
+      "requiresForm": false,
+      "power": {
+        "base": 65,
+        "perHit": 65,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 65
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_solandra_esfera_luminosa",
+      "name": "Esfera luminosa",
+      "sourceSpecies": "solandra",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7069
+      },
+      "description": "Esfera luminosa proyectada; 25% de probabilidad de reducir la Precisión del objetivo un 25% durante sus próximos 3 turnos. Una aplicación activa por objetivo.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "luz",
+      "requiresForm": false,
+      "power": {
+        "base": 60,
+        "perHit": 60,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 60
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_belusamunda_manto_de_niebla",
+      "name": "Manto de niebla",
+      "sourceSpecies": "belusamunda",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7077
+      },
+      "description": "Genera niebla alrededor del objetivo; baja su Precisión un 25% durante sus próximos 3 turnos. Una aplicación activa por objetivo.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "agua",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "status"
+    },
+    {
+      "id": "vinculo_fulguilla_pulso_electrico",
+      "name": "Pulso eléctrico",
+      "sourceSpecies": "fulguilla",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7085
+      },
+      "description": "Descarga de Rayo mediante contacto físico; 50% de probabilidad de Paralizar.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "rayo",
+      "requiresForm": false,
+      "power": {
+        "base": 60,
+        "perHit": 60,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 60
+      },
+      "accuracy": 100,
+      "priority": 1,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_musgarma_piel_de_roca",
+      "name": "Piel de roca",
+      "sourceSpecies": "musgarma",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7093
+      },
+      "description": "Sube mucho la Defensa del usuario.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "tierra",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_torvalan_estampido_sonico",
+      "name": "Estampido sónico",
+      "sourceSpecies": "torvalan",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7101
+      },
+      "description": "Onda acústica dirigida; 25% de probabilidad de bajar una etapa la Defensa mágica.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "aire",
+      "requiresForm": false,
+      "power": {
+        "base": 75,
+        "perHit": 75,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 75
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_verdalula_sutura_vegetal",
+      "name": "Sutura vegetal",
+      "sourceSpecies": "verdalula",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7109
+      },
+      "description": "Recupera 25% de la Vitalidad máxima de un usuario o aliado viable mediante contacto.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario o aliado)",
+      "type": "planta",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "ally"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_noctivelo_velo_de_invisibilidad",
+      "name": "Velo de invisibilidad",
+      "sourceSpecies": "noctivelo",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7117
+      },
+      "description": "Desvía la luz alrededor de su cuerpo y adquiere invisibilidad visual. Durante la ronda de activación, desde que se resuelve la técnica, el usuario realiza una Esquiva con 100% de probabilidad de éxito. La siguiente técnica de daño del Invocador causa +50% de daño.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "aire",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 2,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_centelox_sobreaceleracion",
+      "name": "Sobreaceleración",
+      "sourceSpecies": "centelox",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7125
+      },
+      "description": "Sube mucho la Velocidad del usuario.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "rayo",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 1,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_fulgurom_pulso_magnetico",
+      "name": "Pulso magnético",
+      "sourceSpecies": "fulgurom",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7133
+      },
+      "description": "Impulso magnético dirigido que causa daño. Si el objetivo porta un arma externa ferromagnética, la separa de su cuerpo. Las técnicas equipadas y objetos integrados conservan su disponibilidad.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "rayo",
+      "requiresForm": false,
+      "power": {
+        "base": 60,
+        "perHit": 60,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 60
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_rizabal_cepo_de_raices",
+      "name": "Cepo de raíces",
+      "sourceSpecies": "rizabal",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7141
+      },
+      "description": "Aplica Enraizado; requiere suelo penetrable bajo el objetivo.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "planta",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "status"
+    },
+    {
+      "id": "vinculo_nerponterre_perfume_hipnotico",
+      "name": "Perfume hipnótico",
+      "sourceSpecies": "nerponterre",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7149
+      },
+      "description": "Dispersa el polen de la Flor hipnótica y baja mucho la Velocidad durante los próximos 3 turnos del objetivo mediante somnolencia. Una aplicación temporal de -2 etapas por objetivo; al concluir, se retira este modificador.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "planta",
+      "requiresForm": true,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 90,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "status"
+    },
+    {
+      "id": "vinculo_flarosol_savia_solar",
+      "name": "Savia solar",
+      "sourceSpecies": "flarosol",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7159
+      },
+      "description": "Recupera 25% de la Vitalidad máxima del usuario mediante las hojas de la Forma solar, en contacto con luz solar directa.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "planta",
+      "requiresForm": true,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_heliacris_haz_luminoso",
+      "name": "Haz luminoso",
+      "sourceSpecies": "heliacris",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7169
+      },
+      "description": "Haz luminoso concentrado; daño directo.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "luz",
+      "requiresForm": false,
+      "power": {
+        "base": 90,
+        "perHit": 90,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 90
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_talifano_escudo_prismatico",
+      "name": "Escudo prismático",
+      "sourceSpecies": "talifano",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7177
+      },
+      "description": "Protege a un aliado o al usuario: divide entre dos el daño del siguiente impacto directo antes del fin de la ronda. Los efectos secundarios se resuelven normalmente; se consume tras un impacto.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario o aliado)",
+      "type": "luz",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 2,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "ally"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_lacumbra_velo_de_silencio",
+      "name": "Velo de silencio",
+      "sourceSpecies": "lacumbra",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7185
+      },
+      "description": "Durante los próximos 2 turnos del objetivo interrumpe técnicas cuya ejecución requiere emitir sonido expresamente. La comunicación del Vínculo y las técnicas de ejecución silenciosa conservan su funcionamiento.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "oscuridad",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "status"
+    },
+    {
+      "id": "vinculo_raflegor_garras_paralizantes",
+      "name": "Garras paralizantes",
+      "sourceSpecies": "raflegor",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7193
+      },
+      "description": "Zarpazo con las garras de Raflegor que transmite toxinas; 30% de probabilidad de aplicar Paralizado.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "planta",
+      "requiresForm": true,
+      "power": {
+        "base": 75,
+        "perHit": 75,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 75
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "physical"
+    },
+    {
+      "id": "vinculo_aurascuil_reflejo_ilusorio",
+      "name": "Reflejo ilusorio",
+      "sourceSpecies": "aurascuil",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7203
+      },
+      "description": "Proyecta un doble visual que reproduce la silueta y los movimientos del usuario durante la ronda de activación. Cada ataque que seleccione individualmente al usuario tiene un 50% de probabilidad de dirigirse al original y un 50% de dirigirse al doble. Si se dirige al original, se resuelve su Precisión habitual; si alcanza al doble, el impacto se pierde en la ilusión. Las técnicas de área que abarcan al original siguen su resolución ordinaria.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "luz",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 1,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_leucauro_destello",
+      "name": "Destello",
+      "sourceSpecies": "leucauro",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7211
+      },
+      "description": "Baja la Precisión del objetivo un 25% durante sus próximos 3 turnos; exige línea de visión. Una aplicación activa por objetivo.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "luz",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 1,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "status"
+    },
+    {
+      "id": "vinculo_fenyrax_onda_ignea",
+      "name": "Onda ígnea",
+      "sourceSpecies": "fenyrax",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7219
+      },
+      "description": "Proyecta una onda de aire abrasador que alcanza a todos los enemigos situados dentro de su alcance. Cada objetivo alcanzado recibe daño de Fuego y tiene un 10% de probabilidad de quedar Quemado.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "A todos (enemigos)",
+      "type": "fuego",
+      "requiresForm": false,
+      "power": {
+        "base": 80,
+        "perHit": 80,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 80
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "all",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_naugrima_espejismo_sensorial",
+      "name": "Espejismo sensorial",
+      "sourceSpecies": "naugrima",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7227
+      },
+      "description": "Los enemigos alcanzados pierden 25% de Precisión durante sus próximos 3 turnos por una ilusión sensorial. Una aplicación activa por objetivo.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "A todos (enemigos)",
+      "type": "agua",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 90,
+      "priority": 0,
+      "targeting": "all",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "status"
+    },
+    {
+      "id": "vinculo_brelatadire_presion_descendente",
+      "name": "Presión descendente",
+      "sourceSpecies": "brelatadire",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7235
+      },
+      "description": "Una corriente de alta presión baja mucho la Velocidad del objetivo y dificulta su vuelo. Conserva su posición y puede seguir actuando.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "aire",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "status"
+    },
+    {
+      "id": "vinculo_tempestral_descarga_de_tormenta",
+      "name": "Descarga de tormenta",
+      "sourceSpecies": "tempestral",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7243
+      },
+      "description": "Descarga conducida por una corriente de aire; 25% de probabilidad de Paralizar.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "rayo",
+      "requiresForm": false,
+      "power": {
+        "base": 90,
+        "perHit": 90,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 90
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_brontocerno_absorcion_cinetica",
+      "name": "Absorción cinética",
+      "sourceSpecies": "brontocerno",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7251
+      },
+      "description": "Hasta terminar la ronda, divide entre dos el daño del primer impacto físico recibido.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "rayo",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 2,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_velaflora_presa_flotante",
+      "name": "Presa flotante",
+      "sourceSpecies": "velaflora",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7259
+      },
+      "description": "Envuelve al objetivo con fibras vegetales flotantes; baja mucho su Velocidad. El objetivo conserva su acción y sus demás movimientos viables.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "planta",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 90,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "status"
+    },
+    {
+      "id": "vinculo_silvakeros_luz_restauradora",
+      "name": "Luz restauradora",
+      "sourceSpecies": "silvakeros",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7267
+      },
+      "description": "Recupera 50% de la Vitalidad máxima de un usuario o aliado consciente y con Vitalidad positiva.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario o aliado)",
+      "type": "luz",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "ally"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_gremorak_trampa_de_barro",
+      "name": "Trampa de barro",
+      "sourceSpecies": "gremorak",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7275
+      },
+      "description": "Surge un cepo de lodo mineral desde suelo existente bajo el objetivo; 25% de probabilidad de Agrietar.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "tierra",
+      "requiresForm": false,
+      "power": {
+        "base": 85,
+        "perHit": 85,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 85
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_megales_suelo_quebradizo",
+      "name": "Suelo quebradizo",
+      "sourceSpecies": "megales",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7283
+      },
+      "description": "Desestabiliza el suelo mineral bajo un objetivo que esté en contacto con él; 25% de probabilidad de Agrietar.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "tierra",
+      "requiresForm": false,
+      "power": {
+        "base": 85,
+        "perHit": 85,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 85
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_gelapagos_esquirlas_de_hielo",
+      "name": "Esquirlas de hielo",
+      "sourceSpecies": "gelapagos",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7291
+      },
+      "description": "Proyecta tres fragmentos de hielo contra el adversario. Cada impacto realiza su propia comprobación de Precisión. No establece Campo Helado.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "hielo",
+      "requiresForm": false,
+      "power": {
+        "base": null,
+        "perHit": 25,
+        "hits": {
+          "min": 3,
+          "max": 3
+        },
+        "effective": 75.0
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_pelagon_canon_de_agua",
+      "name": "Cañón de agua",
+      "sourceSpecies": "pelagon",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7299
+      },
+      "description": "Genera un chorro de agua a presión y lo proyecta. Calcula el daño utilizando el 75% de la Defensa mágica efectiva del objetivo.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "agua",
+      "requiresForm": false,
+      "power": {
+        "base": 80,
+        "perHit": 80,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 80
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_aracnoir_telarana",
+      "name": "Telaraña",
+      "sourceSpecies": "aracnoir",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7307
+      },
+      "description": "Conjura y proyecta desde las muñecas una telaraña adherente que fija al objetivo a una superficie próxima. Baja mucho su Velocidad y aplica Enraizado conforme a las inmunidades ordinarias. El objetivo puede dedicar una acción a romper la red y retirar la bajada de Velocidad producida por esta técnica; Enraizado conserva sus reglas propias.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "tierra",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 90,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "status"
+    },
+    {
+      "id": "vinculo_bajrang_impulso_muscular",
+      "name": "Impulso muscular",
+      "sourceSpecies": "bajrang",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7315
+      },
+      "description": "Incrementa la corriente eléctrica de la musculatura y sube mucho el Ataque físico (+2 etapas). Se puede ejecutar en forma humana si está equipada y también forma parte del repertorio propio de la Forma de gorila de NV60.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "rayo",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_vhalgrim_lanza_glacial",
+      "name": "Lanza glacial",
+      "sourceSpecies": "vhalgrim",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7323
+      },
+      "description": "Proyecta una lanza de hielo contra el adversario. No establece Campo Helado.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "hielo",
+      "requiresForm": false,
+      "power": {
+        "base": 80,
+        "perHit": 80,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 80
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_riftari_propulsion_ignea",
+      "name": "Propulsión ígnea",
+      "sourceSpecies": "riftari",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7331
+      },
+      "description": "Se impulsa con llamaradas hacia un espacio libre visible mediante carrera, salto o corrección en el aire. Durante la ronda de activación, desde que se resuelve la técnica, el usuario realiza una Esquiva con 100% de probabilidad de éxito. La siguiente técnica Mágica de Fuego que ejecute el Invocador causa +50% de daño.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "fuego",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 2,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_undaria_agua_sanadora",
+      "name": "Agua sanadora",
+      "sourceSpecies": "undaria",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7339
+      },
+      "description": "Recupera 25% de la Vitalidad máxima mediante agua sanadora por contacto con un receptor viable.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario o aliado)",
+      "type": "agua",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "ally"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_anemarca_paso_aereo",
+      "name": "Paso aéreo",
+      "sourceSpecies": "anemarca",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7347
+      },
+      "description": "Crea apoyos sucesivos de aire bajo los pies y recorre en cualquier dirección hacia un espacio libre visible. Puede caminar, saltar, ascender o cambiar de rumbo. Durante la ronda de activación, desde que se resuelve la técnica, el usuario realiza una Esquiva con 100% de probabilidad de éxito.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "aire",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 2,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_vajrakar_instante_dilatado",
+      "name": "Instante dilatado",
+      "sourceSpecies": "vajrakar",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7355
+      },
+      "description": "Acelera la percepción y el procesamiento de estímulos hasta producir una sensación de dilatación temporal. Sube la Velocidad del usuario y aumenta su Precisión un 25% durante sus próximos 3 turnos. Una aplicación de Precisión activa por usuario.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "rayo",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 1,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_amra_paso_umbrio",
+      "name": "Paso Umbrío",
+      "sourceSpecies": "amra",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7363
+      },
+      "description": "Se traslada instantáneamente entre dos sombras visibles, con espacio libre en el destino. Conserva su posición de combate. Durante la ronda de activación, desde que se resuelve la técnica, el usuario realiza una Esquiva con 100% de probabilidad de éxito.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "oscuridad",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 2,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_valdrakar_vigor_draconico",
+      "name": "Vigor dracónico",
+      "sourceSpecies": "valdrakar",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7371
+      },
+      "description": "Sube el Ataque físico y la Defensa del usuario mediante calor interno.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "fuego",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_nerakous_rayo_dirigido",
+      "name": "Rayo dirigido",
+      "sourceSpecies": "nerakous",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7379
+      },
+      "description": "Descarga dirigida; 25% de probabilidad de Paralizar.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "rayo",
+      "requiresForm": false,
+      "power": {
+        "base": 70,
+        "perHit": 70,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 70
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_archelia_rugido_de_valor",
+      "name": "Rugido de valor",
+      "sourceSpecies": "archelia",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7387
+      },
+      "description": "Sube la Defensa mágica de los aliados capaces de percibir el rugido y del usuario, dentro de su alcance.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "A todos (aliados, incluido el usuario)",
+      "type": "luz",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "all",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSet": "all_allies"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_lernyra_regeneracion_reptiliana",
+      "name": "Regeneración reptiliana",
+      "sourceSpecies": "lernyra",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7395
+      },
+      "description": "Recupera 25% de la Vitalidad máxima del usuario consciente con Vitalidad positiva.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "mitico",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_kerauli_impulso_electrico",
+      "name": "Impulso eléctrico",
+      "sourceSpecies": "kerauli",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7403
+      },
+      "description": "Se impulsa hacia un punto libre visible mediante una descarga, por una trayectoria físicamente viable. Durante la ronda de activación, desde que se resuelve la técnica, el usuario realiza una Esquiva con 100% de probabilidad de éxito. La siguiente técnica Mágica de Rayo que ejecute el Invocador causa +50% de daño.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "rayo",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 2,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_mairahda_prision_de_espinas",
+      "name": "Prisión de espinas",
+      "sourceSpecies": "mairahda",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7411
+      },
+      "description": "Hace crecer rápidamente una enredadera espinosa desde semillas del usuario o vegetación viable cercana. Las espinas causan daño mágico de Planta y, al impactar, aplica Enraizado conforme a sus reglas e inmunidades ordinarias.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "planta",
+      "requiresForm": false,
+      "power": {
+        "base": 65,
+        "perHit": 65,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 65
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_palmatagma_zarpazo_excavador",
+      "name": "Zarpazo excavador",
+      "sourceSpecies": "palmatagma",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7419
+      },
+      "description": "Golpea con las garras de excavación de Palmatagma.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "tierra",
+      "requiresForm": true,
+      "power": {
+        "base": 80,
+        "perHit": 80,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 80
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "physical"
+    },
+    {
+      "id": "vinculo_kairathor_tension_muscular",
+      "name": "Tensión muscular",
+      "sourceSpecies": "kairathor",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7429
+      },
+      "description": "Acumula energía en la musculatura mediante su afinidad con el Fuego y la libera de forma explosiva al moverse. Sube mucho la Velocidad del usuario (+2 etapas).",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "fuego",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_tempestral_manto_de_borrasca",
+      "name": "Manto de borrasca",
+      "sourceSpecies": "tempestral",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7439
+      },
+      "description": "Durante los próximos 3 turnos del usuario, recibe 25% menos daño de técnicas Físicas y puede levitar mediante nubes y corrientes que rodean su cuerpo material.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "aire",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 1,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_brontocerno_rayo_de_plasma",
+      "name": "Rayo de plasma",
+      "sourceSpecies": "brontocerno",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7447
+      },
+      "description": "Proyecta desde los cuernos una descarga de plasma abrasador que combina electricidad y calor. Tiene un 25% de probabilidad de aplicar Quemado.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "fuego",
+      "requiresForm": true,
+      "power": {
+        "base": 90,
+        "perHit": 90,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 90
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_holomicor_drenaje_micelial",
+      "name": "Drenaje micelial",
+      "sourceSpecies": "holomicor",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7457
+      },
+      "description": "Absorbe Vitalidad de un enemigo viable mediante filamentos de micelio oscuro proyectados. Recupera el 50% de la Vitalidad realmente perdida por el objetivo, hasta la Vitalidad máxima.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "oscuridad",
+      "requiresForm": true,
+      "power": {
+        "base": 80,
+        "perHit": 80,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 80
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_holomicor_polen_parasitario",
+      "name": "Polen parasitario",
+      "sourceSpecies": "holomicor",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7467
+      },
+      "description": "Dispersa polen fúngico de la Forma micelial. Por cada enemigo alcanzado, realiza una comprobación independiente con 50% de probabilidad de Enraizado y otra con 50% de Desvinculado. Se aplican las inmunidades y las reglas de ambos Problemas de estado, incluida la conservación de las Capacidades del Vínculo bajo Desvinculado.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "A todos (enemigos)",
+      "type": "planta",
+      "requiresForm": true,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 90,
+      "priority": 0,
+      "targeting": "all",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "status"
+    },
+    {
+      "id": "vinculo_maraviel_corriente_protectora",
+      "name": "Corriente protectora",
+      "sourceSpecies": "maraviel",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7477
+      },
+      "description": "Recupera 12,5% de la Vitalidad máxima de un receptor viable y reduce un 25% el daño recibido de técnicas Mágicas hasta terminar la siguiente ronda. Una aplicación protectora activa por receptor.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario o aliado)",
+      "type": "agua",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 1,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "ally"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_vercosalvi_raiz_guardiana",
+      "name": "Raíz guardiana",
+      "sourceSpecies": "vercosalvi",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7485
+      },
+      "description": "Sube la Defensa y la Defensa mágica del receptor; requiere vegetación viable próxima.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario o aliado)",
+      "type": "planta",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "ally"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_numegor_muralla_mineral",
+      "name": "Muralla mineral",
+      "sourceSpecies": "numegor",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7493
+      },
+      "description": "Levanta una protección de roca que reduce un 50% el daño recibido de técnicas Físicas por el receptor hasta terminar la siguiente ronda. Una aplicación activa por receptor; requiere materia mineral próxima.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario o aliado)",
+      "type": "tierra",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 1,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "ally"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_nimburai_suspension_aerea",
+      "name": "Suspensión aérea",
+      "sourceSpecies": "nimburai",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7501
+      },
+      "description": "Sube la Velocidad y permite sostenerse mediante corrientes sobre el terreno durante los próximos 3 turnos. Fuera de combate la suspensión se mantiene mientras se concentre y conserve disponibilidad.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "aire",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 1,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_nerakous_pararrayos",
+      "name": "Pararrayos",
+      "sourceSpecies": "nerakous",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7509
+      },
+      "description": "Hasta terminar la ronda, reduce 50% el daño de técnicas de Rayo recibido por todos los aliados y el usuario. Una aplicación activa por receptor.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "A todos (aliados, incluido el usuario)",
+      "type": "rayo",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 2,
+      "targeting": "all",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSet": "all_allies"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_archelia_barrera_luminosa",
+      "name": "Barrera luminosa",
+      "sourceSpecies": "archelia",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7517
+      },
+      "description": "Divide entre dos el daño del siguiente impacto directo contra el receptor antes del fin de ronda siguiente; se consume con el impacto. Los efectos secundarios siguen sus reglas ordinarias.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario o aliado)",
+      "type": "luz",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 2,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "ally"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_umbrafen_aullido_de_la_noche",
+      "name": "Aullido de la noche",
+      "sourceSpecies": "umbrafen",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7525
+      },
+      "description": "Los enemigos capaces de oírlo dentro de su alcance sufren una bajada de Ataque físico por el miedo que infunde.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "A todos (enemigos)",
+      "type": "oscuridad",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "all",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "status"
+    },
+    {
+      "id": "vinculo_pelagon_invocar_lluvia",
+      "name": "Invocar lluvia",
+      "sourceSpecies": "pelagon",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7533
+      },
+      "description": "Establece el Clima Llovizna en todo el espacio de combate. Mientras permanezca activo, las técnicas de Agua causan un 50% más de daño, las de Fuego un 50% menos y las de Rayo nunca fallan. Permanece activo hasta que lo sustituya otro gran Campo, Clima o Anomalía, termine el combate, el usuario lo disipe o su fuente pierda disponibilidad. Su alcance y efectos ambientales se rigen por la mecánica canónica de Climas; la resolución concreta corresponde al simulador.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "A todos (espacio ambiental global)",
+      "type": "agua",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "all",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "side"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_aracnoir_hilos_cortantes",
+      "name": "Hilos cortantes",
+      "sourceSpecies": "aracnoir",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7541
+      },
+      "description": "Extiende y tensa filamentos de oscuridad casi invisibles y los dirige alrededor del objetivo para producir cortes profundos. La fuerza y precisión mágicas del usuario gobiernan el daño; la tensión de los hilos permite también las aplicaciones de sujeción y manipulación descritas en la capacidad.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "oscuridad",
+      "requiresForm": false,
+      "power": {
+        "base": 95,
+        "perHit": 95,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 95
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_kairathor_puno_de_cavitacion",
+      "name": "Puño de cavitación",
+      "sourceSpecies": "kairathor",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7549
+      },
+      "description": "Despliega una de sus pinzas retráctiles para golpear; la cavitación del agua amplifica el impacto.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "agua",
+      "requiresForm": true,
+      "power": {
+        "base": 95,
+        "perHit": 95,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 95
+      },
+      "accuracy": 95,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "physical"
+    },
+    {
+      "id": "vinculo_bajrang_punetazo_electrico",
+      "name": "Puñetazo eléctrico",
+      "sourceSpecies": "bajrang",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7559
+      },
+      "description": "Golpea al adversario con un puño recubierto de electricidad.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "rayo",
+      "requiresForm": true,
+      "power": {
+        "base": 100,
+        "perHit": 100,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 100
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "physical"
+    },
+    {
+      "id": "vinculo_manticorax_zarpazo_de_fuego",
+      "name": "Zarpazo de fuego",
+      "sourceSpecies": "manticorax",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7569
+      },
+      "description": "Golpea con las garras envueltas en llamas.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "fuego",
+      "requiresForm": true,
+      "power": {
+        "base": 80,
+        "perHit": 80,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 80
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "physical"
+    },
+    {
+      "id": "vinculo_gelapagos_cupula_de_hielo",
+      "name": "Cúpula de hielo",
+      "sourceSpecies": "gelapagos",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7579
+      },
+      "description": "Crea una cúpula de hielo alrededor del usuario que reduce un 100% todo el daño recibido desde la resolución de la técnica hasta el fin de la ronda. Es la única acción personal de esa ronda. No establece Campo Helado.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "hielo",
+      "requiresForm": true,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 2,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_vhalgrim_prision_glacial",
+      "name": "Prisión glacial",
+      "sourceSpecies": "vhalgrim",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7589
+      },
+      "description": "Inflige daño de Hielo y encierra al rival en una prisión de hielo. Al impactar, impide la Retirada voluntaria del objetivo durante sus próximos dos turnos. No establece Campo Helado.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "hielo",
+      "requiresForm": true,
+      "power": {
+        "base": 80,
+        "perHit": 80,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 80
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_tenguro_plumas_cortantes",
+      "name": "Plumas cortantes",
+      "sourceSpecies": "tenguro",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7599
+      },
+      "description": "Lanza diez plumas endurecidas y las dirige mágicamente contra sus adversarios. Cada una tiene PB 10 y su propia comprobación independiente de Precisión del 95%; los impactos se calculan individualmente.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Multiobjetivo (enemigos)",
+      "type": "aire",
+      "requiresForm": true,
+      "power": {
+        "base": null,
+        "perHit": 10,
+        "hits": {
+          "min": 10,
+          "max": 10
+        },
+        "effective": 100.0
+      },
+      "accuracy": 95,
+      "priority": 0,
+      "targeting": "multi",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_omukade_descarga_electrica",
+      "name": "Descarga eléctrica",
+      "sourceSpecies": "omukade",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7609
+      },
+      "description": "Proyecta una descarga eléctrica dirigida contra el adversario.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "rayo",
+      "requiresForm": true,
+      "power": {
+        "base": 95,
+        "perHit": 95,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 95
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_brontocerno_rayo_de_brontocerno",
+      "name": "Rayo de Brontocerno",
+      "sourceSpecies": "brontocerno",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7619
+      },
+      "description": "Proyecta una descarga eléctrica dirigida desde los cuernos. Tiene un 25% de probabilidad de aplicar Paralizado.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "rayo",
+      "requiresForm": true,
+      "power": {
+        "base": 90,
+        "perHit": 90,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 90
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_manticorax_aguijon_drenante",
+      "name": "Aguijón drenante",
+      "sourceSpecies": "manticorax",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7629
+      },
+      "description": "Golpea con el aguijón de escorpión y recupera Vitalidad equivalente al 50% del daño infligido al adversario.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "oscuridad",
+      "requiresForm": true,
+      "power": {
+        "base": 80,
+        "perHit": 80,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 80
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "physical"
+    },
+    {
+      "id": "vinculo_riftari_impulso_de_fuego",
+      "name": "Impulso de fuego",
+      "sourceSpecies": "riftari",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7641
+      },
+      "description": "Genera una potente propulsión ígnea y se desplaza hacia un punto libre visible. En Encarnación del fuego dispone de vuelo sostenido. Sube la Velocidad y el Ataque mágico del usuario.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "fuego",
+      "requiresForm": true,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 1,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_riftari_lanza_de_fuego",
+      "name": "Lanza de fuego",
+      "sourceSpecies": "riftari",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7651
+      },
+      "description": "Proyecta una lanza de fuego; 25% de probabilidad de Quemar.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "fuego",
+      "requiresForm": true,
+      "power": {
+        "base": 90,
+        "perHit": 90,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 90
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_riftari_manto_de_llamas",
+      "name": "Manto de llamas",
+      "sourceSpecies": "riftari",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7661
+      },
+      "description": "Proyecta una llamarada circular dirigida a un enemigo y concentra parte de su fuego en un manto protector alrededor del cuerpo. Al impactar, sube la Defensa mágica del usuario.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "fuego",
+      "requiresForm": true,
+      "power": {
+        "base": 65,
+        "perHit": 65,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 65
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_undaria_latigo_de_agua",
+      "name": "Látigo de agua",
+      "sourceSpecies": "undaria",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7671
+      },
+      "description": "Corriente compacta; 25% de probabilidad de Saturar.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "agua",
+      "requiresForm": true,
+      "power": {
+        "base": 85,
+        "perHit": 85,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 85
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_undaria_reflujo",
+      "name": "Reflujo",
+      "sourceSpecies": "undaria",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7681
+      },
+      "description": "Se desplaza sobre una corriente propia a un punto libre visible. Puede atravesar aberturas compatibles con la cohesión de su cuerpo de agua. Durante la ronda de activación, desde que se resuelve la técnica, el usuario realiza una Esquiva con 100% de probabilidad de éxito. La siguiente técnica Mágica de Agua que ejecute el Invocador causa +50% de daño.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "agua",
+      "requiresForm": true,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 2,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_undaria_corriente_envolvente",
+      "name": "Corriente envolvente",
+      "sourceSpecies": "undaria",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7691
+      },
+      "description": "Sube la Defensa y la Defensa mágica del usuario mediante una corriente protectora.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "agua",
+      "requiresForm": true,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_tamegona_deslizamiento_terrestre",
+      "name": "Deslizamiento terrestre",
+      "sourceSpecies": "tamegona",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7701
+      },
+      "description": "Se desliza sobre una plataforma mineral hacia el enemigo, sobre suelo mineral continuo. Con alta prioridad (+2) inicia el desplazamiento y adquiere un 25% de probabilidad de Esquiva frente a las técnicas enemigas durante el recorrido. Al finalizar la ronda, si puede completar la acción, golpea al objetivo con la plataforma y su propia inercia. El impacto se resuelve con el Poder Base y la Precisión indicados, con independencia del éxito de las Esquivas anteriores. El simulador resuelve la trayectoria, las interrupciones y el impacto final.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "tierra",
+      "requiresForm": true,
+      "power": {
+        "base": 60,
+        "perHit": 60,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 60
+      },
+      "accuracy": 100,
+      "priority": 2,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "physical"
+    },
+    {
+      "id": "vinculo_tamegona_coraza_mineral",
+      "name": "Coraza mineral",
+      "sourceSpecies": "tamegona",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7711
+      },
+      "description": "Sube mucho la Defensa del usuario.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "tierra",
+      "requiresForm": true,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_tamegona_salva_de_roca",
+      "name": "Salva de roca",
+      "sourceSpecies": "tamegona",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7721
+      },
+      "description": "Eleva y proyecta placas minerales por control mágico. 50% de probabilidad de Agrietar; requiere materia mineral accesible.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "tierra",
+      "requiresForm": true,
+      "power": {
+        "base": 100,
+        "perHit": 100,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 100
+      },
+      "accuracy": 90,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_anemarca_cuchilla_de_viento",
+      "name": "Cuchilla de viento",
+      "sourceSpecies": "anemarca",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7731
+      },
+      "description": "Corte de viento dirigido; 25% de probabilidad de Desorientar.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "aire",
+      "requiresForm": true,
+      "power": {
+        "base": 85,
+        "perHit": 85,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 85
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_anemarca_quiebro_de_viento",
+      "name": "Quiebro de viento",
+      "sourceSpecies": "anemarca",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7741
+      },
+      "description": "Cambia de dirección y se desplaza hacia un punto libre visible mediante una corriente. Puede volar mediante las corrientes de su Encarnación del aire. Durante la ronda de activación, desde que se resuelve la técnica, el usuario realiza una Esquiva con 100% de probabilidad de éxito.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "aire",
+      "requiresForm": true,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 2,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_anemarca_viento_a_favor",
+      "name": "Viento a favor",
+      "sourceSpecies": "anemarca",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7751
+      },
+      "description": "Sube mucho la Velocidad del usuario.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "aire",
+      "requiresForm": true,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 1,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_vajrakar_respuesta_nerviosa",
+      "name": "Respuesta nerviosa",
+      "sourceSpecies": "vajrakar",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7761
+      },
+      "description": "Sube mucho la Velocidad del usuario mediante percepción y respuesta aceleradas.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "rayo",
+      "requiresForm": true,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 2,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_vajrakar_percepcion_acelerada",
+      "name": "Percepción acelerada",
+      "sourceSpecies": "vajrakar",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7771
+      },
+      "description": "Acelera la percepción hasta experimentar una dilatación aparente del tiempo. Percibe los gestos iniciales, la trayectoria y el desarrollo de la siguiente técnica enemiga dirigida contra él y reacciona con una Esquiva con 100% de probabilidad de éxito. La protección se consume al resolver esa técnica y permanece disponible hasta finalizar la ronda de activación. El tiempo exterior conserva su curso habitual.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "rayo",
+      "requiresForm": true,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 2,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_vajrakar_arco_conductor",
+      "name": "Arco conductor",
+      "sourceSpecies": "vajrakar",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7781
+      },
+      "description": "Descarga dirigida mediante trayectoria conductora o aire ionizado; requiere continuidad eléctrica hasta el objetivo.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "rayo",
+      "requiresForm": true,
+      "power": {
+        "base": 105,
+        "perHit": 105,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 105
+      },
+      "accuracy": 90,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_mairahda_impulso_de_raices",
+      "name": "Impulso de raíces",
+      "sourceSpecies": "mairahda",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7791
+      },
+      "description": "Hace crecer rápidamente numerosas raíces que lo arrastran o proyectan hacia un punto libre visible. Requiere suelo penetrable o vegetación viable y trayectoria físicamente accesible. Puede deslizar su materia vegetal entre raíces conectadas. Durante la ronda de activación, desde que se resuelve la técnica, el usuario realiza una Esquiva con 100% de probabilidad de éxito.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "planta",
+      "requiresForm": true,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 2,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_mairahda_corteza_reforzada",
+      "name": "Corteza reforzada",
+      "sourceSpecies": "mairahda",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7801
+      },
+      "description": "Sube la Defensa y la Defensa mágica del usuario al reforzar sus fibras.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "planta",
+      "requiresForm": true,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_mairahda_bosque_de_espinas",
+      "name": "Bosque de espinas",
+      "sourceSpecies": "mairahda",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7811
+      },
+      "description": "Espinas nacidas de vegetación existente o semillas del usuario; alcanza a todos los enemigos. Requiere material vegetal viable.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "A todos (enemigos)",
+      "type": "planta",
+      "requiresForm": true,
+      "power": {
+        "base": 75,
+        "perHit": 75,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 75
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "all",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_parohim_teletransporte",
+      "name": "Teletransporte",
+      "sourceSpecies": "parohim",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7821
+      },
+      "description": "Se traslada instantáneamente a un punto libre visible mediante un destello de Luz. Conserva su posición de combate. Durante la ronda de activación, desde que se resuelve la técnica, el usuario realiza una Esquiva con 100% de probabilidad de éxito.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "luz",
+      "requiresForm": true,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 2,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_parohim_pilar_de_luz",
+      "name": "Pilar de luz",
+      "sourceSpecies": "parohim",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7831
+      },
+      "description": "Columna de luz concentrada; 25% de probabilidad de aplicar Espíritu Cercenado.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "luz",
+      "requiresForm": true,
+      "power": {
+        "base": 95,
+        "perHit": 95,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 95
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_parohim_luz_interior",
+      "name": "Luz interior",
+      "sourceSpecies": "parohim",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7841
+      },
+      "description": "Sube el Ataque mágico y la Defensa mágica del usuario.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "luz",
+      "requiresForm": true,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_amra_bala_del_vacio",
+      "name": "Bala del vacío",
+      "sourceSpecies": "amra",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7851
+      },
+      "description": "Concentra una pequeña bala de oscuridad en la punta de un dedo y la proyecta a gran velocidad. Al impactar ejerce una intensa presión gravitatoria localizada sobre el objetivo y causa daño mágico de Oscuridad. El proyectil se disipa al impactar; no crea un campo ni un foco persistente.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "oscuridad",
+      "requiresForm": true,
+      "power": {
+        "base": 85,
+        "perHit": 85,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 85
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_amra_manto_de_oscuridad",
+      "name": "Manto de oscuridad",
+      "sourceSpecies": "amra",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7861
+      },
+      "description": "Concentra oscuridad densa alrededor de su cuerpo. Sube la Defensa y la Defensa mágica del usuario.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "oscuridad",
+      "requiresForm": true,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_amra_salto_del_vacio",
+      "name": "Salto del vacío",
+      "sourceSpecies": "amra",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7871
+      },
+      "description": "Altera momentáneamente la atracción gravitatoria sobre su cuerpo mediante oscuridad cohesionada y se impulsa bruscamente hacia un punto libre visible por una trayectoria físicamente viable. Desde su resolución hasta el fin de la ronda de activación concede Esquiva con 100% de probabilidad de éxito. No es teletransporte ni concede una bonificación ofensiva.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "oscuridad",
+      "requiresForm": true,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 2,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_valdrakar_aliento_igneo",
+      "name": "Aliento ígneo",
+      "sourceSpecies": "valdrakar",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7881
+      },
+      "description": "Aliento de fuego concentrado; 50% de probabilidad de Quemar.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "fuego",
+      "requiresForm": true,
+      "power": {
+        "base": 115,
+        "perHit": 115,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 115
+      },
+      "accuracy": 85,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_valdrakar_garra_incandescente",
+      "name": "Garra incandescente",
+      "sourceSpecies": "valdrakar",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7891
+      },
+      "description": "Golpe dracónico de contacto; para ese cálculo trata la Defensa del objetivo como una etapa positiva inferior cuando tenga mejoras de Defensa, hasta un mínimo de cero etapas positivas.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "fuego",
+      "requiresForm": true,
+      "power": {
+        "base": 105,
+        "perHit": 105,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 105
+      },
+      "accuracy": 90,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "physical"
+    },
+    {
+      "id": "vinculo_valdrakar_escamas_de_dragon",
+      "name": "Escamas de dragón",
+      "sourceSpecies": "valdrakar",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7901
+      },
+      "description": "Sube la Defensa y la Defensa mágica. Refuerza las escamas de la Ascensión dracónica. Las etapas se acumulan dentro del límite ordinario.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "mitico",
+      "requiresForm": true,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 1,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_maraviel_marea_creciente",
+      "name": "Marea creciente",
+      "sourceSpecies": "maraviel",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7911
+      },
+      "description": "Ola que alcanza a todos los enemigos; exige agua existente suficiente para una ola. Causa daño directo.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "A todos (enemigos)",
+      "type": "agua",
+      "requiresForm": true,
+      "power": {
+        "base": 95,
+        "perHit": 95,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 95
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "all",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_maraviel_lanza_de_profundidad",
+      "name": "Lanza de profundidad",
+      "sourceSpecies": "maraviel",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7921
+      },
+      "description": "Proyectil de agua comprimida; 50% de probabilidad de Saturar.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "agua",
+      "requiresForm": true,
+      "power": {
+        "base": 115,
+        "perHit": 115,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 115
+      },
+      "accuracy": 85,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_maraviel_corriente_reparadora",
+      "name": "Corriente reparadora",
+      "sourceSpecies": "maraviel",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7931
+      },
+      "description": "Recupera 25% de la Vitalidad máxima de un aliado o del usuario y concede 25% menos daño de técnicas Mágicas hasta terminar la siguiente ronda. Una aplicación protectora activa por receptor.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario o aliado)",
+      "type": "mitico",
+      "requiresForm": true,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 1,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "ally"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_vercosalvi_corteza_protectora",
+      "name": "Corteza protectora",
+      "sourceSpecies": "vercosalvi",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7941
+      },
+      "description": "Hasta terminar la siguiente ronda, recibe 50% menos daño de técnicas Mágicas. Una aplicación activa por usuario.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "mitico",
+      "requiresForm": true,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 1,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_vercosalvi_abrazo_del_bosque",
+      "name": "Abrazo del bosque",
+      "sourceSpecies": "vercosalvi",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7951
+      },
+      "description": "Ramas y raíces golpean al objetivo; aplica Enraizado si causa daño. Requiere vegetación viable próxima.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "planta",
+      "requiresForm": true,
+      "power": {
+        "base": 90,
+        "perHit": 90,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 90
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_vercosalvi_arboleda_reparadora",
+      "name": "Arboleda reparadora",
+      "sourceSpecies": "vercosalvi",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7961
+      },
+      "description": "Todos los aliados y el usuario recuperan 25% de su Vitalidad máxima; requiere vegetación viva próxima.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "A todos (aliados, incluido el usuario)",
+      "type": "planta",
+      "requiresForm": true,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "all",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSet": "all_allies"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_numegor_puno_de_obsidiana",
+      "name": "Puño de obsidiana",
+      "sourceSpecies": "numegor",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7971
+      },
+      "description": "Impacto de roca de contacto; 50% de probabilidad de Agrietar.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "tierra",
+      "requiresForm": true,
+      "power": {
+        "base": 120,
+        "perHit": 120,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 120
+      },
+      "accuracy": 85,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "physical"
+    },
+    {
+      "id": "vinculo_numegor_bastion_mineral",
+      "name": "Bastión mineral",
+      "sourceSpecies": "numegor",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7981
+      },
+      "description": "Todos los aliados y el usuario reciben 25% menos daño de técnicas Físicas hasta terminar la siguiente ronda. Una aplicación activa por receptor; requiere suelo mineral.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "A todos (aliados, incluido el usuario)",
+      "type": "mitico",
+      "requiresForm": true,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 1,
+      "targeting": "all",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSet": "all_allies"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_numegor_fractura_terrestre",
+      "name": "Fractura terrestre",
+      "sourceSpecies": "numegor",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 7991
+      },
+      "description": "Desplaza terreno mineral y golpea a todos los enemigos en contacto con él.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "A todos (enemigos)",
+      "type": "tierra",
+      "requiresForm": true,
+      "power": {
+        "base": 95,
+        "perHit": 95,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 95
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "all",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "physical"
+    },
+    {
+      "id": "vinculo_nimburai_vendaval_de_nueve_colas",
+      "name": "Vendaval de nueve colas",
+      "sourceSpecies": "nimburai",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8001
+      },
+      "description": "Ráfagas de aire dirigidas a todos los enemigos; 25% de probabilidad de Desorientar por objetivo.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "A todos (enemigos)",
+      "type": "aire",
+      "requiresForm": true,
+      "power": {
+        "base": 90,
+        "perHit": 90,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 90
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "all",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_nimburai_salto_de_las_nubes",
+      "name": "Salto de las nubes",
+      "sourceSpecies": "nimburai",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8011
+      },
+      "description": "Sube mucho la Velocidad del usuario; acompaña la acción con un salto o suspensión de la Ascensión de las nueve colas.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "mitico",
+      "requiresForm": true,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 2,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_nimburai_corte_del_horizonte",
+      "name": "Corte del horizonte",
+      "sourceSpecies": "nimburai",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8021
+      },
+      "description": "Cuchilla de aire; atraviesa barreras laterales que sólo reduzcan daño. La Esquiva y las demás protecciones siguen sus reglas.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "aire",
+      "requiresForm": true,
+      "power": {
+        "base": 115,
+        "perHit": 115,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 115
+      },
+      "accuracy": 85,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_nerakous_rayo_de_tormenta",
+      "name": "Rayo de tormenta",
+      "sourceSpecies": "nerakous",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8031
+      },
+      "description": "Descarga; 50% de probabilidad de Paralizar.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "rayo",
+      "requiresForm": true,
+      "power": {
+        "base": 120,
+        "perHit": 120,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 120
+      },
+      "accuracy": 85,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_nerakous_lluvia_de_rayos",
+      "name": "Lluvia de rayos",
+      "sourceSpecies": "nerakous",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8041
+      },
+      "description": "Descargas ramificadas a todos los enemigos; 25% de probabilidad de Paralizar por objetivo.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "A todos (enemigos)",
+      "type": "rayo",
+      "requiresForm": true,
+      "power": {
+        "base": 80,
+        "perHit": 80,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 80
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "all",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_nerakous_nube_de_tormenta",
+      "name": "Nube de tormenta",
+      "sourceSpecies": "nerakous",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8051
+      },
+      "description": "Sube mucho la Velocidad del usuario. Permite montar la nube durante la maniobra en la Ascensión de la tormenta.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "mitico",
+      "requiresForm": true,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 1,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_archelia_rugido_del_alba",
+      "name": "Rugido del alba",
+      "sourceSpecies": "archelia",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8061
+      },
+      "description": "Onda luminosa; 25% de probabilidad de aplicar Espíritu Cercenado por objetivo.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "A todos (enemigos)",
+      "type": "luz",
+      "requiresForm": true,
+      "power": {
+        "base": 85,
+        "perHit": 85,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 85
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "all",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_archelia_santuario_luminoso",
+      "name": "Santuario luminoso",
+      "sourceSpecies": "archelia",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8071
+      },
+      "description": "Hasta terminar la siguiente ronda, todos los aliados y el usuario reciben 25% menos daño de técnicas Físicas y Mágicas. Una aplicación activa por receptor.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "A todos (aliados, incluido el usuario)",
+      "type": "mitico",
+      "requiresForm": true,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 2,
+      "targeting": "all",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSet": "all_allies"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_archelia_garra_luminosa",
+      "name": "Garra luminosa",
+      "sourceSpecies": "archelia",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8081
+      },
+      "description": "Golpe de luz a corta distancia; 25% de probabilidad de aplicar Espíritu Cercenado.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "luz",
+      "requiresForm": true,
+      "power": {
+        "base": 110,
+        "perHit": 110,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 110
+      },
+      "accuracy": 90,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "physical"
+    },
+    {
+      "id": "vinculo_umbrafen_emboscada_sombria",
+      "name": "Emboscada sombría",
+      "sourceSpecies": "umbrafen",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8091
+      },
+      "description": "Ataque de sombra de corta distancia. Un usuario que se encuentre en el Mundo de las Sombras emerge por un umbral válido adyacente al objetivo como parte de la acción; exige haber recorrido previamente la distancia correspondiente. En el mundo material, ejecuta el ataque de garra desde su posición.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "mitico",
+      "requiresForm": true,
+      "power": {
+        "base": 110,
+        "perHit": 110,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 110
+      },
+      "accuracy": 90,
+      "priority": 1,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "physical"
+    },
+    {
+      "id": "vinculo_umbrafen_fauces_de_la_noche",
+      "name": "Fauces de la noche",
+      "sourceSpecies": "umbrafen",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8101
+      },
+      "description": "Golpe de oscuridad cohesionada; 50% de probabilidad de aplicar Desvinculado. En Ascensión de las sombras, la pinza entre planos impide la siguiente Retirada voluntaria del objetivo durante sus próximos 2 turnos si causa daño. Los efectos de Desvinculado conservan las Capacidades del Vínculo; los demás tipos de Salida siguen sus reglas ordinarias. Una aplicación activa por objetivo.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "oscuridad",
+      "requiresForm": true,
+      "power": {
+        "base": 120,
+        "perHit": 120,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 120
+      },
+      "accuracy": 85,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "physical"
+    },
+    {
+      "id": "vinculo_umbrafen_manto_de_penumbra",
+      "name": "Manto de penumbra",
+      "sourceSpecies": "umbrafen",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8111
+      },
+      "description": "Todos los enemigos alcanzados pierden 25% de Precisión durante sus próximos 3 turnos. Una aplicación activa por objetivo. Es un efecto de percepción local y conserva el espacio ambiental disponible.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "A todos (enemigos)",
+      "type": "oscuridad",
+      "requiresForm": true,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 1,
+      "targeting": "all",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "status"
+    },
+    {
+      "id": "vinculo_lernyra_triple_mordida",
+      "name": "Triple mordida",
+      "sourceSpecies": "lernyra",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8121
+      },
+      "description": "Las tres cabezas de la Ascensión de la hidra muerden al objetivo: tres impactos de contacto, cada uno con su propia comprobación de Precisión, resueltos como una sola acción.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "mitico",
+      "requiresForm": true,
+      "power": {
+        "base": null,
+        "perHit": 35,
+        "hits": {
+          "min": 3,
+          "max": 3
+        },
+        "effective": 105.0
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "physical"
+    },
+    {
+      "id": "vinculo_lernyra_renovacion_de_la_hidra",
+      "name": "Renovación de la hidra",
+      "sourceSpecies": "lernyra",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8131
+      },
+      "description": "Recupera 50% de la Vitalidad máxima del usuario consciente y con Vitalidad positiva. La reparación de lesiones complejas se rige por su facultad narrativa.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "mitico",
+      "requiresForm": true,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_lernyra_guardia_de_tres_cabezas",
+      "name": "Guardia de tres cabezas",
+      "sourceSpecies": "lernyra",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8141
+      },
+      "description": "Sube la Defensa y la Defensa mágica del usuario.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "mitico",
+      "requiresForm": true,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 1,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_kerauli_embestida_relampago",
+      "name": "Embestida relámpago",
+      "sourceSpecies": "kerauli",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8151
+      },
+      "description": "Descarga móvil. En Ascensión del relámpago recorre esa trayectoria y acaba en un punto libre próximo al objetivo; requiere continuidad eléctrica.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (enemigo)",
+      "type": "mitico",
+      "requiresForm": true,
+      "power": {
+        "base": 90,
+        "perHit": 90,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 90
+      },
+      "accuracy": 100,
+      "priority": 2,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_kerauli_lluvia_de_centellas",
+      "name": "Lluvia de centellas",
+      "sourceSpecies": "kerauli",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8161
+      },
+      "description": "Proyecta filamentos eléctricos contra todos los enemigos; 25% de probabilidad de Paralizar por objetivo.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "A todos (enemigos)",
+      "type": "rayo",
+      "requiresForm": true,
+      "power": {
+        "base": 75,
+        "perHit": 75,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 75
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "all",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {},
+      "class": "magical"
+    },
+    {
+      "id": "vinculo_kerauli_vuelo_relampago",
+      "name": "Vuelo relámpago",
+      "sourceSpecies": "kerauli",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8171
+      },
+      "description": "Sube mucho la Velocidad del usuario. Las alas de la Ascensión del relámpago permiten acompañar la maniobra con vuelo.",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "rayo",
+      "requiresForm": true,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 2,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_riftari_cuerpo_elemental_fuego",
+      "name": "Cuerpo elemental (Fuego)",
+      "sourceSpecies": "riftari",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8185
+      },
+      "description": "Su sustancia corporal se convierte en fuego cohesionado y conserva su apariencia habitual. Recibe el 10% del daño de técnicas Físicas. Las técnicas Mágicas se resuelven normalmente. En forma humana no adquiere tipo elemental (T=1 al recibir daño) ni otorga las estadísticas de una Encarnación. La Encarnación correspondiente incorpora esta pasiva de forma fija.",
+      "kind": "passive"
+    },
+    {
+      "id": "vinculo_undaria_cuerpo_elemental_agua",
+      "name": "Cuerpo elemental (Agua)",
+      "sourceSpecies": "undaria",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8191
+      },
+      "description": "Convierte la sustancia corporal en agua cohesionada y conserva su apariencia habitual. Recibe el 10% del daño de técnicas Físicas. Las técnicas Mágicas se resuelven normalmente. En forma humana no adquiere tipo elemental (T=1 al recibir daño) ni otorga las estadísticas de una Encarnación. La Encarnación correspondiente incorpora esta pasiva de forma fija.",
+      "kind": "passive"
+    },
+    {
+      "id": "vinculo_tamegona_cuerpo_elemental_tierra",
+      "name": "Cuerpo elemental (Tierra)",
+      "sourceSpecies": "tamegona",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8197
+      },
+      "description": "Su cuerpo se compone de roca y tierra cohesionadas y conserva su apariencia habitual. Recibe el 10% del daño de técnicas Físicas. Las técnicas Mágicas se resuelven normalmente. En forma humana no adquiere tipo elemental (T=1 al recibir daño) ni otorga las estadísticas de una Encarnación. La Encarnación correspondiente incorpora esta pasiva de forma fija.",
+      "kind": "passive"
+    },
+    {
+      "id": "vinculo_anemarca_cuerpo_elemental_aire",
+      "name": "Cuerpo elemental (Aire)",
+      "sourceSpecies": "anemarca",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8203
+      },
+      "description": "Convierte su sustancia corporal en aire cohesionado y conserva su apariencia habitual. Recibe el 10% del daño de técnicas Físicas. Las técnicas Mágicas se resuelven normalmente. En forma humana no adquiere tipo elemental (T=1 al recibir daño) ni otorga las estadísticas de una Encarnación. La Encarnación correspondiente incorpora esta pasiva de forma fija.",
+      "kind": "passive"
+    },
+    {
+      "id": "vinculo_vajrakar_cuerpo_elemental_rayo",
+      "name": "Cuerpo elemental (Rayo)",
+      "sourceSpecies": "vajrakar",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8209
+      },
+      "description": "Su sustancia se convierte en electricidad cohesionada y conserva su apariencia habitual. Recibe el 10% del daño de técnicas Físicas. Las técnicas Mágicas se resuelven normalmente. En forma humana no adquiere tipo elemental (T=1 al recibir daño) ni otorga las estadísticas de una Encarnación. La Encarnación correspondiente incorpora esta pasiva de forma fija.",
+      "kind": "passive"
+    },
+    {
+      "id": "vinculo_mairahda_cuerpo_elemental_planta",
+      "name": "Cuerpo elemental (Planta)",
+      "sourceSpecies": "mairahda",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8215
+      },
+      "description": "Su sustancia se vuelve madera, fibras y raíces cohesionadas y conserva su apariencia habitual. Recibe el 10% del daño de técnicas Físicas. Las técnicas Mágicas se resuelven normalmente. En forma humana no adquiere tipo elemental (T=1 al recibir daño) ni otorga las estadísticas de una Encarnación. La Encarnación correspondiente incorpora esta pasiva de forma fija.",
+      "kind": "passive"
+    },
+    {
+      "id": "vinculo_parohim_cuerpo_elemental_luz",
+      "name": "Cuerpo elemental (Luz)",
+      "sourceSpecies": "parohim",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8221
+      },
+      "description": "Su sustancia se convierte en luz cohesionada y conserva su apariencia habitual. Recibe el 10% del daño de técnicas Físicas. Las técnicas Mágicas se resuelven normalmente. En forma humana no adquiere tipo elemental (T=1 al recibir daño) ni otorga las estadísticas de una Encarnación. La Encarnación correspondiente incorpora esta pasiva de forma fija.",
+      "kind": "passive"
+    },
+    {
+      "id": "vinculo_amra_cuerpo_elemental_oscuridad",
+      "name": "Cuerpo elemental (Oscuridad)",
+      "sourceSpecies": "amra",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8227
+      },
+      "description": "Su sustancia se convierte en oscuridad cohesionada y conserva su apariencia habitual. Recibe el 10% del daño de técnicas Físicas. Las técnicas Mágicas se resuelven normalmente. En forma humana no adquiere tipo elemental (T=1 al recibir daño) ni otorga las estadísticas de una Encarnación. La Encarnación correspondiente incorpora esta pasiva de forma fija.",
+      "kind": "passive"
+    },
+    {
+      "id": "vinculo_palmatagma_forma_garras_de_topo",
+      "name": "Garras de topo",
+      "sourceSpecies": "palmatagma",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8237
+      },
+      "description": "Las manos del Invocador adquieren grandes garras curvas, gruesas y resistentes semejantes a las de Palmatagma, adaptadas a la excavación.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 100,
+        "matk": 0,
+        "def": 0,
+        "mdef": 0,
+        "spe": 0,
+        "hp": 0
+      },
+      "types": [],
+      "repertoire": [
+        "vinculo_palmatagma_zarpazo_excavador"
+      ]
+    },
+    {
+      "id": "vinculo_nerponterre_forma_flor_hipnotica",
+      "name": "Flor hipnótica",
+      "sourceSpecies": "nerponterre",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8251
+      },
+      "description": "De la espalda del Invocador brota una gran flor, acompañada de brotes vegetales y enredaderas. La flor produce el perfume hipnótico de Nerponterre.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 0,
+        "matk": 0,
+        "def": 0,
+        "mdef": 100,
+        "spe": 0,
+        "hp": 0
+      },
+      "types": [],
+      "repertoire": [
+        "vinculo_nerponterre_perfume_hipnotico"
+      ]
+    },
+    {
+      "id": "vinculo_flarosol_forma_forma_solar",
+      "name": "Forma solar",
+      "sourceSpecies": "flarosol",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8265
+      },
+      "description": "En los brazos del Invocador crecen grandes hojas resistentes y sobre su cabeza nace una delicada flor semejante a un narciso.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 0,
+        "matk": 0,
+        "def": 0,
+        "mdef": 0,
+        "spe": 0,
+        "hp": 100
+      },
+      "types": [],
+      "repertoire": [
+        "vinculo_flarosol_savia_solar"
+      ]
+    },
+    {
+      "id": "vinculo_raflegor_forma_garras_paralizantes_transformacion",
+      "name": "Garras paralizantes (transformación)",
+      "sourceSpecies": "raflegor",
+      "level": 50,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8279
+      },
+      "description": "Los dedos del Invocador adquieren garras semejantes a las de Raflegor que transmiten una toxina paralizante al golpear. No produce cambio de tipo elemental.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 100,
+        "matk": 0,
+        "def": 0,
+        "mdef": 0,
+        "spe": 0,
+        "hp": 0
+      },
+      "types": [],
+      "repertoire": [
+        "vinculo_raflegor_garras_paralizantes"
+      ]
+    },
+    {
+      "id": "vinculo_brontocerno_forma_forma_de_rinoceronte",
+      "name": "Forma de rinoceronte",
+      "sourceSpecies": "brontocerno",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8293
+      },
+      "description": "La cabeza del Invocador adquiere el rostro alargado de un rinoceronte, con un cuerno principal y otro secundario. Aparecen grandes hombreras acorazadas; el resto del cuerpo conserva su anatomía humana. Para atacar puede echar los hombros hacia atrás e inclinar la cabeza hacia delante, orientando los cuernos que canalizan electricidad y calor. Su combate es mágico, no depende de embestidas físicas.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 100,
+        "matk": 300,
+        "def": 300,
+        "mdef": 100,
+        "spe": 100,
+        "hp": 100
+      },
+      "types": [
+        "rayo",
+        "fuego"
+      ],
+      "repertoire": [
+        "vinculo_brontocerno_rayo_de_brontocerno",
+        "vinculo_brontocerno_rayo_de_plasma"
+      ]
+    },
+    {
+      "id": "vinculo_holomicor_forma_forma_micelial",
+      "name": "Forma micelial",
+      "sourceSpecies": "holomicor",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8307
+      },
+      "description": "Filamentos negros recorren el cuerpo del Invocador y sus ojos se vuelven completamente negros. Conserva su anatomía humana y adquiere la capacidad de ejecutar Drenaje micelial y Polen parasitario mediante los filamentos fúngicos.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 100,
+        "matk": 300,
+        "def": 100,
+        "mdef": 100,
+        "spe": 100,
+        "hp": 300
+      },
+      "types": [
+        "oscuridad",
+        "planta"
+      ],
+      "repertoire": [
+        "vinculo_holomicor_drenaje_micelial",
+        "vinculo_holomicor_polen_parasitario"
+      ]
+    },
+    {
+      "id": "vinculo_gelapagos_forma_caparazon_de_hielo",
+      "name": "Caparazón de hielo",
+      "sourceSpecies": "gelapagos",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8321
+      },
+      "description": "Sobre la espalda del Invocador nace un caparazón de hielo mágico, semejante al de una tortuga, compuesto por vetas cristalinas y rematado en puntas. Se lleva como una mochila protectora, sin peso para su usuario. La forma adquiere tipo Hielo/Luz.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 100,
+        "matk": 100,
+        "def": 300,
+        "mdef": 300,
+        "spe": 100,
+        "hp": 100
+      },
+      "types": [
+        "hielo",
+        "luz"
+      ],
+      "repertoire": [
+        "vinculo_gelapagos_cupula_de_hielo"
+      ]
+    },
+    {
+      "id": "vinculo_kairathor_forma_pinzas_de_mantis",
+      "name": "Pinzas de mantis",
+      "sourceSpecies": "kairathor",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8335
+      },
+      "description": "Del dorso del Invocador nacen dos apéndices golpeadores articulados y retráctiles, semejantes a los de un camarón mantis. Se despliegan para golpear y vuelven a recogerse. Sus ojos adquieren las capacidades visuales de los ojos de mantis. No modifica el tipo elemental del Invocador.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 300,
+        "matk": 100,
+        "def": 100,
+        "mdef": 100,
+        "spe": 100,
+        "hp": 300
+      },
+      "types": [],
+      "repertoire": [
+        "vinculo_kairathor_puno_de_cavitacion"
+      ]
+    },
+    {
+      "id": "vinculo_bajrang_forma_forma_de_gorila",
+      "name": "Forma de gorila",
+      "sourceSpecies": "bajrang",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8349
+      },
+      "description": "Los brazos adquieren la anatomía poderosa de un gorila, el rostro presenta rasgos simiescos y aparece pelaje amarillo por la espalda y el cuerpo. El tipo de la forma es Rayo.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 300,
+        "matk": 100,
+        "def": 100,
+        "mdef": 100,
+        "spe": 300,
+        "hp": 100
+      },
+      "types": [
+        "rayo"
+      ],
+      "repertoire": [
+        "vinculo_bajrang_impulso_muscular",
+        "vinculo_bajrang_punetazo_electrico"
+      ]
+    },
+    {
+      "id": "vinculo_vhalgrim_forma_rostro_tentacular",
+      "name": "Rostro tentacular",
+      "sourceSpecies": "vhalgrim",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8363
+      },
+      "description": "La cabeza del Invocador se alarga y adquiere rasgos de cefalópodo, con tentáculos alrededor de la boca y un aliento helador. El resto del cuerpo conserva su anatomía humana. La forma tiene el aspecto de un hechicero esotérico y expresa el dominio del hielo, la preservación y la inmovilidad. Adquiere tipo Hielo/Oscuridad.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 100,
+        "matk": 300,
+        "def": 100,
+        "mdef": 300,
+        "spe": 100,
+        "hp": 100
+      },
+      "types": [
+        "hielo",
+        "oscuridad"
+      ],
+      "repertoire": [
+        "vinculo_vhalgrim_prision_glacial"
+      ]
+    },
+    {
+      "id": "vinculo_tenguro_forma_alas_de_cuervo",
+      "name": "Alas de cuervo",
+      "sourceSpecies": "tenguro",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8377
+      },
+      "description": "El Invocador adquiere cabeza de cuervo, plumaje negro que desciende por la espalda y dos grandes alas negras que le permiten volar. El resto del cuerpo conserva anatomía humana. Sus plumas endurecidas se desprenden y pueden dirigirse mágicamente como proyectiles. Genera vendavales con las alas.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 100,
+        "matk": 300,
+        "def": 100,
+        "mdef": 100,
+        "spe": 300,
+        "hp": 100
+      },
+      "types": [
+        "aire",
+        "oscuridad"
+      ],
+      "repertoire": [
+        "vinculo_tenguro_plumas_cortantes"
+      ]
+    },
+    {
+      "id": "vinculo_omukade_forma_forma_de_ciempies",
+      "name": "Forma de ciempiés",
+      "sourceSpecies": "omukade",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8391
+      },
+      "description": "Mantiene la parte superior del cuerpo humano y, desde la cintura hacia abajo, adquiere el cuerpo segmentado de un ciempiés semejante a Omukade. Sus numerosas patas le proporcionan gran movilidad. La forma le permite proyectar rayos.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 100,
+        "matk": 300,
+        "def": 100,
+        "mdef": 100,
+        "spe": 100,
+        "hp": 300
+      },
+      "types": [
+        "rayo",
+        "oscuridad"
+      ],
+      "repertoire": [
+        "vinculo_omukade_descarga_electrica"
+      ]
+    },
+    {
+      "id": "vinculo_manticorax_forma_forma_de_manticora",
+      "name": "Forma de manticora",
+      "sourceSpecies": "manticorax",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8405
+      },
+      "description": "Conserva rostro y torso humanos, adquiere garras en las manos, piernas de pantera y una cola de escorpión terminada en aguijón. Su propio cabello se convierte en filamentos de fuego, formando una melena ardiente. Esta anatomía le proporciona gran movilidad, carrera y saltos extraordinarios.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 300,
+        "matk": 100,
+        "def": 100,
+        "mdef": 100,
+        "spe": 300,
+        "hp": 100
+      },
+      "types": [
+        "oscuridad",
+        "fuego"
+      ],
+      "repertoire": [
+        "vinculo_manticorax_zarpazo_de_fuego",
+        "vinculo_manticorax_aguijon_drenante"
+      ]
+    },
+    {
+      "id": "vinculo_riftari_forma_encarnacion_del_fuego",
+      "name": "Encarnación del fuego",
+      "sourceSpecies": "riftari",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8419
+      },
+      "description": "Genera y proyecta llamas; puede volar indefinidamente mediante propulsión ígnea. El escape de llamas produce calor real; agua, disponibilidad de aire y dispersión mágica condicionan su cohesión.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 300,
+        "matk": 700,
+        "def": 300,
+        "mdef": 300,
+        "spe": 700,
+        "hp": 700
+      },
+      "types": [
+        "fuego"
+      ],
+      "repertoire": [
+        "vinculo_riftari_cuerpo_elemental_fuego",
+        "vinculo_riftari_impulso_de_fuego",
+        "vinculo_riftari_lanza_de_fuego",
+        "vinculo_riftari_manto_de_llamas"
+      ]
+    },
+    {
+      "id": "vinculo_undaria_forma_encarnacion_del_agua",
+      "name": "Encarnación del agua",
+      "sourceSpecies": "undaria",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8433
+      },
+      "description": "Atraviesa huecos compatibles con su cohesión, se impulsa mediante corrientes y genera agua. Congelación, evaporación y dispersión condicionan su integridad.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 300,
+        "matk": 700,
+        "def": 300,
+        "mdef": 700,
+        "spe": 300,
+        "hp": 700
+      },
+      "types": [
+        "agua"
+      ],
+      "repertoire": [
+        "vinculo_undaria_cuerpo_elemental_agua",
+        "vinculo_undaria_latigo_de_agua",
+        "vinculo_undaria_reflujo",
+        "vinculo_undaria_corriente_envolvente"
+      ]
+    },
+    {
+      "id": "vinculo_tamegona_forma_encarnacion_terrestre",
+      "name": "Encarnación terrestre",
+      "sourceSpecies": "tamegona",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8447
+      },
+      "description": "Domina el movimiento de placas minerales, crea plataformas móviles y proyecta roca mediante su magia. Mantiene el surf terrestre y puede modificar la plataforma durante el desplazamiento.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 700,
+        "matk": 300,
+        "def": 700,
+        "mdef": 300,
+        "spe": 300,
+        "hp": 700
+      },
+      "types": [
+        "tierra"
+      ],
+      "repertoire": [
+        "vinculo_tamegona_cuerpo_elemental_tierra",
+        "vinculo_tamegona_deslizamiento_terrestre",
+        "vinculo_tamegona_coraza_mineral",
+        "vinculo_tamegona_salva_de_roca"
+      ]
+    },
+    {
+      "id": "vinculo_anemarca_forma_encarnacion_del_aire",
+      "name": "Encarnación del aire",
+      "sourceSpecies": "anemarca",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8461
+      },
+      "description": "Se sostiene y desplaza mediante corrientes propias, modifica trayectorias externas y dirige ráfagas.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 300,
+        "matk": 700,
+        "def": 300,
+        "mdef": 700,
+        "spe": 700,
+        "hp": 300
+      },
+      "types": [
+        "aire"
+      ],
+      "repertoire": [
+        "vinculo_anemarca_cuerpo_elemental_aire",
+        "vinculo_anemarca_cuchilla_de_viento",
+        "vinculo_anemarca_quiebro_de_viento",
+        "vinculo_anemarca_viento_a_favor"
+      ]
+    },
+    {
+      "id": "vinculo_vajrakar_forma_encarnacion_del_rayo",
+      "name": "Encarnación del rayo",
+      "sourceSpecies": "vajrakar",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8475
+      },
+      "description": "Recorre trayectorias conductoras o aire ionizado y proyecta descargas dirigidas. La puesta a tierra y el aislamiento condicionan las rutas.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 300,
+        "matk": 700,
+        "def": 300,
+        "mdef": 300,
+        "spe": 700,
+        "hp": 700
+      },
+      "types": [
+        "rayo"
+      ],
+      "repertoire": [
+        "vinculo_vajrakar_cuerpo_elemental_rayo",
+        "vinculo_vajrakar_respuesta_nerviosa",
+        "vinculo_vajrakar_percepcion_acelerada",
+        "vinculo_vajrakar_arco_conductor"
+      ]
+    },
+    {
+      "id": "vinculo_mairahda_forma_encarnacion_vegetal",
+      "name": "Encarnación vegetal",
+      "sourceSpecies": "mairahda",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8489
+      },
+      "description": "Reorganiza sus fibras, se ancla mediante raíces y proyecta espinas o estructuras de vegetación viable. El agua, los nutrientes y la exposición al calor condicionan su integridad.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 300,
+        "matk": 300,
+        "def": 700,
+        "mdef": 700,
+        "spe": 300,
+        "hp": 700
+      },
+      "types": [
+        "planta"
+      ],
+      "repertoire": [
+        "vinculo_mairahda_cuerpo_elemental_planta",
+        "vinculo_mairahda_impulso_de_raices",
+        "vinculo_mairahda_corteza_reforzada",
+        "vinculo_mairahda_bosque_de_espinas"
+      ]
+    },
+    {
+      "id": "vinculo_parohim_forma_encarnacion_de_la_luz",
+      "name": "Encarnación de la luz",
+      "sourceSpecies": "parohim",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8503
+      },
+      "description": "Se desplaza a través de medios transparentes y aberturas con salida, se traslada instantáneamente a puntos visibles mediante Teletransporte, proyecta luz concentrada y mantiene su percepción clarificadora. La materia opaca delimita su trayectoria.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 300,
+        "matk": 700,
+        "def": 300,
+        "mdef": 700,
+        "spe": 300,
+        "hp": 700
+      },
+      "types": [
+        "luz"
+      ],
+      "repertoire": [
+        "vinculo_parohim_cuerpo_elemental_luz",
+        "vinculo_parohim_teletransporte",
+        "vinculo_parohim_pilar_de_luz",
+        "vinculo_parohim_luz_interior"
+      ]
+    },
+    {
+      "id": "vinculo_amra_forma_encarnacion_de_la_oscuridad",
+      "name": "Encarnación de la oscuridad",
+      "sourceSpecies": "amra",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8517
+      },
+      "description": "Se dispersa y recompone en penumbra, atraviesa aberturas oscuras compatibles con su cohesión, concentra sombras para reforzar sus defensas y comprime la oscuridad en proyectiles de presión gravitatoria y altera momentáneamente la atracción sobre su cuerpo para impulsarse. La iluminación intensa revela su contorno. El Paso Umbrío sigue disponible como técnica menor independiente del repertorio humano; no se añade a las tres técnicas de esta forma.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 300,
+        "matk": 700,
+        "def": 700,
+        "mdef": 700,
+        "spe": 300,
+        "hp": 300
+      },
+      "types": [
+        "oscuridad"
+      ],
+      "repertoire": [
+        "vinculo_amra_cuerpo_elemental_oscuridad",
+        "vinculo_amra_bala_del_vacio",
+        "vinculo_amra_manto_de_oscuridad",
+        "vinculo_amra_salto_del_vacio"
+      ]
+    },
+    {
+      "id": "vinculo_valdrakar_forma_ascension_draconica",
+      "name": "Ascensión dracónica",
+      "sourceSpecies": "valdrakar",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8531
+      },
+      "description": "Adopta la forma de un dracónido: cara y torso humanos, garras, piernas reptilianas de dragón, cola poderosa, dos alas membranosas y escamas negras extraordinariamente resistentes con acentos dorados. Vuela, genera y domina llamas y escupe fuego. Sus escamas resisten armas ordinarias; la resistencia frente a técnicas depende del perfil y Escamas de dragón.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 700,
+        "matk": 300,
+        "def": 700,
+        "mdef": 300,
+        "spe": 300,
+        "hp": 700
+      },
+      "types": [
+        "fuego",
+        "mitico"
+      ],
+      "repertoire": [
+        "vinculo_valdrakar_aliento_igneo",
+        "vinculo_valdrakar_garra_incandescente",
+        "vinculo_valdrakar_escamas_de_dragon"
+      ]
+    },
+    {
+      "id": "vinculo_maraviel_forma_ascension_marina",
+      "name": "Ascensión marina",
+      "sourceSpecies": "maraviel",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8545
+      },
+      "description": "Conserva torso y brazos humanos; las piernas se funden en una larga cola serpentiforme marina. Posee branquias, escamas y aletas; nada con extraordinaria agilidad y soporta la presión de las profundidades. Genera agua y domina corrientes y masas acuáticas externas.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 300,
+        "matk": 700,
+        "def": 300,
+        "mdef": 700,
+        "spe": 300,
+        "hp": 700
+      },
+      "types": [
+        "agua",
+        "mitico"
+      ],
+      "repertoire": [
+        "vinculo_maraviel_marea_creciente",
+        "vinculo_maraviel_lanza_de_profundidad",
+        "vinculo_maraviel_corriente_reparadora"
+      ]
+    },
+    {
+      "id": "vinculo_vercosalvi_forma_ascension_del_bosque",
+      "name": "Ascensión del bosque",
+      "sourceSpecies": "vercosalvi",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8559
+      },
+      "description": "Adopta forma de centauro, torso humano sobre cuatro patas, melena de hojas y cornamenta arbórea. La corteza que recubre su cuerpo ofrece protección extraordinaria frente a magia. Dirige raíces, ramas y vegetación viva cercana, acelerando su crecimiento con recursos naturales.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 300,
+        "matk": 300,
+        "def": 700,
+        "mdef": 700,
+        "spe": 300,
+        "hp": 700
+      },
+      "types": [
+        "planta",
+        "mitico"
+      ],
+      "repertoire": [
+        "vinculo_vercosalvi_corteza_protectora",
+        "vinculo_vercosalvi_abrazo_del_bosque",
+        "vinculo_vercosalvi_arboleda_reparadora"
+      ]
+    },
+    {
+      "id": "vinculo_numegor_forma_ascension_mineral",
+      "name": "Ascensión mineral",
+      "sourceSpecies": "numegor",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8573
+      },
+      "description": "Su cuerpo humano queda recubierto de placas negras de roca semejante a obsidiana y adquiere aspecto de gólem. Domina tierra y roca existentes; puede levantar muros y desplazar grandes masas de roca con apoyo y concentración. Las placas pueden fracturarse ante técnicas de potencia comparable.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 700,
+        "matk": 300,
+        "def": 700,
+        "mdef": 300,
+        "spe": 300,
+        "hp": 700
+      },
+      "types": [
+        "tierra",
+        "mitico"
+      ],
+      "repertoire": [
+        "vinculo_numegor_puno_de_obsidiana",
+        "vinculo_numegor_bastion_mineral",
+        "vinculo_numegor_fractura_terrestre"
+      ]
+    },
+    {
+      "id": "vinculo_nimburai_forma_ascension_de_las_nueve_colas",
+      "name": "Ascensión de las nueve colas",
+      "sourceSpecies": "nimburai",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8587
+      },
+      "description": "Conserva cuerpo y rostro humanos, con nueve colas blancas que salen de la espalda baja, patas blancas de zorro, melena blanca, orejas vulpinas y bigotes de zorro. Realiza saltos enormes, se suspende y vuela mediante corrientes indefinidamente; controla aire externo.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 300,
+        "matk": 700,
+        "def": 300,
+        "mdef": 700,
+        "spe": 700,
+        "hp": 300
+      },
+      "types": [
+        "aire",
+        "mitico"
+      ],
+      "repertoire": [
+        "vinculo_nimburai_vendaval_de_nueve_colas",
+        "vinculo_nimburai_salto_de_las_nubes",
+        "vinculo_nimburai_corte_del_horizonte"
+      ]
+    },
+    {
+      "id": "vinculo_nerakous_forma_ascension_de_la_tormenta",
+      "name": "Ascensión de la tormenta",
+      "sourceSpecies": "nerakous",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8601
+      },
+      "description": "Adopta cuerpo de hombre con cabeza de dragón oriental, largos bigotes y melena que despide rayos; se sienta sobre una nube estable que dirige voluntariamente y puede llevar acompañantes. Domina Rayo y atrae descargas de tormentas existentes.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 300,
+        "matk": 700,
+        "def": 300,
+        "mdef": 300,
+        "spe": 700,
+        "hp": 700
+      },
+      "types": [
+        "rayo",
+        "mitico"
+      ],
+      "repertoire": [
+        "vinculo_nerakous_rayo_de_tormenta",
+        "vinculo_nerakous_lluvia_de_rayos",
+        "vinculo_nerakous_nube_de_tormenta"
+      ]
+    },
+    {
+      "id": "vinculo_archelia_forma_ascension_leonina",
+      "name": "Ascensión leonina",
+      "sourceSpecies": "archelia",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8615
+      },
+      "description": "Adopta forma de hombre león: cuerpo humanoide, cabeza leonina con melena luminosa, cola, garras y rugido sobrenatural. Domina luz y levanta grandes barreras; su resistencia se reparte sobre la superficie.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 300,
+        "matk": 700,
+        "def": 300,
+        "mdef": 700,
+        "spe": 300,
+        "hp": 700
+      },
+      "types": [
+        "luz",
+        "mitico"
+      ],
+      "repertoire": [
+        "vinculo_archelia_rugido_del_alba",
+        "vinculo_archelia_santuario_luminoso",
+        "vinculo_archelia_garra_luminosa"
+      ]
+    },
+    {
+      "id": "vinculo_umbrafen_forma_ascension_de_las_sombras",
+      "name": "Ascensión de las sombras",
+      "sourceSpecies": "umbrafen",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8629
+      },
+      "description": "Adopta forma de licántropo humanoide, cabeza y garras de lobo y pelaje hecho de oscuridad. Domina sombras y puede ejercer fuerza sobre los dos planos correspondientes, como una pinza entre la realidad física y su reflejo. Esta doble presencia permite sujetar una presa durante el inicio de su Retirada hacia el Intermedio mediante Fauces de la noche. Puede extender un umbral sobre la sombra de un conjunto material continuo, incluidos edificios completos, su mobiliario y sus ocupantes, y trasladarlo íntegramente a la posición correspondiente del Mundo de las Sombras. Requiere abarcar su perímetro con una sombra continua y concentrarse durante un intervalo proporcional al tamaño; el autor determina la duración del traslado. El traslado conserva la estructura y a sus ocupantes. Puede devolverla al punto material correspondiente cuando éste esté libre; el acceso físico al perímetro reflejado permite iniciar el retorno. Mantener el traslado requiere la disponibilidad de Umbrafen; ante su pérdida se aplica el retorno forzoso al lugar material correspondiente, priorizando la integridad de la estructura y sus ocupantes.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 700,
+        "matk": 300,
+        "def": 300,
+        "mdef": 300,
+        "spe": 700,
+        "hp": 700
+      },
+      "types": [
+        "oscuridad",
+        "mitico"
+      ],
+      "repertoire": [
+        "vinculo_umbrafen_emboscada_sombria",
+        "vinculo_umbrafen_fauces_de_la_noche",
+        "vinculo_umbrafen_manto_de_penumbra"
+      ]
+    },
+    {
+      "id": "vinculo_lernyra_forma_ascension_de_la_hidra",
+      "name": "Ascensión de la hidra",
+      "sourceSpecies": "lernyra",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8643
+      },
+      "description": "Adopta torso humano, tres cabezas de dragón sobre cuellos serpentiformes, dos piernas terminadas en garras reptilianas, escamas azuladas y poderosa cola. Las cabezas comparten una conciencia y una acción; su percepción conjunta amplía la vigilancia. Regenera cabezas perdidas conforme a su facultad de regeneración.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 700,
+        "matk": 700,
+        "def": 300,
+        "mdef": 300,
+        "spe": 300,
+        "hp": 700
+      },
+      "types": [
+        "mitico"
+      ],
+      "repertoire": [
+        "vinculo_lernyra_triple_mordida",
+        "vinculo_lernyra_renovacion_de_la_hidra",
+        "vinculo_lernyra_guardia_de_tres_cabezas"
+      ]
+    },
+    {
+      "id": "vinculo_kerauli_forma_ascension_del_relampago",
+      "name": "Ascensión del relámpago",
+      "sourceSpecies": "kerauli",
+      "level": 70,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8657
+      },
+      "description": "Adopta forma de hada de cuerpo humano: las alas de ave se convierten en alas feéricas ligeras y translúcidas; los colores iridiscentes azul, violeta y oro pasan al cabello y a la piel, que brilla mágicamente. Vuela a gran velocidad y puede convertirse momentáneamente en relámpago durante su tránsito personal hacia un espacio visible y libre por una trayectoria conductora o aire ionizado. En combate utiliza Embestida relámpago.",
+      "kind": "form",
+      "bonuses": {
+        "atk": 300,
+        "matk": 700,
+        "def": 300,
+        "mdef": 300,
+        "spe": 700,
+        "hp": 700
+      },
+      "types": [
+        "rayo",
+        "mitico"
+      ],
+      "repertoire": [
+        "vinculo_kerauli_embestida_relampago",
+        "vinculo_kerauli_lluvia_de_centellas",
+        "vinculo_kerauli_vuelo_relampago"
+      ]
+    }
+  ]
+}

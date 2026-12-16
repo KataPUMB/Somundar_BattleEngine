@@ -1,9 +1,10 @@
+import { createPersonal, setPersonalForm } from './summoner.js';
 import type { GameData, Technique } from '../../data/schema.js';
 import {
   DEFAULT_CONFIG, type Action, type BattleConfig, type BattleState, type Combatant, type Declarations, type Position,
   type SideIndex, type SideState,
 } from '../model/battle.js';
-import type { SideSetupInput, StageKey } from '../model/types.js';
+import type { BattleMode, SideSetupInput, StageKey } from '../model/types.js';
 import { emit } from '../log/events.js';
 import { createRng } from '../rng.js';
 import { RULE_GAPS } from '../gaps.js';
@@ -12,7 +13,7 @@ import { clampStage } from '../rules/stats.js';
 import { hasErrors, positionCapacityAtDeployment, validatePreparation, type Violation } from '../legality/preparation.js';
 import { resolveSetup } from '../legality/species.js';
 import { positionsNeedingDeclaration, techniqueBlockReason, validateDeclaration } from '../legality/actions.js';
-import { afterHpLoss, auraOps, heal, loseHp, marksOf, removeMark, speedOf } from '../effects/runtime.js';
+import { damageImmune, afterHpLoss, auraOps, heal, loseHp, marksOf, removeMark, speedOf } from '../effects/runtime.js';
 import { runAuras } from '../effects/interpreter.js';
 import { combatant, findPosition, orderDesc, positionId, roll, sideOf, type Controllers, type EngineCtx } from './context.js';
 import { createCombatant, isViableReserve } from './combatant.js';
@@ -34,6 +35,7 @@ export class DeclarationError extends Error {
 }
 
 export interface CreateBattleOptions {
+  mode?: BattleMode;
   seed: number;
   config?: Partial<BattleConfig>;
   controllers?: Controllers;
@@ -44,6 +46,10 @@ function isAdeptTemporary(simultaneity: string): boolean {
 }
 
 export function createBattle(data: GameData, inputs: [SideSetupInput, SideSetupInput], opts: CreateBattleOptions): BattleState {
+  if (opts.mode !== undefined) {
+    if (!['normal', 'duel', 'battle', 'death'].includes(opts.mode)) throw new Error('Modo desconocido: ' + opts.mode);
+    inputs = inputs.map(side => ({ ...side, battleMode: opts.mode === 'battle', deathMode: opts.mode === 'death' })) as typeof inputs;
+  }
   const violations = inputs.map((s, i) => ({ side: i as SideIndex, violations: validatePreparation(s, data) }));
   if (violations.some((v) => hasErrors(v.violations))) throw new PreparationError(violations);
   const setups = inputs.map((s) => resolveSetup(s, data));
@@ -92,6 +98,14 @@ export function createBattle(data: GameData, inputs: [SideSetupInput, SideSetupI
   const placements: { c: Combatant; pos: Position }[] = [];
   setups.forEach((s, i) => {
     const side = sides[i]!;
+    if (s.deathMode) {
+      const c = createPersonal(data, side);
+      const pos: Position = { id: 'S' + i + 'H', side: side.index, slot: -1, personal: true,
+        temporary: false, openedRound: 0, occupantUid: null, partialUid: null };
+      side.positions.push(pos);
+      side.combatants.push(c);
+      placements.push({ c, pos });
+    }
     s.initialDeployment.forEach((cid, slot) => {
       const pos = side.positions[slot];
       if (cid === null || !pos) return;
@@ -118,7 +132,7 @@ export interface ColonyChoice {
   materializeCorpses: number | 'all';
 }
 
-export type RoundStartDecision = RoundStartChoice | ColonyChoice;
+export type RoundStartDecision = RoundStartChoice | ColonyChoice | { side: SideIndex; form: string | null };
 
 // CANON-MECHANICS 28.2.1-2 / 13.2
 export function beginRound(data: GameData, state: BattleState, decisions: RoundStartDecision[] = [], controllers: Controllers = {}): BattleState {
@@ -137,9 +151,17 @@ export function beginRound(data: GameData, state: BattleState, decisions: RoundS
   emit(st, { type: 'round_start', ruleRef: 'CANON-MECHANICS 28.2' });
 
   const problems: string[] = [];
-  const choices = decisions.filter((d): d is RoundStartChoice => !('materializeCorpses' in d));
+  const choices = decisions.filter((d): d is RoundStartChoice => !('materializeCorpses' in d) && !('form' in d));
   const colonyChoices: { c: Combatant; target: number }[] = [];
   for (const ch of decisions) {
+    if ('form' in ch) {
+      const side = sideOf(st, ch.side);
+      const c = side.combatants.find(actor => actor.personal && actor.location === 'field');
+      if (!c) throw new Error('El invocador no participa');
+      setPersonalForm(data, side, c, ch.form);
+      emit(st, { type: 'summoner_form', actor: c.uid, data: { form: ch.form } });
+      continue;
+    }
     if (!('materializeCorpses' in ch)) continue;
     const c = sideOf(st, ch.side).combatants.find((x) => x.creature.id === ch.creatureId);
     if (!c?.colony || c.location !== 'field') {
@@ -163,11 +185,11 @@ export function beginRound(data: GameData, state: BattleState, decisions: RoundS
     }
     if (ch.positionId !== undefined) {
       const pos = side.positions.find((p) => p.id === ch.positionId);
-      if (!pos || pos.occupantUid !== null || pending.some((p) => p.pos === pos)) problems.push(`S${ch.side}: ${ch.positionId} no es una posicion vacia propia`);
+      if (!pos || pos.personal || pos.occupantUid !== null || pending.some((p) => p.pos === pos)) problems.push(`S${ch.side}: ${ch.positionId} no es una posicion vacia propia`);
       else pending.push({ c, pos, opened: false });
       continue;
     }
-    if (!isAdeptTemporary((side.summoner as { simultaneity?: string }).simultaneity ?? side.summoner.simultaneity) || side.positions.length >= 2 || pending.some((p) => p.opened && p.pos.side === ch.side)) {
+    if (!isAdeptTemporary((side.summoner as { simultaneity?: string }).simultaneity ?? side.summoner.simultaneity) || side.positions.filter(p => !p.personal).length >= 2 || pending.some((p) => p.opened && p.pos.side === ch.side)) {
       problems.push(`S${ch.side}: no puede abrir una segunda posicion temporal`);
       continue;
     }
@@ -466,7 +488,7 @@ function closeRound(ctx: EngineCtx, surrendered: Set<SideIndex>): void {
     for (const s of c.statuses) {
       const dot = ctx.data.statuses.get(s.id)?.damageOverTime;
       if (!dot || c.location !== 'field') continue;
-      const loss = Math.min(c.hp, Math.max(0, Math.round((c.maxHp * dot.pctMaxHp) / 100)));
+      const loss = damageImmune(c) ? 0 : Math.min(c.hp, Math.max(0, Math.round((c.maxHp * dot.pctMaxHp) / 100)));
       const before = c.hp;
       c.hp -= loss;
       const ev = emit(st, { type: 'status_damage', actor: c.uid, data: { status: s.id, loss, before, after: c.hp, gap: 'GAP-DOT-ROUNDING' }, ruleRef: `CANON-MECHANICS ${ctx.data.statuses.get(s.id)?.section ?? '24'}` });
@@ -542,10 +564,15 @@ function closeRound(ctx: EngineCtx, surrendered: Set<SideIndex>): void {
     }
   }
 
+  if (st.environment?.expiresAfterRound === st.round) {
+    emit(st, { type: 'environment_expired', data: { environment: st.environment.id } });
+    st.environment = null;
+  }
   for (const i of surrendered) st.sides[i].surrendered = true;
   endOfRoundReplacements(ctx);
   ctx.deferReplacements = false;
   for (const side of st.sides) for (const c of side.combatants) {
+    delete c.protectorPositionId;
     c.presentAtDeclaration = false;
     c.dodgingThisRound = false;
     c.actedThisRound = false;
@@ -556,7 +583,7 @@ function closeRound(ctx: EngineCtx, surrendered: Set<SideIndex>): void {
 
 function checkOutcome(ctx: EngineCtx): void {
   const st = ctx.st;
-  const lost = st.sides.map((s) => s.surrendered || s.combatants.every((c) => c.location === 'defeated'));
+  const lost = st.sides.map((s) => s.surrendered || s.combatants.every(c => c.personal || c.location === 'defeated'));
   if (lost[0] && lost[1]) st.outcome = { kind: 'draw', reason: 'ambos invocadores derrotados o rendidos (GAP-DOUBLE-KO)' };
   else if (lost[0] || lost[1]) {
     const loser = lost[0] ? 0 : 1;
@@ -595,9 +622,25 @@ export function resolveRound(data: GameData, state: BattleState, declarations: D
   }
 
   st.phase = 'dodges';
+  for (const f of frozen) {
+    if (f.action.kind !== 'protect') continue;
+    const c = stillOccupies(ctx, f);
+    if (!c) {
+      fail(ctx, f, 'el invocador ya no está presente', 'CANON-MECHANICS 38.9');
+      continue;
+    }
+    startAction(c);
+    c.lastTurnTechniqueId = null;
+    c.protectorPositionId = f.action.positionId;
+    emit(st, { type: 'summoner_protected', actor: c.uid, targets: [f.action.positionId], ruleRef: 'CANON-MECHANICS 38.9' });
+  }
   for (const f of frozen.filter((x) => x.action.kind === 'dodge')) resolveDodge(ctx, f);
 
   st.phase = 'actions';
+  for (const f of frozen.filter(x => x.action.kind === 'wait')) {
+    const c = combatant(st, f.actorUid);
+    if (c.location === 'field') startAction(c);
+  }
   const key = (f: Frozen) => actionKey(ctx, f);
   let queue = orderDesc(ctx, frozen.filter((f) => !f.done && (f.action.kind === 'technique' || f.action.kind === 'partial')), key, 'action_order', (x) => x.actorUid);
   emit(st, { type: 'action_order', data: { order: queue.map((f) => f.actorUid) }, ruleRef: 'CANON-MECHANICS 28.5.12-14' });

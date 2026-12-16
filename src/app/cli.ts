@@ -5,7 +5,7 @@ import { loadGameData } from '../data/loader.js';
 import { buildCoverageReport, formatCoverage } from '../data/coverage.js';
 import type { EffectsMode } from '../engine/effects/availability.js';
 import type { BattleConfig } from '../engine/model/battle.js';
-import type { SideSetupInput } from '../engine/model/types.js';
+import type { BattleMode, SideSetupInput } from '../engine/model/types.js';
 import { validatePreparation } from '../engine/legality/preparation.js';
 import { randomLegalPolicy } from '../engine/ai/random.js';
 import { RULE_GAPS } from '../engine/gaps.js';
@@ -54,17 +54,15 @@ function main(argv: string[]): number {
         console.error('Data/ contiene errores; ejecuta validate-data');
         return 1;
       }
-      const sc = JSON.parse(readFileSync(resolve(args[0] ?? ''), 'utf-8')) as { mode?: 'duel' | 'battle'; sides: [SideSetupInput, SideSetupInput]; seed?: number; config?: Partial<BattleConfig> };
-      let sides = sc.mode === 'battle'
-        ? sc.sides.map((s) => ({ ...s, battleMode: true })) as [SideSetupInput, SideSetupInput]
-        : sc.sides;
+      const sc = JSON.parse(readFileSync(resolve(args[0] ?? ''), 'utf-8')) as { mode?: BattleMode; sides: [SideSetupInput, SideSetupInput]; seed?: number; config?: Partial<BattleConfig> };
+      let sides = sc.sides;
       const seed = Number(flag(args, 'seed') ?? sc.seed ?? 1);
       const mode = flag(args, 'mode') as EffectsMode | undefined;
       const humanArg = flag(args, 'human');
       const human = [humanArg === '0' || humanArg === 'both', humanArg === '1' || humanArg === 'both'];
       sides = sides.map((s, idx) => {
         if (!human[idx]) return s;
-        if (s.battleMode) return s;
+        if (sc.mode === 'battle' || s.battleMode) return s;
         if (s.summoner.estamento !== 'adepto') return s;
         const rounds = askAdeptSustainRounds(s.summoner.name);
         return { ...s, summoner: { ...s.summoner, adeptSustain: { ...s.summoner.adeptSustain, maxRounds: rounds } } };
@@ -106,7 +104,7 @@ function main(argv: string[]): number {
       };
       try {
         const st = runBattle(data, sides, policies, {
-          seed,
+          seed, mode: sc.mode,
           config: { ...sc.config, ...(mode ? { effectsMode: mode } : {}) },
           controllers,
           onUpdate: json ? undefined : flush,

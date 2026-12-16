@@ -161,6 +161,11 @@ export function formatEvent(data: GameData, st: BattleState, e: BattleEvent): st
     case 'technique_end': return null;
     case 'defeat': return `  ${who} es derrotado`;
     case 'forced_replacement': return `  ${who} entra en ${e.targets?.[0]} (Reemplazo forzado)`;
+    case 'summoner_protected': return who + ' se protege con la posición ' + e.targets?.[0];
+    case 'protection_hit': return who + ' se interpone por ' + tgt;
+    case 'summoner_out': return `${who} queda fuera de combate a 1 PV. Sus criaturas pierden un 10 % de sus estadísticas.`;
+    case 'summoner_form': return `${who}: ${data.capabilities.get(String(d.form))?.name ?? 'forma humana'}`;
+    case 'summoner_collapse': return `${who} pierde la consciencia al caer su última criatura.`;
     case 'no_replacement': return `  ${e.targets?.[0]} queda vacia: no hay reservas`;
     case 'action_failed': return `${who}: la accion falla (${String(d.reason)})`;
     case 'status_damage': return `${who} pierde ${String(d.loss)} por ${String(d.status)} (${String(d.before)} -> ${String(d.after)})`;

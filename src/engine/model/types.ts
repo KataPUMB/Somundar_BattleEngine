@@ -1,4 +1,4 @@
-export const TYPE_IDS = ['fuego', 'agua', 'tierra', 'aire', 'rayo', 'planta', 'luz', 'oscuridad', 'mitico'] as const;
+export const TYPE_IDS = ['fuego', 'agua', 'tierra', 'aire', 'rayo', 'planta', 'luz', 'oscuridad', 'mitico', 'hielo'] as const;
 export type TypeId = (typeof TYPE_IDS)[number];
 
 export const STAT_KEYS = ['hp', 'atk', 'matk', 'def', 'mdef', 'spe'] as const;
@@ -24,6 +24,9 @@ export interface AdeptSustain {
 }
 
 export interface Summoner {
+  baseStats?: StatBlock;
+  equippedTechniques?: string[];
+  activeForm?: string | null;
   id: string;
   name: string;
   estamento: Estamento;
@@ -98,6 +101,7 @@ export interface Preparation<C = BondedCreature> {
 export interface SideSetup<C = BondedCreature> {
   /** habilita combates masivos (modo batalla): permite desplegar todas las posiciones declaradas en initialDeployment */
   battleMode?: boolean;
+  deathMode?: boolean;
   summoner: Summoner;
   preparation: Preparation<C>;
   /** Vinculos no preparados, solo para comprobar 2.5 */
@@ -105,5 +109,7 @@ export interface SideSetup<C = BondedCreature> {
   /** ids de criaturas preparadas para las posiciones iniciales; null deja la posicion vacia */
   initialDeployment: (string | null)[];
 }
+
+export type BattleMode = 'normal' | 'duel' | 'battle' | 'death';
 
 export type SideSetupInput = SideSetup<BondedCreatureInput>;

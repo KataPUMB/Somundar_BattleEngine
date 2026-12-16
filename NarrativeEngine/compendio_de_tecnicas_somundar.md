@@ -1,4 +1,4 @@
-# Compendio de técnicas Somundar — revisión 13
+# Compendio de técnicas Somundar — revisión 16
 
 Este documento reorganiza el sistema de técnicas de Somundar sin convertir los tipos en repertorios automáticos. Una criatura sólo puede aprender las técnicas que su especie, anatomía, afinidad y desarrollo permitan. El objetivo del catálogo es que las técnicas compartidas proporcionen un lenguaje común al sistema mientras las técnicas especiales definan funciones de combate propias para cada especie.
 
@@ -3521,6 +3521,92 @@ Las técnicas se organizan por grado de despertar y se identifican mediante su c
 
 Los golpes corporales requieren contacto; las técnicas proyectadas, de área y de apoyo tienen el alcance que determine el registro del simulador. Las técnicas que alcanzan a todos los enemigos o aliados se aplican al conjunto de objetivos válidos dentro del alcance. Las curaciones se aplican a receptores viables. Cada técnica personal exige que su fuente conserve disponibilidad y se satisfagan sus condiciones particulares. Las técnicas independientes requieren la forma humana y su equipamiento, salvo cuando figuren expresamente en el repertorio de una transformación; las técnicas propias de una transformación requieren la forma exacta indicada y no se equipan por separado. Para la criatura fuente se aplican las reglas de CANON-MECHANICS > 38. La resolución de acciones, efectos y resultados corresponde al simulador de combate.
 
+### 0. Magia elemental básica (NV50)
+
+Al despertar NV50, cada una de las 71 líneas vinculables concede, además de su único poder menor propio, las técnicas elementales básicas de todos los tipos naturales de su forma final. Gelápagos y Vhalgrim conceden también Toque helador por su despertar especial de Corazón Glacial; ninguna otra criatura lo concede por equipar esa Manifestación. Los tres Primordiales quedan excluidos. Las básicas son técnicas compartidas de magia personal, no poderes menores propios adicionales; no se acumulan duplicados por disponer de varias fuentes del mismo tipo. Requieren al menos una fuente disponible de ese elemento, forma final, NV50 y Amplitud ≥250. Ocupan uno de los cuatro espacios humanos si se equipan, tienen Coste de Vínculo 0 y no amplían los repertorios cerrados de transformación. No modifican el tipo corporal ni el repertorio ordinario de las criaturas. Véase CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo > Magia elemental básica (NV50).
+
+Identidad de estas técnicas: familia magia elemental básica + elemento + nombre. No confundir con técnicas ordinarias homónimas. Todas tienen Precisión 100%, Prioridad +0, Coste de Vínculo 0, objetivo único y carecen de efectos secundarios adicionales. El PB de daño es 25 en todas las ofensivas. Toque sanador es la excepción curativa: potencia curativa 25 y PB de daño 0, de clase Estado como las demás técnicas de curación directa del compendio. El simulador resuelve la Vitalidad recuperada; la conversión exacta de potencia curativa 25 permanece pendiente (ISS-019). Zarza espinosa causa únicamente daño directo, sin Enraizado ni restricción de movimiento.
+
+#### Toque de fuego
+
+**Fuente:** Cualquier forma final vinculable de tipo natural Fuego. **Tipo:** Fuego. **Clase:** Mágica. **Despertar:** NV50.
+
+**Poder Base:** 25. **Precisión:** 100%. **Prioridad:** +0. **Objetivos:** Objetivo único (enemigo). **Coste de Vínculo:** 0.
+
+**Descripción de efectos:** Transmite calor ígneo por contacto directo al enemigo; daño mágico de Fuego.
+
+#### Toque sanador
+
+**Fuente:** Cualquier forma final vinculable de tipo natural Agua. **Tipo:** Agua. **Clase:** Estado. **Despertar:** NV50.
+
+**Poder Base:** 0. **Potencia curativa:** 25. **Precisión:** 100%. **Prioridad:** +0. **Objetivos:** Objetivo único (usuario o aliado). **Coste de Vínculo:** 0.
+
+**Descripción de efectos:** Aplica agua sanadora por contacto a sí mismo o a un aliado viable curando un 10% de su vida máxima.
+
+#### Zarza espinosa
+
+**Fuente:** Cualquier forma final vinculable de tipo natural Planta. **Tipo:** Planta. **Clase:** Mágica. **Despertar:** NV50.
+
+**Poder Base:** 25. **Precisión:** 100%. **Prioridad:** +0. **Objetivos:** Objetivo único (enemigo). **Coste de Vínculo:** 0.
+
+**Descripción de efectos:** Hace crecer malas hierbas y enredaderas espinosas alrededor del enemigo; las espinas se clavan y causan daño mágico de Planta, también al arrancarlas durante la resolución del impacto. Son fáciles de desprender y no inmovilizan al objetivo: no aplican Enraizado, no impiden el movimiento ni la Retirada y no causan daño persistente ni impactos adicionales.
+
+#### Puño de piedra
+
+**Fuente:** Cualquier forma final vinculable de tipo natural Tierra. **Tipo:** Tierra. **Clase:** Física. **Despertar:** NV50.
+
+**Poder Base:** 25. **Precisión:** 100%. **Prioridad:** +0. **Objetivos:** Objetivo único (enemigo). **Coste de Vínculo:** 0.
+
+**Descripción de efectos:** Envuelve el puño en piedra y golpea al enemigo mediante contacto; daño físico de Tierra.
+
+#### Cuchilla de aire
+
+**Fuente:** Cualquier forma final vinculable de tipo natural Aire. **Tipo:** Aire. **Clase:** Mágica. **Despertar:** NV50.
+
+**Poder Base:** 25. **Precisión:** 100%. **Prioridad:** +0. **Objetivos:** Objetivo único (enemigo). **Coste de Vínculo:** 0.
+
+**Descripción de efectos:** Proyecta una pequeña cuchilla de aire contra un enemigo; daño mágico de Aire.
+
+#### Toque eléctrico
+
+**Fuente:** Cualquier forma final vinculable de tipo natural Rayo. **Tipo:** Rayo. **Clase:** Mágica. **Despertar:** NV50.
+
+**Poder Base:** 25. **Precisión:** 100%. **Prioridad:** +0. **Objetivos:** Objetivo único (enemigo). **Coste de Vínculo:** 0.
+
+**Descripción de efectos:** Transmite una descarga eléctrica básica mediante contacto; daño mágico de Rayo.
+
+#### Saeta de luz
+
+**Fuente:** Cualquier forma final vinculable de tipo natural Luz. **Tipo:** Luz. **Clase:** Mágica. **Despertar:** NV50.
+
+**Poder Base:** 25. **Precisión:** 100%. **Prioridad:** +0. **Objetivos:** Objetivo único (enemigo). **Coste de Vínculo:** 0.
+
+**Descripción de efectos:** Proyecta una saeta de luz contra un enemigo; daño mágico de Luz.
+
+#### Saeta oscura
+
+**Fuente:** Cualquier forma final vinculable de tipo natural Oscuridad. **Tipo:** Oscuridad. **Clase:** Mágica. **Despertar:** NV50.
+
+**Poder Base:** 25. **Precisión:** 100%. **Prioridad:** +0. **Objetivos:** Objetivo único (enemigo). **Coste de Vínculo:** 0.
+
+**Descripción de efectos:** Proyecta una saeta de oscuridad contra un enemigo; daño mágico de Oscuridad.
+
+#### Proyectil arcano
+
+**Fuente:** Cualquier forma final vinculable de tipo natural Mítico. **Tipo:** Mítico. **Clase:** Mágica. **Despertar:** NV50.
+
+**Poder Base:** 25. **Precisión:** 100%. **Prioridad:** +0. **Objetivos:** Objetivo único (enemigo). **Coste de Vínculo:** 0.
+
+**Descripción de efectos:** Proyecta magia arcana inespecífica contra un enemigo; daño mágico de Mítico.
+
+#### Toque helador
+
+**Fuente:** Gelápagos o Vhalgrim. **Tipo:** Hielo. **Clase:** Mágica. **Despertar:** NV50.
+
+**Poder Base:** 25. **Precisión:** 100%. **Prioridad:** +0. **Objetivos:** Objetivo único (enemigo). **Coste de Vínculo:** 0.
+
+**Descripción de efectos:** Transmite frío glacial mediante contacto; daño mágico de Hielo, sin establecer Campo Helado.
+
 ### 1. Técnicas de NV50
 
 #### Arco de descarga
@@ -3547,7 +3633,7 @@ Los golpes corporales requieren contacto; las técnicas proyectadas, de área y 
 
 **Descripción de efectos:** Genera niebla alrededor del objetivo; baja su Precisión un 25% durante sus próximos 3 turnos. Una aplicación activa por objetivo.
 
-#### Toque eléctrico
+#### Pulso eléctrico
 
 **Fuente:** Fulguilla. **Tipo:** Rayo. **Clase:** Mágica. **Despertar:** NV50.
 
@@ -3602,14 +3688,6 @@ Los golpes corporales requieren contacto; las técnicas proyectadas, de área y 
 **Poder Base:** 60. **Precisión:** 100%. **Prioridad:** +0. **Objetivos:** Objetivo único (enemigo). **Coste de Vínculo:** 0.
 
 **Descripción de efectos:** Impulso magnético dirigido que causa daño. Si el objetivo porta un arma externa ferromagnética, la separa de su cuerpo. Las técnicas equipadas y objetos integrados conservan su disponibilidad.
-
-#### Adherencia eléctrica
-
-**Fuente:** Bramentor. **Tipo:** Rayo. **Clase:** Estado. **Despertar:** NV50.
-
-**Poder Base:** 0. **Precisión:** 100%. **Prioridad:** +1. **Objetivos:** Objetivo único (usuario). **Coste de Vínculo:** 0.
-
-**Descripción de efectos:** Durante los próximos 3 turnos permite aferrarse a una superficie firme, incluso vertical, y resistir desplazamientos físicos involuntarios mientras conserve contacto. El daño y los Intercambios forzados siguen sus reglas ordinarias.
 
 #### Cepo de raíces
 
@@ -4267,9 +4345,9 @@ Los golpes corporales requieren contacto; las técnicas proyectadas, de área y 
 
 **Requisito del Invocador:** Encarnación vegetal (Mairahda) activa.
 
-**Poder Base:** 0. **Precisión:** 100%. **Prioridad:** +1. **Objetivos:** Objetivo único (usuario). **Coste de Vínculo:** 0.
+**Poder Base:** 0. **Precisión:** 100%. **Prioridad:** +2. **Objetivos:** Objetivo único (usuario). **Coste de Vínculo:** 0.
 
-**Descripción de efectos:** Se desplaza mediante raíces que lo arrastran o proyectan hacia un punto libre visible. Requiere suelo penetrable o vegetación viable y trayectoria físicamente accesible. Puede deslizar su materia vegetal entre raíces conectadas.
+**Descripción de efectos:** Hace crecer rápidamente numerosas raíces que lo arrastran o proyectan hacia un punto libre visible. Requiere suelo penetrable o vegetación viable y trayectoria físicamente accesible. Puede deslizar su materia vegetal entre raíces conectadas. Durante la ronda de activación, desde que se resuelve la técnica, el usuario realiza una Esquiva con 100% de probabilidad de éxito.
 
 #### Corteza reforzada
 

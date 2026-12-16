@@ -28,6 +28,7 @@ export interface Op {
 }
 
 export interface Condition {
+  directSunlight?: boolean;
   techniqueType?: string[];
   techniqueClass?: ('physical' | 'magical' | 'status')[];
   subjectTypes?: string[];
@@ -36,6 +37,9 @@ export interface Condition {
   targetHasStatus?: string[];
   targetHpBelowPct?: number;
   targetHasNotActed?: boolean;
+  targetFaster?: boolean;
+  targetSpeedReduced?: boolean;
+  targetWithdrawalBlocked?: boolean;
   targetHasPositiveStage?: boolean;
   targetHasNegativeStage?: boolean;
   targetMissedLastDamaging?: boolean;
@@ -70,7 +74,7 @@ export interface Condition {
 export const CONDITION_KEYS: readonly (keyof Condition)[] = [
   'techniqueType', 'techniqueClass', 'subjectTypes', 'subjectNotTypes', 'targetHasAnyStatus', 'targetHasStatus',
   'targetHpBelowPct', 'targetHasNotActed', 'targetHasPositiveStage', 'targetHasNegativeStage', 'targetMissedLastDamaging',
-  'targetDeclaredStatusTechnique', 'targetHasMark', 'userHasMark', 'userFirstTurnSinceEntry', 'userHpBelowPct',
+  'directSunlight', 'targetFaster', 'targetSpeedReduced', 'targetWithdrawalBlocked', 'targetDeclaredStatusTechnique', 'targetHasMark', 'userHasMark', 'userFirstTurnSinceEntry', 'userHpBelowPct',
   'userHpAtLeastPct', 'userDamagedThisRound', 'userDealtDamageLastRound', 'environmentIs', 'environmentIsNot', 'choice', 'minHitsOnTarget',
   'techniquePhase', 'subjectHasStatus', 'subjectCharging', 'subjectCanTransfigure', 'techniqueCategory', 'techniqueTypeNotOwn',
   'techniqueHasAdditionalEffects', 'techniqueFirstUseEver', 'techniqueCharged', 'userUsedAllTechniques', 'userEquipMaxCostAtMost',

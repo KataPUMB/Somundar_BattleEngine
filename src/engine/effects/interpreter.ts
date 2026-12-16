@@ -74,6 +74,7 @@ export function runEffects(ctx: EngineCtx, effects: Effect[], trigger: Trigger, 
     for (const e of effects) {
       if (e.trigger !== trigger || !evalCondition(ctx, e.condition, s)) continue;
       for (const target of resolveTargets(ctx, e, s)) {
+        if (target.personal && trigger === 'on_entry' && s.sourceKind === 'manifestation') continue;
         if (e.targetFilter && !evalCondition(ctx, e.targetFilter, { ...s, subject: target })) continue;
         for (const o of e.ops) if (runOp(ctx, o, e, target, s)) result.failed = true;
       }
@@ -113,6 +114,13 @@ function runOp(ctx: EngineCtx, o: Op, e: Effect, target: Combatant, s: RunScope)
     }
     case 'setEnvironment': {
       const m = ctx.data.manifestations.get(s.source);
+      if (o.id === 'campo_magnetico' || o.id === 'campo_helado') {
+        const previous = ctx.st.environment?.id ?? null;
+        ctx.st.environment = { kind: 'field', id: o.id, sourceUid: s.subject.uid, sinceRound: ctx.st.round,
+          expiresAfterRound: ctx.st.round + 3 };
+        emit(ctx.st, { ...base, type: 'environment_set', data: { environment: o.id, kind: 'field', replaced: previous } });
+        return false;
+      }
       if (!m?.environmentKind) return false;
       const previous = ctx.st.environment?.id ?? null;
       ctx.st.environment = { kind: m.environmentKind, id: m.id, sourceUid: s.subject.uid, sinceRound: ctx.st.round };
@@ -122,9 +130,9 @@ function runOp(ctx: EngineCtx, o: Op, e: Effect, target: Combatant, s: RunScope)
     case 'clearEnvironment': {
       const env = ctx.st.environment;
       const m = env ? ctx.data.manifestations.get(env.id) : undefined;
-      if (!env || !m) return false;
+      if (!env) return false;
       if (o.kind && env.kind !== o.kind) return false;
-      if (o.element && m.element !== o.element) return false;
+      if (o.element && m?.element !== o.element) return false;
       ctx.st.environment = null;
       emit(ctx.st, { ...base, targets: [], type: 'environment_cleared', data: { environment: env.id, source: s.source } });
       return false;
@@ -188,7 +196,8 @@ function runOp(ctx: EngineCtx, o: Op, e: Effect, target: Combatant, s: RunScope)
       return false;
     }
     case 'heal': {
-      const baseAmount = typeof o.pctOfDamage === 'number' ? ((s.damageDealt ?? 0) * o.pctOfDamage) / 100 : (target.maxHp * Number(o.pct)) / 100;
+      const baseAmount = typeof o.healingPower === 'number' ? o.healingPower * (ctx.st.config.hpPerHealingPower ?? 1)
+        : typeof o.pctOfDamage === 'number' ? ((s.damageDealt ?? 0) * o.pctOfDamage) / 100 : (target.maxHp * Number(o.pct)) / 100;
       heal(ctx, target, baseAmount, s.source, s.cause, s.partial && target === s.subject, s.healer ?? s.subject, s.fromZero && target === s.subject);
       return false;
     }
@@ -228,6 +237,7 @@ function runOp(ctx: EngineCtx, o: Op, e: Effect, target: Combatant, s: RunScope)
     }
     case 'mark': {
       if (target.location !== 'field' || !chanceOk()) return false;
+      if (o.noRefresh && target.marks.some(m => m.source === s.source && m.kind === o.kind)) return false;
       const params: Record<string, unknown> = {};
       for (const [k, v] of Object.entries(o)) if (!MARK_META.has(k)) params[k] = v;
       params.byUid = s.subject.uid;

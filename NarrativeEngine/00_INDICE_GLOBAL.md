@@ -1,7 +1,7 @@
 # Índice global de Somundar
 
 SOURCE_ID: GLOBAL-INDEX
-REVISION: 17
+REVISION: 20
 FECHA_ACTUALIZACION: 2026-12-16
 FECHA: 2026-12-16
 RESPONSABILIDAD: único mapa global de recuperación
@@ -17,7 +17,7 @@ SOURCE_ID identifica una responsabilidad estable. Un contenedor puede reunir var
 
 | Recurso | Estado vigente | Qué permite y qué no |
 |---|---|---|
-| Ocho fuentes de contenido vigentes | Cuerpos disponibles; parámetros nuevos pendientes según ISS-016. CANON-NOVELS r15, CANON-WORLD r10, CANON-CREATURES y CANON-TECHNIQUES r14; CANON-SOLMER r2, CANON-MECHANICS r12 y CANON-MANIFESTATIONS r6; STYLE-GUIDE íntegra r1 | Consultar normas, fichas, hitos documentados y estilo, con periodo y estado de cada sección. |
+| Ocho fuentes de contenido vigentes | Cuerpos disponibles; parámetros nuevos pendientes según ISS-016. CANON-NOVELS r15, CANON-WORLD r11, CANON-CREATURES y CANON-TECHNIQUES r17; CANON-SOLMER r2, CANON-MECHANICS r13 y CANON-MANIFESTATIONS r6; STYLE-GUIDE íntegra r1 | Consultar normas, fichas, hitos documentados y estilo, con periodo y estado de cada sección. |
 | CANON-NOVELS | Dossier unificado presente, revisión activa r14 | Consultar su reconstrucción y conocimiento de autor; no reemplaza la evidencia narrativa ni acredita que hayamos leído los manuscritos. |
 | NOVEL-DESPERTAR / NOVEL-VALERIO / NOVEL-UNIVERSIDAD | Referenciados por el dossier, cuerpos ausentes | No hay pasajes íntegros que puedan recuperarse de ellos en esta entrega. |
 | CONTINUITY-INDEX | SIN_INDEXAR en narrativa; controles de autor incorporados | No contiene escenas verificadas. Sí localiza el secreto de filiación, la planificación aprobada de IV y los controles de Etienne y Chronoboros, con su procedencia explícita. |
@@ -35,15 +35,15 @@ Si una consulta se resuelve con el dossier, responde atribuyendo «según CANON-
 | EDITORIAL-PROCEDURES | Modos de tarea, alcance y mantenimiento | EDITORIAL-HANDBOOK | Usar sólo el procedimiento pertinente. |
 | SOURCE-MANIFEST | Identidad, revisión, procedencia y relaciones | EDITORIAL-HANDBOOK | Registro de fuentes, incluidas ausencias e históricos. |
 | SOURCE-ISSUES | Conflictos, límites y sustituciones detectadas | EDITORIAL-HANDBOOK | Registro inicial, ampliable; no auditoría exhaustiva. |
-| CANON-DECISIONS | Decisiones explícitas, alcance y aplicación | EDITORIAL-HANDBOOK | DEC-001 a DEC-024 documentadas; incluye promoción, Etienne, Corona Azur, Chronoboros, Gelápagos y DEC-017. |
+| CANON-DECISIONS | Decisiones explícitas, alcance y aplicación | EDITORIAL-HANDBOOK | DEC-001 a DEC-027 documentadas; incluye promoción, Etienne, Corona Azur, Chronoboros, Gelápagos y DEC-017. |
 | CONTINUITY-STANDARD | Estructura y evidencia de índices narrativos | EDITORIAL-HANDBOOK | Para indexar, interpretar o reparar registros. |
 | INDEXING-PROMPT | Encargo reutilizable de indexación | EDITORIAL-HANDBOOK | Ejecutar por petición; no es una tarea automática al leerlo. |
 | CANON-WORLD | Mundo, culturas, metafísica, materiales y relaciones regionales | WORLD-CORPUS; «Somundar» | Marco general; restricciones y vacíos explícitos. |
 | CANON-SOLMER | Geografía, instituciones, política, economía y cultura imperial | WORLD-CORPUS; «Imperio de Solmer» | Presente declarado de novela II. |
 | CANON-NOVELS | Personajes, profesores, secretos e hitos reconstruidos | CHARACTER-CORPUS; tres partes originales | I–III; estados históricos y cierre III; planes IV–VIII separados por rótulos. |
-| CANON-CREATURES | Especies, anatomía, estadísticas, formas y aprendizaje | CREATURE-CORPUS; 182 fichas numeradas (r14) | No demuestra aprendizaje o estado de cada individuo. |
+| CANON-CREATURES | Especies, anatomía, estadísticas, formas y aprendizaje | CREATURE-CORPUS; 182 fichas numeradas (r17) | No demuestra aprendizaje o estado de cada individuo. |
 | CANON-MECHANICS | Regla general de invocación, progresión y resolución | SYSTEM-CORPUS; «Mecánicas de invocación de Somundar» | Prevalencia mecánica declarada. |
-| CANON-TECHNIQUES | Parámetros, efectos, condiciones y excepciones de técnicas | SYSTEM-CORPUS; «Compendio de técnicas Somundar — revisión 12» | Repertorio; no acceso universal por compartir elemento. |
+| CANON-TECHNIQUES | Parámetros, efectos, condiciones y excepciones de técnicas | SYSTEM-CORPUS; «Compendio de técnicas Somundar — revisión 15» | Repertorio; no acceso universal por compartir elemento. |
 | CANON-MANIFESTATIONS | Repertorio, efectos, acceso, equipamiento y transmisión | SYSTEM-CORPUS; «Manifestaciones del Vínculo…» | Existencia no implica conocimiento humano. |
 | NOVEL-* | Texto íntegro aceptado y hechos narrados | NARRATIVE-CORPUS | Inicialmente ausente; consulta su registro antes de atribuirle un pasaje. |
 | CONTINUITY-INDEX | Localización de escenas, estados y dependencias | CONTINUITY-INDEX | Cobertura narrativa SIN_INDEXAR; controles de autor separados en 4.1, 5.1, 9.1, 11 y 12. |
@@ -283,6 +283,14 @@ Las posiciones anteriores se conservan sólo como historia de sus entregas. Para
 | Gremorak, Umbral de la Guarida; Umbrafen, Mundo de las Sombras; Fényrax, Renacimiento | CANON-MECHANICS > 38; CANON-CREATURES > especie; CANON-NOVELS > Etienne para su caso particular |
 | Corazón Glacial | CANON-MANIFESTATIONS > Corazón Glacial; independiente de formas personales de Gelápagos y Vhalgrim |
 
-71 líneas vinculables, 179 criaturas y tres Primordiales excluidos. 123 técnicas de acción, 31 técnicas de transformación y ocho pasivas; el bestiario y las 182 posiciones de exclusivas conservan el orden DEC-019. No deducir equipamiento o conocimiento individual por el catálogo. ISS-017 resuelta mediante DEC-022. Cuatro espacios humanos, formas menores sin tipo (T=1 defensivo), progresión lineal de Amplitud y bonificaciones explícitas de las 31 transformaciones; CANON-MECHANICS > 38.4, 38.6 y 38.7. Amra: Bala del vacío, Manto de oscuridad y Salto del vacío; consultar ficha y técnicas.
+71 líneas vinculables, 179 criaturas y tres Primordiales excluidos. 122 técnicas propias de acción más diez entradas de magia básica (Zarza espinosa definitiva; conversión curativa de Agua pendiente según ISS-019), 31 técnicas de transformación y ocho pasivas; el bestiario y las 182 posiciones de exclusivas conservan el orden DEC-019. No deducir equipamiento o conocimiento individual por el catálogo. ISS-017 resuelta mediante DEC-022. Cuatro espacios humanos, formas menores sin tipo (T=1 defensivo), progresión lineal de Amplitud y bonificaciones explícitas de las 31 transformaciones; CANON-MECHANICS > 38.4, 38.6 y 38.7. Amra: Bala del vacío, Manto de oscuridad y Salto del vacío; consultar ficha y técnicas.
 
-DEC-024: las 18 formas completas tienen exactamente tres especializaciones definitivas. ISS-018 resuelta. Consultar CANON-CREATURES r14 y CANON-TECHNIQUES r14 para los seis porcentajes de cada transformación; CANON-MECHANICS r12 > 38.7 para su aplicación.
+DEC-024: las 18 formas completas tienen exactamente tres especializaciones definitivas. ISS-018 resuelta. Consultar CANON-CREATURES r15 y CANON-TECHNIQUES r15 para los seis porcentajes de cada transformación; CANON-MECHANICS r13 > 38.7 para su aplicación.
+
+## Actualización DEC-025 — poderes menores de Bramentor y Litófis (histórica; Bramentor sustituido por DEC-026)
+
+Bramentor: Adherencia eléctrica (facultad narrativa) y Choque eléctrico (NV50, Mágica, Rayo, 55 PB). Litófis: Paso mural (NV50, Tierra, narrativa) sustituye la facultad anterior de unión de superficies minerales. Consultar CANON-CREATURES r15 > fichas 58 y 76 y CANON-TECHNIQUES r15 > Técnicas de Capacidad del Vínculo > NV50 > Choque eléctrico. Los demás repertorios no cambian.
+
+## Actualización DEC-026 — magia elemental básica y ajustes
+
+CANON-MECHANICS r13 > 38.1 y 38.4; CANON-TECHNIQUES r17 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50); CANON-CREATURES r17 > Capacidades del Vínculo de cada forma final. Las 71 líneas conceden básicas de todos sus tipos naturales, Gelápagos y Vhalgrim además Hielo. Bramentor conserva únicamente Adherencia eléctrica como poder propio; Fulguilla: Pulso eléctrico; Mairahda: Impulso de raíces con Esquiva 100%. Litófis: Paso mural narrativo intacto. DEC-027 confirma Zarza espinosa (Mágica, PB25, sin Enraizado), Toque sanador (Estado, potencia curativa 25) y el acceso por tipo de DEC-026. Sólo queda pendiente la conversión de potencia curativa a Vitalidad (ISS-019). No deducir equipamiento ni uso individual.

@@ -1,0 +1,33 @@
+{
+  "manifestations": {
+    "corazon_glacial": { "effects": [], "note": "La sustitución defensiva Agua → Hielo se resuelve en combatTypes mientras la Manifestación está activa." }
+  },
+  "techniques": {
+    "seda_umbria": {"effects": []},
+    "trama_quebradiza": {"effects": [{"trigger": "on_hit", "target": "target", "ops": [{"op": "applyStatus", "status": "agrietado"}]}]},
+    "telarana_de_ruina": {"effects": [{"trigger": "on_hit", "target": "target", "ops": [{"op": "applyStatus", "status": "agrietado"}, {"op": "stage", "stat": "spe", "n": -2}]}]},
+    "garra_paralizante": {"effects": [{"trigger": "on_hit", "target": "target", "ops": [{"op": "applyStatus", "status": "paralizado", "chance": 30}], "flags": {"isSecondaryEffect": true, "perHit": false}}]},
+    "mordisco_radicular": {"effects": [{"trigger": "on_hit", "target": "target", "ops": [{"op": "applyStatus", "status": "paralizado", "chance": 30}, {"op": "applyStatus", "status": "enraizado", "chance": 30}], "flags": {"isSecondaryEffect": true, "perHit": false}}]},
+    "puno_de_marea": {"effects": []},
+    "estallido_termico": {"effects": [{"trigger": "on_hit", "target": "target", "ops": [{"op": "applyStatus", "status": "quemado", "chance": 25}], "flags": {"isSecondaryEffect": true, "perHit": false}}]},
+    "doble_ruptura": {"effects": [{"trigger": "on_hit", "target": "target", "ops": [{"op": "applyStatus", "status": "quemado", "chance": 25}], "flags": {"isSecondaryEffect": true, "perHit": true}}]},
+    "electroestimulacion": {"effects": [{"trigger": "on_hit", "target": "self", "ops": [{"op": "stage", "stat": "atk", "n": 2}]}], "targetSide": "self"},
+    "placaje_electrico": {"effects": [{"trigger": "on_hit", "target": "target", "ops": [{"op": "applyStatus", "status": "paralizado", "chance": 30}], "flags": {"isSecondaryEffect": true, "perHit": false}}]},
+    "martillazo_en_picado": {"effects": [{"trigger": "after_use", "target": "self", "ops": [{"op": "setEnvironment", "id": "campo_magnetico"}]}]},
+    "salva_cristalina": {"effects": []},
+    "cataclismo_glacial": {"effects": [{"trigger": "after_use", "target": "self", "ops": [{"op": "setEnvironment", "id": "campo_helado"}]}]},
+    "tentaculos_umbrios": {"effects": [{"trigger": "on_hit", "target": "target", "ops": [{"op": "mark", "kind": "outgoing_accuracy", "pct": -25, "uses": 1, "damageOnly": true, "expires": "exit"}]}]},
+    "latigo_de_hielo": {"effects": [{"trigger": "on_hit", "target": "target", "ops": [{"op": "stage", "stat": "spe", "n": -1, "chance": 30}], "flags": {"isSecondaryEffect": true}}]},
+    "prision_de_hielo": {"effects": [{"trigger": "on_hit", "target": "target", "ops": [{"op": "mark", "kind": "no_withdraw", "voluntary": true, "noRefresh": true, "expires": {"rounds": 2, "fromNext": true}}]}, {"trigger": "after_use", "target": "self", "ops": [{"op": "setEnvironment", "id": "campo_helado"}]}]},
+    "remolino_de_plumas": {"effects": [{"trigger": "on_hit", "target": "target", "ops": [{"op": "mark", "kind": "no_withdraw", "voluntary": true, "noRefresh": true, "expires": {"rounds": 1, "fromNext": true}}]}]},
+    "salva_de_plumas": {"effects": [{"trigger": "passive", "target": "self", "ops": [{"op": "modifyDamage", "pct": 50}], "condition": {"targetWithdrawalBlocked": true}}]},
+    "ciclon_envolvente": {"effects": [{"trigger": "on_hit", "target": "target", "ops": [{"op": "mark", "kind": "no_withdraw", "voluntary": true, "noRefresh": true, "expires": {"rounds": 2, "fromNext": true}}]}]},
+    "atraccion_magnetica": {"effects": [{"trigger": "on_hit", "target": "target", "ops": [{"op": "stage", "stat": "spe", "n": -1}], "condition": {"targetFaster": true}}]},
+    "canon_de_induccion": {"effects": [{"trigger": "passive", "target": "self", "ops": [{"op": "modifyDamage", "pct": 50}], "condition": {"targetSpeedReduced": true}}]},
+    "pulso_magnetico": {"effects": [{"trigger": "after_use", "target": "self", "ops": [{"op": "setEnvironment", "id": "campo_magnetico"}]}]},
+    "aguijon_drenante": {"effects": [{"trigger": "after_damage", "target": "self", "ops": [{"op": "drain", "pct": 50}]}]},
+    "devorar_el_tiempo": {"effects": [{"trigger": "on_hit", "target": "target", "ops": [{"op": "flinch"}], "condition": {"targetHasNotActed": true}}, {"trigger": "after_damage", "target": "self", "ops": [{"op": "drain", "pct": 50}]}]},
+    "cristal_del_tiempo": {"targetSide": "self", "effects": [{"trigger": "on_hit", "target": "self", "ops": [{"op": "mark", "kind": "tag", "expires": "end_of_round"}]}]},
+    "gelarion_boveda_cristalina": {"targetSide": "self", "effects": [{"trigger": "on_hit", "target": "self", "ops": [{"op": "mark", "kind": "tag", "expires": "end_of_round"}]}]}
+  }
+}

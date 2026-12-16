@@ -1,7 +1,7 @@
 import type { StatKey, StatusId, TypeId } from '../engine/model/types.js';
 import type { Condition, Effect } from '../engine/effects/dsl.js';
 
-export type TechniqueCategory = 'anatomical' | 'elemental' | 'no_element' | 'special';
+export type TechniqueCategory = 'anatomical' | 'elemental' | 'no_element' | 'special' | 'bond';
 export type TechniqueClass = 'physical' | 'magical' | 'status';
 export type Targeting = 'single' | 'multi' | 'all';
 
@@ -156,7 +156,19 @@ export interface Manifestation extends ManifestationData {
   overrideSource: string | null;
 }
 
+interface BondEntry { id: string; name: string; sourceSpecies: string | null; sourceSpeciesList?: string[]; healingPower?: number; level: number }
+export type BondCapability = BondEntry & (
+  | { kind: 'form'; bonuses: Record<StatKey, number>; types: TypeId[]; repertoire: string[] }
+  | { kind: 'passive' }
+  | ({ kind: 'technique'; requiresForm: boolean; targetRules: Pick<TechniqueOverride, 'targetSet' | 'targetSide'> } & TechniqueData)
+);
+
+export function hasBondSource(cap: BondCapability, speciesId: string): boolean {
+  return cap.sourceSpecies === speciesId || !!cap.sourceSpeciesList?.includes(speciesId);
+}
+
 export interface GameData {
+  capabilities: Map<string, BondCapability>;
   techniques: Map<string, Technique>;
   manifestations: Map<string, Manifestation>;
   types: TypesData;

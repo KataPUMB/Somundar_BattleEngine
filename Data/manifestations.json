@@ -3,7 +3,7 @@
     "generatedFrom": "NarrativeEngine/05_SISTEMA_DE_INVOCACION.md",
     "revision": "r2",
     "source": "CANON-MANIFESTATIONS",
-    "count": 138,
+    "count": 139,
     "note": "text es autoritativo; mechanics es extraccion asistida"
   },
   "manifestations": [
@@ -27,7 +27,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 6850
+        "line": 9277
       }
     },
     {
@@ -52,7 +52,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 6855
+        "line": 9282
       }
     },
     {
@@ -73,7 +73,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 6862
+        "line": 9289
       }
     },
     {
@@ -100,7 +100,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 6867
+        "line": 9294
       }
     },
     {
@@ -122,7 +122,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 6872
+        "line": 9299
       }
     },
     {
@@ -149,7 +149,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 6884
+        "line": 9311
       }
     },
     {
@@ -170,7 +170,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 6890
+        "line": 9317
       }
     },
     {
@@ -193,7 +193,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 6900
+        "line": 9327
       }
     },
     {
@@ -216,7 +216,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 6905
+        "line": 9332
       }
     },
     {
@@ -243,7 +243,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 6912
+        "line": 9339
       }
     },
     {
@@ -264,7 +264,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 6929
+        "line": 9356
       }
     },
     {
@@ -285,7 +285,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 6936
+        "line": 9363
       }
     },
     {
@@ -304,7 +304,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 6941
+        "line": 9368
       }
     },
     {
@@ -323,7 +323,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 6946
+        "line": 9373
       }
     },
     {
@@ -342,7 +342,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 6951
+        "line": 9378
       }
     },
     {
@@ -363,7 +363,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 6958
+        "line": 9385
       }
     },
     {
@@ -386,7 +386,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 6966
+        "line": 9393
       }
     },
     {
@@ -413,7 +413,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 6972
+        "line": 9399
       }
     },
     {
@@ -433,7 +433,56 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 6980
+        "line": 9407
+      }
+    },
+    {
+      "id": "corazon_glacial",
+      "name": "Corazón Glacial",
+      "element": "agua",
+      "rarity": "muy_rara",
+      "label": "Pasiva · Transformación elemental · Ofensiva / defensiva",
+      "trigger": "passive",
+      "environmentKind": null,
+      "effect": [
+        "Mientras el portador permanezca completamente materializado y esta Manifestación se encuentre activa:",
+        "- Su tipo Agua se sustituye por el tipo Hielo.",
+        "- Conserva su segundo tipo, si lo posee.",
+        "- Todas sus técnicas conservan su tipo propio, incluidas las técnicas de Hielo.",
+        "La transformación modifica las relaciones elementales del portador y conserva su inmunidad a Saturado, pero no altera sus estadísticas base, anatomía, Nivel de Vínculo ni categoría de poder.",
+        "Una criatura Agua pasa a ser Hielo.",
+        "Una criatura Agua/Luz pasa a ser Hielo/Luz.",
+        "Una criatura Agua/Oscuro pasa a ser Hielo/Oscuro.",
+        "La transformación permite seguir utilizando las técnicas de Agua que el portador haya aprendido previamente.",
+        "La compatibilidad de las Manifestaciones equipadas se comprueba utilizando los tipos naturales de la criatura. Por tanto, Corazón Glacial no provoca su propia desactivación ni impide el funcionamiento de otras Manifestaciones de Agua compatibles con la especie.",
+        "Cuando el portador realiza una Salida o esta Manifestación queda desactivada, recupera inmediatamente su tipo natural.",
+        "Una Materialización parcial no activa Corazón Glacial.",
+        "Descubrimiento: Corazón Glacial se despierta necesariamente cuando un invocador completa junto a Gelarion la Apoteosis Refugio cristalino, alcanzando la forma Gelápagos, o completa junto a Vhalok la Apoteosis Conservar para siempre, alcanzando Vhalgrim.",
+        "Este despertar constituye una excepción específica a las reglas ordinarias de despertar por Nivel de Vínculo. El invocador adquiere el conocimiento de la Manifestación, pero debe equiparla conforme a las reglas habituales para poder utilizarla. Si ya conoce Corazón Glacial, conserva un único patrón en su repertorio.",
+        "Una vez aprendida, puede equiparse en otras criaturas compatibles de Agua, respetando las limitaciones de equipamiento único.",
+        "#### Hielo — tipo derivado",
+        "Hielo representa una especialización de la afinidad de Agua. Las criaturas glaciales pertenecen naturalmente a Agua y adquieren Hielo como tipo defensivo mediante Corazón Glacial. Las técnicas glaciales tienen tipo Hielo por su propia naturaleza y utilizan sus relaciones elementales en cualquier usuario capaz de aprenderlas. Sus efectos son independientes de Corazón Glacial.",
+        "| Tipo | Atacando con Hielo | Defendiendo como Hielo |",
+        "|---|---:|---:|",
+        "| Fuego | ×0,5 | ×2 |",
+        "| Agua | ×2 | ×0,5 |",
+        "| Tierra | ×1 | ×2 |",
+        "| Aire | ×1 | ×1 |",
+        "| Rayo | ×1 | ×0,5 |",
+        "| Planta | ×2 | ×0,5 |",
+        "| Luz | ×1 | ×0,5 |",
+        "| Oscuridad | ×1 | ×1 |",
+        "| Mítico | ×1 | ×1 |",
+        "| Hielo | ×0,5 | ×0,5 |",
+        "Hielo carece de Problema de estado elemental propio y es inmune a Saturado, igual que Agua. La congelación física de superficies, estructuras y materiales forma parte de las técnicas glaciales, pero no constituye automáticamente un Problema de estado aplicado a una criatura.",
+        "Rareza: Súper rara (categoría Muy rara de la clasificación general)."
+      ],
+      "text": "Mientras el portador permanezca completamente materializado y esta Manifestación se encuentre activa: - Su tipo Agua se sustituye por el tipo Hielo. - Conserva su segundo tipo, si lo posee. - Todas sus técnicas conservan su tipo propio, incluidas las técnicas de Hielo. La transformación modifica las relaciones elementales del portador y conserva su inmunidad a Saturado, pero no altera sus estadísticas base, anatomía, Nivel de Vínculo ni categoría de poder. Una criatura Agua pasa a ser Hielo. Una criatura Agua/Luz pasa a ser Hielo/Luz. Una criatura Agua/Oscuro pasa a ser Hielo/Oscuro. La transformación permite seguir utilizando las técnicas de Agua que el portador haya aprendido previamente. La compatibilidad de las Manifestaciones equipadas se comprueba utilizando los tipos naturales de la criatura. Por tanto, Corazón Glacial no provoca su propia desactivación ni impide el funcionamiento de otras Manifestaciones de Agua compatibles con la especie. Cuando el portador realiza una Salida o esta Manifestación queda desactivada, recupera inmediatamente su tipo natural. Una Materialización parcial no activa Corazón Glacial. Descubrimiento: Corazón Glacial se despierta necesariamente cuando un invocador completa junto a Gelarion la Apoteosis Refugio cristalino, alcanzando la forma Gelápagos, o completa junto a Vhalok la Apoteosis Conservar para siempre, alcanzando Vhalgrim. Este despertar constituye una excepción específica a las reglas ordinarias de despertar por Nivel de Vínculo. El invocador adquiere el conocimiento de la Manifestación, pero debe equiparla conforme a las reglas habituales para poder utilizarla. Si ya conoce Corazón Glacial, conserva un único patrón en su repertorio. Una vez aprendida, puede equiparse en otras criaturas compatibles de Agua, respetando las limitaciones de equipamiento único. #### Hielo — tipo derivado Hielo representa una especialización de la afinidad de Agua. Las criaturas glaciales pertenecen naturalmente a Agua y adquieren Hielo como tipo defensivo mediante Corazón Glacial. Las técnicas glaciales tienen tipo Hielo por su propia naturaleza y utilizan sus relaciones elementales en cualquier usuario capaz de aprenderlas. Sus efectos son independientes de Corazón Glacial. | Tipo | Atacando con Hielo | Defendiendo como Hielo | |---|---:|---:| | Fuego | ×0,5 | ×2 | | Agua | ×2 | ×0,5 | | Tierra | ×1 | ×2 | | Aire | ×1 | ×1 | | Rayo | ×1 | ×0,5 | | Planta | ×2 | ×0,5 | | Luz | ×1 | ×0,5 | | Oscuridad | ×1 | ×1 | | Mítico | ×1 | ×1 | | Hielo | ×0,5 | ×0,5 | Hielo carece de Problema de estado elemental propio y es inmune a Saturado, igual que Agua. La congelación física de superficies, estructuras y materiales forma parte de las técnicas glaciales, pero no constituye automáticamente un Problema de estado aplicado a una criatura. Rareza: Súper rara (categoría Muy rara de la clasificación general).",
+      "mechanics": {},
+      "notes": [],
+      "source": {
+        "id": "CANON-MANIFESTATIONS",
+        "line": 9414
       }
     },
     {
@@ -460,7 +509,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 6989
+        "line": 9468
       }
     },
     {
@@ -479,7 +528,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7006
+        "line": 9517
       }
     },
     {
@@ -500,7 +549,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7013
+        "line": 9524
       }
     },
     {
@@ -519,7 +568,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7018
+        "line": 9529
       }
     },
     {
@@ -538,7 +587,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7025
+        "line": 9536
       }
     },
     {
@@ -557,7 +606,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7030
+        "line": 9541
       }
     },
     {
@@ -577,7 +626,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7035
+        "line": 9546
       }
     },
     {
@@ -596,7 +645,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7043
+        "line": 9554
       }
     },
     {
@@ -617,7 +666,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7048
+        "line": 9559
       }
     },
     {
@@ -637,7 +686,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7056
+        "line": 9567
       }
     },
     {
@@ -665,7 +714,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7065
+        "line": 9576
       }
     },
     {
@@ -686,7 +735,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7082
+        "line": 9593
       }
     },
     {
@@ -707,7 +756,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7089
+        "line": 9600
       }
     },
     {
@@ -726,7 +775,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7094
+        "line": 9605
       }
     },
     {
@@ -745,7 +794,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7099
+        "line": 9610
       }
     },
     {
@@ -768,7 +817,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7106
+        "line": 9617
       }
     },
     {
@@ -791,7 +840,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7112
+        "line": 9623
       }
     },
     {
@@ -810,7 +859,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7117
+        "line": 9628
       }
     },
     {
@@ -840,7 +889,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7124
+        "line": 9635
       }
     },
     {
@@ -864,7 +913,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7134
+        "line": 9645
       }
     },
     {
@@ -885,7 +934,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7146
+        "line": 9657
       }
     },
     {
@@ -910,7 +959,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7162
+        "line": 9673
       }
     },
     {
@@ -933,7 +982,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7167
+        "line": 9678
       }
     },
     {
@@ -954,7 +1003,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7174
+        "line": 9685
       }
     },
     {
@@ -981,7 +1030,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7179
+        "line": 9690
       }
     },
     {
@@ -1000,7 +1049,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7184
+        "line": 9695
       }
     },
     {
@@ -1019,7 +1068,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7189
+        "line": 9700
       }
     },
     {
@@ -1038,7 +1087,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7196
+        "line": 9707
       }
     },
     {
@@ -1057,7 +1106,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7201
+        "line": 9712
       }
     },
     {
@@ -1080,7 +1129,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7208
+        "line": 9719
       }
     },
     {
@@ -1101,7 +1150,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7215
+        "line": 9726
       }
     },
     {
@@ -1126,7 +1175,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7231
+        "line": 9742
       }
     },
     {
@@ -1149,7 +1198,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7236
+        "line": 9747
       }
     },
     {
@@ -1170,7 +1219,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7243
+        "line": 9754
       }
     },
     {
@@ -1191,7 +1240,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7248
+        "line": 9759
       }
     },
     {
@@ -1212,7 +1261,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7255
+        "line": 9766
       }
     },
     {
@@ -1235,7 +1284,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7263
+        "line": 9774
       }
     },
     {
@@ -1254,7 +1303,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7268
+        "line": 9779
       }
     },
     {
@@ -1277,7 +1326,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7275
+        "line": 9786
       }
     },
     {
@@ -1307,7 +1356,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7280
+        "line": 9791
       }
     },
     {
@@ -1328,7 +1377,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7292
+        "line": 9803
       }
     },
     {
@@ -1353,7 +1402,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7308
+        "line": 9819
       }
     },
     {
@@ -1376,7 +1425,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7313
+        "line": 9824
       }
     },
     {
@@ -1397,7 +1446,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7320
+        "line": 9831
       }
     },
     {
@@ -1424,7 +1473,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7325
+        "line": 9836
       }
     },
     {
@@ -1443,7 +1492,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7330
+        "line": 9841
       }
     },
     {
@@ -1462,7 +1511,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7335
+        "line": 9846
       }
     },
     {
@@ -1483,7 +1532,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7342
+        "line": 9853
       }
     },
     {
@@ -1506,7 +1555,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7352
+        "line": 9863
       }
     },
     {
@@ -1525,7 +1574,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7357
+        "line": 9868
       }
     },
     {
@@ -1547,7 +1596,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7364
+        "line": 9875
       }
     },
     {
@@ -1570,7 +1619,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7383
+        "line": 9894
       }
     },
     {
@@ -1591,7 +1640,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7390
+        "line": 9901
       }
     },
     {
@@ -1610,7 +1659,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7395
+        "line": 9906
       }
     },
     {
@@ -1629,7 +1678,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7400
+        "line": 9911
       }
     },
     {
@@ -1652,7 +1701,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7407
+        "line": 9918
       }
     },
     {
@@ -1676,7 +1725,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7413
+        "line": 9924
       }
     },
     {
@@ -1695,7 +1744,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7419
+        "line": 9930
       }
     },
     {
@@ -1714,7 +1763,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7424
+        "line": 9935
       }
     },
     {
@@ -1733,7 +1782,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7431
+        "line": 9942
       }
     },
     {
@@ -1756,7 +1805,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7438
+        "line": 9949
       }
     },
     {
@@ -1779,7 +1828,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7464
+        "line": 9975
       }
     },
     {
@@ -1804,7 +1853,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7471
+        "line": 9982
       }
     },
     {
@@ -1825,7 +1874,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7478
+        "line": 9989
       }
     },
     {
@@ -1847,7 +1896,7 @@
       ],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7487
+        "line": 9998
       }
     },
     {
@@ -1876,7 +1925,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7496
+        "line": 10007
       }
     },
     {
@@ -1899,7 +1948,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7505
+        "line": 10016
       }
     },
     {
@@ -1933,7 +1982,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7510
+        "line": 10021
       }
     },
     {
@@ -1952,7 +2001,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7522
+        "line": 10033
       }
     },
     {
@@ -1971,7 +2020,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7527
+        "line": 10038
       }
     },
     {
@@ -2000,7 +2049,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7534
+        "line": 10045
       }
     },
     {
@@ -2023,7 +2072,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7581
+        "line": 10092
       }
     },
     {
@@ -2046,7 +2095,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7585
+        "line": 10096
       }
     },
     {
@@ -2069,7 +2118,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7589
+        "line": 10100
       }
     },
     {
@@ -2092,7 +2141,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7593
+        "line": 10104
       }
     },
     {
@@ -2115,7 +2164,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7597
+        "line": 10108
       }
     },
     {
@@ -2138,7 +2187,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7601
+        "line": 10112
       }
     },
     {
@@ -2161,7 +2210,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7605
+        "line": 10116
       }
     },
     {
@@ -2184,7 +2233,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7609
+        "line": 10120
       }
     },
     {
@@ -2204,7 +2253,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7613
+        "line": 10124
       }
     },
     {
@@ -2224,7 +2273,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7620
+        "line": 10131
       }
     },
     {
@@ -2245,7 +2294,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7627
+        "line": 10138
       }
     },
     {
@@ -2265,7 +2314,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7635
+        "line": 10146
       }
     },
     {
@@ -2285,7 +2334,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7642
+        "line": 10153
       }
     },
     {
@@ -2305,7 +2354,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7649
+        "line": 10160
       }
     },
     {
@@ -2325,7 +2374,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7656
+        "line": 10167
       }
     },
     {
@@ -2346,7 +2395,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7663
+        "line": 10174
       }
     },
     {
@@ -2365,7 +2414,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7668
+        "line": 10179
       }
     },
     {
@@ -2388,7 +2437,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7677
+        "line": 10188
       }
     },
     {
@@ -2407,7 +2456,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7681
+        "line": 10192
       }
     },
     {
@@ -2426,7 +2475,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7686
+        "line": 10197
       }
     },
     {
@@ -2447,7 +2496,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7691
+        "line": 10202
       }
     },
     {
@@ -2466,7 +2515,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7699
+        "line": 10210
       }
     },
     {
@@ -2485,7 +2534,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7704
+        "line": 10215
       }
     },
     {
@@ -2506,7 +2555,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7709
+        "line": 10220
       }
     },
     {
@@ -2527,7 +2576,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7714
+        "line": 10225
       }
     },
     {
@@ -2548,7 +2597,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7719
+        "line": 10230
       }
     },
     {
@@ -2567,7 +2616,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7724
+        "line": 10235
       }
     },
     {
@@ -2586,7 +2635,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7729
+        "line": 10240
       }
     },
     {
@@ -2605,7 +2654,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7734
+        "line": 10245
       }
     },
     {
@@ -2624,7 +2673,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7739
+        "line": 10250
       }
     },
     {
@@ -2643,7 +2692,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7744
+        "line": 10255
       }
     },
     {
@@ -2662,7 +2711,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7749
+        "line": 10260
       }
     },
     {
@@ -2681,7 +2730,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7754
+        "line": 10265
       }
     },
     {
@@ -2700,7 +2749,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7759
+        "line": 10270
       }
     },
     {
@@ -2719,7 +2768,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7764
+        "line": 10275
       }
     },
     {
@@ -2738,7 +2787,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7769
+        "line": 10280
       }
     },
     {
@@ -2757,7 +2806,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7774
+        "line": 10285
       }
     },
     {
@@ -2776,7 +2825,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7779
+        "line": 10290
       }
     },
     {
@@ -2795,7 +2844,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7784
+        "line": 10295
       }
     },
     {
@@ -2814,7 +2863,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7789
+        "line": 10300
       }
     },
     {
@@ -2833,7 +2882,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7794
+        "line": 10305
       }
     },
     {
@@ -2852,7 +2901,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7799
+        "line": 10310
       }
     },
     {
@@ -2871,7 +2920,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7804
+        "line": 10315
       }
     },
     {
@@ -2890,7 +2939,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7813
+        "line": 10324
       }
     },
     {
@@ -2915,7 +2964,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7818
+        "line": 10329
       }
     },
     {
@@ -2936,7 +2985,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7823
+        "line": 10334
       }
     },
     {
@@ -2955,7 +3004,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7828
+        "line": 10339
       }
     },
     {
@@ -2974,7 +3023,7 @@
       "notes": [],
       "source": {
         "id": "CANON-MANIFESTATIONS",
-        "line": 7833
+        "line": 10344
       }
     }
   ]

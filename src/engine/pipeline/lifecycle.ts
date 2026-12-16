@@ -79,7 +79,7 @@ export function materializeWithEntry(ctx: EngineCtx, c: Combatant, pos: Position
   emit(ctx.st, { type: 'entry_complete', actor: c.uid, targets: [pos.id], cause: ev, ruleRef: 'CANON-MECHANICS 10.7' });
 }
 
-export type ExitKind = 'withdraw' | 'defeat' | 'forced' | 'position_closed';
+export type ExitKind = 'withdraw' | 'defeat' | 'forced' | 'position_closed' | 'out';
 
 // CANON-MECHANICS 21.4 / 19.5: cualquier Salida borra etapas y pierde la carga; los estados persisten
 export function exitField(ctx: EngineCtx, c: Combatant, kind: ExitKind, cause?: number): number {
@@ -106,7 +106,7 @@ export function exitField(ctx: EngineCtx, c: Combatant, kind: ExitKind, cause?: 
   c.streak = null;
   c.positionId = null;
   if (c.colony) c.colony.materialized = 0;
-  c.location = kind === 'defeat' ? 'defeated' : 'intermedio';
+  c.location = kind === 'defeat' ? 'defeated' : kind === 'out' ? 'out' : 'intermedio';
   return emit(ctx.st, {
     type: kind === 'defeat' ? 'defeat' : 'exit',
     actor: c.uid,
@@ -120,7 +120,7 @@ export function exitField(ctx: EngineCtx, c: Combatant, kind: ExitKind, cause?: 
 // CANON-MECHANICS 16.6: no consume accion, no hereda la accion pendiente, activa Entradas
 export function forcedReplacement(ctx: EngineCtx, positionId: string, cause?: number): void {
   const pos = findPosition(ctx.st, positionId);
-  if (!pos || pos.occupantUid !== null) return;
+  if (!pos || pos.personal || pos.occupantUid !== null) return;
   const side = sideOf(ctx.st, pos.side);
   const candidates = side.combatants.filter(isViableReserve).map((c) => c.uid);
   if (candidates.length === 0) {
@@ -134,6 +134,7 @@ export function forcedReplacement(ctx: EngineCtx, positionId: string, cause?: nu
 }
 
 export function withdrawBlocker(c: Combatant, voluntary: boolean): string | null {
+  if (c.personal) return 'posición personal';
   if (voluntary) {
     const rooted = restrictionActive(c, 'no_voluntary_withdraw');
     if (rooted) return rooted;
@@ -145,7 +146,7 @@ export function withdrawBlocker(c: Combatant, voluntary: boolean): string | null
 // CANON-MECHANICS 16.5: el Intercambio producido por una tecnica se resuelve dentro de su cadena
 export function performSelfSwitch(ctx: EngineCtx, p: PendingSelfSwitch): void {
   const c = combatant(ctx.st, p.uid);
-  if (c.location !== 'field' || !c.positionId) return;
+  if (c.personal || c.location !== 'field' || !c.positionId) return;
   const pos = findPosition(ctx.st, c.positionId)!;
   const candidates = sideOf(ctx.st, c.side).combatants.filter(isViableReserve).map((x) => x.uid);
   const base = { actor: c.uid, targets: [pos.id], cause: p.cause, ruleRef: 'CANON-MECHANICS 16.5' };

@@ -1,3 +1,4 @@
+import { availableForms } from '../engine/pipeline/summoner.js';
 import { readSync } from 'node:fs';
 import type { GameData } from '../data/schema.js';
 import type { Action, BattleState, Declarations, SideIndex, TargetDecl } from '../engine/model/battle.js';
@@ -78,6 +79,8 @@ function describe(data: GameData, st: BattleState, positionId: string, o: Action
     }
     case 'switch': return `Intercambio -> ${own(a.incomingId)}`;
     case 'withdraw': return 'Retirada voluntaria: dejar la posicion temporal vacia';
+    case 'protect': return 'Protegerse con la criatura de ' + a.positionId;
+    case 'wait': return 'Esperar';
     case 'surrender': return 'Rendirse';
   }
 }
@@ -157,10 +160,19 @@ export function humanPolicy(data: GameData): Policy {
   return {
     roundStart(view, side) {
       const s = view.sides[side];
-      const colony = askColony(data, view as BattleState, side, false);
+      const colony: RoundStartDecision[] = askColony(data, view as BattleState, side, false);
+      if (s.combatants.some(c => c.personal && c.location === 'field')) {
+        const forms = availableForms(data, s);
+        if (forms.length) {
+          console.log('  1) Forma humana');
+          forms.forEach((f, i) => console.log('  ' + (i + 2) + ') ' + data.capabilities.get(f)!.name));
+          const n = ask('  Forma (0 = mantener):', forms.length + 1, true);
+          if (n) colony.push({ side, form: n === 1 ? null : forms[n - 2]! });
+        }
+      }
       const reserves = s.combatants.filter((c) => c.location === 'intermedio' && c.hp > 0);
-      const empty = s.positions.filter((p) => p.occupantUid === null);
-      const canOpen = s.summoner.simultaneity === 'adept_temporary' && s.positions.length < 2 && !s.adeptExhausted;
+      const empty = s.positions.filter((p) => !p.personal && p.occupantUid === null);
+      const canOpen = s.summoner.simultaneity === 'adept_temporary' && s.positions.filter(p => !p.personal).length < 2 && !s.adeptExhausted;
       if (reserves.length === 0 || (!canOpen && empty.length === 0)) return colony;
       printBoard(data, view as BattleState, side, `establecimiento de posiciones de la ronda ${view.round + 1}`);
       const where = canOpen ? 'abrir una segunda posicion temporal' : `ocupar ${empty[0]!.id}`;

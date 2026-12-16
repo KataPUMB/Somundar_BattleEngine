@@ -1,0 +1,97 @@
+{
+  "mode": "death",
+  "seed": 4,
+  "config": {
+    "effectsMode": "strict",
+    "maxRounds": 25
+  },
+  "sides": [
+    {
+      "summoner": {
+        "id": "invocador_0",
+        "name": "Invocador de Palmatagma",
+        "estamento": "arconte",
+        "amplitude": 400,
+        "baseStats": {
+          "hp": 60,
+          "atk": 20,
+          "matk": 20,
+          "mdef": 10,
+          "spe": 20,
+          "def": 10
+        },
+        "fortalezaCapacity": 60,
+        "fortalezaMaxPerStat": 25,
+        "simultaneity": "stable",
+        "partialMaterialization": false,
+        "manifestationRepertoire": [],
+        "equippedTechniques": [
+          "vinculo_palmatagma_forma_garras_de_topo"
+        ],
+        "activeForm": "vinculo_palmatagma_forma_garras_de_topo"
+      },
+      "preparation": {
+        "creatures": [
+          {
+            "id": "palmatagma",
+            "speciesId": "palmatagma",
+            "nv": 70,
+            "fortaleza": {},
+            "orientations": [],
+            "equippedManifestations": [],
+            "equippedTechniques": [
+              "vinculo_palmatagma_zarpazo_excavador"
+            ],
+            "persistentStatuses": []
+          }
+        ]
+      },
+      "initialDeployment": [
+        "palmatagma"
+      ]
+    },
+    {
+      "summoner": {
+        "id": "invocador_1",
+        "name": "Invocador de Cervolasto",
+        "estamento": "arconte",
+        "amplitude": 400,
+        "baseStats": {
+          "hp": 60,
+          "atk": 20,
+          "matk": 20,
+          "mdef": 10,
+          "spe": 20,
+          "def": 10
+        },
+        "fortalezaCapacity": 60,
+        "fortalezaMaxPerStat": 25,
+        "simultaneity": "stable",
+        "partialMaterialization": false,
+        "manifestationRepertoire": [],
+        "equippedTechniques": [
+          "vinculo_cervolasto_arco_de_descarga"
+        ]
+      },
+      "preparation": {
+        "creatures": [
+          {
+            "id": "cervolasto",
+            "speciesId": "cervolasto",
+            "nv": 70,
+            "fortaleza": {},
+            "orientations": [],
+            "equippedManifestations": [],
+            "equippedTechniques": [
+              "vinculo_cervolasto_arco_de_descarga"
+            ],
+            "persistentStatuses": []
+          }
+        ]
+      },
+      "initialDeployment": [
+        "cervolasto"
+      ]
+    }
+  ]
+}

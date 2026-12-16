@@ -39,6 +39,10 @@
     {
       "id": "mitico",
       "name": "Mítico"
+    },
+    {
+      "id": "hielo",
+      "name": "Hielo"
     }
   ],
   "effectiveness": {
@@ -51,7 +55,8 @@
       "planta": 2.0,
       "luz": 0.5,
       "oscuridad": 2.0,
-      "mitico": 0.5
+      "mitico": 0.5,
+      "hielo": 2.0
     },
     "agua": {
       "fuego": 2.0,
@@ -62,7 +67,8 @@
       "planta": 0.5,
       "luz": 1.0,
       "oscuridad": 1.0,
-      "mitico": 0.5
+      "mitico": 0.5,
+      "hielo": 0.5
     },
     "tierra": {
       "fuego": 2.0,
@@ -73,7 +79,8 @@
       "planta": 1.0,
       "luz": 1.0,
       "oscuridad": 1.0,
-      "mitico": 0.5
+      "mitico": 0.5,
+      "hielo": 2.0
     },
     "aire": {
       "fuego": 0.5,
@@ -84,7 +91,8 @@
       "planta": 2.0,
       "luz": 1.0,
       "oscuridad": 1.0,
-      "mitico": 0.5
+      "mitico": 0.5,
+      "hielo": 1.0
     },
     "rayo": {
       "fuego": 1.0,
@@ -95,7 +103,8 @@
       "planta": 0.5,
       "luz": 1.0,
       "oscuridad": 1.0,
-      "mitico": 1.0
+      "mitico": 1.0,
+      "hielo": 0.5
     },
     "planta": {
       "fuego": 0.5,
@@ -106,7 +115,8 @@
       "planta": 1.0,
       "luz": 1.0,
       "oscuridad": 1.0,
-      "mitico": 1.0
+      "mitico": 1.0,
+      "hielo": 0.5
     },
     "luz": {
       "fuego": 0.5,
@@ -117,7 +127,8 @@
       "planta": 0.5,
       "luz": 1.0,
       "oscuridad": 2.0,
-      "mitico": 2.0
+      "mitico": 2.0,
+      "hielo": 0.5
     },
     "oscuridad": {
       "fuego": 1.0,
@@ -128,7 +139,8 @@
       "planta": 1.0,
       "luz": 2.0,
       "oscuridad": 1.0,
-      "mitico": 2.0
+      "mitico": 2.0,
+      "hielo": 1.0
     },
     "mitico": {
       "fuego": 1.0,
@@ -139,12 +151,28 @@
       "planta": 1.0,
       "luz": 2.0,
       "oscuridad": 0.5,
-      "mitico": 2.0
+      "mitico": 2.0,
+      "hielo": 1.0
+    },
+    "hielo": {
+      "fuego": 0.5,
+      "agua": 2.0,
+      "tierra": 1.0,
+      "aire": 1.0,
+      "rayo": 1.0,
+      "planta": 2.0,
+      "luz": 1.0,
+      "oscuridad": 1.0,
+      "mitico": 1.0,
+      "hielo": 0.5
     }
   },
   "dualTypeRule": "multiply",
   "sameTypeBonus": false,
   "immunities": {
+    "hielo": [
+      "saturado"
+    ],
     "fuego": [
       "quemado"
     ],
@@ -182,6 +210,6 @@
   ],
   "source": {
     "id": "CANON-MECHANICS",
-    "line": 1854
+    "line": 1889
   }
 }

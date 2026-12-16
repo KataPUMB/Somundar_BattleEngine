@@ -1,32 +1,32 @@
 # Sistema de invocación, técnicas y Manifestaciones
 
 SOURCE_ID: SYSTEM-CORPUS
-REVISION: 14
+REVISION: 17
 FECHA_ACTUALIZACION: 2026-12-16
 TIPO: contenedor de fuentes completas con revisiones aceptadas del autor
 FUENTES: CANON-MECHANICS, CANON-TECHNIQUES, CANON-MANIFESTATIONS
 
-Tres especialistas con fronteras conservadas. CANON-MECHANICS rige la resolución general; los compendios describen efectos particulares y excepciones expresas. Para acceso se cruza CANON-CREATURES y el estado del individuo. Consultar ISS-004 sobre etapas negativas e ISS-013 sobre la Prioridad +6 y la referencia a Esquiva de Cristal del Tiempo (CANON-TECHNIQUES r14). No leer los tres catálogos enteros para una consulta local.
+Tres especialistas con fronteras conservadas. CANON-MECHANICS rige la resolución general; los compendios describen efectos particulares y excepciones expresas. Para acceso se cruza CANON-CREATURES y el estado del individuo. Consultar ISS-004 sobre etapas negativas e ISS-013 sobre la Prioridad +6 y la referencia a Esquiva de Cristal del Tiempo (CANON-TECHNIQUES r17). No leer los tres catálogos enteros para una consulta local.
 
-Los bloques entre INICIO_FUENTE y FIN_FUENTE contienen las fuentes completas. La importación r1 identifica su procedencia; REVISION_ACTIVA conserva las decisiones previas e incorpora DEC-015/016: CANON-MECHANICS r12, CANON-TECHNIQUES r14 y CANON-MANIFESTATIONS r6 (DEC-020), con el orden de DEC-019 preservado. La metadata y la navegación permanecen fuera del cuerpo de cada fuente. El contenido ajeno a esos cambios se conserva; la autoridad pertenece a cada especialista y a sus secciones.
+Los bloques entre INICIO_FUENTE y FIN_FUENTE contienen las fuentes completas. La importación r1 identifica su procedencia; REVISION_ACTIVA conserva las decisiones previas e incorpora DEC-015/016: CANON-MECHANICS r13, CANON-TECHNIQUES r17 y CANON-MANIFESTATIONS r6 (DEC-020), con el orden de DEC-019 preservado. La metadata y la navegación permanecen fuera del cuerpo de cada fuente. El contenido ajeno a esos cambios se conserva; la autoridad pertenece a cada especialista y a sus secciones.
 
 ## Fuente CANON-MECHANICS
 
 SOURCE_ID: CANON-MECHANICS
 REVISION_IMPORTACION: r1
-REVISION_ACTIVA: r12
-CAMBIOS_APLICADOS: DEC-001, DEC-003, DEC-006, DEC-015, DEC-016, DEC-017, DEC-018, DEC-019, DEC-020, DEC-021, DEC-022, DEC-023, DEC-024
+REVISION_ACTIVA: r13
+CAMBIOS_APLICADOS: DEC-001, DEC-003, DEC-006, DEC-015, DEC-016, DEC-017, DEC-018, DEC-019, DEC-020, DEC-021, DEC-022, DEC-023, DEC-024, DEC-026
 NOMBRE_FISICO_OBSERVADO: mecanicas_de_invocacion(2).md
 TIPO: Fuente normativa especializada
 AUTORIDAD: Referencia general de invocación, Vínculo, progresión y combate; declara precedencia mecánica
 ALCANCE: Reglas generales; aplicación según estado narrativo
-RELACION_DE_VERSION: Sin revisión interna numerada. Mantiene ejemplos y excepciones íntegros. Revisión activa r2: actualizada por decisiones explícitas del autor; véase CANON-DECISIONS. Actualización 14/12/2026 (DEC-015): excepción de despertar, compatibilidad, prioridades excepcionales, Hielo, Campo Helado y resolución de Bóveda cristalina. DEC-016: Inmunidad de Hielo a Saturado y resistencia ×0,5 a Agua. DEC-017: localizador de Gelarion actualizado a 127 y desambiguado respecto a la técnica homónima de Talifano (104); ninguna regla ni multiplicador modificado. Actualización DEC-018: nuevas criaturas, contrapartes y dependencias según nuevas_criaturas.md; propuestas pendientes en ISS-016. DEC-019: renumeración y localizadores actualizados; sin cambios de parámetros. DEC-020: integración de Capacidades del Vínculo (revisión 18). DEC-021: cuatro espacios humanos, ausencia de tipo en las formas menores y referencia de Amplitud según dominio. DEC-022: progresión lineal, perfiles explícitos y repertorio de Amra. DEC-023: tres especializaciones completas obligatorias, cuatro perfiles confirmados y ocho pendientes (ISS-018). DEC-024: cierre de ISS-018; 18 perfiles NV70 definitivos.
+RELACION_DE_VERSION: Sin revisión interna numerada. Mantiene ejemplos y excepciones íntegros. Revisión activa r2: actualizada por decisiones explícitas del autor; véase CANON-DECISIONS. Actualización 14/12/2026 (DEC-015): excepción de despertar, compatibilidad, prioridades excepcionales, Hielo, Campo Helado y resolución de Bóveda cristalina. DEC-016: Inmunidad de Hielo a Saturado y resistencia ×0,5 a Agua. DEC-017: localizador de Gelarion actualizado a 127 y desambiguado respecto a la técnica homónima de Talifano (104); ninguna regla ni multiplicador modificado. Actualización DEC-018: nuevas criaturas, contrapartes y dependencias según nuevas_criaturas.md; propuestas pendientes en ISS-016. DEC-019: renumeración y localizadores actualizados; sin cambios de parámetros. DEC-020: integración de Capacidades del Vínculo (revisión 18). DEC-021: cuatro espacios humanos, ausencia de tipo en las formas menores y referencia de Amplitud según dominio. DEC-022: progresión lineal, perfiles explícitos y repertorio de Amra. DEC-023: tres especializaciones completas obligatorias, cuatro perfiles confirmados y ocho pendientes (ISS-018). DEC-024: cierre de ISS-018; 18 perfiles NV70 definitivos. DEC-026: Magia elemental básica compartida, acceso por tipo y equipamiento.
 
 ### Navegación local de CANON-MECHANICS
 
-Índice de encabezados, no resumen ni segunda autoridad. Líneas relativas al cuerpo de esta fuente en su **revisión activa r12**, tomando como línea 1 el primer encabezado del cuerpo tras INICIO_FUENTE. No son líneas del contenedor. La importación r1 permanece como procedencia; los cambios aceptados se registran en CANON-DECISIONS.
+Índice de encabezados, no resumen ni segunda autoridad. Líneas relativas al cuerpo de esta fuente en su **revisión activa r13**, tomando como línea 1 el primer encabezado del cuerpo tras INICIO_FUENTE. No son líneas del contenedor. La importación r1 permanece como procedencia; los cambios aceptados se registran en CANON-DECISIONS.
 
-| Línea de la fuente r12 | Ruta / encabezado literal |
+| Línea de la fuente r13 | Ruta / encabezado literal |
 |---:|---|
 | 1 | Mecánicas de invocación de Somundar |
 | 3 | Mecánicas de invocación de Somundar > Propósito y criterio de uso |
@@ -265,16 +265,16 @@ RELACION_DE_VERSION: Sin revisión interna numerada. Mantiene ejemplos y excepci
 | 2427 | 37. Criterio narrativo > 37.1. Reconstrucción causal de una ronda > Principio de continuidad causal |
 | 2439 | 38. Capacidades del Vínculo (DEC-020) |
 | 2441 | 38. Capacidades del Vínculo (DEC-020) > 38.1. Naturaleza y grados de despertar |
-| 2457 | 38. Capacidades del Vínculo (DEC-020) > 38.2. Preparación y disponibilidad |
-| 2465 | 38. Capacidades del Vínculo (DEC-020) > 38.3. Desvinculado y naturaleza de las Capacidades del Vínculo |
-| 2473 | 38. Capacidades del Vínculo (DEC-020) > 38.4. Elementos y repertorios personales |
-| 2485 | 38. Capacidades del Vínculo (DEC-020) > 38.5. El Invocador combatiente |
-| 2499 | 38. Capacidades del Vínculo (DEC-020) > 38.6. Estadísticas humanas e Invocadores |
-| 2517 | 38. Capacidades del Vínculo (DEC-020) > 38.7. Transformaciones, estadísticas y Cuerpo elemental |
-| 2533 | 38. Capacidades del Vínculo (DEC-020) > 38.8. Esquiva mediante técnicas de Capacidad del Vínculo |
-| 2543 | 38. Capacidades del Vínculo (DEC-020) > 38.9. Protección del Invocador y Derrota total |
-| 2553 | 38. Capacidades del Vínculo (DEC-020) > 38.10. Autoridad del registro de combate y función narrativa |
-| 2561 | 38. Capacidades del Vínculo (DEC-020) > 38.11. Tránsito entre realidades |
+| 2459 | 38. Capacidades del Vínculo (DEC-020) > 38.2. Preparación y disponibilidad |
+| 2467 | 38. Capacidades del Vínculo (DEC-020) > 38.3. Desvinculado y naturaleza de las Capacidades del Vínculo |
+| 2475 | 38. Capacidades del Vínculo (DEC-020) > 38.4. Elementos y repertorios personales |
+| 2487 | 38. Capacidades del Vínculo (DEC-020) > 38.5. El Invocador combatiente |
+| 2501 | 38. Capacidades del Vínculo (DEC-020) > 38.6. Estadísticas humanas e Invocadores |
+| 2519 | 38. Capacidades del Vínculo (DEC-020) > 38.7. Transformaciones, estadísticas y Cuerpo elemental |
+| 2535 | 38. Capacidades del Vínculo (DEC-020) > 38.8. Esquiva mediante técnicas de Capacidad del Vínculo |
+| 2545 | 38. Capacidades del Vínculo (DEC-020) > 38.9. Protección del Invocador y Derrota total |
+| 2555 | 38. Capacidades del Vínculo (DEC-020) > 38.10. Autoridad del registro de combate y función narrativa |
+| 2563 | 38. Capacidades del Vínculo (DEC-020) > 38.11. Tránsito entre realidades |
 
 INICIO_FUENTE: CANON-MECHANICS
 
@@ -2724,7 +2724,7 @@ Una Capacidad del Vínculo es una facultad sobrenatural compartida por una criat
 
 El despertar exige una criatura en su última forma de Transfiguración y un Invocador con Amplitud igual o superior a 250. A partir de ese umbral común, la Profundidad del Vínculo determina tres grados acumulativos:
 
-- **NV50 — poder menor:** las 71 líneas conceden un poder menor, que puede consistir en una facultad narrativa, una técnica personal o una transformación menor que reúna ambas aplicaciones, según su ficha.
+- **NV50 — poder menor y magia elemental básica:** las 71 líneas conceden un único poder menor propio, que puede consistir en una facultad narrativa, una técnica personal o una transformación menor que reúna ambas aplicaciones, según su ficha.
 - **NV60 — poder mayor:** las 37 líneas de tres formas conceden un segundo poder. En las ocho líneas elementales excepcionales este poder es el Cuerpo elemental; en las otras líneas corresponde a la especialidad concreta de la criatura, que puede incluir una transformación media con su repertorio propio de una o dos técnicas y, cuando proceda, una facultad narrativa.
 - **NV70 — transformación:** las ocho líneas elementales excepcionales y las diez míticas conceden una transformación completa con su perfil de estadísticas y tres técnicas propias.
 
@@ -2733,6 +2733,8 @@ Cada grado se despierta al reunir sus condiciones; una forma final alcanzada tar
 Las técnicas y las propiedades de combate no progresan por sí mismas después de su despertar: se aplican con los valores definidos para ellas. La progresión consiste en abrir nuevos grados, y el desarrollo posterior de la Amplitud modifica las estadísticas personales según las reglas correspondientes. La aplicación narrativa de las facultades se define por el autor en cada personaje y situación.
 
 Los valores de Amplitud de referencia del Estamento son 250 para Invocador, 300 para Magíster y 400 de capacidad práctica para Arconte. El acceso a los grados depende de las condiciones anteriores; el Estamento describe el conjunto del dominio real de cada persona. Así, algunos Invocadores formados poseen magia menor, los Magísteres suelen disponer de repertorios más profundos y los Arcontes concentran las formas de poder más extraordinarias. El conocimiento detallado de las facultades circula principalmente entre especialistas, maestros y tradiciones locales. La población reconoce las proezas personales de grandes Invocadores y el alcance geopolítico de los Arcontes, tratados como asuntos de Estado.
+
+Al despertar NV50, cada una de las 71 líneas vinculables concede, además de su único poder menor propio, las técnicas elementales básicas de todos los tipos naturales de su forma final. Gelápagos y Vhalgrim conceden también Toque helador por su despertar especial de Corazón Glacial; ninguna otra criatura lo concede por equipar esa Manifestación. Los tres Primordiales quedan excluidos. Las básicas son técnicas compartidas de magia personal, no poderes menores propios adicionales; no se acumulan duplicados por disponer de varias fuentes del mismo tipo. Requieren al menos una fuente disponible de ese elemento, forma final, NV50 y Amplitud ≥250. Ocupan uno de los cuatro espacios humanos si se equipan, tienen Coste de Vínculo 0 y no amplían los repertorios cerrados de transformación. No modifican el tipo corporal ni el repertorio ordinario de las criaturas. Véase CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo > Magia elemental básica (NV50).
 
 ## 38.2. Preparación y disponibilidad
 
@@ -2848,594 +2850,604 @@ FIN_FUENTE: CANON-MECHANICS
 
 SOURCE_ID: CANON-TECHNIQUES
 REVISION_IMPORTACION: r1
-REVISION_ACTIVA: r14
-CAMBIOS_APLICADOS: DEC-001, DEC-006, DEC-010, DEC-014, DEC-015, DEC-016, DEC-017, DEC-018, DEC-019, DEC-020, DEC-021, DEC-022, DEC-023, DEC-024
+REVISION_ACTIVA: r17
+CAMBIOS_APLICADOS: DEC-001, DEC-006, DEC-010, DEC-014, DEC-015, DEC-016, DEC-017, DEC-018, DEC-019, DEC-020, DEC-021, DEC-022, DEC-023, DEC-024, DEC-025, DEC-026, DEC-027
 NOMBRE_FISICO_OBSERVADO: compendio_de_tecnicas_somundar(2).md
 TIPO: Fuente normativa especializada
 AUTORIDAD: Efectos, parámetros y excepciones de técnicas; reglas generales bajo CANON-MECHANICS
 ALCANCE: Repertorio completo del documento
-RELACION_DE_VERSION: Compendio revisión 3 aportado el 10/12/2026: se añaden las dos exclusivas de Chronoboros; se conserva el catálogo previo. Defensa Especial se normaliza a Defensa mágica; Prioridad +6 se conserva como valor particular, sin extender el sistema. ISS-013. Actualización 14/12/2026 (DEC-015): exclusivas 123–125, técnicas glaciales compartidas y Anular prioridad; revisión interna 4. DEC-016: Regla de inmunidad a Saturado; fichas y posiciones intactas. DEC-017: revisión interna 6, nuevas exclusivas 98–100 y renumeración de las anteriores 98–164 a 101–167; precisión descriptiva de Cataclismo glacial sin cambio de parámetros ni efectos. Actualización DEC-018: nuevas criaturas, contrapartes y dependencias según nuevas_criaturas.md; propuestas pendientes en ISS-016. DEC-019: renumeración y localizadores actualizados; sin cambios de parámetros. DEC-020: integración de Capacidades del Vínculo (revisión 18). DEC-021: cuatro espacios humanos, ausencia de tipo en las formas menores y referencia de Amplitud según dominio. DEC-022: progresión lineal, perfiles explícitos y repertorio de Amra. DEC-023: tres especializaciones completas obligatorias, cuatro perfiles confirmados y ocho pendientes (ISS-018). DEC-024: cierre de ISS-018; 18 perfiles NV70 definitivos.
+RELACION_DE_VERSION: Compendio revisión 3 aportado el 10/12/2026: se añaden las dos exclusivas de Chronoboros; se conserva el catálogo previo. Defensa Especial se normaliza a Defensa mágica; Prioridad +6 se conserva como valor particular, sin extender el sistema. ISS-013. Actualización 14/12/2026 (DEC-015): exclusivas 123–125, técnicas glaciales compartidas y Anular prioridad; revisión interna 4. DEC-016: Regla de inmunidad a Saturado; fichas y posiciones intactas. DEC-017: revisión interna 6, nuevas exclusivas 98–100 y renumeración de las anteriores 98–164 a 101–167; precisión descriptiva de Cataclismo glacial sin cambio de parámetros ni efectos. Actualización DEC-018: nuevas criaturas, contrapartes y dependencias según nuevas_criaturas.md; propuestas pendientes en ISS-016. DEC-019: renumeración y localizadores actualizados; sin cambios de parámetros. DEC-020: integración de Capacidades del Vínculo (revisión 18). DEC-021: cuatro espacios humanos, ausencia de tipo en las formas menores y referencia de Amplitud según dominio. DEC-022: progresión lineal, perfiles explícitos y repertorio de Amra. DEC-023: tres especializaciones completas obligatorias, cuatro perfiles confirmados y ocho pendientes (ISS-018). DEC-024: cierre de ISS-018; 18 perfiles NV70 definitivos. DEC-025: revisión de los poderes menores de Bramentor y Litófis. DEC-026: Catálogo básico NV50; Pulso eléctrico de Fulguilla; supresión de Choque eléctrico de Bramentor; Esquiva de Impulso de raíces. DEC-027: Zarza espinosa definitiva, Toque sanador de clase Estado y descripción de Impulso de raíces.
 NOMBRE_ACTUALIZACION_OBSERVADO: nuevas_criaturas.md
 
 ### Navegación local de CANON-TECHNIQUES
 
-Índice de encabezados del cuerpo íntegro en **revisión activa r14**. Línea 1 = primera línea de contenido del cuerpo tras INICIO_FUENTE (sin las líneas en blanco iniciales). No son líneas del contenedor. Los encabezados sólo localizan; consultar el pasaje original.
+Índice de encabezados del cuerpo íntegro en **revisión activa r17**. Línea 1 = primera línea de contenido del cuerpo tras INICIO_FUENTE (sin las líneas en blanco iniciales). No son líneas del contenedor. Los encabezados sólo localizan; consultar el pasaje original.
 
-| Línea de la fuente r14 | Ruta / encabezado literal |
+| Línea de la fuente r17 | Ruta / encabezado literal |
 |---:|---|
-| 1 | Compendio de técnicas Somundar — revisión 13 |
-| 5 | Compendio de técnicas Somundar — revisión 13 > Terminología |
-| 20 | Compendio de técnicas Somundar — revisión 13 > Reglas de uso |
-| 38 | Compendio de técnicas Somundar — revisión 13 > Coste de Vínculo y equipamiento |
-| 48 | Compendio de técnicas Somundar — revisión 13 > Principio de refinamiento elemental |
-| 54 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas |
-| 59 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Arañazo |
-| 68 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Picoteo frenético |
-| 77 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Ráfaga de zarpazos |
-| 86 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Golpe tentáculo |
-| 95 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Mordisco |
-| 104 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Picotazo |
-| 113 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Puñetazo |
-| 122 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Coletazo |
-| 131 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Embestida |
-| 140 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Golpe de ala |
-| 149 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Golpe de aleta |
-| 158 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Patada |
-| 167 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Colmillazo |
-| 176 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Cornada |
-| 185 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Desgarrar |
-| 194 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Impacto de caparazón |
-| 203 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Latigazo |
-| 212 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Pisotón |
-| 221 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Zarpazo |
-| 230 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Gancho ascendente |
-| 239 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Mordisco de presa |
-| 248 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Taladrar |
-| 257 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Aleta cortante |
-| 266 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Descenso aéreo |
-| 275 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Patadón |
-| 284 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Puño preciso |
-| 293 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Embestida pesada |
-| 302 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Garra perforante |
-| 311 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Impacto acorazado |
-| 320 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Cornada poderosa |
-| 329 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Garra brutal |
-| 338 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Mordida brutal |
-| 347 | Compendio de técnicas Somundar — revisión 13 > Técnicas anatómicas > Pisotón aplastante |
-| 356 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales |
-| 362 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Fuego |
-| 364 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Fuego > Prender |
-| 373 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Fuego > Llama |
-| 382 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Fuego > Proyectil ígneo |
-| 391 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Fuego > Proyectiles ígneos |
-| 400 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Fuego > Llamarada |
-| 409 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Fuego > Fauces en llamas |
-| 418 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Fuego > Martillo magmático |
-| 427 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Fuego > Paso de ceniza |
-| 436 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Fuego > Bomba de magma |
-| 445 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Fuego > Bola de fuego |
-| 454 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Fuego > Incinerar |
-| 463 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Fuego > Aliento de fuego |
-| 472 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Fuego > Envite ardiente |
-| 481 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Fuego > Conflagración |
-| 490 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Fuego > Aliento de dragón |
-| 499 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Agua |
-| 501 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Agua > Agua curativa |
-| 510 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Agua > Depurar |
-| 519 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Agua > Saturar |
-| 528 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Agua > Chorro |
-| 537 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Agua > Salva a presión |
-| 546 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Agua > Vapor abrasador |
-| 555 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Agua > Cola de agua |
-| 564 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Agua > Descarga de presión |
-| 573 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Agua > Gelifracción |
-| 582 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Agua > Cavitación |
-| 591 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Agua > Lanza de hielo |
-| 600 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Agua > Helar |
-| 609 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Agua > Impulso hidráulico |
-| 618 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Planta |
-| 620 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Planta > Presa de raíces |
-| 629 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Planta > Rebrotar |
-| 638 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Planta > Renovar |
-| 647 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Planta > Semilla acerada |
-| 656 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Planta > Lluvia de espinas |
-| 665 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Planta > Látigo de lianas |
-| 674 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Planta > Raíz de agarre |
-| 683 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Planta > Polen urticante |
-| 692 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Planta > Liana de retorno |
-| 701 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Planta > Maraña |
-| 710 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Planta > Drenar |
-| 719 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Planta > Fruto explosivo |
-| 728 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Planta > Martillo de raíces |
-| 737 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Planta > Lanza de espinas |
-| 746 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Planta > Tronco arrollador |
-| 755 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Planta > Florecer |
-| 764 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Tierra |
-| 766 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Tierra > Fractura |
-| 775 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Tierra > Esquirla de cuarzo |
-| 784 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Tierra > Salva de esquirlas |
-| 793 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Tierra > Embate de roca |
-| 802 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Tierra > Granalla mineral |
-| 811 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Tierra > Maza de basalto |
-| 820 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Tierra > Salto de arena |
-| 829 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Tierra > Jabalina de hierro |
-| 838 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Tierra > Bala de plata |
-| 847 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Tierra > Sacudida |
-| 856 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Tierra > Prensa tectónica |
-| 865 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Tierra > Avalancha |
-| 874 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Tierra > Terremoto |
-| 883 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Aire |
-| 885 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Aire > Desorientar |
-| 894 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Aire > Ráfaga |
-| 903 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Aire > Cortes de viento |
-| 912 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Aire > Onda sónica |
-| 921 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Aire > Corrientes cambiantes |
-| 930 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Aire > Turbulencia |
-| 939 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Aire > Hoja de viento |
-| 948 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Aire > Vendaval cortante |
-| 957 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Aire > Tornado |
-| 966 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Rayo |
-| 968 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Rayo > Calambre |
-| 977 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Rayo > Chispa |
-| 986 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Rayo > Cadena de chispas |
-| 995 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Rayo > Arco eléctrico |
-| 1004 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Rayo > Garra de tormenta |
-| 1013 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Rayo > Carga excesiva |
-| 1022 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Rayo > Salto de voltaje |
-| 1031 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Rayo > Relámpago |
-| 1040 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Rayo > Lanza de plasma |
-| 1049 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Rayo > Rayo |
-| 1058 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Luz |
-| 1060 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Luz > Corte espiritual |
-| 1069 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Luz > Purificar |
-| 1078 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Luz > Recomponer |
-| 1087 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Luz > Sacramento |
-| 1096 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Luz > Haz de luz |
-| 1105 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Luz > Salva radiante |
-| 1114 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Luz > Oleada sagrada |
-| 1123 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Luz > Envite radiante |
-| 1132 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Luz > Centelleo |
-| 1141 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Luz > Rayo purificador |
-| 1150 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Luz > Filo del alba |
-| 1159 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Luz > Orbe del alba |
-| 1168 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Luz > Lanza prismática |
-| 1177 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Luz > Columna sagrada |
-| 1186 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Oscuro |
-| 1188 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Oscuro > Corte de vínculo |
-| 1197 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Oscuro > Pacto de sangre |
-| 1206 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Oscuro > Saeta umbría |
-| 1215 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Oscuro > Absorber vida |
-| 1224 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Oscuro > Salva de saetas |
-| 1233 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Oscuro > Ectoplasma corrosivo |
-| 1242 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Oscuro > Desgarro maldito |
-| 1251 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Oscuro > Desvanecerse |
-| 1260 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Oscuro > Pisar la sombra |
-| 1269 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Oscuro > Drenar vida |
-| 1278 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Oscuro > Calavera maldita |
-| 1287 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Oscuro > Mal de ojo |
-| 1296 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Oscuro > Hueste espectral |
-| 1305 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Oscuro > Arremetida suicida |
-| 1314 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Mítico |
-| 1316 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Mítico > Proyectil arcano |
-| 1325 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Mítico > Pulso primordial |
-| 1334 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Mítico > Ruptura primordial |
-| 1343 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Mítico > Embate primordial |
-| 1352 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Mítico > Salva arcana |
-| 1361 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Mítico > Paso imposible |
-| 1370 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Mítico > Golpe soberano |
-| 1379 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Mítico > Impacto soberano |
-| 1388 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Mítico > Desborde mítico |
-| 1397 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Mítico > Fuerza titánica |
-| 1406 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Mítico > Fractura de esencia |
-| 1415 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Mítico > Retorno arcano |
-| 1424 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Mítico > Colisión primordial |
-| 1433 | Compendio de técnicas Somundar — revisión 13 > Técnicas elementales > Mítico > Ruptura absoluta |
-| 1442 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento |
-| 1446 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Aumentos de características |
-| 1448 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Aumentos de características > Ataque |
-| 1450 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Enfado |
-| 1459 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Afilar |
-| 1468 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Danza de combate |
-| 1477 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Danza de combate > Ataque mágico |
-| 1479 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Canalizar |
-| 1488 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Concentración intensa |
-| 1497 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Impulso mágico |
-| 1506 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Impulso mágico > Defensa |
-| 1508 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Endurecer |
-| 1517 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Fortificar |
-| 1526 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Postura firme |
-| 1535 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Postura firme > Defensa mágica |
-| 1537 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Resguardo |
-| 1546 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Mente firme |
-| 1555 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Mente firme > Velocidad |
-| 1557 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Acelerar |
-| 1566 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Aceleración |
-| 1575 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Reducciones de características |
-| 1577 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Reducciones de características > Ataque |
-| 1579 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Debilitar |
-| 1588 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Intimidar |
-| 1597 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Intimidar > Ataque mágico |
-| 1599 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Dispersar energía |
-| 1608 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Disrupción |
-| 1617 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Disrupción > Defensa |
-| 1619 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Romper guardia |
-| 1628 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Quebrar postura |
-| 1637 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Quebrar postura > Defensa mágica |
-| 1639 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Desconcentrar |
-| 1648 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Romper concentración |
-| 1657 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Romper concentración > Velocidad |
-| 1659 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Frenar |
-| 1668 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Desestabilizar |
-| 1677 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Control, protección y otras técnicas de Estado |
-| 1679 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Anular impulso |
-| 1688 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Anular prioridad |
-| 1699 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Barrera de fuerza |
-| 1710 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Consumir el vínculo |
-| 1719 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Estela |
-| 1730 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Velocidad invertida |
-| 1741 | Compendio de técnicas Somundar — revisión 13 > Técnicas sin elemento > Zona antimagia |
-| 1752 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales |
-| 1756 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 1. Brasal — Golpe candente |
-| 1765 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 2. Dracendra — Ariete dracónico |
-| 1774 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 3. Valdrakar — Fauces incandescentes |
-| 1783 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 4. Neril — Sentir la corriente |
-| 1792 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 5. Talassar — Chorro a reacción |
-| 1801 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 6. Maraviel — Marea inversa |
-| 1810 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 7. Velarc — Rocío de astas |
-| 1819 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 8. Varemar — Cornamenta viva |
-| 1828 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 9. Vercosalvi — Bosque andante |
-| 1837 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 10. Gorim — Puño de piedra |
-| 1846 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 11. Targor — Cuerpo monolítico |
-| 1855 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 12. Numegor — Desprendimiento |
-| 1864 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 13. Nimburu — Rebufo |
-| 1873 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 14. Nimbaro — Quiebro |
-| 1882 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 15. Nimburai — Nueve corrientes |
-| 1891 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 16. Zairu — Arranque |
-| 1900 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 17. Keraul — Arco serpentino |
-| 1909 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 18. Nerakous — Cielo conductor |
-| 1918 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 19. Nulem — Fogonazo |
-| 1927 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 20. Aureon — Guardia solar |
-| 1936 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 21. Archelia — Bajo mi amparo |
-| 1945 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 22. Umbrín — Rastro |
-| 1954 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 23. Noctargo — Caza de sombra |
-| 1963 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 24. Umbrafen — Caza espectral |
-| 1972 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 25. Broncian — Hollín ardiente |
-| 1981 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 26. Vetamur — Veta incandescente |
-| 1990 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 27. Bráscajo — Caparazón incandescente |
-| 1999 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 28. Cervolasto — Tenaza voltaica |
-| 2008 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 29. Cauzarzas — Espinas candentes |
-| 2017 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 30. Zarpiroza — Espinas de rebrote |
-| 2026 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 31. Florain — Lumbre ventral |
-| 2035 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 32. Solandra — Llama blanca |
-| 2044 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 33. Ascuil — Cola de brasa |
-| 2053 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 34. Aurascuil — Estela dorada |
-| 2062 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 35. Pantarin — Panzazo |
-| 2071 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 36. Darnalo — Salto sísmico |
-| 2080 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 37. Juncel — Impulso elástico |
-| 2089 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 38. Batrioma — Jardín dorsal |
-| 2098 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 39. Brumel — Campana de presión |
-| 2107 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 40. Belusamunda — Nube osmótica |
-| 2116 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 41. Linganui — Latigazo sinuoso |
-| 2125 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 42. Fulguilla — Abrazo voltaico |
-| 2134 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 43. Brotalí — Hocico de brotes |
-| 2143 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 44. Rizabal — Arado de raíces |
-| 2152 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 45. Camalín — Sesteo |
-| 2161 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 46. Camabara — Remanso |
-| 2170 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 47. Sonderir — Hoja trampa |
-| 2179 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 48. Nerponterre — Digestión |
-| 2188 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 49. Rolfel — Polen nutritivo |
-| 2197 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 50. Flarosol — Flor solar |
-| 2206 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 51. Estapel — Garra paralizante |
-| 2217 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 52. Raflegor — Mordisco radicular |
-| 2228 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 53. Zeropid — Rodar en placas |
-| 2237 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 54. Musgarma — Caparazón fértil |
-| 2246 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 55. Nipto — Socavar |
-| 2255 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 56. Palmatagma — Taladro al rojo |
-| 2264 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 57. Ofelito — Muda de pizarra |
-| 2273 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 58. Litófis — Muralla quebrada |
-| 2282 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 59. Zercual — Cristal opaco |
-| 2291 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 60. Luminax — Prisma de retorno |
-| 2300 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 61. Álverin — Rasante |
-| 2309 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 62. Torvalán — Estampido |
-| 2318 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 63. Lenipon — Polvillo de alas |
-| 2327 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 64. Verdálula — Siembra al vuelo |
-| 2336 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 65. Cirrín — Deshilado |
-| 2345 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 66. Zanolah — Instinto adoptado |
-| 2354 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 67. Curmin — Eco exacto |
-| 2363 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 68. Noctivelo — Silencio de alas |
-| 2372 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 69. Fulmus — Chisporroteo |
-| 2381 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 70. Centelox — Estela eléctrica |
-| 2390 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 71. Pardochis — Cornada estática |
-| 2399 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 72. Fulgurom — Cuerno mineral |
-| 2408 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 73. Zulpin — Pulso intermitente |
-| 2417 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 74. Valdoroi — Arco blanco |
-| 2426 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 75. Noxilo — Reflejo galvánico |
-| 2435 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 76. Bramentor — Apagón |
-| 2444 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 77. Lucilo — Salto de luz |
-| 2453 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 78. Heliacris — Rebote solar |
-| 2462 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 79. Irisela — Escamas prismáticas |
-| 2471 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 80. Halaria — Cinta de luz |
-| 2480 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 81. Pelnir — Señal de banco |
-| 2489 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 82. Zularem — Faro profundo |
-| 2498 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 83. Vitrel — Escama espejo |
-| 2507 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 84. Talifano — Bóveda cristalina |
-| 2516 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 85. Bural — Cabeza baja |
-| 2525 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 86. Leucauro — Carga cegadora |
-| 2534 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 87. Murrín — Mordida baja |
-| 2543 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 88. Palutra — Arrastre de corriente |
-| 2552 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 89. Velín — Borrar el contorno |
-| 2561 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 90. Lacumbra — Jirón cortante |
-| 2570 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 91. Calánima — Mueca |
-| 2579 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 92. Calignis — Boca del brasero |
-| 2588 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 93. Kairil — Puño de marea |
-| 2597 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 94. Kairomar — Estallido térmico |
-| 2606 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 95. Kairathor — Doble ruptura |
-| 2615 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 96. Lurigan — Disparo gular |
-| 2624 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 97. Pelaskos — Cañón gular |
-| 2633 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 98. Pelagón — Bombardeo hidráulico |
-| 2642 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 99. Dalgoni — Prenderse |
-| 2651 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 100. Copolusa — Polen anestésico |
-| 2660 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 101. Velaflora — Dispersión |
-| 2669 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 102. Nairen — Patada rasante |
-| 2678 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 103. Valeduno — Quiebro aéreo |
-| 2687 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 104. Brelatadire — Salto balístico |
-| 2696 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 105. Melín — Encajar |
-| 2705 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 106. Barramel — Carga excavadora |
-| 2714 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 107. Megalés — No ceder |
-| 2723 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 108. Eosmis — Compresión |
-| 2732 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 109. Brumarina — Lluvia propia |
-| 2741 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 110. Tempestral — Tormenta encarnada |
-| 2750 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 111. Fulgocerno — Embestida de chispa |
-| 2759 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 112. Voltacerno — Cuerno al rojo |
-| 2768 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 113. Brontocerno — Carga de tormenta |
-| 2777 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 114. Anjí — Electroestimulación |
-| 2788 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 115. Raján — Placaje eléctrico |
-| 2799 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 116. Bajrang — Martillazo en picado |
-| 2814 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 117. Cornelín — Cuerno sereno |
-| 2823 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 118. Unisylva — Savia luminosa |
-| 2832 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 119. Silvakeros — Lanza vital |
-| 2841 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 120. Néspira — Seda umbría |
-| 2850 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 121. Deinarach — Trama quebradiza |
-| 2859 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 122. Aracnoir — Telaraña de ruina |
-| 2868 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 123. Prunel — Brasa desprendida |
-| 2877 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 124. Ignar — Fuego guiado |
-| 2886 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 125. Riftari — Punto blanco |
-| 2895 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 126. Gútula — Ceder |
-| 2904 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 127. Náyara — Licuar |
-| 2913 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 128. Undaria — Forma de ola |
-| 2922 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 129. Talíade — Arraigo |
-| 2931 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 130. Dariad — Aguardar |
-| 2940 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 131. Mairahda — Momento justo |
-| 2949 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 132. Artelar — Aletazo de pala |
-| 2958 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 133. Litharra — Cuchillas cruzadas |
-| 2967 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 134. Tamegona — Marea mineral |
-| 2976 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 135. Filsin — Sin inercia |
-| 2985 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 136. Foceri — Retorno |
-| 2994 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 137. Anemarca — Cizalla |
-| 3003 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 138. Cistra — Salto estático |
-| 3012 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 139. Raigral — Púas cargadas |
-| 3021 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 140. Vajrakar — Asalto del rayo |
-| 3030 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 141. Aelio — Corona de motas |
-| 3039 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 142. Lefaries — Velo luminoso |
-| 3048 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 143. Parohim — Revelar |
-| 3057 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 144. Sargot — Aprovechar hueco |
-| 3066 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 145. Sedopan — Tu miedo |
-| 3075 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 146. Amra — Forma del miedo |
-| 3084 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 147. Pirarín — Pluma ígnea |
-| 3093 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 148. Faresban — Lágrimas de fénix |
-| 3102 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 149. Fényrax — Canto final |
-| 3111 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 150. Murlín — Pulso abisal |
-| 3120 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 151. Abisalia — Acecho |
-| 3129 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 152. Naugrima — Pavor abisal |
-| 3138 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 153. Gelarín — Salva cristalina |
-| 3147 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 154. Gelarion — Bóveda cristalina |
-| 3173 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 155. Gelápagos — Cataclismo glacial |
-| 3192 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 156. Vhal — Tentáculos umbríos |
-| 3203 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 157. Vhalok — Látigo de hielo |
-| 3214 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 158. Vhalgrim — Prisión de hielo |
-| 3227 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 159. Karún — Remolino de plumas |
-| 3238 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 160. Karasén — Salva de plumas |
-| 3249 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 161. Tenguro — Ciclón envolvente |
-| 3260 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 162. Mukiri — Atracción magnética |
-| 3271 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 163. Mukarón — Cañón de inducción |
-| 3282 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 164. Omukade — Pulso magnético |
-| 3295 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 165. Grotín — Mano larga |
-| 3304 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 166. Corvexan — Blindaje de despojos |
-| 3313 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 167. Gremorak — Saqueo |
-| 3322 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 168. Mícora — Infección |
-| 3331 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 169. Somícor — Regeneración micelial |
-| 3340 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 170. Holómicor — Horda |
-| 3349 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 171. Nilloh — Salto de hollín |
-| 3358 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 172. Cinthera — Asalto ahumado |
-| 3367 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 173. Manticorax — Aguijón drenante |
-| 3378 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 174. Telnice — Chispa fugaz |
-| 3387 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 175. Astrapí — Cruce relámpago |
-| 3396 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 176. Keraulí — Línea de relámpago |
-| 3405 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 177. Nirdih — Tres mordiscos |
-| 3414 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 178. Karydha — Regenerar cabezas |
-| 3423 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 179. Lernyra — Cerco de nueve |
-| 3432 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 180. Photerion |
-| 3434 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 180. Photerion > Revelación absoluta |
-| 3443 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 180. Photerion > Mediodía |
-| 3452 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 181. Skoterion |
-| 3454 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 181. Skoterion > Negación |
-| 3463 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 181. Skoterion > Colapso |
-| 3472 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 182. Chronoboros |
-| 3474 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 182. Chronoboros > Cristal del Tiempo |
-| 3483 | Compendio de técnicas Somundar — revisión 13 > Técnicas especiales > 182. Chronoboros > Devorar el tiempo |
-| 3494 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo |
-| 3498 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > Reglas del repertorio y palabras clave |
-| 3524 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 |
-| 3526 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Arco de descarga |
-| 3534 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Esfera luminosa |
-| 3542 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Manto de niebla |
-| 3550 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Toque eléctrico |
-| 3558 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Piel de roca |
-| 3566 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Estampido sónico |
-| 3574 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Sutura vegetal |
-| 3582 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Velo de invisibilidad |
-| 3590 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Sobreaceleración |
-| 3598 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Pulso magnético |
-| 3606 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Adherencia eléctrica |
-| 3614 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Cepo de raíces |
-| 3622 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Perfume hipnótico |
-| 3632 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Savia solar |
-| 3642 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Haz luminoso |
-| 3650 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Escudo prismático |
-| 3658 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Velo de silencio |
-| 3666 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Garras paralizantes |
-| 3676 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Reflejo ilusorio |
-| 3684 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Destello |
-| 3692 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Onda ígnea |
-| 3700 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Espejismo sensorial |
-| 3708 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Presión descendente |
-| 3716 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Descarga de tormenta |
-| 3724 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Absorción cinética |
-| 3732 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Presa flotante |
-| 3740 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Luz restauradora |
-| 3748 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Trampa de barro |
-| 3756 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Suelo quebradizo |
-| 3764 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Esquirlas de hielo |
-| 3772 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Cañón de agua |
-| 3780 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Telaraña |
-| 3788 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Impulso muscular |
-| 3796 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Lanza glacial |
-| 3804 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Propulsión ígnea |
-| 3812 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Agua sanadora |
-| 3820 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Paso aéreo |
-| 3828 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Instante dilatado |
-| 3836 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Paso Umbrío |
-| 3844 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Vigor dracónico |
-| 3852 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Rayo dirigido |
-| 3860 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Rugido de valor |
-| 3868 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Regeneración reptiliana |
-| 3876 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Impulso eléctrico |
-| 3884 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Prisión de espinas |
-| 3892 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Zarpazo excavador |
-| 3902 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Tensión muscular |
-| 3910 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 |
-| 3912 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Manto de borrasca |
-| 3920 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Rayo de plasma |
-| 3930 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Drenaje micelial |
-| 3940 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Polen parasitario |
-| 3950 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Corriente protectora |
-| 3958 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Raíz guardiana |
-| 3966 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Muralla mineral |
-| 3974 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Suspensión aérea |
-| 3982 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Pararrayos |
-| 3990 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Barrera luminosa |
-| 3998 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Aullido de la noche |
-| 4006 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Invocar lluvia |
-| 4014 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Hilos cortantes |
-| 4022 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Puño de cavitación |
-| 4032 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Puñetazo eléctrico |
-| 4042 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Zarpazo de fuego |
-| 4052 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Cúpula de hielo |
-| 4062 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Prisión glacial |
-| 4072 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Plumas cortantes |
-| 4082 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Descarga eléctrica |
-| 4092 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Rayo de Brontocerno |
-| 4102 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Aguijón drenante |
-| 4112 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 |
-| 4114 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Impulso de fuego |
-| 4124 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Lanza de fuego |
-| 4134 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Manto de llamas |
-| 4144 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Látigo de agua |
-| 4154 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Reflujo |
-| 4164 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Corriente envolvente |
-| 4174 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Deslizamiento terrestre |
-| 4184 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Coraza mineral |
-| 4194 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Salva de roca |
-| 4204 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Cuchilla de viento |
-| 4214 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Quiebro de viento |
-| 4224 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Viento a favor |
-| 4234 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Respuesta nerviosa |
-| 4244 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Percepción acelerada |
-| 4254 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Arco conductor |
-| 4264 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Impulso de raíces |
-| 4274 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Corteza reforzada |
-| 4284 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Bosque de espinas |
-| 4294 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Teletransporte |
-| 4304 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Pilar de luz |
-| 4314 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Luz interior |
-| 4324 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Bala del vacío |
-| 4334 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Manto de oscuridad |
-| 4344 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Salto del vacío |
-| 4354 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Aliento ígneo |
-| 4364 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Garra incandescente |
-| 4374 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Escamas de dragón |
-| 4384 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Marea creciente |
-| 4394 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Lanza de profundidad |
-| 4404 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Corriente reparadora |
-| 4414 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Corteza protectora |
-| 4424 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Abrazo del bosque |
-| 4434 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Arboleda reparadora |
-| 4444 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Puño de obsidiana |
-| 4454 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Bastión mineral |
-| 4464 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Fractura terrestre |
-| 4474 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Vendaval de nueve colas |
-| 4484 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Salto de las nubes |
-| 4494 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Corte del horizonte |
-| 4504 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Rayo de tormenta |
-| 4514 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Lluvia de rayos |
-| 4524 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Nube de tormenta |
-| 4534 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Rugido del alba |
-| 4544 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Santuario luminoso |
-| 4554 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Garra luminosa |
-| 4564 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Emboscada sombría |
-| 4574 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Fauces de la noche |
-| 4584 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Manto de penumbra |
-| 4594 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Triple mordida |
-| 4604 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Renovación de la hidra |
-| 4614 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Guardia de tres cabezas |
-| 4624 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Embestida relámpago |
-| 4634 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Lluvia de centellas |
-| 4644 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Vuelo relámpago |
-| 4654 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) |
-| 4658 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Fuego) |
-| 4664 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Agua) |
-| 4670 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Tierra) |
-| 4676 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Aire) |
-| 4682 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Rayo) |
-| 4688 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Planta) |
-| 4694 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Luz) |
-| 4700 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Oscuridad) |
-| 4706 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) |
-| 4710 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Garras de topo |
-| 4724 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Flor hipnótica |
-| 4738 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma solar |
-| 4752 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Garras paralizantes (transformación) |
-| 4766 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma de rinoceronte |
-| 4780 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma micelial |
-| 4794 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Caparazón de hielo |
-| 4808 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Pinzas de mantis |
-| 4822 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma de gorila |
-| 4836 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Rostro tentacular |
-| 4850 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Alas de cuervo |
-| 4864 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma de ciempiés |
-| 4878 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma de manticora |
-| 4892 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación del fuego |
-| 4906 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación del agua |
-| 4920 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación terrestre |
-| 4934 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación del aire |
-| 4948 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación del rayo |
-| 4962 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación vegetal |
-| 4976 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación de la luz |
-| 4990 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación de la oscuridad |
-| 5004 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión dracónica |
-| 5018 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión marina |
-| 5032 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión del bosque |
-| 5046 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión mineral |
-| 5060 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión de las nueve colas |
-| 5074 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión de la tormenta |
-| 5088 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión leonina |
-| 5102 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión de las sombras |
-| 5116 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión de la hidra |
-| 5130 | Compendio de técnicas Somundar — revisión 13 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión del relámpago |
+| 1 | Compendio de técnicas Somundar — revisión 16 |
+| 5 | Compendio de técnicas Somundar — revisión 16 > Terminología |
+| 20 | Compendio de técnicas Somundar — revisión 16 > Reglas de uso |
+| 38 | Compendio de técnicas Somundar — revisión 16 > Coste de Vínculo y equipamiento |
+| 48 | Compendio de técnicas Somundar — revisión 16 > Principio de refinamiento elemental |
+| 54 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas |
+| 59 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Arañazo |
+| 68 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Picoteo frenético |
+| 77 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Ráfaga de zarpazos |
+| 86 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Golpe tentáculo |
+| 95 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Mordisco |
+| 104 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Picotazo |
+| 113 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Puñetazo |
+| 122 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Coletazo |
+| 131 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Embestida |
+| 140 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Golpe de ala |
+| 149 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Golpe de aleta |
+| 158 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Patada |
+| 167 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Colmillazo |
+| 176 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Cornada |
+| 185 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Desgarrar |
+| 194 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Impacto de caparazón |
+| 203 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Latigazo |
+| 212 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Pisotón |
+| 221 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Zarpazo |
+| 230 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Gancho ascendente |
+| 239 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Mordisco de presa |
+| 248 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Taladrar |
+| 257 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Aleta cortante |
+| 266 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Descenso aéreo |
+| 275 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Patadón |
+| 284 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Puño preciso |
+| 293 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Embestida pesada |
+| 302 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Garra perforante |
+| 311 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Impacto acorazado |
+| 320 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Cornada poderosa |
+| 329 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Garra brutal |
+| 338 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Mordida brutal |
+| 347 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Pisotón aplastante |
+| 356 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales |
+| 362 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego |
+| 364 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego > Prender |
+| 373 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego > Llama |
+| 382 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego > Proyectil ígneo |
+| 391 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego > Proyectiles ígneos |
+| 400 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego > Llamarada |
+| 409 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego > Fauces en llamas |
+| 418 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego > Martillo magmático |
+| 427 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego > Paso de ceniza |
+| 436 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego > Bomba de magma |
+| 445 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego > Bola de fuego |
+| 454 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego > Incinerar |
+| 463 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego > Aliento de fuego |
+| 472 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego > Envite ardiente |
+| 481 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego > Conflagración |
+| 490 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego > Aliento de dragón |
+| 499 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Agua |
+| 501 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Agua > Agua curativa |
+| 510 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Agua > Depurar |
+| 519 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Agua > Saturar |
+| 528 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Agua > Chorro |
+| 537 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Agua > Salva a presión |
+| 546 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Agua > Vapor abrasador |
+| 555 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Agua > Cola de agua |
+| 564 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Agua > Descarga de presión |
+| 573 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Agua > Gelifracción |
+| 582 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Agua > Cavitación |
+| 591 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Agua > Lanza de hielo |
+| 600 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Agua > Helar |
+| 609 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Agua > Impulso hidráulico |
+| 618 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta |
+| 620 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Presa de raíces |
+| 629 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Rebrotar |
+| 638 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Renovar |
+| 647 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Semilla acerada |
+| 656 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Lluvia de espinas |
+| 665 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Látigo de lianas |
+| 674 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Raíz de agarre |
+| 683 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Polen urticante |
+| 692 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Liana de retorno |
+| 701 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Maraña |
+| 710 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Drenar |
+| 719 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Fruto explosivo |
+| 728 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Martillo de raíces |
+| 737 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Lanza de espinas |
+| 746 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Tronco arrollador |
+| 755 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Florecer |
+| 764 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Tierra |
+| 766 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Tierra > Fractura |
+| 775 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Tierra > Esquirla de cuarzo |
+| 784 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Tierra > Salva de esquirlas |
+| 793 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Tierra > Embate de roca |
+| 802 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Tierra > Granalla mineral |
+| 811 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Tierra > Maza de basalto |
+| 820 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Tierra > Salto de arena |
+| 829 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Tierra > Jabalina de hierro |
+| 838 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Tierra > Bala de plata |
+| 847 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Tierra > Sacudida |
+| 856 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Tierra > Prensa tectónica |
+| 865 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Tierra > Avalancha |
+| 874 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Tierra > Terremoto |
+| 883 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Aire |
+| 885 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Aire > Desorientar |
+| 894 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Aire > Ráfaga |
+| 903 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Aire > Cortes de viento |
+| 912 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Aire > Onda sónica |
+| 921 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Aire > Corrientes cambiantes |
+| 930 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Aire > Turbulencia |
+| 939 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Aire > Hoja de viento |
+| 948 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Aire > Vendaval cortante |
+| 957 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Aire > Tornado |
+| 966 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Rayo |
+| 968 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Rayo > Calambre |
+| 977 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Rayo > Chispa |
+| 986 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Rayo > Cadena de chispas |
+| 995 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Rayo > Arco eléctrico |
+| 1004 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Rayo > Garra de tormenta |
+| 1013 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Rayo > Carga excesiva |
+| 1022 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Rayo > Salto de voltaje |
+| 1031 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Rayo > Relámpago |
+| 1040 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Rayo > Lanza de plasma |
+| 1049 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Rayo > Rayo |
+| 1058 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Luz |
+| 1060 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Luz > Corte espiritual |
+| 1069 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Luz > Purificar |
+| 1078 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Luz > Recomponer |
+| 1087 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Luz > Sacramento |
+| 1096 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Luz > Haz de luz |
+| 1105 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Luz > Salva radiante |
+| 1114 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Luz > Oleada sagrada |
+| 1123 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Luz > Envite radiante |
+| 1132 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Luz > Centelleo |
+| 1141 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Luz > Rayo purificador |
+| 1150 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Luz > Filo del alba |
+| 1159 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Luz > Orbe del alba |
+| 1168 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Luz > Lanza prismática |
+| 1177 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Luz > Columna sagrada |
+| 1186 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Oscuro |
+| 1188 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Oscuro > Corte de vínculo |
+| 1197 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Oscuro > Pacto de sangre |
+| 1206 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Oscuro > Saeta umbría |
+| 1215 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Oscuro > Absorber vida |
+| 1224 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Oscuro > Salva de saetas |
+| 1233 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Oscuro > Ectoplasma corrosivo |
+| 1242 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Oscuro > Desgarro maldito |
+| 1251 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Oscuro > Desvanecerse |
+| 1260 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Oscuro > Pisar la sombra |
+| 1269 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Oscuro > Drenar vida |
+| 1278 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Oscuro > Calavera maldita |
+| 1287 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Oscuro > Mal de ojo |
+| 1296 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Oscuro > Hueste espectral |
+| 1305 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Oscuro > Arremetida suicida |
+| 1314 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Mítico |
+| 1316 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Mítico > Proyectil arcano |
+| 1325 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Mítico > Pulso primordial |
+| 1334 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Mítico > Ruptura primordial |
+| 1343 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Mítico > Embate primordial |
+| 1352 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Mítico > Salva arcana |
+| 1361 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Mítico > Paso imposible |
+| 1370 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Mítico > Golpe soberano |
+| 1379 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Mítico > Impacto soberano |
+| 1388 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Mítico > Desborde mítico |
+| 1397 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Mítico > Fuerza titánica |
+| 1406 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Mítico > Fractura de esencia |
+| 1415 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Mítico > Retorno arcano |
+| 1424 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Mítico > Colisión primordial |
+| 1433 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Mítico > Ruptura absoluta |
+| 1442 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento |
+| 1446 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Aumentos de características |
+| 1448 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Aumentos de características > Ataque |
+| 1450 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Enfado |
+| 1459 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Afilar |
+| 1468 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Danza de combate |
+| 1477 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Danza de combate > Ataque mágico |
+| 1479 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Canalizar |
+| 1488 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Concentración intensa |
+| 1497 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Impulso mágico |
+| 1506 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Impulso mágico > Defensa |
+| 1508 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Endurecer |
+| 1517 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Fortificar |
+| 1526 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Postura firme |
+| 1535 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Postura firme > Defensa mágica |
+| 1537 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Resguardo |
+| 1546 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Mente firme |
+| 1555 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Mente firme > Velocidad |
+| 1557 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Acelerar |
+| 1566 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Aceleración |
+| 1575 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Reducciones de características |
+| 1577 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Reducciones de características > Ataque |
+| 1579 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Debilitar |
+| 1588 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Intimidar |
+| 1597 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Intimidar > Ataque mágico |
+| 1599 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Dispersar energía |
+| 1608 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Disrupción |
+| 1617 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Disrupción > Defensa |
+| 1619 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Romper guardia |
+| 1628 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Quebrar postura |
+| 1637 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Quebrar postura > Defensa mágica |
+| 1639 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Desconcentrar |
+| 1648 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Romper concentración |
+| 1657 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Romper concentración > Velocidad |
+| 1659 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Frenar |
+| 1668 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Desestabilizar |
+| 1677 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Control, protección y otras técnicas de Estado |
+| 1679 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Anular impulso |
+| 1688 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Anular prioridad |
+| 1699 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Barrera de fuerza |
+| 1710 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Consumir el vínculo |
+| 1719 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Estela |
+| 1730 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Velocidad invertida |
+| 1741 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Zona antimagia |
+| 1752 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales |
+| 1756 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 1. Brasal — Golpe candente |
+| 1765 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 2. Dracendra — Ariete dracónico |
+| 1774 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 3. Valdrakar — Fauces incandescentes |
+| 1783 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 4. Neril — Sentir la corriente |
+| 1792 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 5. Talassar — Chorro a reacción |
+| 1801 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 6. Maraviel — Marea inversa |
+| 1810 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 7. Velarc — Rocío de astas |
+| 1819 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 8. Varemar — Cornamenta viva |
+| 1828 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 9. Vercosalvi — Bosque andante |
+| 1837 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 10. Gorim — Puño de piedra |
+| 1846 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 11. Targor — Cuerpo monolítico |
+| 1855 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 12. Numegor — Desprendimiento |
+| 1864 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 13. Nimburu — Rebufo |
+| 1873 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 14. Nimbaro — Quiebro |
+| 1882 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 15. Nimburai — Nueve corrientes |
+| 1891 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 16. Zairu — Arranque |
+| 1900 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 17. Keraul — Arco serpentino |
+| 1909 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 18. Nerakous — Cielo conductor |
+| 1918 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 19. Nulem — Fogonazo |
+| 1927 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 20. Aureon — Guardia solar |
+| 1936 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 21. Archelia — Bajo mi amparo |
+| 1945 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 22. Umbrín — Rastro |
+| 1954 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 23. Noctargo — Caza de sombra |
+| 1963 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 24. Umbrafen — Caza espectral |
+| 1972 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 25. Broncian — Hollín ardiente |
+| 1981 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 26. Vetamur — Veta incandescente |
+| 1990 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 27. Bráscajo — Caparazón incandescente |
+| 1999 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 28. Cervolasto — Tenaza voltaica |
+| 2008 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 29. Cauzarzas — Espinas candentes |
+| 2017 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 30. Zarpiroza — Espinas de rebrote |
+| 2026 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 31. Florain — Lumbre ventral |
+| 2035 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 32. Solandra — Llama blanca |
+| 2044 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 33. Ascuil — Cola de brasa |
+| 2053 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 34. Aurascuil — Estela dorada |
+| 2062 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 35. Pantarin — Panzazo |
+| 2071 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 36. Darnalo — Salto sísmico |
+| 2080 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 37. Juncel — Impulso elástico |
+| 2089 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 38. Batrioma — Jardín dorsal |
+| 2098 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 39. Brumel — Campana de presión |
+| 2107 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 40. Belusamunda — Nube osmótica |
+| 2116 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 41. Linganui — Latigazo sinuoso |
+| 2125 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 42. Fulguilla — Abrazo voltaico |
+| 2134 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 43. Brotalí — Hocico de brotes |
+| 2143 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 44. Rizabal — Arado de raíces |
+| 2152 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 45. Camalín — Sesteo |
+| 2161 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 46. Camabara — Remanso |
+| 2170 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 47. Sonderir — Hoja trampa |
+| 2179 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 48. Nerponterre — Digestión |
+| 2188 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 49. Rolfel — Polen nutritivo |
+| 2197 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 50. Flarosol — Flor solar |
+| 2206 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 51. Estapel — Garra paralizante |
+| 2217 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 52. Raflegor — Mordisco radicular |
+| 2228 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 53. Zeropid — Rodar en placas |
+| 2237 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 54. Musgarma — Caparazón fértil |
+| 2246 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 55. Nipto — Socavar |
+| 2255 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 56. Palmatagma — Taladro al rojo |
+| 2264 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 57. Ofelito — Muda de pizarra |
+| 2273 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 58. Litófis — Muralla quebrada |
+| 2282 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 59. Zercual — Cristal opaco |
+| 2291 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 60. Luminax — Prisma de retorno |
+| 2300 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 61. Álverin — Rasante |
+| 2309 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 62. Torvalán — Estampido |
+| 2318 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 63. Lenipon — Polvillo de alas |
+| 2327 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 64. Verdálula — Siembra al vuelo |
+| 2336 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 65. Cirrín — Deshilado |
+| 2345 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 66. Zanolah — Instinto adoptado |
+| 2354 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 67. Curmin — Eco exacto |
+| 2363 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 68. Noctivelo — Silencio de alas |
+| 2372 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 69. Fulmus — Chisporroteo |
+| 2381 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 70. Centelox — Estela eléctrica |
+| 2390 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 71. Pardochis — Cornada estática |
+| 2399 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 72. Fulgurom — Cuerno mineral |
+| 2408 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 73. Zulpin — Pulso intermitente |
+| 2417 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 74. Valdoroi — Arco blanco |
+| 2426 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 75. Noxilo — Reflejo galvánico |
+| 2435 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 76. Bramentor — Apagón |
+| 2444 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 77. Lucilo — Salto de luz |
+| 2453 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 78. Heliacris — Rebote solar |
+| 2462 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 79. Irisela — Escamas prismáticas |
+| 2471 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 80. Halaria — Cinta de luz |
+| 2480 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 81. Pelnir — Señal de banco |
+| 2489 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 82. Zularem — Faro profundo |
+| 2498 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 83. Vitrel — Escama espejo |
+| 2507 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 84. Talifano — Bóveda cristalina |
+| 2516 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 85. Bural — Cabeza baja |
+| 2525 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 86. Leucauro — Carga cegadora |
+| 2534 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 87. Murrín — Mordida baja |
+| 2543 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 88. Palutra — Arrastre de corriente |
+| 2552 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 89. Velín — Borrar el contorno |
+| 2561 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 90. Lacumbra — Jirón cortante |
+| 2570 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 91. Calánima — Mueca |
+| 2579 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 92. Calignis — Boca del brasero |
+| 2588 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 93. Kairil — Puño de marea |
+| 2597 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 94. Kairomar — Estallido térmico |
+| 2606 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 95. Kairathor — Doble ruptura |
+| 2615 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 96. Lurigan — Disparo gular |
+| 2624 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 97. Pelaskos — Cañón gular |
+| 2633 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 98. Pelagón — Bombardeo hidráulico |
+| 2642 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 99. Dalgoni — Prenderse |
+| 2651 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 100. Copolusa — Polen anestésico |
+| 2660 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 101. Velaflora — Dispersión |
+| 2669 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 102. Nairen — Patada rasante |
+| 2678 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 103. Valeduno — Quiebro aéreo |
+| 2687 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 104. Brelatadire — Salto balístico |
+| 2696 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 105. Melín — Encajar |
+| 2705 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 106. Barramel — Carga excavadora |
+| 2714 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 107. Megalés — No ceder |
+| 2723 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 108. Eosmis — Compresión |
+| 2732 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 109. Brumarina — Lluvia propia |
+| 2741 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 110. Tempestral — Tormenta encarnada |
+| 2750 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 111. Fulgocerno — Embestida de chispa |
+| 2759 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 112. Voltacerno — Cuerno al rojo |
+| 2768 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 113. Brontocerno — Carga de tormenta |
+| 2777 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 114. Anjí — Electroestimulación |
+| 2788 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 115. Raján — Placaje eléctrico |
+| 2799 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 116. Bajrang — Martillazo en picado |
+| 2814 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 117. Cornelín — Cuerno sereno |
+| 2823 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 118. Unisylva — Savia luminosa |
+| 2832 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 119. Silvakeros — Lanza vital |
+| 2841 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 120. Néspira — Seda umbría |
+| 2850 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 121. Deinarach — Trama quebradiza |
+| 2859 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 122. Aracnoir — Telaraña de ruina |
+| 2868 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 123. Prunel — Brasa desprendida |
+| 2877 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 124. Ignar — Fuego guiado |
+| 2886 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 125. Riftari — Punto blanco |
+| 2895 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 126. Gútula — Ceder |
+| 2904 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 127. Náyara — Licuar |
+| 2913 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 128. Undaria — Forma de ola |
+| 2922 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 129. Talíade — Arraigo |
+| 2931 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 130. Dariad — Aguardar |
+| 2940 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 131. Mairahda — Momento justo |
+| 2949 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 132. Artelar — Aletazo de pala |
+| 2958 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 133. Litharra — Cuchillas cruzadas |
+| 2967 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 134. Tamegona — Marea mineral |
+| 2976 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 135. Filsin — Sin inercia |
+| 2985 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 136. Foceri — Retorno |
+| 2994 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 137. Anemarca — Cizalla |
+| 3003 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 138. Cistra — Salto estático |
+| 3012 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 139. Raigral — Púas cargadas |
+| 3021 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 140. Vajrakar — Asalto del rayo |
+| 3030 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 141. Aelio — Corona de motas |
+| 3039 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 142. Lefaries — Velo luminoso |
+| 3048 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 143. Parohim — Revelar |
+| 3057 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 144. Sargot — Aprovechar hueco |
+| 3066 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 145. Sedopan — Tu miedo |
+| 3075 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 146. Amra — Forma del miedo |
+| 3084 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 147. Pirarín — Pluma ígnea |
+| 3093 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 148. Faresban — Lágrimas de fénix |
+| 3102 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 149. Fényrax — Canto final |
+| 3111 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 150. Murlín — Pulso abisal |
+| 3120 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 151. Abisalia — Acecho |
+| 3129 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 152. Naugrima — Pavor abisal |
+| 3138 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 153. Gelarín — Salva cristalina |
+| 3147 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 154. Gelarion — Bóveda cristalina |
+| 3173 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 155. Gelápagos — Cataclismo glacial |
+| 3192 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 156. Vhal — Tentáculos umbríos |
+| 3203 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 157. Vhalok — Látigo de hielo |
+| 3214 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 158. Vhalgrim — Prisión de hielo |
+| 3227 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 159. Karún — Remolino de plumas |
+| 3238 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 160. Karasén — Salva de plumas |
+| 3249 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 161. Tenguro — Ciclón envolvente |
+| 3260 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 162. Mukiri — Atracción magnética |
+| 3271 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 163. Mukarón — Cañón de inducción |
+| 3282 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 164. Omukade — Pulso magnético |
+| 3295 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 165. Grotín — Mano larga |
+| 3304 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 166. Corvexan — Blindaje de despojos |
+| 3313 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 167. Gremorak — Saqueo |
+| 3322 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 168. Mícora — Infección |
+| 3331 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 169. Somícor — Regeneración micelial |
+| 3340 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 170. Holómicor — Horda |
+| 3349 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 171. Nilloh — Salto de hollín |
+| 3358 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 172. Cinthera — Asalto ahumado |
+| 3367 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 173. Manticorax — Aguijón drenante |
+| 3378 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 174. Telnice — Chispa fugaz |
+| 3387 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 175. Astrapí — Cruce relámpago |
+| 3396 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 176. Keraulí — Línea de relámpago |
+| 3405 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 177. Nirdih — Tres mordiscos |
+| 3414 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 178. Karydha — Regenerar cabezas |
+| 3423 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 179. Lernyra — Cerco de nueve |
+| 3432 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 180. Photerion |
+| 3434 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 180. Photerion > Revelación absoluta |
+| 3443 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 180. Photerion > Mediodía |
+| 3452 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 181. Skoterion |
+| 3454 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 181. Skoterion > Negación |
+| 3463 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 181. Skoterion > Colapso |
+| 3472 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 182. Chronoboros |
+| 3474 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 182. Chronoboros > Cristal del Tiempo |
+| 3483 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 182. Chronoboros > Devorar el tiempo |
+| 3494 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo |
+| 3498 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > Reglas del repertorio y palabras clave |
+| 3524 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) |
+| 3530 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Toque de fuego |
+| 3538 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Toque sanador |
+| 3546 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Zarza espinosa |
+| 3554 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Puño de piedra |
+| 3562 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Cuchilla de aire |
+| 3570 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Toque eléctrico |
+| 3578 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Saeta de luz |
+| 3586 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Saeta oscura |
+| 3594 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Proyectil arcano |
+| 3602 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Toque helador |
+| 3610 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 |
+| 3612 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Arco de descarga |
+| 3620 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Esfera luminosa |
+| 3628 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Manto de niebla |
+| 3636 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Pulso eléctrico |
+| 3644 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Piel de roca |
+| 3652 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Estampido sónico |
+| 3660 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Sutura vegetal |
+| 3668 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Velo de invisibilidad |
+| 3676 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Sobreaceleración |
+| 3684 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Pulso magnético |
+| 3692 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Cepo de raíces |
+| 3700 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Perfume hipnótico |
+| 3710 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Savia solar |
+| 3720 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Haz luminoso |
+| 3728 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Escudo prismático |
+| 3736 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Velo de silencio |
+| 3744 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Garras paralizantes |
+| 3754 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Reflejo ilusorio |
+| 3762 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Destello |
+| 3770 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Onda ígnea |
+| 3778 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Espejismo sensorial |
+| 3786 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Presión descendente |
+| 3794 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Descarga de tormenta |
+| 3802 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Absorción cinética |
+| 3810 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Presa flotante |
+| 3818 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Luz restauradora |
+| 3826 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Trampa de barro |
+| 3834 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Suelo quebradizo |
+| 3842 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Esquirlas de hielo |
+| 3850 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Cañón de agua |
+| 3858 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Telaraña |
+| 3866 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Impulso muscular |
+| 3874 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Lanza glacial |
+| 3882 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Propulsión ígnea |
+| 3890 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Agua sanadora |
+| 3898 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Paso aéreo |
+| 3906 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Instante dilatado |
+| 3914 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Paso Umbrío |
+| 3922 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Vigor dracónico |
+| 3930 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Rayo dirigido |
+| 3938 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Rugido de valor |
+| 3946 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Regeneración reptiliana |
+| 3954 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Impulso eléctrico |
+| 3962 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Prisión de espinas |
+| 3970 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Zarpazo excavador |
+| 3980 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Tensión muscular |
+| 3988 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 |
+| 3990 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Manto de borrasca |
+| 3998 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Rayo de plasma |
+| 4008 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Drenaje micelial |
+| 4018 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Polen parasitario |
+| 4028 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Corriente protectora |
+| 4036 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Raíz guardiana |
+| 4044 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Muralla mineral |
+| 4052 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Suspensión aérea |
+| 4060 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Pararrayos |
+| 4068 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Barrera luminosa |
+| 4076 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Aullido de la noche |
+| 4084 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Invocar lluvia |
+| 4092 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Hilos cortantes |
+| 4100 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Puño de cavitación |
+| 4110 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Puñetazo eléctrico |
+| 4120 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Zarpazo de fuego |
+| 4130 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Cúpula de hielo |
+| 4140 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Prisión glacial |
+| 4150 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Plumas cortantes |
+| 4160 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Descarga eléctrica |
+| 4170 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Rayo de Brontocerno |
+| 4180 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Aguijón drenante |
+| 4190 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 |
+| 4192 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Impulso de fuego |
+| 4202 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Lanza de fuego |
+| 4212 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Manto de llamas |
+| 4222 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Látigo de agua |
+| 4232 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Reflujo |
+| 4242 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Corriente envolvente |
+| 4252 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Deslizamiento terrestre |
+| 4262 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Coraza mineral |
+| 4272 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Salva de roca |
+| 4282 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Cuchilla de viento |
+| 4292 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Quiebro de viento |
+| 4302 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Viento a favor |
+| 4312 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Respuesta nerviosa |
+| 4322 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Percepción acelerada |
+| 4332 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Arco conductor |
+| 4342 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Impulso de raíces |
+| 4352 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Corteza reforzada |
+| 4362 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Bosque de espinas |
+| 4372 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Teletransporte |
+| 4382 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Pilar de luz |
+| 4392 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Luz interior |
+| 4402 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Bala del vacío |
+| 4412 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Manto de oscuridad |
+| 4422 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Salto del vacío |
+| 4432 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Aliento ígneo |
+| 4442 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Garra incandescente |
+| 4452 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Escamas de dragón |
+| 4462 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Marea creciente |
+| 4472 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Lanza de profundidad |
+| 4482 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Corriente reparadora |
+| 4492 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Corteza protectora |
+| 4502 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Abrazo del bosque |
+| 4512 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Arboleda reparadora |
+| 4522 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Puño de obsidiana |
+| 4532 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Bastión mineral |
+| 4542 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Fractura terrestre |
+| 4552 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Vendaval de nueve colas |
+| 4562 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Salto de las nubes |
+| 4572 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Corte del horizonte |
+| 4582 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Rayo de tormenta |
+| 4592 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Lluvia de rayos |
+| 4602 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Nube de tormenta |
+| 4612 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Rugido del alba |
+| 4622 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Santuario luminoso |
+| 4632 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Garra luminosa |
+| 4642 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Emboscada sombría |
+| 4652 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Fauces de la noche |
+| 4662 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Manto de penumbra |
+| 4672 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Triple mordida |
+| 4682 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Renovación de la hidra |
+| 4692 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Guardia de tres cabezas |
+| 4702 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Embestida relámpago |
+| 4712 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Lluvia de centellas |
+| 4722 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Vuelo relámpago |
+| 4732 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) |
+| 4736 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Fuego) |
+| 4742 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Agua) |
+| 4748 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Tierra) |
+| 4754 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Aire) |
+| 4760 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Rayo) |
+| 4766 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Planta) |
+| 4772 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Luz) |
+| 4778 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Oscuridad) |
+| 4784 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) |
+| 4788 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Garras de topo |
+| 4802 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Flor hipnótica |
+| 4816 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma solar |
+| 4830 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Garras paralizantes (transformación) |
+| 4844 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma de rinoceronte |
+| 4858 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma micelial |
+| 4872 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Caparazón de hielo |
+| 4886 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Pinzas de mantis |
+| 4900 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma de gorila |
+| 4914 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Rostro tentacular |
+| 4928 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Alas de cuervo |
+| 4942 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma de ciempiés |
+| 4956 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma de manticora |
+| 4970 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación del fuego |
+| 4984 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación del agua |
+| 4998 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación terrestre |
+| 5012 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación del aire |
+| 5026 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación del rayo |
+| 5040 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación vegetal |
+| 5054 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación de la luz |
+| 5068 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación de la oscuridad |
+| 5082 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión dracónica |
+| 5096 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión marina |
+| 5110 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión del bosque |
+| 5124 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión mineral |
+| 5138 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión de las nueve colas |
+| 5152 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión de la tormenta |
+| 5166 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión leonina |
+| 5180 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión de las sombras |
+| 5194 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión de la hidra |
+| 5208 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión del relámpago |
 
 INICIO_FUENTE: CANON-TECHNIQUES
 
-# Compendio de técnicas Somundar — revisión 13
+# Compendio de técnicas Somundar — revisión 16
 
 Este documento reorganiza el sistema de técnicas de Somundar sin convertir los tipos en repertorios automáticos. Una criatura sólo puede aprender las técnicas que su especie, anatomía, afinidad y desarrollo permitan. El objetivo del catálogo es que las técnicas compartidas proporcionen un lenguaje común al sistema mientras las técnicas especiales definan funciones de combate propias para cada especie.
 
@@ -6958,6 +6970,92 @@ Las técnicas se organizan por grado de despertar y se identifican mediante su c
 
 Los golpes corporales requieren contacto; las técnicas proyectadas, de área y de apoyo tienen el alcance que determine el registro del simulador. Las técnicas que alcanzan a todos los enemigos o aliados se aplican al conjunto de objetivos válidos dentro del alcance. Las curaciones se aplican a receptores viables. Cada técnica personal exige que su fuente conserve disponibilidad y se satisfagan sus condiciones particulares. Las técnicas independientes requieren la forma humana y su equipamiento, salvo cuando figuren expresamente en el repertorio de una transformación; las técnicas propias de una transformación requieren la forma exacta indicada y no se equipan por separado. Para la criatura fuente se aplican las reglas de CANON-MECHANICS > 38. La resolución de acciones, efectos y resultados corresponde al simulador de combate.
 
+### 0. Magia elemental básica (NV50)
+
+Al despertar NV50, cada una de las 71 líneas vinculables concede, además de su único poder menor propio, las técnicas elementales básicas de todos los tipos naturales de su forma final. Gelápagos y Vhalgrim conceden también Toque helador por su despertar especial de Corazón Glacial; ninguna otra criatura lo concede por equipar esa Manifestación. Los tres Primordiales quedan excluidos. Las básicas son técnicas compartidas de magia personal, no poderes menores propios adicionales; no se acumulan duplicados por disponer de varias fuentes del mismo tipo. Requieren al menos una fuente disponible de ese elemento, forma final, NV50 y Amplitud ≥250. Ocupan uno de los cuatro espacios humanos si se equipan, tienen Coste de Vínculo 0 y no amplían los repertorios cerrados de transformación. No modifican el tipo corporal ni el repertorio ordinario de las criaturas. Véase CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo > Magia elemental básica (NV50).
+
+Identidad de estas técnicas: familia magia elemental básica + elemento + nombre. No confundir con técnicas ordinarias homónimas. Todas tienen Precisión 100%, Prioridad +0, Coste de Vínculo 0, objetivo único y carecen de efectos secundarios adicionales. El PB de daño es 25 en todas las ofensivas. Toque sanador es la excepción curativa: potencia curativa 25 y PB de daño 0, de clase Estado como las demás técnicas de curación directa del compendio. El simulador resuelve la Vitalidad recuperada; la conversión exacta de potencia curativa 25 permanece pendiente (ISS-019). Zarza espinosa causa únicamente daño directo, sin Enraizado ni restricción de movimiento.
+
+#### Toque de fuego
+
+**Fuente:** Cualquier forma final vinculable de tipo natural Fuego. **Tipo:** Fuego. **Clase:** Mágica. **Despertar:** NV50.
+
+**Poder Base:** 25. **Precisión:** 100%. **Prioridad:** +0. **Objetivos:** Objetivo único (enemigo). **Coste de Vínculo:** 0.
+
+**Descripción de efectos:** Transmite calor ígneo por contacto directo al enemigo; daño mágico de Fuego.
+
+#### Toque sanador
+
+**Fuente:** Cualquier forma final vinculable de tipo natural Agua. **Tipo:** Agua. **Clase:** Estado. **Despertar:** NV50.
+
+**Poder Base:** 0. **Potencia curativa:** 25. **Precisión:** 100%. **Prioridad:** +0. **Objetivos:** Objetivo único (usuario o aliado). **Coste de Vínculo:** 0.
+
+**Descripción de efectos:** Aplica agua sanadora por contacto a sí mismo o a un aliado viable. No causa daño ni aplica Saturado. El simulador resuelve la curación a partir de su potencia curativa 25; la conversión exacta no está fijada (ISS-019).
+
+#### Zarza espinosa
+
+**Fuente:** Cualquier forma final vinculable de tipo natural Planta. **Tipo:** Planta. **Clase:** Mágica. **Despertar:** NV50.
+
+**Poder Base:** 25. **Precisión:** 100%. **Prioridad:** +0. **Objetivos:** Objetivo único (enemigo). **Coste de Vínculo:** 0.
+
+**Descripción de efectos:** Hace crecer malas hierbas y enredaderas espinosas alrededor del enemigo; las espinas se clavan y causan daño mágico de Planta, también al arrancarlas durante la resolución del impacto. Son fáciles de desprender y no inmovilizan al objetivo: no aplican Enraizado, no impiden el movimiento ni la Retirada y no causan daño persistente ni impactos adicionales.
+
+#### Puño de piedra
+
+**Fuente:** Cualquier forma final vinculable de tipo natural Tierra. **Tipo:** Tierra. **Clase:** Física. **Despertar:** NV50.
+
+**Poder Base:** 25. **Precisión:** 100%. **Prioridad:** +0. **Objetivos:** Objetivo único (enemigo). **Coste de Vínculo:** 0.
+
+**Descripción de efectos:** Envuelve el puño en piedra y golpea al enemigo mediante contacto; daño físico de Tierra.
+
+#### Cuchilla de aire
+
+**Fuente:** Cualquier forma final vinculable de tipo natural Aire. **Tipo:** Aire. **Clase:** Mágica. **Despertar:** NV50.
+
+**Poder Base:** 25. **Precisión:** 100%. **Prioridad:** +0. **Objetivos:** Objetivo único (enemigo). **Coste de Vínculo:** 0.
+
+**Descripción de efectos:** Proyecta una pequeña cuchilla de aire contra un enemigo; daño mágico de Aire.
+
+#### Toque eléctrico
+
+**Fuente:** Cualquier forma final vinculable de tipo natural Rayo. **Tipo:** Rayo. **Clase:** Mágica. **Despertar:** NV50.
+
+**Poder Base:** 25. **Precisión:** 100%. **Prioridad:** +0. **Objetivos:** Objetivo único (enemigo). **Coste de Vínculo:** 0.
+
+**Descripción de efectos:** Transmite una descarga eléctrica básica mediante contacto; daño mágico de Rayo.
+
+#### Saeta de luz
+
+**Fuente:** Cualquier forma final vinculable de tipo natural Luz. **Tipo:** Luz. **Clase:** Mágica. **Despertar:** NV50.
+
+**Poder Base:** 25. **Precisión:** 100%. **Prioridad:** +0. **Objetivos:** Objetivo único (enemigo). **Coste de Vínculo:** 0.
+
+**Descripción de efectos:** Proyecta una saeta de luz contra un enemigo; daño mágico de Luz.
+
+#### Saeta oscura
+
+**Fuente:** Cualquier forma final vinculable de tipo natural Oscuridad. **Tipo:** Oscuridad. **Clase:** Mágica. **Despertar:** NV50.
+
+**Poder Base:** 25. **Precisión:** 100%. **Prioridad:** +0. **Objetivos:** Objetivo único (enemigo). **Coste de Vínculo:** 0.
+
+**Descripción de efectos:** Proyecta una saeta de oscuridad contra un enemigo; daño mágico de Oscuridad.
+
+#### Proyectil arcano
+
+**Fuente:** Cualquier forma final vinculable de tipo natural Mítico. **Tipo:** Mítico. **Clase:** Mágica. **Despertar:** NV50.
+
+**Poder Base:** 25. **Precisión:** 100%. **Prioridad:** +0. **Objetivos:** Objetivo único (enemigo). **Coste de Vínculo:** 0.
+
+**Descripción de efectos:** Proyecta magia arcana inespecífica contra un enemigo; daño mágico de Mítico.
+
+#### Toque helador
+
+**Fuente:** Gelápagos o Vhalgrim. **Tipo:** Hielo. **Clase:** Mágica. **Despertar:** NV50.
+
+**Poder Base:** 25. **Precisión:** 100%. **Prioridad:** +0. **Objetivos:** Objetivo único (enemigo). **Coste de Vínculo:** 0.
+
+**Descripción de efectos:** Transmite frío glacial mediante contacto; daño mágico de Hielo, sin establecer Campo Helado.
+
 ### 1. Técnicas de NV50
 
 #### Arco de descarga
@@ -6984,7 +7082,7 @@ Los golpes corporales requieren contacto; las técnicas proyectadas, de área y 
 
 **Descripción de efectos:** Genera niebla alrededor del objetivo; baja su Precisión un 25% durante sus próximos 3 turnos. Una aplicación activa por objetivo.
 
-#### Toque eléctrico
+#### Pulso eléctrico
 
 **Fuente:** Fulguilla. **Tipo:** Rayo. **Clase:** Mágica. **Despertar:** NV50.
 
@@ -7039,14 +7137,6 @@ Los golpes corporales requieren contacto; las técnicas proyectadas, de área y 
 **Poder Base:** 60. **Precisión:** 100%. **Prioridad:** +0. **Objetivos:** Objetivo único (enemigo). **Coste de Vínculo:** 0.
 
 **Descripción de efectos:** Impulso magnético dirigido que causa daño. Si el objetivo porta un arma externa ferromagnética, la separa de su cuerpo. Las técnicas equipadas y objetos integrados conservan su disponibilidad.
-
-#### Adherencia eléctrica
-
-**Fuente:** Bramentor. **Tipo:** Rayo. **Clase:** Estado. **Despertar:** NV50.
-
-**Poder Base:** 0. **Precisión:** 100%. **Prioridad:** +1. **Objetivos:** Objetivo único (usuario). **Coste de Vínculo:** 0.
-
-**Descripción de efectos:** Durante los próximos 3 turnos permite aferrarse a una superficie firme, incluso vertical, y resistir desplazamientos físicos involuntarios mientras conserve contacto. El daño y los Intercambios forzados siguen sus reglas ordinarias.
 
 #### Cepo de raíces
 
@@ -7704,9 +7794,9 @@ Los golpes corporales requieren contacto; las técnicas proyectadas, de área y 
 
 **Requisito del Invocador:** Encarnación vegetal (Mairahda) activa.
 
-**Poder Base:** 0. **Precisión:** 100%. **Prioridad:** +1. **Objetivos:** Objetivo único (usuario). **Coste de Vínculo:** 0.
+**Poder Base:** 0. **Precisión:** 100%. **Prioridad:** +2. **Objetivos:** Objetivo único (usuario). **Coste de Vínculo:** 0.
 
-**Descripción de efectos:** Se desplaza mediante raíces que lo arrastran o proyectan hacia un punto libre visible. Requiere suelo penetrable o vegetación viable y trayectoria físicamente accesible. Puede deslizar su materia vegetal entre raíces conectadas.
+**Descripción de efectos:** Hace crecer rápidamente numerosas raíces que lo arrastran o proyectan hacia un punto libre visible. Requiere suelo penetrable o vegetación viable y trayectoria físicamente accesible. Puede deslizar su materia vegetal entre raíces conectadas. Durante la ronda de activación, desde que se resuelve la técnica, el usuario realiza una Esquiva con 100% de probabilidad de éxito.
 
 #### Corteza reforzada
 

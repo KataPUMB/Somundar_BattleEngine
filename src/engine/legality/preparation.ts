@@ -1,3 +1,4 @@
+import { hasBondSource } from '../../data/schema.js';
 import type { GameData } from '../../data/schema.js';
 import { STAT_KEYS, STATUS_IDS, TYPE_IDS, type BondedCreature, type BondedCreatureInput, type SideSetup, type SideSetupInput, type TypeId } from '../model/types.js';
 import { learnableTechniques, minimumFormLevel, resolveSetup } from './species.js';
@@ -91,7 +92,11 @@ function validateCreature(c: BondedCreature, raw: BondedCreatureInput, path: str
         e('TECH_SPECIES', 'CANON-TECHNIQUES Coste de Vinculo y equipamiento', `${t.name} es tecnica especial de ${owner ?? '?'}, no de ${c.speciesId}`, tp);
       }
     }
-    if (learnable && !learnable.has(tid)) {
+    const cap = data.capabilities.get(tid);
+    if (cap && (cap.sourceSpecies !== c.speciesId || cap.level > c.nv || (s.amplitude ?? Infinity) < 250)) {
+      e('TECH_BOND_SOURCE', 'CANON-MECHANICS 38', 'la criatura no cumple los requisitos del vínculo', tp);
+    }
+    if (!cap && learnable && !learnable.has(tid)) {
       e('TECH_LEARNSET', 'CANON-CREATURES Tecnicas', `${sp!.name} no aprende ${t.name} con NV ${c.nv}`, tp);
     }
   });
@@ -149,6 +154,25 @@ export function validatePreparation(input: SideSetupInput, data: GameData): Viol
   const s = setup.summoner;
   const prep = setup.preparation.creatures;
 
+  const equipped = s.equippedTechniques ?? [];
+  if (equipped.length > 4 || new Set(equipped).size !== equipped.length) e('SUM_SLOTS', '38.4', 'máximo cuatro capacidades distintas');
+
+  if (setup.deathMode) {
+    if (s.amplitude === null || !Number.isFinite(s.amplitude) || s.amplitude < 0 ||
+        STAT_KEYS.some(k => !Number.isFinite(s.baseStats?.[k]) || !(s.baseStats![k] > 0))) {
+      e('SUM_STATS', 'modo death', 'se requieren amplitude y seis baseStats positivas');
+    }
+    for (const id of equipped) {
+      const cap = data.capabilities.get(id);
+      if (!cap || (cap.kind === 'technique' && cap.requiresForm) || (s.amplitude ?? 0) < 250 ||
+          !prep.some(c => hasBondSource(cap, c.speciesId) && c.nv >= cap.level && c.hpCurrent !== 0)) {
+        e('SUM_CAPABILITY', '38.4', 'capacidad no disponible: ' + id);
+      }
+    }
+    if (s.activeForm && (!equipped.includes(s.activeForm) || data.capabilities.get(s.activeForm)?.kind !== 'form')) {
+      e('SUM_FORM', '38.4', 'transformación no equipada');
+    }
+  }
   if (s.fortalezaMaxPerStat > 25) e('SUM_FORT_MAX', 'CANON-MECHANICS 9.4', 'el maximo por estadistica no puede superar +25%', 'summoner');
   if (!setup.battleMode && prep.length > 4) e('PREP_MAX_4', 'CANON-MECHANICS 7.1', `${prep.length} criaturas preparadas (max. 4)`, 'preparation');
   const ids = prep.map((c) => c.id);

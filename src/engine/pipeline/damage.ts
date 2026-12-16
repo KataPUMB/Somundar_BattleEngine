@@ -5,7 +5,7 @@ import type { TypeId } from '../model/types.js';
 import { finalAccuracy } from '../rules/accuracy.js';
 import { rawDamage } from '../rules/combat.js';
 import { effectiveStat } from '../rules/stats.js';
-import { auraOps, auras, evalCondition, marksOf, statMods, statOf, type EvalScope } from '../effects/runtime.js';
+import { combatTypes, auraOps, auras, evalCondition, marksOf, statMods, statOf, type EvalScope } from '../effects/runtime.js';
 import { sideOf, type EngineCtx } from './context.js';
 import { accuracyModifiers } from './combatant.js';
 
@@ -19,6 +19,7 @@ export interface HitScope extends EvalScope {
   target: Combatant;
   technique: Technique;
   redirectPct?: number;
+  bondBoost?: boolean;
   attackOverride?: number;
   bonuses: DamageModifier[];
   consumed: Set<Mark>;
@@ -88,9 +89,12 @@ export function computeHit(ctx: EngineCtx, h: HitScope, perHit: number): HitCalc
   if (undermine) h.consumed.add(undermine);
   const ignoreOps = ops('ignoreDefense');
   const ignorePositive = ignoreOps.some((o) => o.positiveStagesOnly) || (!!undermine && defKey === 'def');
-  let defense = statOf(ctx, target, defKey, ignorePositive ? Math.min(0, target.stages[defKey]) : undefined);
+  const bypass = Number(ignoreOps.find(o => o.positiveStages)?.positiveStages ?? 0);
+  const stage = target.stages[defKey];
+  const defenseStage = stage <= 0 ? stage : ignorePositive ? 0 : Math.max(0, stage - bypass);
+  let defense = statOf(ctx, target, defKey, defenseStage);
   for (const o of ignoreOps) if (typeof o.pct === 'number') defense = Math.max(1, defense * (1 - o.pct / 100));
-  const ignoreDefense = ignoreOps.some((o) => o.pct === undefined && !o.positiveStagesOnly);
+  const ignoreDefense = ignoreOps.some((o) => o.pct === undefined && !o.positiveStagesOnly && !o.positiveStages);
 
   const scopeU: EvalScope = { ...h, subject: user };
   const scopeT: EvalScope = { ...h, subject: target };
@@ -100,7 +104,7 @@ export function computeHit(ctx: EngineCtx, h: HitScope, perHit: number): HitCalc
   const capAdvantage = auraOps(ctx, target, 'typeOverride', scopeT).some((a) => a.op.role === 'taken' && a.op.capAdvantage);
   let typeMult = 1;
   if (t.type) {
-    for (const d of target.creature.types) {
+    for (const d of combatTypes(ctx, target)) {
       let m = ctx.data.types.effectiveness[t.type][d as TypeId] ?? 1;
       if (superVs.includes(d)) m = 2;
       if (neutral && m < 1) m = 1;
@@ -150,12 +154,13 @@ export function computeHit(ctx: EngineCtx, h: HitScope, perHit: number): HitCalc
   for (const m of marksOf(target, 'damage_taken')) {
     const classes = m.params.classes as string[] | undefined;
     if (classes && !classes.includes(t.class)) continue;
-    mods.push({ pct: Number(m.params.pct), source: m.source });
+    if (m.params.type && m.params.type !== t.type) continue;
+    if (!m.params.halve) mods.push({ pct: Number(m.params.pct), source: m.source });
     damageTakenMarks.push(m);
   }
 
   const ignoreBarriers = ops('ignoreBarriers').length > 0 || !!undermine;
-  let halvings = auraOps(ctx, target, 'divideDamage', scopeT).length;
+  let halvings = auraOps(ctx, target, 'divideDamage', scopeT).length + damageTakenMarks.filter(m => m.params.halve).length;
   const consumedSideEffects: string[] = [];
   for (const se of sideOf(ctx.st, target.side).sideEffects) {
     if (se.barrier && ignoreBarriers) continue;
@@ -168,12 +173,16 @@ export function computeHit(ctx: EngineCtx, h: HitScope, perHit: number): HitCalc
     }
   }
 
-  const stab = t.type && user.creature.types.includes(t.type) ? ctx.st.config.stabMultiplier : 1;
-  const raw = rawDamage({ power: perHit, attack, defense, damagePcts: mods.map((m) => m.pct), typeMult, halvings, ignoreDefense, constant: ctx.st.config.damageConstant, stab });
+  const stab = t.type && combatTypes(ctx, user).includes(t.type) ? ctx.st.config.stabMultiplier : 1;
+  const elementalBody = physical && target.personalPassives?.some(id => {
+    const cap = ctx.data.capabilities.get(id);
+    return cap && sideOf(ctx.st, target.side).combatants.some(c => c.creature.speciesId === cap.sourceSpecies && c.hp > 0 && c.creature.nv >= cap.level);
+  });
+  const raw = (h.bondBoost ? 1.5 : 1) * (elementalBody ? 0.1 : 1) * rawDamage({ power: perHit, attack, defense, damagePcts: mods.map((m) => m.pct), typeMult, halvings, ignoreDefense, constant: ctx.st.config.damageConstant, stab });
   const attackParts: StatParts | null = attackFrom
     ? { stat: attackFrom.key, stage: attackFrom.c.stages[attackFrom.key], mods: statMods(ctx, attackFrom.c, attackFrom.key).map((m) => ({ source: m.source, pct: m.pct })) }
     : null;
-  const defenseParts: StatParts = { stat: defKey, stage: ignorePositive ? Math.min(0, target.stages[defKey]) : target.stages[defKey], mods: statMods(ctx, target, defKey).map((m) => ({ source: m.source, pct: m.pct })) };
+  const defenseParts: StatParts = { stat: defKey, stage: defenseStage, mods: statMods(ctx, target, defKey).map((m) => ({ source: m.source, pct: m.pct })) };
   return { attack, defense, typeMult, mods, halvings, ignoreDefense, raw, damageTakenMarks, consumedSideEffects, attackParts, defenseParts };
 }
 
@@ -205,9 +214,10 @@ export function computeAccuracy(ctx: EngineCtx, h: HitScope): AccuracyCalc {
   ];
   const ignoreEvasion = accOps.some((a) => a.op.ignoreEvasion);
   for (const m of marksOf(user, 'outgoing_accuracy')) {
+    if (m.params.damageOnly && t.class === 'status') continue;
     rel.push(Number(m.params.pct));
     sources.push(m.source);
-    h.consumed.add(m);
+    if (!m.params.persistent) h.consumed.add(m);
   }
   if (target.side !== user.side) {
     for (const m of marksOf(target, 'incoming_accuracy')) {

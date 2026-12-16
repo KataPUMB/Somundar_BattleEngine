@@ -1,3 +1,4 @@
+import { hasBondSource } from '../../data/schema.js';
 import type { Technique } from '../../data/schema.js';
 import type { Action, BattleState, Combatant, Position, TargetDecl } from '../model/battle.js';
 import { techniqueAvailability } from '../effects/availability.js';
@@ -23,7 +24,7 @@ export interface ActionOption {
 }
 
 function activeBonds(st: BattleState, side: 0 | 1): number {
-  return sideOf(st, side).positions.filter((p) => p.occupantUid !== null || p.partialUid !== null).length;
+  return sideOf(st, side).positions.filter((p) => !p.personal && (p.occupantUid !== null || p.partialUid !== null)).length;
 }
 
 // Restricciones propias de la tecnica y del usuario que la hacen ilegal (14.3)
@@ -32,6 +33,10 @@ export function techniqueBlockReason(ctx: EngineCtx, user: Combatant, t: Techniq
   if (!a.executable) return a.reason ?? 'tecnica no ejecutable';
   const ov = t.override;
   if (ov?.requiresInstinct && !user.creature.instinct) return 'la criatura no tiene fijada su aptitud (instinct)';
+  if (user.personal && !user.creature.equippedTechniques.includes(t.id)) return 'técnica ajena a la forma actual';
+  const capability = ctx.data.capabilities.get(t.id);
+  if (user.personal && capability && !sideOf(ctx.st, user.side).combatants.some(c =>
+    hasBondSource(capability, c.creature.speciesId) && c.creature.nv >= capability.level && c.hp > 0)) return 'fuente del vínculo derrotada';
   if (!partial) {
     const dis = restrictionActive(user, 'no_same_technique_consecutive');
     if (dis && user.lastTurnTechniqueId === t.id) return `${dis}: no puede repetir la tecnica del turno anterior (24.8)`;
@@ -86,8 +91,17 @@ export function legalActions(ctx: EngineCtx, positionId: string): ActionOption[]
       out.push({ action: { kind: 'technique', techniqueId: user.charging.techniqueId, target: user.charging.target }, legal: true, reason: 'ejecucion de la carga', ruleRef: 'CANON-MECHANICS 19.5 / GAP-CHARGE-ACTIONS' });
     } else {
       for (const tid of user.creature.equippedTechniques) out.push(techniqueOption(ctx, user, tid, false));
-      out.push({ action: { kind: 'dodge' }, legal: true, ruleRef: 'CANON-MECHANICS 17' });
+      if (user.personal) out.push({ action: { kind: 'wait' }, legal: true, futile: 'sin acción personal', ruleRef: 'CANON-MECHANICS 38.5' });
+      else out.push({ action: { kind: 'dodge' }, legal: true, ruleRef: 'CANON-MECHANICS 17' });
     }
+    if (user.personal && !user.charging) {
+      for (const position of side.positions) {
+        if (!position.personal) {
+          out.push({ action: { kind: 'protect', positionId: position.id }, legal: true, ruleRef: 'CANON-MECHANICS 38.9' });
+        }
+      }
+    }
+    if (user.personal) return [...out, { action: { kind: 'surrender' }, legal: true, ruleRef: '26.3' }];
     const blocker = withdrawBlocker(user, true);
     if (pos.temporary) {
       const action: Action = { kind: 'withdraw' };
@@ -108,7 +122,7 @@ export function legalActions(ctx: EngineCtx, positionId: string): ActionOption[]
       else if (blocker) out.push({ action, legal: false, reason: `${blocker}: no puede retirarse voluntariamente`, ruleRef: 'CANON-MECHANICS 24.5' });
       else out.push({ action, legal: true, ruleRef: 'CANON-MECHANICS 16' });
     }
-  } else if (side.summoner.partialMaterialization && activeBonds(st, pos.side) < 2) {
+  } else if (!pos.personal && side.summoner.partialMaterialization && activeBonds(st, pos.side) < 2) {
     for (const c of side.combatants) {
       if (!isViableReserve(c)) continue;
       for (const tid of c.creature.equippedTechniques) out.push(techniqueOption(ctx, c, tid, true));
@@ -125,6 +139,7 @@ function sameOption(opt: Action, a: Action): boolean {
       return opt.kind === 'technique' && opt.techniqueId === a.techniqueId;
     case 'partial':
       return opt.kind === 'partial' && opt.techniqueId === a.techniqueId && opt.creatureId === a.creatureId;
+    case 'protect': return opt.kind === 'protect' && opt.positionId === a.positionId;
     case 'switch':
       return opt.kind === 'switch' && opt.incomingId === a.incomingId;
     case 'withdraw':

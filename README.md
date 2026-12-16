@@ -101,6 +101,47 @@ node dist/app/cli.js coverage                # técnicas y Manifestaciones dispo
 node dist/app/cli.js gaps                    # supuestos aplicados donde el canon no decide
 ```
 
+### Elegir el modo de combate
+
+El campo raíz `mode` acepta `normal` (por defecto; también `duel`), `battle`
+(despliegue masivo) y `death`. En este último, cada invocador ocupa una
+posición personal adicional, independiente de sus posiciones de criaturas.
+En lugar de la Esquiva ordinaria, el invocador puede dedicar su acción a seleccionar una posición propia de criatura. Quien la ocupe al llegar cada impacto protege al invocador y conserva su acción, incluso si acaba de entrar por intercambio. Si está vacía, el golpe alcanza al invocador.
+
+Véase [el escenario de ejemplo](scenarios/ejemplo_death.json).
+
+```bash
+npm run simulate -- scenarios/ejemplo_death.json --pretty
+```
+
+En `death`, cada `summoner` declara una `amplitude` numérica y una semilla
+`baseStats` con `hp, atk, matk, def, mdef, spe`. En `equippedTechniques`
+caben cuatro capacidades en total entre técnicas, pasivas y transformaciones.
+Las diez magias básicas se comparten por elemento entre fuentes finales viables con NV50 y Amplitud ≥250. No se duplican ni se añaden al repertorio cerrado de una transformación. Toque helador requiere Gelápagos o Vhalgrim. Para Toque sanador (ISS-019), el simulador convierte provisionalmente cada punto de potencia en 1 PV antes de modificadores; es configurable con `config.hpPerHealingPower`.
+
+Los identificadores proceden del [catálogo de vínculo](Data/bond_capabilities.json),
+no del repertorio ordinario de las especies. Una fuente debe estar preparada,
+viable y alcanzar el NV de la capacidad; la Amplitud mínima es 250.
+`activeForm` es opcional: sin ella el invocador comienza en forma humana.
+En consola se puede adoptar o revertir la forma antes de declarar las acciones.
+
+Cada estadística se calcula como `round(base × (1 + 3 × amplitude / 400 + bonoForma / 100))`.
+Así, una Velocidad base de 20 a Amplitud 400 da 80 en forma humana y
+100, 140 o 220 con bonificaciones de +100 %, +300 % o +700 %.
+Al cambiar de forma se conserva la proporción de PV.
+Mientras queden criaturas viables, un golpe letal retira al invocador a 1 PV:
+ya no actúa ni puede recibir ataques. Sus criaturas, incluidas las reservas,
+pierden un 10 % de sus estadísticas estables y conservan la proporción de PV.
+Perder la última criatura causa la derrota del bando.
+
+El catálogo separa 366 técnicas ordinarias de 132 técnicas de vínculo,
+31 transformaciones y 8 pasivas. En esta revisión, `strict` ejecuta las 366
+ordinarias y 109 de las 132 de vínculo; no sustituye los 23 efectos pendientes
+por ataques sin efecto. Para obtener el detalle actualizado, ejecuta
+`npm run coverage -- --json`. Savia solar requiere `config.directSunlight: true`.
+Las especies con estadísticas canónicas aún
+pendientes requieren `baseStatsNV50` explícitas en el escenario.
+
 ### Crear un escenario
 
 Un escenario es un JSON con la semilla, la configuración y los dos bandos. Hay ejemplos en `scenarios/`.

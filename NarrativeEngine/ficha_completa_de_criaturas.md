@@ -164,6 +164,8 @@ Las líneas completas permanecen juntas y se ordenan dentro de cada bloque por e
 
 Las 71 líneas vinculables otorgan poderes compartidos al alcanzar su última forma y Amplitud del Invocador ≥250: NV50 (71), NV60 (37 líneas de tres formas), NV70 (8 elementales excepcionales y 10 míticas). Las preformas no despiertan grados; una transfiguración final tardía abre los grados correspondientes al NV existente. Las fichas siguientes indican las facultades, técnicas y formas; no acreditan el despertar o equipamiento de un individuo. Las técnicas de capacidad de la criatura fuente pueden equiparse con Coste 0 en sus cuatro espacios habituales y no alteran su repertorio ordinario de aprendizaje. Las reglas completas están en CANON-MECHANICS > 38 y los parámetros en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo. Los tres Primordiales no conceden estas capacidades. El repertorio personal humano tiene cuatro espacios equipables compartidos por técnicas, pasivas y transformaciones; las técnicas fijas de una forma no ocupan espacios humanos adicionales. Las transformaciones menores no confieren tipo corporal: T=1 al recibir daño elemental.
 
+Al despertar NV50, cada una de las 71 líneas vinculables concede, además de su único poder menor propio, las técnicas elementales básicas de todos los tipos naturales de su forma final. Gelápagos y Vhalgrim conceden también Toque helador por su despertar especial de Corazón Glacial; ninguna otra criatura lo concede por equipar esa Manifestación. Los tres Primordiales quedan excluidos. Las básicas son técnicas compartidas de magia personal, no poderes menores propios adicionales; no se acumulan duplicados por disponer de varias fuentes del mismo tipo. Requieren al menos una fuente disponible de ese elemento, forma final, NV50 y Amplitud ≥250. Ocupan uno de los cuatro espacios humanos si se equipan, tienen Coste de Vínculo 0 y no amplían los repertorios cerrados de transformación. No modifican el tipo corporal ni el repertorio ordinario de las criaturas. Véase CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo > Magia elemental básica (NV50).
+
 ## 1. Brasal
 
 **Tipo:** Fuego  
@@ -298,6 +300,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Toque de fuego; Proyectil arcano. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Vigor dracónico (Fuego).** Activa la fuerza física y resistencia heredadas del dragón mediante calor interno.
 
@@ -504,6 +508,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Toque sanador (potencia curativa 25; clase Estado); Proyectil arcano. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Respiración marina (Agua, narrativa).** Respira bajo el agua indefinidamente, conservando su apariencia humana. Puede trabajar sumergido, explorar ruinas y participar en rescates. La presión, temperatura y corrientes siguen condicionando la inmersión.
 
 **NV60 — poder mayor. Corriente protectora (Agua).** Envuelve a un aliado en agua que amortigua ataques mágicos y recupera una pequeña parte de su Vitalidad.
@@ -699,6 +705,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Zarza espinosa; Proyectil arcano. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Brote inmediato (Planta, narrativa).** Hace germinar y crecer plantas viables a partir de semillas, hasta producir una planta joven con suelo, agua y nutrientes suficientes. Permite restaurar cultivos, propagar variedades raras y crear vegetación de cobertura.
 
@@ -904,6 +912,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Puño de piedra; Proyectil arcano. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Carga pétrea (Tierra, narrativa).** Refuerza el apoyo del cuerpo sobre terreno firme y permite levantar y transportar cargas extraordinariamente pesadas.
 
 **NV60 — poder mayor. Muralla mineral (Tierra).** Levanta una protección mineral ante el usuario o un aliado, amortiguando varios golpes físicos durante un intervalo breve.
@@ -1104,6 +1114,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Cuchilla de aire; Proyectil arcano. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Salto del viento (Aire, narrativa).** Usa una corriente para impulsarse en grandes saltos y amortiguar su aterrizaje.
 
 **NV60 — poder mayor. Suspensión aérea (Aire).** Sostiene su cuerpo en el aire con corrientes propias y acelera su desplazamiento; en combate la técnica refuerza su Velocidad y le permite levitar.
@@ -1299,6 +1311,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Toque eléctrico; Proyectil arcano. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Rayo dirigido (Rayo).** Canaliza una descarga eléctrica dirigida que puede Paralizar y sirve para encender chispas.
 
@@ -1499,6 +1513,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Saeta de luz; Proyectil arcano. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Rugido de valor (Luz).** Emite un rugido luminoso que fortalece el ánimo y la Defensa mágica de los aliados.
 
@@ -1709,6 +1725,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Saeta oscura; Proyectil arcano. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Tránsito de las sombras (Oscuridad, narrativa).** Franquea una sombra de tamaño suficiente y accede al Mundo de las Sombras, realidad preexistente que refleja el mundo material como un espejo. Allí recorre físicamente la geografía reflejada y sale por otra sombra correspondiente al punto alcanzado. El tiempo y las distancias mantienen correspondencia uno a uno. Puede llevar sus pertenencias personales y depositarlas en ese mundo para recuperarlas posteriormente. Cada entrada o regreso consume una acción durante un combate; el desplazamiento intermedio sigue su velocidad efectiva.
 
 **NV60 — poder mayor. Aullido de la noche (Oscuridad).** Emite un aullido sobrenatural que infunde miedo en los enemigos alcanzados, debilitando su Ataque físico.
@@ -1843,6 +1861,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Toque de fuego; Puño de piedra. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Transmutación (Tierra, narrativa).** Reorganiza la composición de los materiales. Permite, entre otras aplicaciones, extraer hierro de la roca, obtener acero y transformar metales ordinarios en oro auténtico. Los productos son materiales reales y pueden integrarse en la economía. La facultad puede transformar una industria, crear riqueza, abastecer a comunidades o alterar mercados y monopolios. El autor define libremente su alcance y sus limitaciones para cada personaje y situación narrativa.
 
 ### Técnicas
@@ -1950,6 +1970,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Toque de fuego; Toque eléctrico. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Arco de descarga (Rayo).** Proyecta una descarga eléctrica dirigida que puede paralizar al adversario.
 
@@ -2061,6 +2083,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Toque de fuego; Zarza espinosa. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Impronta ignífuga (Fuego, narrativa).** Trata madera, cuero, tejido o metal por contacto para que resistan el calor y la combustión. Permite fabricar equipos de forja, trajes de rescate y revestimientos resistentes al fuego, con aplicaciones industriales y comunitarias.
 
 ### Técnicas
@@ -2169,6 +2193,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Toque de fuego; Saeta de luz. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Esfera luminosa (Luz).** Proyecta una esfera luminosa de intensidad regulable; en combate la concentra en una descarga que reduce la capacidad visual del objetivo. Permite iluminación de trabajo y señales nocturnas.
 
@@ -2294,6 +2320,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Toque de fuego; Saeta de luz. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Reflejo ilusorio (Luz).** Proyecta un doble visual móvil que distrae al adversario. En combate, cada ataque dirigido individualmente contra el usuario tiene un 50% de probabilidad de seleccionar al original y un 50% de seleccionar al doble; el original conserva la comprobación ordinaria de Precisión.
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Reflejo ilusorio. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
@@ -2406,6 +2434,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Toque sanador (potencia curativa 25; clase Estado); Puño de piedra. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Eco terrestre (Tierra, narrativa).** Percibe vibraciones, cavidades y movimientos a través del suelo firme. Distingue siluetas aproximadas, tamaño y dirección. Permite localizar supervivientes bajo escombros, descubrir galerías ocultas y detectar aproximaciones.
 
 ### Técnicas
@@ -2517,6 +2547,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Toque sanador (potencia curativa 25; clase Estado); Zarza espinosa. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Potabilización (Agua, narrativa).** Separa sal, lodo, microorganismos y sustancias disueltas del agua mediante contacto, obteniendo agua potable y separando los residuos. Permite abastecer comunidades, especialmente en el Dominio de las Mareas, donde el acceso al agua dulce convierte a sus usuarios en figuras de enorme valor social y económico.
 
 ### Técnicas
@@ -2627,6 +2659,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Toque sanador (potencia curativa 25; clase Estado); Cuchilla de aire. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Manto de niebla (Agua).** Produce niebla densa alrededor de un objetivo para dificultar su puntería y cubrir movimientos.
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Manto de niebla. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
@@ -2736,9 +2770,11 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
-**NV50 — poder menor. Toque eléctrico (Rayo).** Transmite una descarga eléctrica por contacto, con alta probabilidad de Paralizar.
+**NV50 — magia elemental básica compartida:** Toque sanador (potencia curativa 25; clase Estado); Toque eléctrico. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
-**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Toque eléctrico. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+**NV50 — poder menor. Pulso eléctrico (Rayo).** Transmite una descarga eléctrica por contacto, con alta probabilidad de Paralizar.
+
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Pulso eléctrico. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ### Técnicas
 
@@ -2833,6 +2869,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Zarza espinosa; Puño de piedra. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Cepo de raíces (Planta).** Hace brotar raíces que sujetan un objetivo al suelo y aplican Enraizado.
 
@@ -2944,6 +2982,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Zarza espinosa; Toque sanador (potencia curativa 25; clase Estado). Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Riego profundo (Agua, narrativa).** Extrae agua subterránea mediante contacto con el suelo y la conduce a la superficie. Permite abastecer huertos y cisternas en terrenos secos; el dominio de pozos puede sostener comunidades, rutas caravaneras y conflictos de propiedad.
 
@@ -3057,6 +3097,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Zarza espinosa; Saeta oscura. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Flor hipnótica (Planta, transformación menor).** De la espalda del Invocador brota una gran flor, acompañada de brotes vegetales y enredaderas. La flor produce el perfume hipnótico de Nerponterre. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +0%; Ataque mágico +0%; Defensa +0%; Defensa mágica +100%; Velocidad +0%; Vitalidad +0%. La forma carece de tipo elemental; su multiplicador elemental defensivo es ×1.
 
@@ -3178,6 +3220,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Zarza espinosa; Saeta de luz. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Forma solar (Planta, transformación menor).** En los brazos del Invocador crecen grandes hojas resistentes y sobre su cabeza nace una delicada flor semejante a un narciso. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +0%; Ataque mágico +0%; Defensa +0%; Defensa mágica +0%; Velocidad +0%; Vitalidad +100%. La forma carece de tipo elemental; su multiplicador elemental defensivo es ×1.
 
@@ -3315,6 +3359,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Zarza espinosa. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Garras paralizantes (Planta, transformación menor).** Los dedos del Invocador adquieren garras semejantes a las de Raflegor que transmiten una toxina paralizante al golpear. No produce cambio de tipo elemental. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +100%; Ataque mágico +0%; Defensa +0%; Defensa mágica +0%; Velocidad +0%; Vitalidad +0%. La forma carece de tipo elemental; su multiplicador elemental defensivo es ×1.
 
 **Técnicas de transformación:** Garras paralizantes.
@@ -3435,6 +3481,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Puño de piedra; Zarza espinosa. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Piel de roca (Tierra).** Endurece mágicamente la dermis del Invocador: la piel se vuelve más gruesa, compacta y resistente, con una textura que recuerda a la piedra. Sigue siendo tejido vivo y flexible en las articulaciones, no una armadura de roca literal ni una transformación corporal equipada. La técnica aumenta considerablemente la Defensa sin cambiar la anatomía ni el tipo del usuario.
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Piel de roca. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
@@ -3546,6 +3594,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Puño de piedra; Toque de fuego. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Garras de topo (Tierra, transformación menor).** Las manos del Invocador adquieren grandes garras curvas, gruesas y resistentes semejantes a las de Palmatagma, adaptadas a la excavación. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +100%; Ataque mágico +0%; Defensa +0%; Defensa mágica +0%; Velocidad +0%; Vitalidad +0%. La forma carece de tipo elemental; su multiplicador elemental defensivo es ×1.
 
@@ -3664,7 +3714,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
-**NV50 — poder menor. Costura pétrea (Tierra, narrativa).** Fusiona superficies minerales por contacto. Permite sellar grietas de diques y murallas, reconstruir puentes con sus fragmentos y fabricar estructuras monolíticas.
+**NV50 — magia elemental básica compartida:** Puño de piedra; Saeta oscura. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
+**NV50 — poder menor. Paso mural (Tierra, narrativa).** Permite atravesar las paredes y demás elementos sólidos de cualquier construcción como si fueran de tela, sin abrir huecos ni destruirlos. El usuario se desplaza físicamente a través de la estructura; no se teletransporta ni entra en otra realidad. No concede por sí mismo Esquiva ni inmunidad a técnicas. Los alcances y límites narrativos se determinan según CANON-MECHANICS > 38.4.
 
 ### Técnicas
 
@@ -3769,6 +3821,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Puño de piedra; Saeta de luz. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Cristal de memoria (Luz, narrativa).** Registra imagen y sonido de una escena presenciada en un cristal adecuado. La grabación es reproducible y transferible. Registra la percepción del usuario, incluidas posibles ilusiones; su autenticidad exige verificar la cadena de custodia. Puede conservar testimonios, contratos, enseñanzas y secretos de Estado.
 
 ### Técnicas
@@ -3871,6 +3925,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Cuchilla de aire; Toque eléctrico. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Estampido sónico (Aire).** Proyecta una onda acústica dirigida capaz de lesionar y debilitar la defensa mágica.
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Estampido sónico. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
@@ -3969,6 +4025,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Cuchilla de aire; Zarza espinosa. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Sutura vegetal (Planta).** Une tejidos dañados mediante fibras mágicas por contacto, estabilizando hemorragias y recuperando Vitalidad.
 
@@ -4076,6 +4134,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Cuchilla de aire; Saeta de luz. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Explorador espectral (Luz, narrativa).** Proyecta una figura intangible con el aspecto animal de su Zanolah, percibiendo desde ella mientras su cuerpo permanece inmóvil. La figura recorre aberturas accesibles y transmite imagen y sonido. Permite explorar ruinas, reconocer posiciones y presenciar conversaciones a distancia.
 
@@ -4185,6 +4245,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Cuchilla de aire; Saeta oscura. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Velo de invisibilidad (Aire).** Desvía la luz alrededor de su silueta y adquiere invisibilidad visual durante un breve intervalo. El sonido, el olor y las huellas permanecen perceptibles. En combate concede Esquiva con 100% de probabilidad de éxito durante la ronda de activación y potencia el siguiente ataque personal del Invocador un 50%.
 
@@ -4297,6 +4359,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Toque eléctrico; Cuchilla de aire. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Sobreaceleración (Rayo).** Acelera los movimientos y reflejos mediante estimulación eléctrica del cuerpo.
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Sobreaceleración. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
@@ -4397,6 +4461,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Toque eléctrico; Puño de piedra. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Pulso magnético (Rayo).** Atrae y repele metales ferromagnéticos externos. En combate descarga un impulso magnético sobre el adversario y puede arrancarle armas metálicas.
 
@@ -4504,6 +4570,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Toque eléctrico; Saeta de luz. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Señal gemela (Rayo, narrativa).** Inscribe dos piezas metálicas con un mismo patrón eléctrico. Permite transmitir mensajes mediante pulsos luminosos de una a otra, interpretados por un receptor mediante un código acordado. Tiene aplicaciones militares, comerciales y de comunicación entre poblaciones.
 
@@ -4617,9 +4685,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
-**NV50 — poder menor. Adherencia eléctrica (Rayo).** Adhiere manos y pies a superficies firmes, permite caminar por paredes y techos y resistir desplazamientos hostiles durante el contacto.
+**NV50 — magia elemental básica compartida:** Toque eléctrico; Saeta oscura. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
-**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Adherencia eléctrica. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+**NV50 — poder menor. Adherencia eléctrica (Rayo, narrativa).** Adhiere manos y pies a superficies firmes, permite caminar por paredes y techos. No ocupa un espacio equipable ni concede resistencia mecánica automática a desplazamientos.
 
 ### Técnicas
 
@@ -4739,6 +4807,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Saeta de luz; Toque de fuego. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Haz luminoso (Luz).** Concentra luz en un haz capaz de perforar o cortar material y causar daño mágico.
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Haz luminoso. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
@@ -4848,6 +4918,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Saeta de luz; Cuchilla de aire. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Caída de pluma (Aire, narrativa).** Ralentiza voluntariamente su descenso y el de quienes sujete, permitiendo aterrizajes seguros, rescates desde alturas y acceso a riscos.
 
 ### Técnicas
@@ -4956,6 +5028,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Saeta de luz; Toque sanador (potencia curativa 25; clase Estado). Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Espejo acuático (Agua, narrativa).** Marca por contacto una superficie de agua estable y observa su entorno desde otra superficie acuática. Transmite imagen en directo. Permite vigilancia de cámaras, puertos y pasos protegidos; alterar o dispersar el agua puede interrumpir la observación.
 
@@ -5079,6 +5153,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Saeta de luz; Puño de piedra. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Escudo prismático (Luz).** Forma un escudo compacto de luz sólida para interceptar un golpe dirigido a sí mismo o a un aliado.
 
@@ -5213,6 +5289,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Saeta de luz. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Destello (Luz).** Emite un fogonazo frontal que reduce la Precisión del objetivo durante varios turnos.
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Destello. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
@@ -5320,6 +5398,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Saeta oscura; Toque sanador (potencia curativa 25; clase Estado). Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Rastro velado (Oscuridad, narrativa).** Amortigua las huellas, el olor y las ondulaciones que produce su paso, junto con las de su equipo. Los observadores directos conservan sus sentidos habituales. Permite atravesar zonas vigiladas por rastreadores y transportar mensajes clandestinos; los indicios materiales de sus acciones permanecen.
 
@@ -5430,6 +5510,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Saeta oscura; Cuchilla de aire. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Velo de silencio (Oscuridad).** Amortigua el sonido alrededor del usuario. En combate interrumpe las técnicas cuyo mecanismo requiere emitir sonido.
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Velo de silencio. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
@@ -5536,6 +5618,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Saeta oscura; Toque de fuego. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Fuego de conservación (Fuego, narrativa).** Imprime calor estable en una piedra o pieza cerámica, que lo entrega de forma gradual y puede reutilizarse mediante otra ejecución. Permite transportar alimentos calientes, calentar refugios, mantener incubadoras y establecer talleres y caravanas en climas hostiles.
 
@@ -5713,6 +5797,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Toque de fuego; Toque sanador (potencia curativa 25; clase Estado). Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Tensión muscular (Fuego).** Acumula energía en la musculatura y la libera de forma explosiva al moverse. Sube dos etapas la Velocidad del usuario. No modifica el tipo del Invocador.
 
@@ -5893,6 +5979,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Toque sanador (potencia curativa 25; clase Estado). Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Cañón de agua (Agua).** Genera un chorro de agua a gran presión y lo proyecta contra un objetivo. La concentración del chorro le permite golpear con fuerza incluso a cierta distancia.
 
@@ -6075,6 +6163,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Zarza espinosa; Cuchilla de aire. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Presa flotante (Planta).** Fibras vegetales flotantes envuelven y dificultan el movimiento del adversario.
 
@@ -6260,6 +6350,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Puño de piedra; Cuchilla de aire. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Presión descendente (Aire).** Ejerce una corriente que dificulta el movimiento del objetivo.
 
 **NV60 — poder mayor. Alteración gravitatoria (Tierra, narrativa).** Modifica por contacto el peso aparente de cargas inertes, haciéndolas más ligeras o pesadas. La masa y la inercia se conservan. Permite transporte, construcción y manipulación de contrapesos.
@@ -6437,6 +6529,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Puño de piedra. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Suelo quebradizo (Tierra).** Desestabiliza el suelo mineral bajo un adversario.
 
@@ -6618,6 +6712,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Cuchilla de aire; Toque eléctrico. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Descarga de tormenta (Rayo).** Proyecta electricidad a través de una corriente de aire.
 
 **NV60 — poder mayor. Manto de borrasca (Aire).** Rodea el cuerpo material con una capa de nubes y viento que amortigua golpes y permite levitar a poca altura.
@@ -6784,6 +6880,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Toque eléctrico; Toque de fuego. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Absorción cinética (Rayo).** Amortigua mágicamente un golpe físico recibido. Es una técnica independiente de la forma humana.
 
@@ -6981,6 +7079,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Toque eléctrico. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Impulso muscular (Rayo).** Incrementa la corriente eléctrica de la musculatura y sube dos etapas el Ataque físico. Es también una técnica propia de la Forma de gorila.
 
 **NV60 — poder mayor. Forma de gorila (Rayo, transformación media).** Los brazos adquieren la anatomía poderosa de un gorila, el rostro presenta rasgos simiescos y aparece pelaje amarillo por la espalda y el cuerpo. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +300%; Ataque mágico +100%; Defensa +100%; Defensa mágica +100%; Velocidad +300%; Vitalidad +100%. El tipo de la forma es Rayo.
@@ -7173,6 +7273,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Saeta de luz; Zarza espinosa. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Luz restauradora (Luz).** Restaura la mitad de la Vitalidad máxima de un aliado viable mediante luz sanadora.
 
@@ -7371,6 +7473,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Saeta oscura; Puño de piedra. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Telaraña (Tierra).** Conjura y proyecta desde las muñecas una telaraña de seda mineralizada, resistente y adherente, que se expande al alcanzar al adversario y lo sujeta al suelo o a las superficies próximas. Permite inmovilizar presas, sujetar objetos y asegurar a personas en peligro de caída.
 
 **NV60 — poder mayor. Hilos cortantes (Oscuridad).** Conjura filamentos de oscuridad casi imperceptibles que controla desde sus manos y puntos de anclaje. Al tensarlos puede producir cortes; su control permite suspender y transportar objetos, manipular herramientas, escalar, tender redes sensibles y atacar desde ángulos distintos. En combate los emplea como una técnica ofensiva de corte mágico. Ambas facultades de Aracnoir son hechizos independientes: no requieren anatomía arácnida ni transformación.
@@ -7555,6 +7659,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Toque de fuego. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Propulsión ígnea (Fuego).** Genera pequeñas llamaradas dirigidas desde manos y pies, cuyo empuje le permite acelerar la carrera, elevarse en un salto, corregir la trayectoria y amortiguar el aterrizaje. Puede encadenar impulsos durante su desplazamiento. En combate un impulso decisivo se ejecuta mediante la técnica correspondiente, que concede Esquiva con 100% de probabilidad de éxito y potencia un 50% la siguiente técnica Mágica de Fuego del Invocador; el grado NV70 amplía esta propulsión y permite el vuelo sostenido.
 
 **NV60 — poder mayor. Cuerpo elemental (Fuego), pasiva.** Su sustancia corporal se convierte en fuego cohesionado y conserva su apariencia habitual. Recibe el 10% del daño de técnicas Físicas.
@@ -7718,6 +7824,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Toque sanador (potencia curativa 25; clase Estado). Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Agua sanadora (Agua).** Aplica agua impregnada de magia sanadora que recupera Vitalidad de un aliado viable.
 
@@ -7887,13 +7995,15 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Zarza espinosa. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Prisión de espinas (Planta).** Hace brotar rápidamente raíces y enredaderas a partir de semillas que lleva consigo o de vegetación viable cercana. Las dirige alrededor de sus enemigos, cuyas extremidades quedan sujetas mientras las espinas penetran y desgarran. Puede formar amarres, cerrar pasos y establecer obstáculos vegetales con rapidez. En combate combina daño mágico de Planta y Enraizado en una misma técnica.
 
 **NV60 — poder mayor. Cuerpo elemental (Planta), pasiva.** Su sustancia se vuelve madera, fibras y raíces cohesionadas y conserva su apariencia habitual. Recibe el 10% del daño de técnicas Físicas.
 
 **NV70 — transformación. Encarnación vegetal.** Reorganiza sus fibras, se ancla mediante raíces y proyecta espinas o estructuras de vegetación viable. El agua, los nutrientes y la exposición al calor condicionan su integridad. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +300%; Ataque mágico +300%; Defensa +700%; Defensa mágica +700%; Velocidad +300%; Vitalidad +700%.
 
-**Repertorio fijo equipado de la Encarnación:** Cuerpo elemental (Planta); Impulso de raíces; Corteza reforzada; Bosque de espinas.
+**Repertorio fijo equipado de la Encarnación:** Cuerpo elemental (Planta); Impulso de raíces (Esquiva 100% durante la ronda de activación, Prioridad +2); Corteza reforzada; Bosque de espinas.
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Prisión de espinas; Impulso de raíces; Corteza reforzada; Bosque de espinas. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
@@ -8051,6 +8161,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Puño de piedra. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Surf terrestre (Tierra, narrativa).** Eleva una losa de roca sobre terreno mineral y la desplaza a gran velocidad como una tabla, haciendo fluir el suelo bajo ella. Puede mantener el desplazamiento mientras su fuente esté disponible y conserve el control. En combate el movimiento ordinario sobre la losa acompaña su acción.
 
@@ -8217,6 +8329,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Cuchilla de aire. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Paso aéreo (Aire).** Crea bajo sus pies corrientes de aire comprimido que actúan como puntos de apoyo. Puede caminar por el aire, subir mediante pasos sucesivos, saltar desde una corriente a otra e impulsarse en distintas direcciones. Mantiene cada apoyo mientras lo pisa y crea el siguiente con su movimiento, de modo que puede recorrer espacios elevados mientras conserva el control. En combate el desplazamiento decisivo utiliza la técnica Paso aéreo, que concede Esquiva con 100% de probabilidad de éxito.
 
@@ -8396,6 +8510,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Toque eléctrico. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Instante dilatado (Rayo).** Acelera extraordinariamente la percepción, el pensamiento y la respuesta nerviosa. El entorno parece avanzar a cámara lenta: puede distinguir movimientos, trayectorias y gestos que habitualmente pasarían inadvertidos, y dispone de una sensación de tiempo prolongado para decidir cómo responder. El tiempo exterior conserva su ritmo y el cuerpo responde de acuerdo con su capacidad física. En combate mejora temporalmente la Precisión y aumenta la Velocidad.
 
@@ -8578,6 +8694,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Saeta de luz. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Visión verdadera (Luz, narrativa).** Percibe patrones mágicos, ilusiones y alteraciones perceptivas dentro de su línea de percepción. Reconoce también la mentira deliberada en las afirmaciones que escucha y comprende de una persona presente: percibe la discrepancia entre lo que esa persona afirma y aquello que ella misma cree cierto. La interpretación de patrones mágicos y la reconstrucción de los hechos dependen del conocimiento y las pruebas del usuario. La facultad puede sustentar investigaciones, interrogatorios, procesos judiciales, comprobaciones de testimonios y tradiciones inquisitoriales; su alcance corresponde a las declaraciones percibidas y a la intención consciente de quien las formula.
 
 **NV60 — poder mayor. Cuerpo elemental (Luz), pasiva.** Su sustancia se convierte en luz cohesionada y conserva su apariencia habitual. Recibe el 10% del daño de técnicas Físicas.
@@ -8758,6 +8876,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Saeta oscura. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Paso Umbrío (Oscuridad).** Salta instantáneamente entre dos sombras visibles con espacio libre. El traslado personal se repite a voluntad; en combate cada salto que otorgue ventaja utiliza esta técnica equipada, que concede Esquiva con 100% de probabilidad de éxito.
 
 **NV60 — poder mayor. Cuerpo elemental (Oscuridad), pasiva.** Su sustancia se convierte en oscuridad cohesionada y conserva su apariencia habitual. Recibe el 10% del daño de técnicas Físicas.
@@ -8930,6 +9050,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Toque de fuego; Cuchilla de aire. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Onda ígnea (Fuego).** Proyecta una amplia corriente de aire abrasador que alcanza a todos los enemigos dentro de su alcance y puede Quemarlos.
 
@@ -9116,6 +9238,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Toque sanador (potencia curativa 25; clase Estado); Saeta oscura. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Espejismo sensorial (Agua).** Cubre el campo con falsos contornos y movimientos, reduciendo la puntería enemiga.
 
@@ -9338,6 +9462,8 @@ Gelápagos conserva el temperamento paciente y protector de sus formas anteriore
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Toque sanador (potencia curativa 25; clase Estado); Saeta de luz; Toque helador. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Esquirlas de hielo (Hielo).** Proyecta fragmentos de hielo contra el adversario. El tipo de la técnica es Hielo aunque el Invocador conserve su forma humana.
 
 **NV60 — poder mayor. Caparazón de hielo (Hielo/Luz, transformación media).** Sobre la espalda del Invocador nace un caparazón de hielo mágico, semejante al de una tortuga, compuesto por vetas cristalinas y rematado en puntas. Se lleva como una mochila protectora, sin peso para su usuario. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +100%; Ataque mágico +100%; Defensa +300%; Defensa mágica +300%; Velocidad +100%; Vitalidad +100%. La forma adquiere tipo Hielo/Luz.
@@ -9542,6 +9668,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Toque sanador (potencia curativa 25; clase Estado); Saeta oscura; Toque helador. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Lanza glacial (Hielo).** Genera y proyecta una lanza de hielo contra el adversario. Su tipo es Hielo incluso en forma humana.
 
 **NV60 — poder mayor. Rostro tentacular (Hielo/Oscuridad, transformación media).** La cabeza del Invocador se alarga y adquiere rasgos de cefalópodo, con tentáculos alrededor de la boca y un aliento helador. El resto del cuerpo conserva su anatomía humana. La forma tiene el aspecto de un hechicero esotérico y expresa el dominio del hielo, la preservación y la inmovilidad. Adquiere tipo Hielo/Oscuridad. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +100%; Ataque mágico +300%; Defensa +100%; Defensa mágica +300%; Velocidad +100%; Vitalidad +100%.
@@ -9741,6 +9869,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Cuchilla de aire; Saeta oscura. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Vista y oído (narrativa).** El Invocador adquiere una agudeza visual y auditiva extraordinaria.
 
@@ -9948,6 +10078,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Toque eléctrico; Saeta oscura. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Magnetismo (Rayo, narrativa).** Genera y controla campos magnéticos para atraer, repeler, suspender y manipular metales.
 
 **NV60 — poder mayor. Forma de ciempiés (Rayo/Oscuridad, transformación media).** Mantiene la parte superior del cuerpo humano y, desde la cintura hacia abajo, adquiere el cuerpo segmentado de un ciempiés semejante a Omukade. Sus numerosas patas le proporcionan gran movilidad. La forma le permite proyectar rayos. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +100%; Ataque mágico +300%; Defensa +100%; Defensa mágica +100%; Velocidad +100%; Vitalidad +300%.
@@ -10138,6 +10270,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Saeta oscura; Puño de piedra. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Trampa de barro (Tierra).** Levanta un cepo de lodo mineral que golpea y puede Agrietar al enemigo.
 
 **NV60 — poder mayor. Umbral de la Guarida (Oscuridad, narrativa).** Abre un túnel espacial de lodo y oscuridad entre la guarida de Gremorak y el punto alcanzado físicamente por el usuario. Mantiene un único portal por Vínculo; ambos miembros pueden cruzarlo repetidamente con sus pertenencias personales. El nuevo extremo exterior se establece cerrando el anterior y llegando al nuevo lugar. En combate, abrir o cruzar ocupa una acción. Quien haya iniciado un cruce completa el trayecto al cerrarse el paso. La guarida debe conservarse como ancla.
@@ -10324,6 +10458,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Saeta oscura; Zarza espinosa. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Percepción vital (narrativa).** Percibe la presencia y ubicación de seres vivos, incluso sin verlos. El alcance y el grado de detalle dependen del personaje y de la situación narrativa.
 
@@ -10512,6 +10648,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Saeta oscura; Toque de fuego. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Rastreo por olor (narrativa).** El Invocador adquiere un olfato extraordinario que le permite seguir rastros de olores. Cinthera es una forma intermedia y no despierta esta facultad.
 
@@ -10713,6 +10851,8 @@ No se ha definido causa, fecha, posibilidad de alcanzar la condición Primordial
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
 
+**NV50 — magia elemental básica compartida:** Toque eléctrico; Proyectil arcano. Se equipa en el repertorio humano, independientemente del poder menor propio.
+
 **NV50 — poder menor. Impulso eléctrico (Rayo).** Se impulsa mediante una breve descarga eléctrica hacia un punto visible y libre. En combate concede Esquiva con 100% de probabilidad de éxito y potencia un 50% la siguiente técnica Mágica de Rayo del Invocador.
 
 **NV60 — poder mayor. Alas de centella (Rayo, narrativa).** Genera dos alas de luz eléctrica que sostienen al usuario en vuelo.
@@ -10891,6 +11031,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Capacidades del Vínculo
 
 **Condiciones:** forma final, Amplitud ≥250 y NV indicado; disponibilidad según CANON-MECHANICS > 38.
+
+**NV50 — magia elemental básica compartida:** Proyectil arcano. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
 **NV50 — poder menor. Regeneración reptiliana (Mítico).** Acelera la cicatrización del cuerpo propio y recupera parte de su Vitalidad.
 

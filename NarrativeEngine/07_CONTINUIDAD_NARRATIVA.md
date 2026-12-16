@@ -1,7 +1,7 @@
 # Índice de continuidad narrativa de Somundar
 
 SOURCE_ID: CONTINUITY-INDEX
-REVISION: 14
+REVISION: 17
 FECHA_ACTUALIZACION: 2026-12-16
 TIPO: índice especializado derivado
 ESTADO: SIN_INDEXAR; no se han aportado manuscritos íntegros
@@ -159,4 +159,12 @@ La Amplitud usa progresión lineal y las 31 transformaciones declaran sus seis i
 
 ## 19. Especializaciones completas — DEC-024
 
-NV70 exige tres especializaciones. Los 18 perfiles NV70 están confirmados en CANON-CREATURES r14 y CANON-TECHNIQUES r14; ISS-018 resuelta. CANON-MECHANICS r12 > 38.7. No se acredita ningún despertar, equipamiento, uso ni escena nueva.
+NV70 exige tres especializaciones. Los 18 perfiles NV70 están confirmados en CANON-CREATURES r15 y CANON-TECHNIQUES r15; ISS-018 resuelta. CANON-MECHANICS r12 > 38.7. No se acredita ningún despertar, equipamiento, uso ni escena nueva.
+
+## 20. Poderes menores de Bramentor y Litófis — DEC-025 (histórico; Bramentor sustituido por DEC-026)
+
+CANON-CREATURES r15 > Bramentor y Litófis; CANON-TECHNIQUES r15 > Choque eléctrico. Adherencia eléctrica y Paso mural son facultades narrativas; Choque eléctrico es una técnica de capacidad de NV50. No se acredita despertar, equipamiento, uso ni escena nueva.
+
+## 21. Magia elemental básica y ajustes — DEC-026
+
+Registrar acceso por tipo natural, fuente disponible, forma final, NV50, Amplitud ≥250 y equipamiento en los cuatro espacios humanos. Gelápagos y Vhalgrim añaden Hielo; no inferir por equipar Corazón Glacial. Bramentor conserva Adherencia eléctrica narrativa; Choque eléctrico se retira de su repertorio propio. Fulguilla: Pulso eléctrico; Mairahda: Impulso de raíces, Esquiva 100%. Paso mural de Litófis intacto. DEC-027 confirma los poderes propios y el acceso elemental de DEC-026. Zarza espinosa causa daño mágico PB25 sin Enraizado; Toque sanador es de Estado, potencia curativa 25, conversión exacta pendiente (ISS-019). CANON-MECHANICS r13 > 38; CANON-CREATURES r17 y CANON-TECHNIQUES r17 > magia básica y ficha. Ningún despertar, uso, equipamiento o escena se acredita por esta revisión.

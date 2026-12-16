@@ -1,6 +1,6 @@
 import type { GameData } from '../data/schema.js';
 import type { BattleConfig, BattleState, Declarations, SideIndex } from '../engine/model/battle.js';
-import type { SideSetupInput } from '../engine/model/types.js';
+import type { BattleMode, SideSetupInput } from '../engine/model/types.js';
 import { beginRound, createBattle, resolveRound } from '../engine/pipeline/battle.js';
 import { legalActions, type ActionOption } from '../engine/legality/actions.js';
 import type { Controllers } from '../engine/pipeline/context.js';
@@ -16,6 +16,7 @@ export function legalMap(data: GameData, state: BattleState, side: SideIndex): M
 }
 
 export interface RunOptions {
+  mode?: BattleMode;
   seed: number;
   policySeed?: number;
   config?: Partial<BattleConfig>;
@@ -24,7 +25,7 @@ export interface RunOptions {
 }
 
 export function runBattle(data: GameData, setups: [SideSetupInput, SideSetupInput], policies: [Policy, Policy], opts: RunOptions): BattleState {
-  let st = createBattle(data, setups, { seed: opts.seed, config: opts.config, controllers: opts.controllers });
+  let st = createBattle(data, setups, { mode: opts.mode, seed: opts.seed, config: opts.config, controllers: opts.controllers });
   const prng = createRng(opts.policySeed ?? opts.seed ^ 0x9e3779b9);
   opts.onUpdate?.(st);
   while (!st.outcome) {

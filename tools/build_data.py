@@ -16,11 +16,12 @@ EN = "\u2013"
 TIMES = "\u00d7"
 
 TYPE_IDS = {
-    "fuego": "fuego", "agua": "agua", "tierra": "tierra", "aire": "aire",
+    "hielo": "hielo", "fuego": "fuego", "agua": "agua", "tierra": "tierra", "aire": "aire",
     "rayo": "rayo", "planta": "planta", "luz": "luz", "oscuridad": "oscuridad",
     "oscuro": "oscuridad", "mitico": "mitico",
 }
 TYPE_NAMES = {
+    "hielo": "Hielo",
     "fuego": "Fuego", "agua": "Agua", "tierra": "Tierra", "aire": "Aire", "rayo": "Rayo",
     "planta": "Planta", "luz": "Luz", "oscuridad": "Oscuridad", "mitico": "M\u00edtico",
 }
@@ -29,7 +30,7 @@ RARITIES = {
     "rara": "rara", "raras": "rara", "muy rara": "muy_rara", "muy raras": "muy_rara",
     "super super rara": "super_super_rara",
 }
-TARGETS = {"objetivo unico": "single", "multiobjetivo": "multi", "a todos": "all"}
+TARGETS = {"usuario": "single", "a todos los enemigos": "all", "objetivo unico": "single", "multiobjetivo": "multi", "a todos": "all"}
 CLASSES = {"fisica": "physical", "magica": "magical", "estado": "status"}
 STATUS_BY_NAME = {
     "quemado": "quemado", "quemarlo": "quemado", "saturado": "saturado",
@@ -222,7 +223,7 @@ def parse_techniques(lines, offset):
             description = " ".join(desc)
             accuracy = row[1].rstrip("%")
             technique = {
-                "id": slug(name),
+                "id": ("gelarion_" if species and species["name"] == "Gelarion" and name == "Bóveda cristalina" else "") + slug(name),
                 "name": name,
                 "category": category,
                 "type": type_id(tm.group(1)),
@@ -238,7 +239,7 @@ def parse_techniques(lines, offset):
                 "mechanics": derive_technique_mechanics(description),
                 "source": {"id": "CANON-TECHNIQUES", "line": offset + i + 1},
             }
-            if category == "elemental" and technique["type"] != element:
+            if category == "elemental" and technique["type"] != element and not (element == "agua" and technique["type"] == "hielo"):
                 raise ValueError("Tipo inconsistente en " + name)
             techniques.append(technique)
             i = j
@@ -392,7 +393,7 @@ def parse_type_chart(lines, offset):
     start = next(i for i, l in enumerate(lines) if l.startswith("## 22.1."))
     defenders = [type_id(h) for h in cells(lines[start + 2])[1:]]
     chart = {}
-    for l in lines[start + 4:start + 13]:
+    for l in lines[start + 4:start + 4 + len(defenders)]:
         row = cells(l)
         chart[type_id(strip_md(row[0]))] = {d: num(c.replace(TIMES, "")) for d, c in zip(defenders, row[1:])}
     return {
@@ -401,7 +402,7 @@ def parse_type_chart(lines, offset):
         "dualTypeRule": "multiply",
         "sameTypeBonus": False,
         "immunities": {
-            "fuego": ["quemado"], "agua": ["saturado"], "planta": ["enraizado"],
+            "hielo": ["saturado"], "fuego": ["quemado"], "agua": ["saturado"], "planta": ["enraizado"],
             "tierra": ["agrietado"], "rayo": ["paralizado"], "aire": ["desorientado"],
             "luz": ["espiritu_cercenado"], "oscuridad": ["desvinculado"],
             "mitico": ["espiritu_cercenado", "desvinculado"],
@@ -484,6 +485,8 @@ def parse_creature_sheets(techniques):
 
     def tech(name, n):
         tid = slug(name)
+        if tid == "boveda_cristalina" and cur["id"] in {"gelarion", "gelapagos"}:
+            tid = "gelarion_" + tid
         if tid not in tech_ids:
             problems.append("linea %d: tecnica desconocida '%s'" % (n, name))
         return tid
@@ -503,6 +506,8 @@ def parse_creature_sheets(techniques):
             continue
         if cur is None:
             continue
+        if line.startswith("| Stat |") and "pendiente" in line:
+            cur["statsPending"] = True
         f = re.match(r"^\*\*([^*]+):\*\*\s*(.*?)\s*$", line)
         if f:
             label, value = norm(f.group(1)), f.group(2)
@@ -557,7 +562,9 @@ def parse_creature_sheets(techniques):
         while first["previousForm"]:
             first = by_id[first["previousForm"]]
         sp["transfigurationLine"] = first["id"]
-        if len(sp["baseStatsNV50"]) != len(SHEET_STATS):
+        if not sp["baseStatsNV50"] and sp.pop("statsPending", False):
+            sp["baseStatsNV50"] = None
+        elif len(sp["baseStatsNV50"]) != len(SHEET_STATS):
             problems.append("%s: estadisticas NV50 incompletas" % sp["id"])
     known = {sp["number"] for sp in species}
     for number in signatures:
@@ -585,22 +592,95 @@ def write(name, payload):
     (DATA / name).write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
+def parse_bond_catalog(lines, offset):
+    entries = []
+    headings = [i for i, line in enumerate(lines) if line.startswith("#### ")]
+    basic_start = lines.index("### 0. Magia elemental básica (NV50)")
+    basic_end = lines.index("### 1. Técnicas de NV50")
+    for start, end in zip(headings, headings[1:] + [len(lines)]):
+        name = lines[start][5:].strip()
+        body = "\n".join(lines[start + 1:end])
+        fields = dict(re.findall(r"\*\*([^*\n]+):\*\* ([^\n]*?)(?=\. \*\*|\n|$)", body))
+        source = slug(fields["Fuente"].rstrip("."))
+        kind = fields.get("Clase", "pasiva").rstrip(".")
+        form = "transformación" in kind
+        prefix = "vinculo_" + source + "_"
+        entry = {"id": prefix + ("forma_" if form else "") + slug(name), "name": name,
+                 "sourceSpecies": source, "level": int(re.search(r"NV(\d+)", fields["Despertar"])[1]),
+                 "source": {"id": "CANON-TECHNIQUES", "line": offset + start + 1},
+                 "description": fields.get("Descripción de efectos", "")}
+        if basic_start < start < basic_end:
+            entry.update(id="basica_" + type_id(fields["Tipo"]) + "_" + slug(name), sourceSpecies=None, sourceSpeciesList=[])
+            if "Potencia curativa" in fields:
+                entry["healingPower"] = int(fields["Potencia curativa"])
+        if form:
+            bonuses = dict(re.findall(r"(ataque fisico|ataque magico|defensa magica|defensa|velocidad|vitalidad) \+(\d+)%", norm(fields["Perfil de estadísticas"])))
+            repertoire = fields.get("Repertorio cerrado", fields.get("Repertorio fijo equipado"))
+            body_type = fields["Tipo corporal"].rstrip(".")
+            entry.update(kind="form", bonuses={SHEET_STATS[k]: int(v) for k, v in bonuses.items()},
+                         types=[] if body_type.startswith("Sin tipo") else [type_id(x) for x in body_type.split("/")],
+                         repertoire=[prefix + slug(x) for x in repertoire.rstrip(".").split(";")])
+        elif kind == "pasiva":
+            entry.update(kind="passive")
+        else:
+            power = fields["Poder Base"].split(" (")[0]
+            target = fields["Objetivos"].split(" (")[0]
+            entry.update(kind="technique", category="bond", targetText=fields["Objetivos"], type=type_id(fields["Tipo"]),
+                         requiresForm="Requisito del Invocador" in fields,
+                         power=parse_power(power), accuracy=int(fields["Precisión"].split("%")[0]),
+                         priority=int(fields["Prioridad"]), targeting=TARGETS[norm(target)], bondCost=0,
+                         rarity=None, species=None, mechanics={})
+            audience = re.search(r"\(([^)]+)\)", fields["Objetivos"])[1]
+            side = {"usuario": "self", "usuario o aliado": "ally", "espacio ambiental global": "side"}.get(audience)
+            entry["targetRules"] = {"targetSide": side} if side else {}
+            if audience == "aliados, incluido el usuario":
+                entry["targetRules"]["targetSet"] = "all_allies"
+            entry["class"] = CLASSES[norm(kind)]
+        entries.append(entry)
+    return entries
+
+
 def main():
     lines = SYSTEM.read_text(encoding="utf-8").splitlines()
     mech_off, mech_lines = source_block(lines, "CANON-MECHANICS")
     tech_off, tech_lines = source_block(lines, "CANON-TECHNIQUES")
     man_off, man_lines = source_block(lines, "CANON-MANIFESTATIONS")
 
-    techniques = parse_techniques(tech_lines, tech_off)
+    split = tech_lines.index("## Técnicas de Capacidad del Vínculo")
+    bonds = parse_bond_catalog(tech_lines[split:], tech_off + split)
+    techniques = parse_techniques(tech_lines[:split], tech_off)
     manifestations = parse_manifestations(man_lines, man_off)
-    for label, items in (("tecnicas", techniques), ("manifestaciones", manifestations)):
+    creatures = parse_creature_sheets(techniques)
+    for label, items in (("capacidades", bonds), ("tecnicas", techniques), ("manifestaciones", manifestations)):
         ids = [x["id"] for x in items]
         dupes = {x for x in ids if ids.count(x) > 1}
         if dupes:
             raise ValueError("IDs duplicados en %s: %s" % (label, dupes))
 
+    basic_by_name = {cap["name"]: cap for cap in bonds if "sourceSpeciesList" in cap}
+    for line in CREATURES.read_text(encoding="utf-8").splitlines():
+        heading = re.match(r"^## \d+\. (.+)$", line)
+        if heading:
+            species_id = slug(heading[1])
+        if line.startswith("**NV50 — magia elemental básica compartida:**"):
+            names = line.split(":** ", 1)[1].split(". ", 1)[0].rstrip(".")
+            for name in re.sub(r"\s*\([^)]*\)", "", names).split("; "):
+                basic_by_name[name]["sourceSpeciesList"].append(species_id)
+    species_ids = {sp["id"] for sp in creatures["species"]}
+    capabilities = {cap["id"]: cap for cap in bonds}
+    for cap in bonds:
+        sources = cap.get("sourceSpeciesList", [cap["sourceSpecies"]])
+        if not sources or not set(sources) <= species_ids:
+            raise ValueError("Fuente de vínculo desconocida: " + cap["id"])
+        if cap["kind"] == "form":
+            if set(cap["bonuses"]) != set(SHEET_STATS.values()) or None in cap["types"]:
+                raise ValueError("Perfil de transformación incompleto: " + cap["id"])
+            for tid in cap["repertoire"]:
+                if tid not in capabilities or capabilities[tid]["sourceSpecies"] != cap["sourceSpecies"]:
+                    raise ValueError("Repertorio de transformación inválido: " + tid)
     DATA.mkdir(exist_ok=True)
     meta = {"generatedFrom": "NarrativeEngine/05_SISTEMA_DE_INVOCACION.md", "revision": "r2"}
+    write("bond_capabilities.json", {"capabilities": bonds})
     write("techniques.json", {"_meta": dict(meta, source="CANON-TECHNIQUES", count=len(techniques),
                                             note="description es autoritativo; mechanics es extraccion asistida"),
                               "techniques": techniques})
@@ -609,7 +689,6 @@ def main():
                                   "manifestations": manifestations})
     write("types.json", dict({"_meta": meta}, **parse_type_chart(mech_lines, mech_off)))
     write("status_conditions.json", {"_meta": meta, "rules": STATUS_RULES, "conditions": STATUS_CONDITIONS})
-    creatures = parse_creature_sheets(techniques)
     write("creatures.json", creatures)
 
     print("tecnicas:", len(techniques))
