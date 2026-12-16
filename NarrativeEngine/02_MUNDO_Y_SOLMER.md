@@ -1,21 +1,21 @@
 # Mundo y Solmer
 
 SOURCE_ID: WORLD-CORPUS
-REVISION: 12
+REVISION: 13
 FECHA_ACTUALIZACION: 2026-12-16
 TIPO: contenedor de fuentes completas con revisiones aceptadas del autor
 FUENTES: CANON-WORLD, CANON-SOLMER
 
 Consultar sólo la región, época o asunto relevante. CANON-SOLMER concreta su territorio y declara el presente de novela II. Las reglas mecánicas se contrastan con su especialista; los secretos son información de autor hasta transmisión acreditada.
 
-Los bloques entre INICIO_FUENTE y FIN_FUENTE contienen las fuentes completas. La importación r1 identifica su procedencia; CANON-WORLD r11 incorpora Capacidades del Vínculo (DEC-020), conserva contrapartes y condición preprimordial (DEC-018), así como Corona Azur (DEC-013/014) e incorpora Hielo y Corazón Glacial (DEC-015/016) y añade el vuelo natural de Pelnir y Zularem (DEC-017); CANON-SOLMER conserva r2 por DEC-009. La metadata y la navegación permanecen fuera del cuerpo de cada fuente. El contenido ajeno a esos cambios se conserva; la autoridad pertenece a cada especialista y a sus secciones.
+Los bloques entre INICIO_FUENTE y FIN_FUENTE contienen las fuentes completas. La importación r1 identifica su procedencia; CANON-WORLD r12 incorpora DEC-028 (Etienne y Castillo de Mentón), conserva r11 que incorpora Capacidades del Vínculo (DEC-020), conserva contrapartes y condición preprimordial (DEC-018), así como Corona Azur (DEC-013/014) e incorpora Hielo y Corazón Glacial (DEC-015/016) y añade el vuelo natural de Pelnir y Zularem (DEC-017); CANON-SOLMER conserva r2 por DEC-009. La metadata y la navegación permanecen fuera del cuerpo de cada fuente. El contenido ajeno a esos cambios se conserva; la autoridad pertenece a cada especialista y a sus secciones.
 
 ## Fuente CANON-WORLD
 
 SOURCE_ID: CANON-WORLD
 REVISION_IMPORTACION: r1
-REVISION_ACTIVA: r11
-CAMBIOS_APLICADOS: DEC-003, DEC-006, DEC-013, DEC-014, DEC-015, DEC-016, DEC-017, DEC-018, DEC-019, DEC-020, DEC-021, DEC-026
+REVISION_ACTIVA: r12
+CAMBIOS_APLICADOS: DEC-003, DEC-006, DEC-013, DEC-014, DEC-015, DEC-016, DEC-017, DEC-018, DEC-019, DEC-020, DEC-021, DEC-026, DEC-028
 NOMBRE_FISICO_OBSERVADO: Somundar(1).md
 TIPO: Canon general de mundo
 AUTORIDAD: Metafísica, geografía, culturas, materiales, instituciones generales y vacíos declarados
@@ -25,7 +25,7 @@ NOMBRE_ACTUALIZACION_OBSERVADO: nuevas_criaturas.md
 
 ### Navegación local de CANON-WORLD
 
-Índice de encabezados del cuerpo íntegro en **revisión activa r11**. Línea 1 = primera línea de contenido del cuerpo tras INICIO_FUENTE (sin las líneas en blanco iniciales). No son líneas del contenedor. Los encabezados sólo localizan; consultar el pasaje original.
+Índice de encabezados del cuerpo íntegro en **revisión activa r12**. Línea 1 = primera línea de contenido del cuerpo tras INICIO_FUENTE (sin las líneas en blanco iniciales). No son líneas del contenedor. Los encabezados sólo localizan; consultar el pasaje original.
 
 | Línea de la fuente r11 | Ruta / encabezado literal |
 |---:|---|
@@ -996,7 +996,7 @@ Las criaturas no se heredan. Por ello las casas intentan construir relaciones co
 
 ## Corona y grandes casas
 
-Corona Azur posee una cultura cortesana y nobiliaria cuya referencia de diseño es la Francia del Antiguo Régimen, anterior a Napoleón. Geraud Auvrelle es su monarca y **Etienne de Versants**, marqués de Anesi, es el único Arconte del reino. Su poder vinculado no equivale a autoridad soberana ni constituye patrimonio hereditario de su casa. Su identidad, Preparación y relaciones se desarrollan en CANON-NOVELS > Etienne de Versants — Arconte de Corona Azur.
+Corona Azur posee una cultura cortesana y nobiliaria cuya referencia de diseño es la Francia del Antiguo Régimen, anterior a Napoleón. Geraud Auvrelle es su monarca y **Etienne de Versants**, marqués de Anesi, es el único Arconte del reino, conocido como el Arconte de las Sombras. Su poder vinculado no equivale a autoridad soberana ni constituye patrimonio hereditario de su casa. Su identidad, Preparación y relaciones se desarrollan en CANON-NOVELS > Etienne de Versants — Arconte de Corona Azur.
 
 ## Vigilia de las Candelas
 
@@ -1054,7 +1054,7 @@ Residencia de Etienne de Versants, próxima a Anesi. Se alza sobre una elevació
 
 **Referencia visual:** Château de Menthon-Saint-Bernard.
 
-**Conocimiento reservado de autor:** el castillo constituye la guarida del Gremorak de Etienne. Gracias a la facultad oculta de los usuarios de Gremorak, Etienne puede teletransportarse a su guarida y regresar cuando quiere. La apertura y el tránsito se rigen por Umbral de la Guarida (NV60), CANON-CREATURES > 167. Gremorak > Capacidades del Vínculo y CANON-MECHANICS > 38.
+**Conocimiento reservado de autor (DEC-028):** Etienne y Corvexan se apropiaron del castillo, anteriormente ajeno, y mantuvieron su posesión conforme a Robar lo que no cabe en un saco; el lugar constituye la guarida de Gremorak desde su Apoteosis. El anterior propietario, fecha y circunstancias concretas quedan abiertos. Gracias a la facultad oculta de los usuarios de Gremorak, Etienne puede teletransportarse a su guarida y regresar cuando quiere. La apertura y el tránsito se rigen por Umbral de la Guarida (NV60), CANON-CREATURES > 167. Gremorak > Capacidades del Vínculo y CANON-MECHANICS > 38.
 
 ## Lengua: azurés
 

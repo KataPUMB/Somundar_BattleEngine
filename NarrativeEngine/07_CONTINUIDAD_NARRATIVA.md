@@ -1,7 +1,7 @@
 # Índice de continuidad narrativa de Somundar
 
 SOURCE_ID: CONTINUITY-INDEX
-REVISION: 17
+REVISION: 19
 FECHA_ACTUALIZACION: 2026-12-16
 TIPO: índice especializado derivado
 ESTADO: SIN_INDEXAR; no se han aportado manuscritos íntegros
@@ -124,7 +124,7 @@ Tras una modificación aceptada: registrar revisión, marcar entradas dependient
 | TOPIC-GREMORAK-MENTON | Etienne conoce y utiliza la facultad oculta de ir a la guarida y regresar; la guarida de su Gremorak es su residencia. | CANON-NOVELS > Facultad oculta de Gremorak; CANON-CREATURES > 167. Gremorak. No acredita otros conocedores ni su uso en una escena determinada. |
 | REL-ETIENNE-GERAUD-MAELLE | Geraud desea el matrimonio; Etienne y Maelle no lo desean; no hay romance secreto ni antagonismo personal. | CANON-NOVELS > Relaciones políticas y familiares; no inferir conocimiento de identidad de cobertura de Maelle. |
 | REL-ETIENNE-VERSANTS | Descendencia, nietos y al menos un bisnieto de siete años en Versants según ficha de referencia; nació allí. | CANON-NOVELS > Familia y relación con Versants; no fijar fecha de nacimiento de parientes ni vigencia de su edad en todas las novelas. |
-| STATE-ETIENNE-PREPARACION | Ficha de referencia: Umbrafen Sombre, Archelia, Vercosalvi y Gremorak NV100; cuatro técnicas por criatura, coste total 400, dos Manifestaciones por criatura. | CANON-NOVELS > Preparación principal. No retroproyectar a 299 EI ni a cualquier combate anterior sin fuente. |
+| STATE-ETIENNE-PREPARACION | DEC-028: Umbrafen Sombre, Gelápagos, Tenguro y Gremorak NV100; marco Amplitud 400. Equipamiento de Sombre y Gremorak conservado, nuevas configuraciones propuestas; repertorio personal confirmado por DEC-029 (sección 23). | CANON-NOVELS r17 > Preparación principal. Sustituye la composición de DEC-013; no retroproyectar a 299 EI ni a cualquier combate anterior sin fuente. |
 | THREAD-JORNADA-VERSANTS | Chronoboros consume aproximadamente una jornada al año; sus efectos materiales subsisten. La coincidencia con la Vigilia no tiene causa establecida. | CANON-CREATURES > Alimentación y constricción temporal; CANON-WORLD > Chronoboros. Control de mundo, no escena ni resolución narrativa. |
 
 La discontinuidad espacial auténtica puede preservar la experiencia si permite abandonar el perímetro antes de consumarse la alimentación; no se acredita que Etienne la utilizara para descubrir el fenómeno. No se inventan capítulos, escenas, viajes, fechas exactas ni testigos.
@@ -168,3 +168,26 @@ CANON-CREATURES r15 > Bramentor y Litófis; CANON-TECHNIQUES r15 > Choque eléct
 ## 21. Magia elemental básica y ajustes — DEC-026
 
 Registrar acceso por tipo natural, fuente disponible, forma final, NV50, Amplitud ≥250 y equipamiento en los cuatro espacios humanos. Gelápagos y Vhalgrim añaden Hielo; no inferir por equipar Corazón Glacial. Bramentor conserva Adherencia eléctrica narrativa; Choque eléctrico se retira de su repertorio propio. Fulguilla: Pulso eléctrico; Mairahda: Impulso de raíces, Esquiva 100%. Paso mural de Litófis intacto. DEC-027 confirma los poderes propios y el acceso elemental de DEC-026. Zarza espinosa causa daño mágico PB25 sin Enraizado; Toque sanador es de Estado, potencia curativa 25, conversión exacta pendiente (ISS-019). CANON-MECHANICS r13 > 38; CANON-CREATURES r17 y CANON-TECHNIQUES r17 > magia básica y ficha. Ningún despertar, uso, equipamiento o escena se acredita por esta revisión.
+
+## 22. Actualización de autor — Etienne, Arconte de las Sombras (DEC-028)
+
+| ID de control | Estado / corte | Fuente y límites |
+|---|---|---|
+| STATE-ETIENNE-PREPARACION | Umbrafen (Sombre), Gelápagos, Tenguro y Gremorak NV100. | CANON-NOVELS r16 > Preparación principal; Archelia y Vercosalvi sustituidos en este corte; nuevos equipamientos propuestos, ISS-016/020. |
+| STATE-ETIENNE-SOBRENOMBRE | Arconte de las Sombras; marqués de Anesi como título nobiliario. | CANON-NOVELS r16; CANON-WORLD r12; DEC-028. |
+| EVENT-ETIENNE-REFUGIO | Cumplió Refugio cristalino con Gelarion y adquirió Corazón Glacial; equipamiento no acreditado. | CANON-NOVELS r16 > Gelápagos; CANON-CREATURES > 154–155. Fecha y localización abiertas. |
+| EVENT-ETIENNE-MENTON | Apropiación del Castillo de Mentón junto a Corvexan, Apoteosis y guarida. | CANON-NOVELS r16 > Gremorak; CANON-WORLD r12 > Castillo de Mentón; CANON-CREATURES > 166–167. Anterior propietario, fecha y circunstancias abiertos. |
+| EVENT-ETIENNE-JAULA | Etienne y Karasén provocaron deliberadamente miedo o dependencia para que un individuo libre de marcharse permaneciera sometido. | CANON-NOVELS r16 > Tenguro; CANON-CREATURES > 160–161; identidad, fecha y consecuencias abiertas. |
+
+Son controles de autor, no escenas indexadas. No se ordenan las Apoteosis entre sí ni se fija fecha. Se conserva la lealtad sin juramento de Sombre y el conocimiento de Chronoboros desde 299 EI; no se transmite el pasado de Etienne a otros personajes ni al lector sin evidencia. La valoración actual de la lealtad incorpora el conocimiento de su reverso. No se altera ninguna regla de especie.
+
+## 23. Control de autor — Capacidades personales de Etienne (DEC-029)
+
+| ID de control | Estado de referencia | Fuente y límites |
+|---|---|---|
+| STATE-ETIENNE-SEMILLA | HP60, AF20, AM30 (base tras Despertar), D15, DM15, V30; Amplitud 400. | CANON-NOVELS r17 > Semilla estadística individual. Vitalidad efectiva pendiente del simulador. |
+| STATE-ETIENNE-CAPACIDADES | Todos los grados de sus cuatro fuentes y siete básicas distintas desbloqueados. | CANON-NOVELS r17 > Repertorio completo desbloqueado; sin fecha de adquisición o ejecución narrada. |
+| STATE-ETIENNE-EQUIPO-PERSONAL | Ascensión de las sombras, Caparazón de hielo, Esquirlas de hielo, Aullido de la noche; 4/4, coste 0. | CANON-NOVELS r17 > Equipamiento personal habitual; DEC-029. Formas excluyentes, repertorio cerrado. |
+| STATE-ETIENNE-FACULTADES | Tránsito de las sombras, Vista y oído, Umbral de la Guarida sin ocupar espacios; Alas de cuervo, Trampa de barro y básicas desbloqueadas no equipadas. | CANON-NOVELS r17 > Facultades narrativas / Capacidades no equipadas; disponibilidad CANON-MECHANICS > 38.2–38.7. |
+
+No se acredita escena, fecha de despertar ni superposición de formas. No se retroproyectan los estados. Las propuestas de Gelápagos y Tenguro y sus pendientes ISS-016/020 no se cierran por aceptar el repertorio personal.

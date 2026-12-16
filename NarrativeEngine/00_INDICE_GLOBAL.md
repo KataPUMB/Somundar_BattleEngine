@@ -1,7 +1,7 @@
 # Índice global de Somundar
 
 SOURCE_ID: GLOBAL-INDEX
-REVISION: 20
+REVISION: 22
 FECHA_ACTUALIZACION: 2026-12-16
 FECHA: 2026-12-16
 RESPONSABILIDAD: único mapa global de recuperación
@@ -17,8 +17,8 @@ SOURCE_ID identifica una responsabilidad estable. Un contenedor puede reunir var
 
 | Recurso | Estado vigente | Qué permite y qué no |
 |---|---|---|
-| Ocho fuentes de contenido vigentes | Cuerpos disponibles; parámetros nuevos pendientes según ISS-016. CANON-NOVELS r15, CANON-WORLD r11, CANON-CREATURES y CANON-TECHNIQUES r17; CANON-SOLMER r2, CANON-MECHANICS r13 y CANON-MANIFESTATIONS r6; STYLE-GUIDE íntegra r1 | Consultar normas, fichas, hitos documentados y estilo, con periodo y estado de cada sección. |
-| CANON-NOVELS | Dossier unificado presente, revisión activa r14 | Consultar su reconstrucción y conocimiento de autor; no reemplaza la evidencia narrativa ni acredita que hayamos leído los manuscritos. |
+| Ocho fuentes de contenido vigentes | Cuerpos disponibles; parámetros nuevos pendientes según ISS-016. CANON-NOVELS r17, CANON-WORLD r12, CANON-CREATURES y CANON-TECHNIQUES r17; CANON-SOLMER r2, CANON-MECHANICS r13 y CANON-MANIFESTATIONS r6; STYLE-GUIDE íntegra r1 | Consultar normas, fichas, hitos documentados y estilo, con periodo y estado de cada sección. |
+| CANON-NOVELS | Dossier unificado presente, revisión activa r17 | Consultar su reconstrucción y conocimiento de autor; no reemplaza la evidencia narrativa ni acredita que hayamos leído los manuscritos. |
 | NOVEL-DESPERTAR / NOVEL-VALERIO / NOVEL-UNIVERSIDAD | Referenciados por el dossier, cuerpos ausentes | No hay pasajes íntegros que puedan recuperarse de ellos en esta entrega. |
 | CONTINUITY-INDEX | SIN_INDEXAR en narrativa; controles de autor incorporados | No contiene escenas verificadas. Sí localiza el secreto de filiación, la planificación aprobada de IV y los controles de Etienne y Chronoboros, con su procedencia explícita. |
 | Mapas y guía de novelas separada | No adjuntos | No inventar lectura visual ni rellenar su contenido. Sí hay planificación dentro de CANON-NOVELS. |
@@ -35,7 +35,7 @@ Si una consulta se resuelve con el dossier, responde atribuyendo «según CANON-
 | EDITORIAL-PROCEDURES | Modos de tarea, alcance y mantenimiento | EDITORIAL-HANDBOOK | Usar sólo el procedimiento pertinente. |
 | SOURCE-MANIFEST | Identidad, revisión, procedencia y relaciones | EDITORIAL-HANDBOOK | Registro de fuentes, incluidas ausencias e históricos. |
 | SOURCE-ISSUES | Conflictos, límites y sustituciones detectadas | EDITORIAL-HANDBOOK | Registro inicial, ampliable; no auditoría exhaustiva. |
-| CANON-DECISIONS | Decisiones explícitas, alcance y aplicación | EDITORIAL-HANDBOOK | DEC-001 a DEC-027 documentadas; incluye promoción, Etienne, Corona Azur, Chronoboros, Gelápagos y DEC-017. |
+| CANON-DECISIONS | Decisiones explícitas, alcance y aplicación | EDITORIAL-HANDBOOK | DEC-001 a DEC-029 documentadas; incluye promoción, Etienne, Corona Azur, Chronoboros, Gelápagos y DEC-017. |
 | CONTINUITY-STANDARD | Estructura y evidencia de índices narrativos | EDITORIAL-HANDBOOK | Para indexar, interpretar o reparar registros. |
 | INDEXING-PROMPT | Encargo reutilizable de indexación | EDITORIAL-HANDBOOK | Ejecutar por petición; no es una tarea automática al leerlo. |
 | CANON-WORLD | Mundo, culturas, metafísica, materiales y relaciones regionales | WORLD-CORPUS; «Somundar» | Marco general; restricciones y vacíos explícitos. |
@@ -100,7 +100,7 @@ Los siguientes son términos de búsqueda, no declaraciones exhaustivas de ident
 | Cassaro Valerio; Cassaro | CANON-NOVELS > 3.1. Cassaro Valerio | Secreto de rango, familia y Proyección de patrón; separar saber del lector/personajes. |
 | Silvia Vardana; Silvia | CANON-NOVELS > Promoción > 5. Silvia Vardana | Relación y trabajo con Adriano; Estela; escenas y cambios de confianza. |
 | Brenn Veyr; Brenn; familia Veyr; Hagen | CANON-NOVELS > 10. Brenn Veyr; Familia Veyr | Identidad pública, conocimiento de autor, relación con Adriano y criaturas individuales. |
-| Etienne de Versants; Ettiene; Marqués de las Sombras; Casa Versants; marqués de Anesi | CANON-NOVELS > Etienne de Versants — Arconte de Corona Azur | Preparación NV100, Sombre, Gremorak, Geraud/Maelle, familia; distinguir antes/después de 299 EI, ISS-012. |
+| Etienne de Versants; Ettiene; Arconte de las Sombras; antiguo sobrenombre Marqués de las Sombras; Casa Versants; marqués de Anesi | CANON-NOVELS > Etienne de Versants — Arconte de Corona Azur | DEC-028/029: Sombre, Gelápagos, Tenguro, Gremorak NV100; Preparación personal, semilla y capacidades despertadas; Apoteosis y pasado oscuro; Geraud/Maelle, familia; distinguir antes/después de 299 EI, ISS-012/020. |
 | Chronoboros; Cristal del Tiempo; Devorar el tiempo | CANON-CREATURES > 182. Chronoboros; CANON-TECHNIQUES > 182. Chronoboros | Criatura Primordial única; natural frente a técnicas equipadas; ISS-013; no atribuir Vínculo. |
 | Gelarín; Gelarion; Gelápagos; Refugio cristalino | CANON-CREATURES > 153–155; CANON-TECHNIQUES > 153–155; CANON-MANIFESTATIONS > Agua > Corazón Glacial | DEC-015: Apoteosis desde NV35; despertar especial de Agua, sin espacios adicionales. |
 | Kairil; Kairomar; Kairathor; Puño de marea; Estallido térmico; Doble ruptura | CANON-CREATURES > 93–95; CANON-TECHNIQUES > 93–95 | DEC-017: NV20/42, Exigente ×1,20; Agua y Fuego/Agua. |
@@ -294,3 +294,11 @@ Bramentor: Adherencia eléctrica (facultad narrativa) y Choque eléctrico (NV50,
 ## Actualización DEC-026 — magia elemental básica y ajustes
 
 CANON-MECHANICS r13 > 38.1 y 38.4; CANON-TECHNIQUES r17 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50); CANON-CREATURES r17 > Capacidades del Vínculo de cada forma final. Las 71 líneas conceden básicas de todos sus tipos naturales, Gelápagos y Vhalgrim además Hielo. Bramentor conserva únicamente Adherencia eléctrica como poder propio; Fulguilla: Pulso eléctrico; Mairahda: Impulso de raíces con Esquiva 100%. Litófis: Paso mural narrativo intacto. DEC-027 confirma Zarza espinosa (Mágica, PB25, sin Enraizado), Toque sanador (Estado, potencia curativa 25) y el acceso por tipo de DEC-026. Sólo queda pendiente la conversión de potencia curativa a Vitalidad (ISS-019). No deducir equipamiento ni uso individual.
+
+## Actualización DEC-028 — Etienne de Versants
+
+CANON-NOVELS r16 > Etienne de Versants > Preparación principal, Historia y Casa Versants, Personalidad y voz; CANON-WORLD r12 > Corona Azur / Castillo de Mentón; CONTINUITY-INDEX r18 > 12 y 22; CANON-DECISIONS r20 > DEC-028; SOURCE-ISSUES r15 > ISS-016/020. Nueva composición confirmada, Arconte de las Sombras, apropiación de Mentón y episodio oscuro de La jaula invisible. Consultar CANON-CREATURES > 23–24, 154–155, 160–161, 166–167 para condiciones de Apoteosis. No inferir equipamiento definitivo de Gelápagos/Tenguro, estadísticas de Tenguro ni escenas; DEC-013 queda sustituida sólo en los aspectos afectados.
+
+## Actualización DEC-029 — Preparación personal de Etienne
+
+CANON-NOVELS r17 > Etienne de Versants > Preparación personal — Capacidades del Vínculo (DEC-029): semilla, cuatro espacios habituales, formas, poderes narrativos y no equipados. CANON-DECISIONS r21 > DEC-029; SOURCE-ISSUES r16 > ISS-020; CONTINUITY-INDEX r19 > 23. Contrastar CANON-MECHANICS > 38.1–38.7, CANON-CREATURES > 24/155/161/167 y CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo. Repertorio personal cerrado por forma; no se acumulan transformaciones. El resumen Preparación Etienne.md es derivado, no fuente operativa independiente. Se preservan las propuestas de criaturas pendientes de DEC-028.

@@ -1,7 +1,7 @@
 # Dirección editorial de Somundar
 
 SOURCE_ID: EDITORIAL-HANDBOOK
-REVISION: 19
+REVISION: 21
 FECHA_ACTUALIZACION: 2026-12-16
 TIPO: contenedor de normativa editorial y protocolos
 
@@ -1971,7 +1971,7 @@ INICIO_BLOQUE: SOURCE-ISSUES
 # Incidencias y criterios de autoridad
 
 SOURCE_ID: SOURCE-ISSUES
-REVISION: 14
+REVISION: 16
 ESTADO: registro inicial; no auditoría exhaustiva de canon
 
 ## ISS-001 · Manuscritos íntegros ausentes
@@ -2104,6 +2104,10 @@ Este registro no otorga autoridad a una interpretación. Si una incidencia se re
 
 DEC-027 resuelve la propuesta de Planta: Zarza espinosa, Mágica, PB25, daño directo sin Enraizado ni inmovilización. El autor confirma los poderes y accesos de Bramentor, Fulguilla, Litófis, Gelápagos y Vhalgrim, y la Esquiva de Mairahda. Toque sanador se confirma como Estado por coherencia con Agua sanadora, Sutura vegetal y Luz restauradora; PB de daño 0 y potencia curativa 25. El simulador resuelve la curación, pero no se ha fijado la conversión exacta de esa potencia a Vitalidad. No se presupone que sean 25 puntos ni 25% de la Vitalidad máxima. Éste es el único detalle que permanece abierto en ISS-019.
 
+## ISS-020 · Configuración y biografía de Etienne tras DEC-028
+
+Composición y sobrenombre resueltos por el autor: Umbrafen, Gelápagos, Tenguro y Gremorak; Arconte de las Sombras. NV100 y marco de Amplitud 400 conservados de la ficha anterior. Las antiguas fichas de Archelia/Vercosalvi ya no rigen su Preparación; no se infiere su presencia en otros cortes ni ruptura de Vínculo. El equipamiento y Fortaleza de las dos nuevas criaturas se presentan como propuestas en CANON-NOVELS r16; su coste objetivo es 100 por criatura. Tenguro carece de cifras NV50 definitivas y sus exclusivas tienen parámetros pendientes (ISS-016). No se fijan estadísticas reales ni certificación del conjunto. Pendientes: episodio concreto de La jaula invisible, fecha y circunstancias de Refugio cristalino, anterior propietario y circunstancias de apropiación de Mentón, y equipamientos de Gelápagos/Tenguro. El equipamiento humano y la semilla quedan resueltos por DEC-029. La simultaneidad de licántropo, caparazón y Esquirlas es incompatible con CANON-MECHANICS > 38.4/38.7; se conserva como idea no aplicable, sin excepción. No se inventan escenas ni se suavizan condiciones de Apoteosis. Estado: composición y antecedentes generales resueltos; concreciones abiertas.
+
 FIN_BLOQUE: SOURCE-ISSUES
 
 INICIO_BLOQUE: CANON-DECISIONS
@@ -2111,7 +2115,7 @@ INICIO_BLOQUE: CANON-DECISIONS
 # Decisiones explícitas del autor
 
 SOURCE_ID: CANON-DECISIONS
-REVISION: 19
+REVISION: 21
 FECHA_APLICACION: 2026-12-16
 RESPONSABILIDAD: conservar cambios inequívocos y su alcance; no sustituir las fuentes
 
@@ -2223,7 +2227,7 @@ Las correcciones de autor ya documentadas en la importación r1, como las edades
 
 **Vigencia:** Etienne, único Arconte de Corona Azur, 113 años de referencia y edad aparente 32–34; cuatro criaturas NV100 y coste total 400. La residencia es la guarida de su Gremorak, a la que puede teletransportarse y regresar. No fijar edades durante I–III, fechas no aportadas ni nuevos conocedores. El título se normaliza a marqués de Anesi (ISS-012).
 
-**Comprobación de la Preparación:** las dieciséis técnicas están en el repertorio aprendible de las cuatro especies y sus costes coinciden con CANON-TECHNIQUES; cuatro técnicas y 100 de Coste de Vínculo por criatura, total 400. Las 24 estadísticas estables de las cuatro tablas coinciden con el cálculo NV100 (factor 4/3), Fortaleza declarada y redondeo. Las ocho Manifestaciones son distintas y compatibles por tipo. La comprobación de compatibilidad no acredita escenas de aprendizaje ni adquisición.
+**Comprobación histórica de la Preparación (composición sustituida por DEC-028):** las dieciséis técnicas están en el repertorio aprendible de las cuatro especies y sus costes coinciden con CANON-TECHNIQUES; cuatro técnicas y 100 de Coste de Vínculo por criatura, total 400. Las 24 estadísticas estables de las cuatro tablas coinciden con el cálculo NV100 (factor 4/3), Fortaleza declarada y redondeo. Las ocho Manifestaciones son distintas y compatibles por tipo. La comprobación de compatibilidad no acredita escenas de aprendizaje ni adquisición.
 
 **Aplicación:** CANON-NOVELS r10, CANON-WORLD r3, CANON-CREATURES r4 (106, referencia reservada), CONTINUITY-INDEX r4 y GLOBAL-INDEX r7. La rama operativa de DEC-011/012 y las adiciones DEC-003/006 se preservan (ISS-011). No se modifican escenas ni reglas generales de invocación.
 
@@ -2527,6 +2531,22 @@ Mairahda: Impulso de raíces concede Esquiva 100% durante la ronda de activació
 
 El autor confirma las básicas de ambos tipos naturales, el Hielo adicional exclusivo de Gelápagos y Vhalgrim, Adherencia eléctrica narrativa como único poder menor propio de Bramentor, Pulso eléctrico de Fulguilla, Paso mural de Litófis y la Esquiva 100% de Impulso de raíces de Mairahda. Se precisa descriptivamente el crecimiento de raíces, sin alterar sus requisitos ni efectos. No se asigna equipamiento ni se modifican las exclusivas ordinarias, las especializaciones ni las otras mecánicas. Se sustituye únicamente la propuesta provisional de Planta de DEC-026; las restantes decisiones se conservan.
 
+## DEC-028 · Etienne de Versants, el Arconte de las Sombras
+
+**Origen:** decisión expresa del autor, conversación del 16/12/2026. La Preparación de referencia queda constituida por Umbrafen (Sombre), Gelápagos, Tenguro y Gremorak; salen Archelia y Vercosalvi. No se sustituye Gelápagos por Vhalgrim. Tres criaturas tienen tipo natural Oscuro; Gelápagos, Agua/Luz, puede adoptar Hielo/Luz mediante Corazón Glacial. Se conserva el rango de único Arconte de Corona Azur, el título nobiliario marqués de Anesi, los cuatro NV100 y el marco de Amplitud 400 de la ficha precedente. El sobrenombre vigente es **Arconte de las Sombras**, sustituyendo Marqués de las Sombras. No se fija reconocimiento público de las nuevas criaturas ni existencia de Vínculos fuera de la Preparación.
+
+**Trasfondo aprobado:** se conserva la Apoteosis de lealtad sin juramento de Sombre. Gelápagos cumplió Refugio cristalino, noche compartida al frío en la cúpula luminosa construida voluntariamente por Gelarion, con despertar de Corazón Glacial. Etienne y Corvexan se apropiaron del Castillo de Mentón, satisfaciendo Robar lo que no cabe en un saco; es su residencia y guarida. Etienne y Karasén cumplieron La jaula invisible mediante miedo o dependencia deliberados, dejando al individuo una posibilidad real de marcharse; el episodio oscuro pertenece a su pasado. Valora la lealtad voluntaria precisamente porque conoce su reverso. No se cierra quién, cuándo, por qué, cómo se produjo la apropiación o qué consecuencias tuvo. Las reglas de especie no cambian. No se transforma una reflexión sobre apoteosis en una regla universal.
+
+**Aplicación y límites:** CANON-NOVELS r16, CANON-WORLD r12, GLOBAL-INDEX r21, CONTINUITY-INDEX r18; SOURCE-ISSUES ISS-020, SOURCE-MANIFEST r21. Se conservan equipamientos de Sombre y Gremorak. Las propuestas técnicas de Gelápagos/Tenguro son editoriales, no decisiones del autor; no se canonizan por incluirlas en la ficha. ISS-016 sigue abierta. DEC-013 se sustituye únicamente en composición, sobrenombre y antecedentes afectados; no se altera DEC-014 ni corte 299 EI. No se modifican mecánicas, criaturas, técnicas, Manifestaciones ni manuscritos.
+
+## DEC-029 · Repertorio personal y semilla de Etienne
+
+**Origen:** decisión expresa del autor, conversación del 16/12/2026. A la Preparación de DEC-028 (Umbrafen, Gelápagos, Tenguro, Gremorak NV100; Amplitud 400) se añade el despertar confirmado de todos sus grados y magia elemental básica. Semillas: Vitalidad 60, Ataque físico 20, Ataque mágico 30, Defensa 15, Defensa mágica 15, Velocidad 30. Se interpreta 30 como base mágica después del Despertar, antes de Amplitud; no se duplica el incremento de 20. Vitalidad efectiva no fijada.
+
+**Equipamiento personal habitual confirmado:** Ascensión de las sombras, Caparazón de hielo, Esquirlas de hielo (PB25 ×3) y Aullido de la noche; cuatro espacios, coste 0. Vista y oído, Tránsito de las sombras y Umbral de la Guarida son facultades narrativas poseídas sin espacio de equipamiento. Alas de cuervo, Trampa de barro y siete técnicas básicas están desbloqueadas pero no equipadas habitualmente. Esquirlas es su ataque mágico humano habitual, con cobertura contra Agua. Se mantienen los requisitos de disponibilidad de cada fuente y la exclusión mutua y repertorio cerrado de transformaciones. La imagen de licántropo con caparazón y uso simultáneo de Esquirlas no autoriza una excepción a CANON-MECHANICS > 38.4/38.7. No se inventan fechas ni usos narrados.
+
+**Aplicación:** CANON-NOVELS r17, GLOBAL-INDEX r22, CONTINUITY-INDEX r19, SOURCE-ISSUES r16 (ISS-020), SOURCE-MANIFEST r22. Se preserva DEC-028 y sus propuestas de equipamiento de Gelápagos/Tenguro, no ratificadas expresamente en esta decisión. No se modifican reglas de especie, técnicas, Manifestaciones, mecánicas, mundo ni manuscritos. Resumen de consulta externo: Preparación Etienne.md, derivado del dossier, no autoridad independiente.
+
 FIN_BLOQUE: CANON-DECISIONS
 
 INICIO_BLOQUE: SOURCE-MANIFEST
@@ -2534,7 +2554,7 @@ INICIO_BLOQUE: SOURCE-MANIFEST
 # Manifiesto de fuentes de Somundar
 
 SOURCE_ID: SOURCE-MANIFEST
-REVISION: 20
+REVISION: 22
 FECHA: 2026-12-16
 RESPONSABILIDAD: identidad, procedencia, autoridad, versión y destino
 UBICACION_OPERATIVA: bloque SOURCE-MANIFEST de EDITORIAL-HANDBOOK
@@ -2575,8 +2595,8 @@ Los nombres siguientes identifican los documentos de origen. Las copias operativ
 | CANON-SOLMER | Activa r2 por corrección del encabezado de Ciro (DEC-009). Propósito y estado temporal: segunda novela. No se extiende automáticamente a III o posteriores. | Presente narrativo de novela II y antecedentes indicados |
 | CANON-MECHANICS | Activa r13 (DEC-026); Capacidades del Vínculo, combate personal y autoridad del log. | Reglas generales; aplicación según estado narrativo |
 | CANON-TEACHERS-LEGACY | Sustituido expresamente por CANON-NOVELS > PROFESORES; comparación de los ocho bloques confirma la relación. Ver ISS-003. | Antecedente íntegro; propuestas no canónicas |
-| CANON-WORLD | Activa r11 (DEC-026); Magia personal y repercusiones de mundo; canon previo preservado. | Marco de mundo y regiones; periodos señalados en el contenido |
-| CANON-NOVELS | Activa r15 (DEC-021); Control de estado y remisión de Etienne; Preparaciones intactas. | Partes PERSONAJES / PROFESORES / PROGRESIÓN; estados I–III y planes IV–VIII; anexo 349–350 EI |
+| CANON-WORLD | Activa r12 (DEC-028); sobrenombre y apropiación de Mentón; canon previo preservado. | Marco de mundo y regiones; periodos señalados en el contenido |
+| CANON-NOVELS | Activa r17 (DEC-029); composición y antecedentes de DEC-028, semilla y equipamiento personal confirmados; equipamientos de Gelápagos/Tenguro propuestos. | Partes PERSONAJES / PROFESORES / PROGRESIÓN; estados I–III y planes IV–VIII; anexo 349–350 EI |
 | BRIEF-ARCHITECTURE | Aportado como prompt base de la petición actual. No se ejecuta de nuevo al consultarlo. | Arquitectura editorial general y presupuesto de archivos |
 
 La sustitución de profesores se acredita por el propio texto y por sus diferencias, no por similitud de nombres. La identidad del dossier unificado no convierte en hechos narrados sus planes. Los originales históricos se preservan fuera del conjunto permanente para evitar competencia de instrucciones y versiones.
@@ -2586,20 +2606,20 @@ La sustitución de profesores se acredita por el propio texto y por sus diferenc
 | SOURCE_ID | Tipo / autoridad | Versión | Destino operativo |
 |---|---|---|---|
 | CORE-PROJECT | Coordinador editorial, derivado del encargo y garantías de fuentes | 1 | Campo de Instrucciones; copia en INSTRUCCIONES_PROYECTO.md |
-| GLOBAL-INDEX | Índice único; localización, no canon | 20 | 00_INDICE_GLOBAL.md |
-| EDITORIAL-HANDBOOK | Contenedor; autoridad de cada bloque | 19 | 01_DIRECCION_EDITORIAL.md |
+| GLOBAL-INDEX | Índice único; localización, no canon | 22 | 00_INDICE_GLOBAL.md |
+| EDITORIAL-HANDBOOK | Contenedor; autoridad de cada bloque | 21 | 01_DIRECCION_EDITORIAL.md |
 | EDITORIAL-PROCEDURES | Coordinación por tarea/escala y mantenimiento | 2 | Bloque en EDITORIAL-HANDBOOK |
-| SOURCE-MANIFEST | Registro de procedencia y versiones | 20 | Bloque en EDITORIAL-HANDBOOK; copia externa de instalación |
-| SOURCE-ISSUES | Incidencias y límites de verificación | 14 | Bloque en EDITORIAL-HANDBOOK |
-| CANON-DECISIONS | DEC-001 a DEC-027 documentadas; alcance y trazabilidad | 19 | Bloque en EDITORIAL-HANDBOOK |
+| SOURCE-MANIFEST | Registro de procedencia y versiones | 22 | Bloque en EDITORIAL-HANDBOOK; copia externa de instalación |
+| SOURCE-ISSUES | Incidencias y límites de verificación | 16 | Bloque en EDITORIAL-HANDBOOK |
+| CANON-DECISIONS | DEC-001 a DEC-029 documentadas; alcance y trazabilidad | 21 | Bloque en EDITORIAL-HANDBOOK |
 | CONTINUITY-STANDARD | Protocolo estable de evidencia y referencias | 1 | Bloque en EDITORIAL-HANDBOOK; copia externa de instalación |
 | INDEXING-PROMPT | Encargo reutilizable; no se ejecuta por mera lectura | 1 | Bloque en EDITORIAL-HANDBOOK; copia externa |
-| WORLD-CORPUS | Contenedor, no una nueva síntesis del mundo | 12 | 02_MUNDO_Y_SOLMER.md |
-| CHARACTER-CORPUS | Contenedor del dossier íntegro, incluido anexo de Preparaciones 349–350 | 15 | 03_PERSONAJES_Y_TRAYECTORIAS.md |
+| WORLD-CORPUS | Contenedor, no una nueva síntesis del mundo | 13 | 02_MUNDO_Y_SOLMER.md |
+| CHARACTER-CORPUS | Contenedor del dossier íntegro, incluido anexo de Preparaciones 349–350 | 17 | 03_PERSONAJES_Y_TRAYECTORIAS.md |
 | CREATURE-CORPUS | Contenedor de fichas de especie | 17 | 04_CRIATURAS.md |
 | SYSTEM-CORPUS | Contenedor de los tres especialistas mecánicos | 17 | 05_SISTEMA_DE_INVOCACION.md |
 | NARRATIVE-CORPUS | Contenedor preparado; sin cuerpos narrativos iniciales | 1 | 06_MANUSCRITOS_ACEPTADOS.md |
-| CONTINUITY-INDEX | Índice especializado; cobertura SIN_INDEXAR | 17 | 07_CONTINUIDAD_NARRATIVA.md |
+| CONTINUITY-INDEX | Índice especializado; cobertura SIN_INDEXAR | 19 | 07_CONTINUIDAD_NARRATIVA.md |
 | PROJECT-ARCHITECTURE | Documentación de instalación; no ocupa plaza permanente | 1 | ARQUITECTURA_PROYECTO.md, fuera de la carga habitual |
 
 ## Archivos operativos modificados — revisiones vigentes
@@ -2608,16 +2628,16 @@ Los sufijos físicos entre paréntesis no determinan la revisión. Cada archivo 
 
 | Archivo operativo observado | SOURCE_ID | Revisión | Contenido actualizado |
 |---|---|---:|---|
-| 00_INDICE_GLOBAL.md | GLOBAL-INDEX | 20 | DEC-027; véase registro de decisión y fuentes vigentes. |
-| 01_DIRECCION_EDITORIAL.md | EDITORIAL-HANDBOOK | 19 | DEC-027; véase registro de decisión y fuentes vigentes. |
-| 02_MUNDO_Y_SOLMER.md | WORLD-CORPUS | 12 | DEC-026; véase registro de decisión y fuentes vigentes. |
-| 03_PERSONAJES_Y_TRAYECTORIAS.md | CHARACTER-CORPUS | 15 | DEC-021; véase registro de decisión y fuentes vigentes. |
+| 00_INDICE_GLOBAL.md | GLOBAL-INDEX | 22 | DEC-029; véase registro de decisión y fuentes vigentes. |
+| 01_DIRECCION_EDITORIAL.md | EDITORIAL-HANDBOOK | 21 | DEC-029; véase registro de decisión y fuentes vigentes. |
+| 02_MUNDO_Y_SOLMER.md | WORLD-CORPUS | 13 | DEC-028; véase registro de decisión y fuentes vigentes. |
+| 03_PERSONAJES_Y_TRAYECTORIAS.md | CHARACTER-CORPUS | 17 | DEC-029; véase registro de decisión y fuentes vigentes. |
 | 04_CRIATURAS.md | CREATURE-CORPUS | 17 | DEC-027; véase registro de decisión y fuentes vigentes. |
 | 05_SISTEMA_DE_INVOCACION.md | SYSTEM-CORPUS | 17 | DEC-027; véase registro de decisión y fuentes vigentes. |
 | 06_MANUSCRITOS_ACEPTADOS.md | NARRATIVE-CORPUS | 1 | Sin cambios; manuscritos ausentes. |
-| 07_CONTINUIDAD_NARRATIVA.md | CONTINUITY-INDEX | 17 | DEC-027; véase registro de decisión y fuentes vigentes. |
+| 07_CONTINUIDAD_NARRATIVA.md | CONTINUITY-INDEX | 19 | DEC-029; véase registro de decisión y fuentes vigentes. |
 
-La tabla recoge las revisiones vigentes tras DEC-027; las decisiones previas conservan su historial y alcance. Las Instrucciones del Proyecto no se alteran. Las copias externas de instalación conservan su condición de instantáneas r1; la autoridad de mantenimiento reside en estos archivos operativos.
+La tabla recoge las revisiones vigentes tras DEC-029; las decisiones previas conservan su historial y alcance. Las Instrucciones del Proyecto no se alteran. Las copias externas de instalación conservan su condición de instantáneas r1; la autoridad de mantenimiento reside en estos archivos operativos.
 
 ## Actualizaciones recibidas el 10/12/2026
 

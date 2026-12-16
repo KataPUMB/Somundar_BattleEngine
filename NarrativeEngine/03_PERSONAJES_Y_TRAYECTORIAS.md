@@ -1,7 +1,7 @@
 # Personajes, profesores y trayectorias
 
 SOURCE_ID: CHARACTER-CORPUS
-REVISION: 15
+REVISION: 17
 FECHA_ACTUALIZACION: 2026-12-16
 TIPO: contenedor de fuentes completas con revisiones aceptadas del autor
 FUENTES: CANON-NOVELS
@@ -14,13 +14,13 @@ Los bloques entre INICIO_FUENTE y FIN_FUENTE contienen las fuentes completas. La
 
 SOURCE_ID: CANON-NOVELS
 REVISION_IMPORTACION: r1
-REVISION_ACTIVA: r15
+REVISION_ACTIVA: r17
 CAMBIO_R7: Incorporado íntegramente al dossier el anexo de Preparaciones de los 16 alumnos del primer curso 349–350 EI. Tabla mensual canónica por DEC-012; equipamientos y aprendizaje como diseño técnico pendiente de aceptación narrativa individual. Se eliminan dependencias operativas del documento auxiliar.
 CAMBIO_R6: Ajuste explícito de la posición de Elvia (4.ª al ingreso; 3.ª al cierre) y exclusión de Fausto del cuarteto por coherencia con su procrastinación. Los equipamientos concretos se registran como propuesta de preparación, no como hechos ya narrados; DEC-011.
 CAMBIO_R5: Corrección explícita del autor: Ciro no lleva el apellido Lurigan; Lurigan es el nombre de su criatura. Incorporada la versión más reciente de personajes.md, conservando las fichas y cronología de r4. Decisiones registradas en CANON-DECISIONS DEC-007 a DEC-009.
 CAMBIO_R4: Incorporación de fechas de nacimiento propuestas a las fichas y años de fallecimiento verificables; ciclo universitario 28/09–28/06; fechas expresas y edades fijadas por el autor. Decisiones registradas en CANON-DECISIONS DEC-007 a DEC-009.
 CAMBIO_R3: Sustitución íntegra de la promoción universitaria por `compañeros.md`, incluida familia Aredes, Elvia Arven, Crispo Servilio y Trajano Servilio. Procedencia de la revisión r3 preservada; el original `compañeros.md` no está disponible para nuevo cotejo.
-CAMBIOS_APLICADOS: DEC-001 a DEC-009, DEC-011 a DEC-014, DEC-017, DEC-018, DEC-019, DEC-020, DEC-021
+CAMBIOS_APLICADOS: DEC-001 a DEC-009, DEC-011 a DEC-014, DEC-017, DEC-018, DEC-019, DEC-020, DEC-021, DEC-028, DEC-029
 NOMBRE_FISICO_OBSERVADO: Canon_Novelas(1).md
 TIPO: Dossier mixto: fichas, síntesis, conocimiento de autor y planes
 AUTORIDAD: Personajes y hechos de autor; reconstrucción narrativa subordinada a manuscritos; planes no canónicos
@@ -28,11 +28,13 @@ ALCANCE: Partes PERSONAJES / PROFESORES / PROGRESIÓN; estados I–III y planes 
 RELACION_DE_VERSION: Integración r10 del r9 aportado en personajes.md sobre la rama operativa r7; incorpora ficha completa y conocimiento de Etienne, sin perder DEC-011/012 (anexo de Preparaciones, Elvia/Fausto y familia Vardana). Se conservan estados históricos y planes; ISS-011/012. Actualización DEC-018: nuevas criaturas, contrapartes y dependencias según nuevas_criaturas.md; propuestas pendientes en ISS-016. DEC-019: renumeración y localizadores actualizados; sin cambios de parámetros. DEC-020: integración de Capacidades del Vínculo (revisión 18). DEC-021: cuatro espacios humanos, ausencia de tipo en las formas menores y referencia de Amplitud según dominio.
 NOMBRE_ACTUALIZACION_OBSERVADO: nuevas_criaturas.md
 CAMBIO_R10: Integración de Etienne, familia, residencia, Preparación y corte 299 EI; conservadas decisiones previas independientes.
+CAMBIO_R16: DEC-028; nueva Preparación de Etienne, sobrenombre y antecedentes de Apoteosis. Equipamientos nuevos como propuesta; ISS-016/020.
+CAMBIO_R17: DEC-029; semilla humana, despertar íntegro, repertorio personal habitual y facultades narrativas de Etienne; límites de transformación preservados.
 CAMBIO_R11: DEC-017; actualización del localizador de Chronoboros (167) y remisión a la precisión de la facultad de Gremorak (109); sin cambios de estados, conocimientos ni Preparaciones.
 
 ### Navegación local de CANON-NOVELS
 
-Índice de encabezados del cuerpo íntegro en **revisión activa r15**. Línea 1 = primera línea de contenido del cuerpo tras INICIO_FUENTE (sin las líneas en blanco iniciales). No son líneas del contenedor. Los encabezados sólo localizan; consultar el pasaje original.
+Índice de encabezados del cuerpo íntegro en **revisión activa r17**. Línea 1 = primera línea de contenido del cuerpo tras INICIO_FUENTE (sin las líneas en blanco iniciales). No son líneas del contenedor. Los encabezados sólo localizan; consultar el pasaje original.
 
 | Línea de la fuente r15 | Ruta / encabezado literal |
 |---:|---|
@@ -442,390 +444,399 @@ CAMBIO_R11: DEC-017; actualización del localizador de Chronoboros (167) y remis
 | 3880 | Etienne de Versants — Arconte de Corona Azur > Historia y Casa Versants |
 | 3884 | Etienne de Versants — Arconte de Corona Azur > Preparación principal |
 | 3888 | Etienne de Versants — Arconte de Corona Azur > Preparación principal > Umbrafen — Oscuro / Mítico — NV 100 |
-| 3918 | Etienne de Versants — Arconte de Corona Azur > Preparación principal > Archelia — Luz / Mítico — NV 100 |
-| 3948 | Etienne de Versants — Arconte de Corona Azur > Preparación principal > Vercosalvi — Planta / Mítico — NV 100 |
-| 3978 | Etienne de Versants — Arconte de Corona Azur > Preparación principal > Gremorak — Oscuro / Tierra — NV 100 |
-| 4008 | Etienne de Versants — Arconte de Corona Azur > Facultad oculta de Gremorak — conocimiento de autor |
-| 4012 | Etienne de Versants — Arconte de Corona Azur > Lógica de combate |
-| 4016 | Etienne de Versants — Arconte de Corona Azur > Relaciones políticas y familiares |
-| 4022 | Etienne de Versants — Arconte de Corona Azur > Familia y relación con Versants |
-| 4026 | Etienne de Versants — Arconte de Corona Azur > Estado de conocimiento |
-| 4036 | 3. Prisca Eburia |
-| 4046 | 3. Prisca Eburia > Descripción física |
-| 4050 | 3. Prisca Eburia > Motivación |
-| 4054 | 3. Prisca Eburia > Psicología |
-| 4060 | 3. Prisca Eburia > Al entrar en la Universidad |
-| 4065 | 3. Prisca Eburia > Al entrar en la Universidad > Preparación principal |
-| 4073 | 3. Prisca Eburia > Proyección previa de graduación — NO CANÓNICA |
-| 4078 | 3. Prisca Eburia > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
-| 4091 | 4. Mara Fornia |
-| 4101 | 4. Mara Fornia > Descripción física |
-| 4105 | 4. Mara Fornia > Motivación |
-| 4109 | 4. Mara Fornia > Psicología |
-| 4115 | 4. Mara Fornia > Al entrar en la Universidad |
-| 4120 | 4. Mara Fornia > Al entrar en la Universidad > Preparación principal |
-| 4127 | 4. Mara Fornia > Proyección previa de graduación — NO CANÓNICA |
-| 4132 | 4. Mara Fornia > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
-| 4145 | 5. Silvia Vardana |
-| 4155 | 5. Silvia Vardana > Descripción física |
-| 4159 | 5. Silvia Vardana > Motivación |
-| 4167 | 5. Silvia Vardana > Psicología |
-| 4173 | 5. Silvia Vardana > Al entrar en la Universidad |
-| 4178 | 5. Silvia Vardana > Al entrar en la Universidad > Preparación principal |
-| 4185 | 5. Silvia Vardana > Proyección previa de graduación — NO CANÓNICA |
-| 4190 | 5. Silvia Vardana > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
-| 4201 | 5. Silvia Vardana > Planificación previa — NO CANÓNICA |
-| 4208 | Familia Vardana — Ampliación de Silvia |
-| 4232 | Familia Vardana — Ampliación de Silvia > 1. El taller de sellos Vardana |
-| 4244 | Familia Vardana — Ampliación de Silvia > 1. El taller de sellos Vardana > Materiales y técnicas |
-| 4260 | Familia Vardana — Ampliación de Silvia > 1. El taller de sellos Vardana > Organización |
-| 4270 | Familia Vardana — Ampliación de Silvia > 2. Los padres de Silvia |
-| 4272 | Familia Vardana — Ampliación de Silvia > 2. Los padres de Silvia > Dacio Vardano — Padre |
-| 4316 | Familia Vardana — Ampliación de Silvia > 2. Los padres de Silvia > Sabina Vardana — Madre |
-| 4362 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores |
-| 4364 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Livia Vardana — Hermana mayor |
-| 4376 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Livia Vardana — Hermana mayor > Aspecto físico |
-| 4388 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Livia Vardana — Hermana mayor > Personalidad y ocupación |
-| 4404 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Livia Vardana — Hermana mayor > Matrimonio con Tiberio Varen |
-| 4420 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Livia Vardana — Hermana mayor > Hijos |
-| 4432 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Livia Vardana — Hermana mayor > Relación con Silvia |
-| 4450 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Claudia Vardana — Segunda hermana |
-| 4479 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Claudia Vardana — Segunda hermana > Darío Cerano — Esposo de Claudia |
-| 4502 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Emilia Vardana — Tercera hermana |
-| 4531 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Emilia Vardana — Tercera hermana > Néstor Arvenio — Esposo de Emilia |
-| 4556 | Familia Vardana — Ampliación de Silvia > 4. Las expectativas matrimoniales de los Vardana |
-| 4590 | Familia Vardana — Ampliación de Silvia > 5. El conflicto de Silvia |
-| 4638 | 6. Neria Tosca |
-| 4648 | 6. Neria Tosca > Descripción física |
-| 4652 | 6. Neria Tosca > Motivación |
-| 4656 | 6. Neria Tosca > Psicología |
-| 4662 | 6. Neria Tosca > Al entrar en la Universidad |
-| 4667 | 6. Neria Tosca > Al entrar en la Universidad > Preparación principal |
-| 4674 | 6. Neria Tosca > Proyección previa de graduación — NO CANÓNICA |
-| 4679 | 6. Neria Tosca > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
-| 4692 | 7. Marcia Bravia |
-| 4702 | 7. Marcia Bravia > Descripción física |
-| 4706 | 7. Marcia Bravia > Motivación |
-| 4710 | 7. Marcia Bravia > Psicología |
-| 4716 | 7. Marcia Bravia > Al entrar en la Universidad |
-| 4721 | 7. Marcia Bravia > Al entrar en la Universidad > Preparación principal |
-| 4728 | 7. Marcia Bravia > Proyección previa de graduación — NO CANÓNICA |
-| 4733 | 7. Marcia Bravia > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
-| 4744 | 8. Elvia Arven |
-| 4754 | 8. Elvia Arven > Descripción física |
-| 4758 | 8. Elvia Arven > Motivación |
-| 4762 | 8. Elvia Arven > Psicología |
-| 4768 | 8. Elvia Arven > Familia y relación con su padre |
-| 4776 | 8. Elvia Arven > Al entrar en la Universidad |
-| 4781 | 8. Elvia Arven > Al entrar en la Universidad > Preparación principal — propuesta para la versión ampliada, 28/09/349 EI |
-| 4788 | 8. Elvia Arven > Proyección previa de graduación — NO CANÓNICA |
-| 4793 | 8. Elvia Arven > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
-| 4804 | 8. Elvia Arven > Elian Arven — Padre de Elvia |
-| 4821 | 9. Octavia Quintela |
-| 4831 | 9. Octavia Quintela > Descripción física |
-| 4835 | 9. Octavia Quintela > Motivación |
-| 4839 | 9. Octavia Quintela > Psicología |
-| 4845 | 9. Octavia Quintela > Al entrar en la Universidad |
-| 4850 | 9. Octavia Quintela > Al entrar en la Universidad > Preparación principal |
-| 4855 | 9. Octavia Quintela > Proyección previa de graduación — NO CANÓNICA |
-| 4860 | 9. Octavia Quintela > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
-| 4869 | 9. Octavia Quintela > Planificación previa — NO CANÓNICA |
-| 4874 | 10. Brenn Veyr |
-| 4896 | 10. Brenn Veyr > Descripción física |
-| 4902 | 10. Brenn Veyr > Familia |
-| 4926 | 10. Brenn Veyr > Familia > El silencio sobre su familia |
-| 4962 | 10. Brenn Veyr > Motivación |
-| 4982 | 10. Brenn Veyr > Psicología |
-| 5012 | 10. Brenn Veyr > Al entrar en la Universidad |
-| 5017 | 10. Brenn Veyr > Al entrar en la Universidad > Preparación principal |
-| 5031 | 10. Brenn Veyr > Proyección previa de graduación — NO CANÓNICA |
-| 5036 | 10. Brenn Veyr > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
-| 5052 | 10. Brenn Veyr > Planificación previa — NO CANÓNICA |
-| 5072 | Familia Veyr |
-| 5074 | Familia Veyr > Hagen Veyr |
-| 5089 | Familia Veyr > Hagen Veyr > Descripción física |
-| 5099 | Familia Veyr > Hagen Veyr > Personalidad |
-| 5119 | Familia Veyr > Hagen Veyr > Sus hijos |
-| 5145 | Familia Veyr > Hagen Veyr > Brenn y su madre |
-| 5161 | Familia Veyr > Hagen Veyr > Paternidad |
-| 5189 | Familia Veyr > Brenn |
-| 5215 | Familia Veyr > Brenn > La Universidad |
-| 5233 | Familia Veyr > Brenn > Valdrakar |
-| 5257 | Familia Veyr > Los doce hijos |
-| 5261 | Familia Veyr > Los doce hijos > Primera madre |
-| 5275 | Familia Veyr > Los doce hijos > Segunda madre |
-| 5283 | Familia Veyr > Los doce hijos > Tercera madre |
-| 5291 | Familia Veyr > Los doce hijos > Rivalidad |
-| 5311 | Familia Veyr > Gerwin y Falk |
-| 5329 | Familia Veyr > Caelio de Solmer — conocimiento de autor |
-| 5365 | 11. Leandro Quirino |
-| 5375 | 11. Leandro Quirino > Descripción física |
-| 5379 | 11. Leandro Quirino > Motivación |
-| 5383 | 11. Leandro Quirino > Psicología |
-| 5389 | 11. Leandro Quirino > Al entrar en la Universidad |
-| 5394 | 11. Leandro Quirino > Al entrar en la Universidad > Preparación principal |
-| 5399 | 11. Leandro Quirino > Proyección previa de graduación — NO CANÓNICA |
-| 5404 | 11. Leandro Quirino > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
-| 5417 | 12. Crispo Servilio |
-| 5427 | 12. Crispo Servilio > Descripción física |
-| 5431 | 12. Crispo Servilio > Motivación |
-| 5435 | 12. Crispo Servilio > Psicología |
-| 5441 | 12. Crispo Servilio > Familia y relación con Trajano |
-| 5447 | 12. Crispo Servilio > Al entrar en la Universidad |
-| 5452 | 12. Crispo Servilio > Al entrar en la Universidad > Preparación principal |
-| 5458 | 12. Crispo Servilio > Proyección previa de graduación — NO CANÓNICA |
-| 5463 | 12. Crispo Servilio > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
-| 5478 | Trajano Servilio — Padre de Crispo |
-| 5490 | Trajano Servilio — Padre de Crispo > Descripción y carácter |
-| 5496 | Trajano Servilio — Padre de Crispo > Gobierno de Lurena |
-| 5502 | Trajano Servilio — Padre de Crispo > Relación con Crispo |
-| 5506 | Trajano Servilio — Padre de Crispo > Proyección en *El emperador de las cenizas* — Guion, no hecho narrado aceptado |
-| 5514 | 13. Fausto Merro |
-| 5524 | 13. Fausto Merro > Descripción física |
-| 5528 | 13. Fausto Merro > Motivación |
-| 5532 | 13. Fausto Merro > Psicología |
-| 5538 | 13. Fausto Merro > Al entrar en la Universidad |
-| 5543 | 13. Fausto Merro > Al entrar en la Universidad > Preparación principal — propuesta para la versión ampliada, 28/09/349 EI |
-| 5550 | 13. Fausto Merro > Proyección previa de graduación — NO CANÓNICA |
-| 5555 | 13. Fausto Merro > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
-| 5566 | 14. Aulo Bragano |
-| 5576 | 14. Aulo Bragano > Descripción física |
-| 5580 | 14. Aulo Bragano > Motivación |
-| 5584 | 14. Aulo Bragano > Psicología |
-| 5590 | 14. Aulo Bragano > Al entrar en la Universidad |
-| 5595 | 14. Aulo Bragano > Al entrar en la Universidad > Preparación principal |
-| 5600 | 14. Aulo Bragano > Proyección previa de graduación — NO CANÓNICA |
-| 5605 | 14. Aulo Bragano > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
-| 5618 | 15. Lucio Aredes |
-| 5628 | 15. Lucio Aredes > Descripción física |
-| 5632 | 15. Lucio Aredes > Motivación |
-| 5636 | 15. Lucio Aredes > Psicología |
-| 5642 | 15. Lucio Aredes > Al entrar en la Universidad |
-| 5647 | 15. Lucio Aredes > Al entrar en la Universidad > Preparación principal |
-| 5654 | 15. Lucio Aredes > Proyección previa de graduación — NO CANÓNICA |
-| 5659 | 15. Lucio Aredes > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
-| 5668 | 15. Lucio Aredes > Planificación previa — NO CANÓNICA |
-| 5676 | Familia Aredes — Ampliación de Lucio |
-| 5693 | Familia Aredes — Ampliación de Lucio > 1. El antiguo linaje y el taller Aredes |
-| 5695 | Familia Aredes — Ampliación de Lucio > 1. El antiguo linaje y el taller Aredes > Origen del apellido |
-| 5701 | Familia Aredes — Ampliación de Lucio > 1. El antiguo linaje y el taller Aredes > El taller de grabados |
-| 5707 | Familia Aredes — Ampliación de Lucio > 1. El antiguo linaje y el taller Aredes > La pluma de Fényrax |
-| 5711 | Familia Aredes — Ampliación de Lucio > 1. El antiguo linaje y el taller Aredes > La sucesión |
-| 5719 | Familia Aredes — Ampliación de Lucio > 2. La posada de Villa Estora |
-| 5729 | Familia Aredes — Ampliación de Lucio > 3. Los padres de Lucio |
-| 5731 | Familia Aredes — Ampliación de Lucio > 3. Los padres de Lucio > Servio — Padre |
-| 5752 | Familia Aredes — Ampliación de Lucio > 3. Los padres de Lucio > Mariela Aredes — Madre |
-| 5774 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes |
-| 5791 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Lucio Aredes — Primogénito |
-| 5797 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Dacio Aredes — Segundo hijo |
-| 5812 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Tadeo Aredes — Tercer hijo |
-| 5825 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Elia Aredes — Cuarta hija |
-| 5838 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Bruno Aredes — Quinto hijo |
-| 5851 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Nora Aredes — Sexta hija |
-| 5864 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Nela Aredes — Séptima hija |
-| 5877 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Milo Aredes — Octavo hijo |
-| 5892 | Familia Aredes — Ampliación de Lucio > 5. Los abuelos maternos |
-| 5894 | Familia Aredes — Ampliación de Lucio > 5. Los abuelos maternos > Octavio Aredes — Abuelo materno |
-| 5915 | Familia Aredes — Ampliación de Lucio > 5. Los abuelos maternos > Teresa Aredes — Abuela materna |
-| 5935 | Familia Aredes — Ampliación de Lucio > 6. Los abuelos paternos |
-| 5941 | Familia Aredes — Ampliación de Lucio > 7. El despertar de Lucio y las expectativas familiares |
-| 5953 | Familia Aredes — Ampliación de Lucio > 8. La influencia familiar y la contradicción de Lucio |
-| 5963 | Familia Aredes — Ampliación de Lucio > 9. Síntesis familiar |
-| 5969 | Resumen canónico de la promoción al cierre de la novela III |
-| 5991 | Resumen canónico de la promoción al cierre de la novela III > Distribución al comenzar |
-| 5998 | Resumen canónico de la promoción al cierre de la novela III > Relaciones narrativas canónicas con Adriano |
-| 6009 | PARTE — PROFESORES DE LA UNIVERSIDAD |
-| 6011 | PROFESORES DE LA UNIVERSIDAD IMPERIAL DE INVOCADORES |
-| 6019 | PROFESORES DE LA UNIVERSIDAD IMPERIAL DE INVOCADORES > Organización docente |
-| 6048 | 1. Eulalia Cordeia |
-| 6060 | 1. Eulalia Cordeia > La cátedra |
-| 6078 | 1. Eulalia Cordeia > Personalidad |
-| 6088 | 1. Eulalia Cordeia > Su entendimiento del Vínculo |
-| 6108 | 1. Eulalia Cordeia > Aproximación a los problemas |
-| 6125 | 1. Eulalia Cordeia > Forma de enseñar |
-| 6137 | 1. Eulalia Cordeia > Preparación principal |
-| 6144 | 1. Eulalia Cordeia > Intervención canónica en *Universidad* |
-| 6164 | 2. Galo Almeira |
-| 6176 | 2. Galo Almeira > La cátedra |
-| 6194 | 2. Galo Almeira > Personalidad |
-| 6204 | 2. Galo Almeira > Su entendimiento del tema |
-| 6232 | 2. Galo Almeira > Aproximación a los problemas |
-| 6252 | 2. Galo Almeira > Forma de enseñar |
-| 6268 | 2. Galo Almeira > Preparación principal |
-| 6275 | 2. Galo Almeira > Intervención canónica en *Universidad* |
-| 6292 | 3. Silvano Moure |
-| 6304 | 3. Silvano Moure > La cátedra |
-| 6321 | 3. Silvano Moure > Personalidad |
-| 6335 | 3. Silvano Moure > Su entendimiento del tema |
-| 6355 | 3. Silvano Moure > Aproximación a los problemas |
-| 6373 | 3. Silvano Moure > Forma de enseñar |
-| 6395 | 3. Silvano Moure > Preparación principal |
-| 6402 | 3. Silvano Moure > Intervención canónica en *Universidad* |
-| 6417 | 4. Teodora Gouveia |
-| 6429 | 4. Teodora Gouveia > La cátedra |
-| 6454 | 4. Teodora Gouveia > Personalidad |
-| 6462 | 4. Teodora Gouveia > Su entendimiento del tema |
-| 6488 | 4. Teodora Gouveia > Aproximación a los problemas |
-| 6504 | 4. Teodora Gouveia > Forma de enseñar |
-| 6522 | 4. Teodora Gouveia > Preparación principal |
-| 6529 | 4. Teodora Gouveia > Estado canónico en *Universidad* |
-| 6540 | 5. Domitia Serpa |
-| 6552 | 5. Domitia Serpa > La cátedra |
-| 6571 | 5. Domitia Serpa > Personalidad |
-| 6583 | 5. Domitia Serpa > Su entendimiento del tema |
-| 6605 | 5. Domitia Serpa > Aproximación a los problemas |
-| 6617 | 5. Domitia Serpa > Forma de enseñar |
-| 6627 | 5. Domitia Serpa > Preparación principal |
-| 6634 | 5. Domitia Serpa > Estado canónico en *Universidad* |
-| 6647 | 6. Feliciano Borga |
-| 6659 | 6. Feliciano Borga > La cátedra |
-| 6684 | 6. Feliciano Borga > Personalidad |
-| 6700 | 6. Feliciano Borga > Su entendimiento del tema |
-| 6724 | 6. Feliciano Borga > Aproximación a los problemas |
-| 6750 | 6. Feliciano Borga > Forma de enseñar |
-| 6762 | 6. Feliciano Borga > Preparación principal |
-| 6769 | 6. Feliciano Borga > Intervención canónica en *Universidad* |
-| 6780 | 7. Emilia Cabral |
-| 6792 | 7. Emilia Cabral > La cátedra |
-| 6817 | 7. Emilia Cabral > Personalidad |
-| 6831 | 7. Emilia Cabral > Su entendimiento del tema |
-| 6851 | 7. Emilia Cabral > Aproximación a los problemas |
-| 6869 | 7. Emilia Cabral > Forma de enseñar |
-| 6885 | 7. Emilia Cabral > Preparación principal |
-| 6892 | 7. Emilia Cabral > Intervención canónica en *Universidad* |
-| 6905 | 8. Tiberio Falcao |
-| 6917 | 8. Tiberio Falcao > La cátedra |
-| 6944 | 8. Tiberio Falcao > Personalidad |
-| 6954 | 8. Tiberio Falcao > Su entendimiento del tema |
-| 6988 | 8. Tiberio Falcao > Aproximación a los problemas |
-| 7002 | 8. Tiberio Falcao > Forma de enseñar |
-| 7019 | 8. Tiberio Falcao > Preparación principal |
-| 7028 | 8. Tiberio Falcao > Estado canónico en *Universidad* |
-| 7039 | Diferencias doctrinales entre los ocho |
-| 7085 | PARTE — PROGRESIÓN DE ADRIANO |
-| 7087 | PROGRESIÓN DE ADRIANO POR NOVELA |
-| 7089 | PROGRESIÓN DE ADRIANO POR NOVELA > Autoridad canónica de esta revisión |
-| 7103 | 1. CRONOLOGÍA CANÓNICA DE ADRIANO |
-| 7111 | 1. CRONOLOGÍA CANÓNICA DE ADRIANO > Anclas narrativas |
-| 7119 | 2. NOVELA I — DESPERTAR |
-| 7121 | 2. NOVELA I — DESPERTAR > Estado al comenzar |
-| 7129 | 2. NOVELA I — DESPERTAR > Progresión canónica |
-| 7139 | 2. NOVELA I — DESPERTAR > Estado al cierre |
-| 7156 | 3. NOVELA II — VALERIO |
-| 7158 | 3. NOVELA II — VALERIO > Estado al comenzar |
-| 7168 | 3. NOVELA II — VALERIO > Progresión de edad |
-| 7172 | 3. NOVELA II — VALERIO > Incorporación de los otros tres Vínculos |
-| 7174 | 3. NOVELA II — VALERIO > Incorporación de los otros tres Vínculos > Mota |
-| 7187 | 3. NOVELA II — VALERIO > Incorporación de los otros tres Vínculos > Eosmis |
-| 7194 | 3. NOVELA II — VALERIO > Incorporación de los otros tres Vínculos > Gútula |
-| 7201 | 3. NOVELA II — VALERIO > Risco durante Valerio |
-| 7213 | 3. NOVELA II — VALERIO > Simultaneidad y Estamento |
-| 7228 | 3. NOVELA II — VALERIO > Simultaneidad y Estamento > Distinción necesaria |
-| 7237 | 3. NOVELA II — VALERIO > Materialización parcial |
-| 7243 | 3. NOVELA II — VALERIO > Estado al cierre de Valerio |
-| 7260 | 4. NOVELA III — UNIVERSIDAD |
-| 7262 | 4. NOVELA III — UNIVERSIDAD > Estado al comenzar |
-| 7275 | 4. NOVELA III — UNIVERSIDAD > Estamento al ingreso |
-| 7283 | 4. NOVELA III — UNIVERSIDAD > Lo que la Universidad cambia en Adriano |
-| 7302 | 4. NOVELA III — UNIVERSIDAD > Transfiguraciones canónicas |
-| 7304 | 4. NOVELA III — UNIVERSIDAD > Transfiguraciones canónicas > Eosmis → Brumarina |
-| 7310 | 4. NOVELA III — UNIVERSIDAD > Transfiguraciones canónicas > Gútula → Náyara |
-| 7322 | 4. NOVELA III — UNIVERSIDAD > Transfiguraciones canónicas > Risco y Mota |
-| 7331 | 5. LA PREPARACIÓN UNIVERSITARIA FINAL |
-| 7333 | 5. LA PREPARACIÓN UNIVERSITARIA FINAL > Risco — Dracendra |
-| 7346 | 5. LA PREPARACIÓN UNIVERSITARIA FINAL > Mota — Nimbaro |
-| 7370 | 5. LA PREPARACIÓN UNIVERSITARIA FINAL > Brumarina |
-| 7390 | 5. LA PREPARACIÓN UNIVERSITARIA FINAL > Náyara |
-| 7403 | 6. ARQUITECTURA TÁCTICA AL CIERRE DE UNIVERSIDAD |
-| 7418 | 7. ESTAMENTO AL CIERRE DE UNIVERSIDAD |
-| 7428 | 7. ESTAMENTO AL CIERRE DE UNIVERSIDAD > Estado final canónico de la novela III |
-| 7448 | 8. CORRECCIONES RESPECTO DE LA VERSIÓN ANTERIOR |
-| 7462 | 9. PLANIFICACIÓN POSTERIOR A LA NOVELA III |
-| 7469 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES |
-| 7471 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Estado al comenzar |
-| 7480 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Transfiguración central |
-| 7482 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Transfiguración central > Risco → Valdrakar |
-| 7494 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Objetivo de cierre |
-| 7505 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Preparación final de Adriano — Novela IV |
-| 7522 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Preparación final de Adriano — Novela IV > Risco — Valdrakar NV53 |
-| 7526 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Preparación final de Adriano — Novela IV > Mota — Nimbaro NV51 |
-| 7530 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Preparación final de Adriano — Novela IV > Brumarina NV37 |
-| 7534 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Preparación final de Adriano — Novela IV > Náyara NV42 |
-| 7542 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Identidad del equipo al final de la novela IV |
-| 7555 | 5. NOVELA V |
-| 7557 | 5. NOVELA V > Estado al comenzar |
-| 7566 | 5. NOVELA V > Transfiguraciones |
-| 7568 | 5. NOVELA V > Transfiguraciones > Mota → Nimburai |
-| 7574 | 5. NOVELA V > Transfiguraciones > Brumarina → Tempestral |
-| 7580 | 5. NOVELA V > Objetivo de cierre |
-| 7589 | 5. NOVELA V > Preparación de cierre |
-| 7591 | 5. NOVELA V > Preparación de cierre > Risco — Valdrakar NV58 |
-| 7604 | 5. NOVELA V > Preparación de cierre > Mota — Nimburai NV56 |
-| 7612 | 5. NOVELA V > Preparación de cierre > Tempestral NV50 |
-| 7645 | 5. NOVELA V > Preparación de cierre > Náyara NV52 |
-| 7664 | 5. NOVELA V > Identidad del equipo al final de la novela V |
-| 7675 | 6. NOVELA VI |
-| 7677 | 6. NOVELA VI > Estado al comenzar |
-| 7686 | 6. NOVELA VI > Transfiguración central |
-| 7688 | 6. NOVELA VI > Transfiguración central > Náyara → Undaria |
-| 7698 | 6. NOVELA VI > Objetivo de cierre |
-| 7707 | 6. NOVELA VI > Preparación de cierre |
-| 7709 | 6. NOVELA VI > Preparación de cierre > Risco — Valdrakar NV78 |
-| 7717 | 6. NOVELA VI > Preparación de cierre > Mota — Nimburai NV69 |
-| 7725 | 6. NOVELA VI > Preparación de cierre > Tempestral NV63 |
-| 7736 | 6. NOVELA VI > Preparación de cierre > Undaria NV66 |
-| 7764 | 6. NOVELA VI > Identidad del equipo al final de la novela VI |
-| 7778 | 7. NOVELA VII |
-| 7780 | 7. NOVELA VII > Estado al comenzar |
-| 7789 | 7. NOVELA VII > Objetivo de cierre |
-| 7802 | 7. NOVELA VII > Preparación de cierre |
-| 7804 | 7. NOVELA VII > Preparación de cierre > Risco — Valdrakar NV100 |
-| 7810 | 7. NOVELA VII > Preparación de cierre > Mota — Nimburai NV94 |
-| 7815 | 7. NOVELA VII > Preparación de cierre > Tempestral NV87 |
-| 7821 | 7. NOVELA VII > Preparación de cierre > Undaria NV91 |
-| 7826 | 7. NOVELA VII > Función narrativa |
-| 7840 | 8. NOVELA VIII — ADRIANO ARCONTE |
-| 7842 | 8. NOVELA VIII — ADRIANO ARCONTE > Estado al comenzar |
-| 7851 | 8. NOVELA VIII — ADRIANO ARCONTE > Objetivo de cierre |
-| 7864 | 8. NOVELA VIII — ADRIANO ARCONTE > Preparación principal definitiva |
-| 7866 | 8. NOVELA VIII — ADRIANO ARCONTE > Preparación principal definitiva > 8.1. Risco — Valdrakar NV100 |
-| 7897 | 8. NOVELA VIII — ADRIANO ARCONTE > Preparación principal definitiva > 8.2. Mota — Nimburai NV100 |
-| 7932 | 8. NOVELA VIII — ADRIANO ARCONTE > Preparación principal definitiva > 8.3. Tempestral NV100 |
-| 7964 | 8. NOVELA VIII — ADRIANO ARCONTE > Preparación principal definitiva > 8.4. Undaria NV100 |
-| 7995 | 8. NOVELA VIII — ADRIANO ARCONTE > Lógica final de combate |
-| 7999 | 8. NOVELA VIII — ADRIANO ARCONTE > Lógica final de combate > Eje físico |
-| 8003 | 8. NOVELA VIII — ADRIANO ARCONTE > Lógica final de combate > Eje mágico |
-| 8007 | 8. NOVELA VIII — ADRIANO ARCONTE > Lógica final de combate > Eje de reconstrucción |
-| 8011 | 8. NOVELA VIII — ADRIANO ARCONTE > Lógica final de combate > Eje de tempo |
-| 8017 | 9. MANIFESTACIÓN DE ARCONTE PENDIENTE |
-| 8028 | 9. MANIFESTACIÓN DE ARCONTE PENDIENTE > Candidato canónico existente |
-| 8032 | 9. MANIFESTACIÓN DE ARCONTE PENDIENTE > Dirección de diseño si se crea una Manifestación temporal |
-| 8038 | 10. RESUMEN DE HITOS |
-| 8052 | 11. FUENTES DE LA PLANIFICACIÓN ANTERIOR — NO CANÓNICAS EN ESTA REVISIÓN |
-| 8063 | 11. FUENTES DE LA PLANIFICACIÓN ANTERIOR — NO CANÓNICAS EN ESTA REVISIÓN > Fuentes canónicas usadas para las novelas I–III |
-| 8076 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 349–350 EI |
-| 8082 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI |
-| 8091 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Clasificación mensual canónica de Amplitud — justificada por el equipamiento diseñado |
-| 8116 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Clasificación mensual canónica de Amplitud — justificada por el equipamiento diseñado > Primeros puestos por medición |
-| 8135 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes |
-| 8139 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Prisca Eburia |
-| 8163 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Brenn Veyr |
-| 8192 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Adriano Valerio |
-| 8224 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Fausto Merro |
-| 8252 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Crispo Servilio |
-| 8281 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Silvia Vardana |
-| 8308 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Maelle Vaurin |
-| 8334 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Octavia Quintela |
-| 8358 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Elvia Arven |
-| 8388 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Marcia Bravia |
-| 8413 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Lucio Aredes |
-| 8439 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Leandro Quirino |
-| 8463 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Aulo Bragano |
-| 8488 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Mara Fornia |
-| 8513 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Celia Lousada |
-| 8538 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Neria Tosca |
-| 8562 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Anclajes temporales y límites |
-| 8572 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Procedencia y revisión |
+| 3918 | Etienne de Versants — Arconte de Corona Azur > Preparación principal > Gelápagos — Agua / Luz — NV 100 |
+| 3949 | Etienne de Versants — Arconte de Corona Azur > Preparación principal > Tenguro — Aire / Oscuro — NV 100 |
+| 3973 | Etienne de Versants — Arconte de Corona Azur > Preparación principal > Gremorak — Oscuro / Tierra — NV 100 |
+| 4003 | Etienne de Versants — Arconte de Corona Azur > Preparación personal — Capacidades del Vínculo (DEC-029) |
+| 4007 | Etienne de Versants — Arconte de Corona Azur > Preparación personal — Capacidades del Vínculo (DEC-029) > Semilla estadística individual |
+| 4030 | Etienne de Versants — Arconte de Corona Azur > Preparación personal — Capacidades del Vínculo (DEC-029) > Equipamiento personal habitual — confirmado |
+| 4041 | Etienne de Versants — Arconte de Corona Azur > Preparación personal — Capacidades del Vínculo (DEC-029) > Repertorio completo desbloqueado |
+| 4052 | Etienne de Versants — Arconte de Corona Azur > Preparación personal — Capacidades del Vínculo (DEC-029) > Forma humana — magia preparada |
+| 4063 | Etienne de Versants — Arconte de Corona Azur > Preparación personal — Capacidades del Vínculo (DEC-029) > Ascensión de las sombras — forma completa equipada |
+| 4075 | Etienne de Versants — Arconte de Corona Azur > Preparación personal — Capacidades del Vínculo (DEC-029) > Caparazón de hielo — forma media equipada |
+| 4079 | Etienne de Versants — Arconte de Corona Azur > Preparación personal — Capacidades del Vínculo (DEC-029) > Capacidades no equipadas habitualmente |
+| 4085 | Etienne de Versants — Arconte de Corona Azur > Preparación personal — Capacidades del Vínculo (DEC-029) > Facultades narrativas poseídas — sin espacio de equipamiento |
+| 4091 | Etienne de Versants — Arconte de Corona Azur > Preparación personal — Capacidades del Vínculo (DEC-029) > Límites de uso y coherencia mecánica |
+| 4099 | Etienne de Versants — Arconte de Corona Azur > Lógica de combate |
+| 4103 | Etienne de Versants — Arconte de Corona Azur > Relaciones políticas y familiares |
+| 4109 | Etienne de Versants — Arconte de Corona Azur > Familia y relación con Versants |
+| 4113 | Etienne de Versants — Arconte de Corona Azur > Estado de conocimiento |
+| 4123 | 3. Prisca Eburia |
+| 4133 | 3. Prisca Eburia > Descripción física |
+| 4137 | 3. Prisca Eburia > Motivación |
+| 4141 | 3. Prisca Eburia > Psicología |
+| 4147 | 3. Prisca Eburia > Al entrar en la Universidad |
+| 4152 | 3. Prisca Eburia > Al entrar en la Universidad > Preparación principal |
+| 4160 | 3. Prisca Eburia > Proyección previa de graduación — NO CANÓNICA |
+| 4165 | 3. Prisca Eburia > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
+| 4178 | 4. Mara Fornia |
+| 4188 | 4. Mara Fornia > Descripción física |
+| 4192 | 4. Mara Fornia > Motivación |
+| 4196 | 4. Mara Fornia > Psicología |
+| 4202 | 4. Mara Fornia > Al entrar en la Universidad |
+| 4207 | 4. Mara Fornia > Al entrar en la Universidad > Preparación principal |
+| 4214 | 4. Mara Fornia > Proyección previa de graduación — NO CANÓNICA |
+| 4219 | 4. Mara Fornia > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
+| 4232 | 5. Silvia Vardana |
+| 4242 | 5. Silvia Vardana > Descripción física |
+| 4246 | 5. Silvia Vardana > Motivación |
+| 4254 | 5. Silvia Vardana > Psicología |
+| 4260 | 5. Silvia Vardana > Al entrar en la Universidad |
+| 4265 | 5. Silvia Vardana > Al entrar en la Universidad > Preparación principal |
+| 4272 | 5. Silvia Vardana > Proyección previa de graduación — NO CANÓNICA |
+| 4277 | 5. Silvia Vardana > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
+| 4288 | 5. Silvia Vardana > Planificación previa — NO CANÓNICA |
+| 4295 | Familia Vardana — Ampliación de Silvia |
+| 4319 | Familia Vardana — Ampliación de Silvia > 1. El taller de sellos Vardana |
+| 4331 | Familia Vardana — Ampliación de Silvia > 1. El taller de sellos Vardana > Materiales y técnicas |
+| 4347 | Familia Vardana — Ampliación de Silvia > 1. El taller de sellos Vardana > Organización |
+| 4357 | Familia Vardana — Ampliación de Silvia > 2. Los padres de Silvia |
+| 4359 | Familia Vardana — Ampliación de Silvia > 2. Los padres de Silvia > Dacio Vardano — Padre |
+| 4403 | Familia Vardana — Ampliación de Silvia > 2. Los padres de Silvia > Sabina Vardana — Madre |
+| 4449 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores |
+| 4451 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Livia Vardana — Hermana mayor |
+| 4463 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Livia Vardana — Hermana mayor > Aspecto físico |
+| 4475 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Livia Vardana — Hermana mayor > Personalidad y ocupación |
+| 4491 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Livia Vardana — Hermana mayor > Matrimonio con Tiberio Varen |
+| 4507 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Livia Vardana — Hermana mayor > Hijos |
+| 4519 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Livia Vardana — Hermana mayor > Relación con Silvia |
+| 4537 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Claudia Vardana — Segunda hermana |
+| 4566 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Claudia Vardana — Segunda hermana > Darío Cerano — Esposo de Claudia |
+| 4589 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Emilia Vardana — Tercera hermana |
+| 4618 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Emilia Vardana — Tercera hermana > Néstor Arvenio — Esposo de Emilia |
+| 4643 | Familia Vardana — Ampliación de Silvia > 4. Las expectativas matrimoniales de los Vardana |
+| 4677 | Familia Vardana — Ampliación de Silvia > 5. El conflicto de Silvia |
+| 4725 | 6. Neria Tosca |
+| 4735 | 6. Neria Tosca > Descripción física |
+| 4739 | 6. Neria Tosca > Motivación |
+| 4743 | 6. Neria Tosca > Psicología |
+| 4749 | 6. Neria Tosca > Al entrar en la Universidad |
+| 4754 | 6. Neria Tosca > Al entrar en la Universidad > Preparación principal |
+| 4761 | 6. Neria Tosca > Proyección previa de graduación — NO CANÓNICA |
+| 4766 | 6. Neria Tosca > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
+| 4779 | 7. Marcia Bravia |
+| 4789 | 7. Marcia Bravia > Descripción física |
+| 4793 | 7. Marcia Bravia > Motivación |
+| 4797 | 7. Marcia Bravia > Psicología |
+| 4803 | 7. Marcia Bravia > Al entrar en la Universidad |
+| 4808 | 7. Marcia Bravia > Al entrar en la Universidad > Preparación principal |
+| 4815 | 7. Marcia Bravia > Proyección previa de graduación — NO CANÓNICA |
+| 4820 | 7. Marcia Bravia > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
+| 4831 | 8. Elvia Arven |
+| 4841 | 8. Elvia Arven > Descripción física |
+| 4845 | 8. Elvia Arven > Motivación |
+| 4849 | 8. Elvia Arven > Psicología |
+| 4855 | 8. Elvia Arven > Familia y relación con su padre |
+| 4863 | 8. Elvia Arven > Al entrar en la Universidad |
+| 4868 | 8. Elvia Arven > Al entrar en la Universidad > Preparación principal — propuesta para la versión ampliada, 28/09/349 EI |
+| 4875 | 8. Elvia Arven > Proyección previa de graduación — NO CANÓNICA |
+| 4880 | 8. Elvia Arven > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
+| 4891 | 8. Elvia Arven > Elian Arven — Padre de Elvia |
+| 4908 | 9. Octavia Quintela |
+| 4918 | 9. Octavia Quintela > Descripción física |
+| 4922 | 9. Octavia Quintela > Motivación |
+| 4926 | 9. Octavia Quintela > Psicología |
+| 4932 | 9. Octavia Quintela > Al entrar en la Universidad |
+| 4937 | 9. Octavia Quintela > Al entrar en la Universidad > Preparación principal |
+| 4942 | 9. Octavia Quintela > Proyección previa de graduación — NO CANÓNICA |
+| 4947 | 9. Octavia Quintela > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
+| 4956 | 9. Octavia Quintela > Planificación previa — NO CANÓNICA |
+| 4961 | 10. Brenn Veyr |
+| 4983 | 10. Brenn Veyr > Descripción física |
+| 4989 | 10. Brenn Veyr > Familia |
+| 5013 | 10. Brenn Veyr > Familia > El silencio sobre su familia |
+| 5049 | 10. Brenn Veyr > Motivación |
+| 5069 | 10. Brenn Veyr > Psicología |
+| 5099 | 10. Brenn Veyr > Al entrar en la Universidad |
+| 5104 | 10. Brenn Veyr > Al entrar en la Universidad > Preparación principal |
+| 5118 | 10. Brenn Veyr > Proyección previa de graduación — NO CANÓNICA |
+| 5123 | 10. Brenn Veyr > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
+| 5139 | 10. Brenn Veyr > Planificación previa — NO CANÓNICA |
+| 5159 | Familia Veyr |
+| 5161 | Familia Veyr > Hagen Veyr |
+| 5176 | Familia Veyr > Hagen Veyr > Descripción física |
+| 5186 | Familia Veyr > Hagen Veyr > Personalidad |
+| 5206 | Familia Veyr > Hagen Veyr > Sus hijos |
+| 5232 | Familia Veyr > Hagen Veyr > Brenn y su madre |
+| 5248 | Familia Veyr > Hagen Veyr > Paternidad |
+| 5276 | Familia Veyr > Brenn |
+| 5302 | Familia Veyr > Brenn > La Universidad |
+| 5320 | Familia Veyr > Brenn > Valdrakar |
+| 5344 | Familia Veyr > Los doce hijos |
+| 5348 | Familia Veyr > Los doce hijos > Primera madre |
+| 5362 | Familia Veyr > Los doce hijos > Segunda madre |
+| 5370 | Familia Veyr > Los doce hijos > Tercera madre |
+| 5378 | Familia Veyr > Los doce hijos > Rivalidad |
+| 5398 | Familia Veyr > Gerwin y Falk |
+| 5416 | Familia Veyr > Caelio de Solmer — conocimiento de autor |
+| 5452 | 11. Leandro Quirino |
+| 5462 | 11. Leandro Quirino > Descripción física |
+| 5466 | 11. Leandro Quirino > Motivación |
+| 5470 | 11. Leandro Quirino > Psicología |
+| 5476 | 11. Leandro Quirino > Al entrar en la Universidad |
+| 5481 | 11. Leandro Quirino > Al entrar en la Universidad > Preparación principal |
+| 5486 | 11. Leandro Quirino > Proyección previa de graduación — NO CANÓNICA |
+| 5491 | 11. Leandro Quirino > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
+| 5504 | 12. Crispo Servilio |
+| 5514 | 12. Crispo Servilio > Descripción física |
+| 5518 | 12. Crispo Servilio > Motivación |
+| 5522 | 12. Crispo Servilio > Psicología |
+| 5528 | 12. Crispo Servilio > Familia y relación con Trajano |
+| 5534 | 12. Crispo Servilio > Al entrar en la Universidad |
+| 5539 | 12. Crispo Servilio > Al entrar en la Universidad > Preparación principal |
+| 5545 | 12. Crispo Servilio > Proyección previa de graduación — NO CANÓNICA |
+| 5550 | 12. Crispo Servilio > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
+| 5565 | Trajano Servilio — Padre de Crispo |
+| 5577 | Trajano Servilio — Padre de Crispo > Descripción y carácter |
+| 5583 | Trajano Servilio — Padre de Crispo > Gobierno de Lurena |
+| 5589 | Trajano Servilio — Padre de Crispo > Relación con Crispo |
+| 5593 | Trajano Servilio — Padre de Crispo > Proyección en *El emperador de las cenizas* — Guion, no hecho narrado aceptado |
+| 5601 | 13. Fausto Merro |
+| 5611 | 13. Fausto Merro > Descripción física |
+| 5615 | 13. Fausto Merro > Motivación |
+| 5619 | 13. Fausto Merro > Psicología |
+| 5625 | 13. Fausto Merro > Al entrar en la Universidad |
+| 5630 | 13. Fausto Merro > Al entrar en la Universidad > Preparación principal — propuesta para la versión ampliada, 28/09/349 EI |
+| 5637 | 13. Fausto Merro > Proyección previa de graduación — NO CANÓNICA |
+| 5642 | 13. Fausto Merro > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
+| 5653 | 14. Aulo Bragano |
+| 5663 | 14. Aulo Bragano > Descripción física |
+| 5667 | 14. Aulo Bragano > Motivación |
+| 5671 | 14. Aulo Bragano > Psicología |
+| 5677 | 14. Aulo Bragano > Al entrar en la Universidad |
+| 5682 | 14. Aulo Bragano > Al entrar en la Universidad > Preparación principal |
+| 5687 | 14. Aulo Bragano > Proyección previa de graduación — NO CANÓNICA |
+| 5692 | 14. Aulo Bragano > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
+| 5705 | 15. Lucio Aredes |
+| 5715 | 15. Lucio Aredes > Descripción física |
+| 5719 | 15. Lucio Aredes > Motivación |
+| 5723 | 15. Lucio Aredes > Psicología |
+| 5729 | 15. Lucio Aredes > Al entrar en la Universidad |
+| 5734 | 15. Lucio Aredes > Al entrar en la Universidad > Preparación principal |
+| 5741 | 15. Lucio Aredes > Proyección previa de graduación — NO CANÓNICA |
+| 5746 | 15. Lucio Aredes > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
+| 5755 | 15. Lucio Aredes > Planificación previa — NO CANÓNICA |
+| 5763 | Familia Aredes — Ampliación de Lucio |
+| 5780 | Familia Aredes — Ampliación de Lucio > 1. El antiguo linaje y el taller Aredes |
+| 5782 | Familia Aredes — Ampliación de Lucio > 1. El antiguo linaje y el taller Aredes > Origen del apellido |
+| 5788 | Familia Aredes — Ampliación de Lucio > 1. El antiguo linaje y el taller Aredes > El taller de grabados |
+| 5794 | Familia Aredes — Ampliación de Lucio > 1. El antiguo linaje y el taller Aredes > La pluma de Fényrax |
+| 5798 | Familia Aredes — Ampliación de Lucio > 1. El antiguo linaje y el taller Aredes > La sucesión |
+| 5806 | Familia Aredes — Ampliación de Lucio > 2. La posada de Villa Estora |
+| 5816 | Familia Aredes — Ampliación de Lucio > 3. Los padres de Lucio |
+| 5818 | Familia Aredes — Ampliación de Lucio > 3. Los padres de Lucio > Servio — Padre |
+| 5839 | Familia Aredes — Ampliación de Lucio > 3. Los padres de Lucio > Mariela Aredes — Madre |
+| 5861 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes |
+| 5878 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Lucio Aredes — Primogénito |
+| 5884 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Dacio Aredes — Segundo hijo |
+| 5899 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Tadeo Aredes — Tercer hijo |
+| 5912 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Elia Aredes — Cuarta hija |
+| 5925 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Bruno Aredes — Quinto hijo |
+| 5938 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Nora Aredes — Sexta hija |
+| 5951 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Nela Aredes — Séptima hija |
+| 5964 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Milo Aredes — Octavo hijo |
+| 5979 | Familia Aredes — Ampliación de Lucio > 5. Los abuelos maternos |
+| 5981 | Familia Aredes — Ampliación de Lucio > 5. Los abuelos maternos > Octavio Aredes — Abuelo materno |
+| 6002 | Familia Aredes — Ampliación de Lucio > 5. Los abuelos maternos > Teresa Aredes — Abuela materna |
+| 6022 | Familia Aredes — Ampliación de Lucio > 6. Los abuelos paternos |
+| 6028 | Familia Aredes — Ampliación de Lucio > 7. El despertar de Lucio y las expectativas familiares |
+| 6040 | Familia Aredes — Ampliación de Lucio > 8. La influencia familiar y la contradicción de Lucio |
+| 6050 | Familia Aredes — Ampliación de Lucio > 9. Síntesis familiar |
+| 6056 | Resumen canónico de la promoción al cierre de la novela III |
+| 6078 | Resumen canónico de la promoción al cierre de la novela III > Distribución al comenzar |
+| 6085 | Resumen canónico de la promoción al cierre de la novela III > Relaciones narrativas canónicas con Adriano |
+| 6096 | PARTE — PROFESORES DE LA UNIVERSIDAD |
+| 6098 | PROFESORES DE LA UNIVERSIDAD IMPERIAL DE INVOCADORES |
+| 6106 | PROFESORES DE LA UNIVERSIDAD IMPERIAL DE INVOCADORES > Organización docente |
+| 6135 | 1. Eulalia Cordeia |
+| 6147 | 1. Eulalia Cordeia > La cátedra |
+| 6165 | 1. Eulalia Cordeia > Personalidad |
+| 6175 | 1. Eulalia Cordeia > Su entendimiento del Vínculo |
+| 6195 | 1. Eulalia Cordeia > Aproximación a los problemas |
+| 6212 | 1. Eulalia Cordeia > Forma de enseñar |
+| 6224 | 1. Eulalia Cordeia > Preparación principal |
+| 6231 | 1. Eulalia Cordeia > Intervención canónica en *Universidad* |
+| 6251 | 2. Galo Almeira |
+| 6263 | 2. Galo Almeira > La cátedra |
+| 6281 | 2. Galo Almeira > Personalidad |
+| 6291 | 2. Galo Almeira > Su entendimiento del tema |
+| 6319 | 2. Galo Almeira > Aproximación a los problemas |
+| 6339 | 2. Galo Almeira > Forma de enseñar |
+| 6355 | 2. Galo Almeira > Preparación principal |
+| 6362 | 2. Galo Almeira > Intervención canónica en *Universidad* |
+| 6379 | 3. Silvano Moure |
+| 6391 | 3. Silvano Moure > La cátedra |
+| 6408 | 3. Silvano Moure > Personalidad |
+| 6422 | 3. Silvano Moure > Su entendimiento del tema |
+| 6442 | 3. Silvano Moure > Aproximación a los problemas |
+| 6460 | 3. Silvano Moure > Forma de enseñar |
+| 6482 | 3. Silvano Moure > Preparación principal |
+| 6489 | 3. Silvano Moure > Intervención canónica en *Universidad* |
+| 6504 | 4. Teodora Gouveia |
+| 6516 | 4. Teodora Gouveia > La cátedra |
+| 6541 | 4. Teodora Gouveia > Personalidad |
+| 6549 | 4. Teodora Gouveia > Su entendimiento del tema |
+| 6575 | 4. Teodora Gouveia > Aproximación a los problemas |
+| 6591 | 4. Teodora Gouveia > Forma de enseñar |
+| 6609 | 4. Teodora Gouveia > Preparación principal |
+| 6616 | 4. Teodora Gouveia > Estado canónico en *Universidad* |
+| 6627 | 5. Domitia Serpa |
+| 6639 | 5. Domitia Serpa > La cátedra |
+| 6658 | 5. Domitia Serpa > Personalidad |
+| 6670 | 5. Domitia Serpa > Su entendimiento del tema |
+| 6692 | 5. Domitia Serpa > Aproximación a los problemas |
+| 6704 | 5. Domitia Serpa > Forma de enseñar |
+| 6714 | 5. Domitia Serpa > Preparación principal |
+| 6721 | 5. Domitia Serpa > Estado canónico en *Universidad* |
+| 6734 | 6. Feliciano Borga |
+| 6746 | 6. Feliciano Borga > La cátedra |
+| 6771 | 6. Feliciano Borga > Personalidad |
+| 6787 | 6. Feliciano Borga > Su entendimiento del tema |
+| 6811 | 6. Feliciano Borga > Aproximación a los problemas |
+| 6837 | 6. Feliciano Borga > Forma de enseñar |
+| 6849 | 6. Feliciano Borga > Preparación principal |
+| 6856 | 6. Feliciano Borga > Intervención canónica en *Universidad* |
+| 6867 | 7. Emilia Cabral |
+| 6879 | 7. Emilia Cabral > La cátedra |
+| 6904 | 7. Emilia Cabral > Personalidad |
+| 6918 | 7. Emilia Cabral > Su entendimiento del tema |
+| 6938 | 7. Emilia Cabral > Aproximación a los problemas |
+| 6956 | 7. Emilia Cabral > Forma de enseñar |
+| 6972 | 7. Emilia Cabral > Preparación principal |
+| 6979 | 7. Emilia Cabral > Intervención canónica en *Universidad* |
+| 6992 | 8. Tiberio Falcao |
+| 7004 | 8. Tiberio Falcao > La cátedra |
+| 7031 | 8. Tiberio Falcao > Personalidad |
+| 7041 | 8. Tiberio Falcao > Su entendimiento del tema |
+| 7075 | 8. Tiberio Falcao > Aproximación a los problemas |
+| 7089 | 8. Tiberio Falcao > Forma de enseñar |
+| 7106 | 8. Tiberio Falcao > Preparación principal |
+| 7115 | 8. Tiberio Falcao > Estado canónico en *Universidad* |
+| 7126 | Diferencias doctrinales entre los ocho |
+| 7172 | PARTE — PROGRESIÓN DE ADRIANO |
+| 7174 | PROGRESIÓN DE ADRIANO POR NOVELA |
+| 7176 | PROGRESIÓN DE ADRIANO POR NOVELA > Autoridad canónica de esta revisión |
+| 7190 | 1. CRONOLOGÍA CANÓNICA DE ADRIANO |
+| 7198 | 1. CRONOLOGÍA CANÓNICA DE ADRIANO > Anclas narrativas |
+| 7206 | 2. NOVELA I — DESPERTAR |
+| 7208 | 2. NOVELA I — DESPERTAR > Estado al comenzar |
+| 7216 | 2. NOVELA I — DESPERTAR > Progresión canónica |
+| 7226 | 2. NOVELA I — DESPERTAR > Estado al cierre |
+| 7243 | 3. NOVELA II — VALERIO |
+| 7245 | 3. NOVELA II — VALERIO > Estado al comenzar |
+| 7255 | 3. NOVELA II — VALERIO > Progresión de edad |
+| 7259 | 3. NOVELA II — VALERIO > Incorporación de los otros tres Vínculos |
+| 7261 | 3. NOVELA II — VALERIO > Incorporación de los otros tres Vínculos > Mota |
+| 7274 | 3. NOVELA II — VALERIO > Incorporación de los otros tres Vínculos > Eosmis |
+| 7281 | 3. NOVELA II — VALERIO > Incorporación de los otros tres Vínculos > Gútula |
+| 7288 | 3. NOVELA II — VALERIO > Risco durante Valerio |
+| 7300 | 3. NOVELA II — VALERIO > Simultaneidad y Estamento |
+| 7315 | 3. NOVELA II — VALERIO > Simultaneidad y Estamento > Distinción necesaria |
+| 7324 | 3. NOVELA II — VALERIO > Materialización parcial |
+| 7330 | 3. NOVELA II — VALERIO > Estado al cierre de Valerio |
+| 7347 | 4. NOVELA III — UNIVERSIDAD |
+| 7349 | 4. NOVELA III — UNIVERSIDAD > Estado al comenzar |
+| 7362 | 4. NOVELA III — UNIVERSIDAD > Estamento al ingreso |
+| 7370 | 4. NOVELA III — UNIVERSIDAD > Lo que la Universidad cambia en Adriano |
+| 7389 | 4. NOVELA III — UNIVERSIDAD > Transfiguraciones canónicas |
+| 7391 | 4. NOVELA III — UNIVERSIDAD > Transfiguraciones canónicas > Eosmis → Brumarina |
+| 7397 | 4. NOVELA III — UNIVERSIDAD > Transfiguraciones canónicas > Gútula → Náyara |
+| 7409 | 4. NOVELA III — UNIVERSIDAD > Transfiguraciones canónicas > Risco y Mota |
+| 7418 | 5. LA PREPARACIÓN UNIVERSITARIA FINAL |
+| 7420 | 5. LA PREPARACIÓN UNIVERSITARIA FINAL > Risco — Dracendra |
+| 7433 | 5. LA PREPARACIÓN UNIVERSITARIA FINAL > Mota — Nimbaro |
+| 7457 | 5. LA PREPARACIÓN UNIVERSITARIA FINAL > Brumarina |
+| 7477 | 5. LA PREPARACIÓN UNIVERSITARIA FINAL > Náyara |
+| 7490 | 6. ARQUITECTURA TÁCTICA AL CIERRE DE UNIVERSIDAD |
+| 7505 | 7. ESTAMENTO AL CIERRE DE UNIVERSIDAD |
+| 7515 | 7. ESTAMENTO AL CIERRE DE UNIVERSIDAD > Estado final canónico de la novela III |
+| 7535 | 8. CORRECCIONES RESPECTO DE LA VERSIÓN ANTERIOR |
+| 7549 | 9. PLANIFICACIÓN POSTERIOR A LA NOVELA III |
+| 7556 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES |
+| 7558 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Estado al comenzar |
+| 7567 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Transfiguración central |
+| 7569 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Transfiguración central > Risco → Valdrakar |
+| 7581 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Objetivo de cierre |
+| 7592 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Preparación final de Adriano — Novela IV |
+| 7609 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Preparación final de Adriano — Novela IV > Risco — Valdrakar NV53 |
+| 7613 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Preparación final de Adriano — Novela IV > Mota — Nimbaro NV51 |
+| 7617 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Preparación final de Adriano — Novela IV > Brumarina NV37 |
+| 7621 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Preparación final de Adriano — Novela IV > Náyara NV42 |
+| 7629 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Identidad del equipo al final de la novela IV |
+| 7642 | 5. NOVELA V |
+| 7644 | 5. NOVELA V > Estado al comenzar |
+| 7653 | 5. NOVELA V > Transfiguraciones |
+| 7655 | 5. NOVELA V > Transfiguraciones > Mota → Nimburai |
+| 7661 | 5. NOVELA V > Transfiguraciones > Brumarina → Tempestral |
+| 7667 | 5. NOVELA V > Objetivo de cierre |
+| 7676 | 5. NOVELA V > Preparación de cierre |
+| 7678 | 5. NOVELA V > Preparación de cierre > Risco — Valdrakar NV58 |
+| 7691 | 5. NOVELA V > Preparación de cierre > Mota — Nimburai NV56 |
+| 7699 | 5. NOVELA V > Preparación de cierre > Tempestral NV50 |
+| 7732 | 5. NOVELA V > Preparación de cierre > Náyara NV52 |
+| 7751 | 5. NOVELA V > Identidad del equipo al final de la novela V |
+| 7762 | 6. NOVELA VI |
+| 7764 | 6. NOVELA VI > Estado al comenzar |
+| 7773 | 6. NOVELA VI > Transfiguración central |
+| 7775 | 6. NOVELA VI > Transfiguración central > Náyara → Undaria |
+| 7785 | 6. NOVELA VI > Objetivo de cierre |
+| 7794 | 6. NOVELA VI > Preparación de cierre |
+| 7796 | 6. NOVELA VI > Preparación de cierre > Risco — Valdrakar NV78 |
+| 7804 | 6. NOVELA VI > Preparación de cierre > Mota — Nimburai NV69 |
+| 7812 | 6. NOVELA VI > Preparación de cierre > Tempestral NV63 |
+| 7823 | 6. NOVELA VI > Preparación de cierre > Undaria NV66 |
+| 7851 | 6. NOVELA VI > Identidad del equipo al final de la novela VI |
+| 7865 | 7. NOVELA VII |
+| 7867 | 7. NOVELA VII > Estado al comenzar |
+| 7876 | 7. NOVELA VII > Objetivo de cierre |
+| 7889 | 7. NOVELA VII > Preparación de cierre |
+| 7891 | 7. NOVELA VII > Preparación de cierre > Risco — Valdrakar NV100 |
+| 7897 | 7. NOVELA VII > Preparación de cierre > Mota — Nimburai NV94 |
+| 7902 | 7. NOVELA VII > Preparación de cierre > Tempestral NV87 |
+| 7908 | 7. NOVELA VII > Preparación de cierre > Undaria NV91 |
+| 7913 | 7. NOVELA VII > Función narrativa |
+| 7927 | 8. NOVELA VIII — ADRIANO ARCONTE |
+| 7929 | 8. NOVELA VIII — ADRIANO ARCONTE > Estado al comenzar |
+| 7938 | 8. NOVELA VIII — ADRIANO ARCONTE > Objetivo de cierre |
+| 7951 | 8. NOVELA VIII — ADRIANO ARCONTE > Preparación principal definitiva |
+| 7953 | 8. NOVELA VIII — ADRIANO ARCONTE > Preparación principal definitiva > 8.1. Risco — Valdrakar NV100 |
+| 7984 | 8. NOVELA VIII — ADRIANO ARCONTE > Preparación principal definitiva > 8.2. Mota — Nimburai NV100 |
+| 8019 | 8. NOVELA VIII — ADRIANO ARCONTE > Preparación principal definitiva > 8.3. Tempestral NV100 |
+| 8051 | 8. NOVELA VIII — ADRIANO ARCONTE > Preparación principal definitiva > 8.4. Undaria NV100 |
+| 8082 | 8. NOVELA VIII — ADRIANO ARCONTE > Lógica final de combate |
+| 8086 | 8. NOVELA VIII — ADRIANO ARCONTE > Lógica final de combate > Eje físico |
+| 8090 | 8. NOVELA VIII — ADRIANO ARCONTE > Lógica final de combate > Eje mágico |
+| 8094 | 8. NOVELA VIII — ADRIANO ARCONTE > Lógica final de combate > Eje de reconstrucción |
+| 8098 | 8. NOVELA VIII — ADRIANO ARCONTE > Lógica final de combate > Eje de tempo |
+| 8104 | 9. MANIFESTACIÓN DE ARCONTE PENDIENTE |
+| 8115 | 9. MANIFESTACIÓN DE ARCONTE PENDIENTE > Candidato canónico existente |
+| 8119 | 9. MANIFESTACIÓN DE ARCONTE PENDIENTE > Dirección de diseño si se crea una Manifestación temporal |
+| 8125 | 10. RESUMEN DE HITOS |
+| 8139 | 11. FUENTES DE LA PLANIFICACIÓN ANTERIOR — NO CANÓNICAS EN ESTA REVISIÓN |
+| 8150 | 11. FUENTES DE LA PLANIFICACIÓN ANTERIOR — NO CANÓNICAS EN ESTA REVISIÓN > Fuentes canónicas usadas para las novelas I–III |
+| 8163 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 349–350 EI |
+| 8169 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI |
+| 8178 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Clasificación mensual canónica de Amplitud — justificada por el equipamiento diseñado |
+| 8203 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Clasificación mensual canónica de Amplitud — justificada por el equipamiento diseñado > Primeros puestos por medición |
+| 8222 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes |
+| 8226 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Prisca Eburia |
+| 8250 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Brenn Veyr |
+| 8279 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Adriano Valerio |
+| 8311 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Fausto Merro |
+| 8339 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Crispo Servilio |
+| 8368 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Silvia Vardana |
+| 8395 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Maelle Vaurin |
+| 8421 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Octavia Quintela |
+| 8445 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Elvia Arven |
+| 8475 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Marcia Bravia |
+| 8500 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Lucio Aredes |
+| 8526 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Leandro Quirino |
+| 8550 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Aulo Bragano |
+| 8575 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Mara Fornia |
+| 8600 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Celia Lousada |
+| 8625 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Neria Tosca |
+| 8649 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Anclajes temporales y límites |
+| 8659 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Procedencia y revisión |
 
 INICIO_FUENTE: CANON-NOVELS
 
@@ -4691,14 +4702,14 @@ La revelación futura de que **Maelle Vaurin nunca existió** debe tener consecu
 **Edad de referencia:** 113 años.  
 **Edades durante las novelas I–III:** no fijadas.  
 **Edad aparente:** 32–34 años.  
-**Rango:** Arconte, único de Corona Azur.  
+**Rango:** Arconte, único de Corona Azur; conocido como el Arconte de las Sombras.  
 **Origen:** Versants, pueblo minero de aproximadamente mil habitantes situado al pie de la Aguja del Mediodía, en el norte de Corona Azur. La montaña pertenece a la cordillera fronteriza con el Imperio de Solmer, aunque se encuentra más al sur de la frontera, dentro de Corona Azur.  
 **Casa y posición:** Casa de Versants; marqués de Anesi, noble azurés y protector del reino.  
 **Familia:** tiene descendencia, nietos y al menos un bisnieto de siete años en Versants.  
 **Residencia:** Castillo de Mentón, próximo a Anesi, en Corona Azur.  
 **Estado civil:** no fijado.  
-**Criaturas más reconocibles:** Umbrafen y Archelia.  
-**Preparación principal:** Umbrafen, Archelia, Gremorak y Vercosalvi, todos NV 100.
+**Criatura emblemática:** Umbrafen (Sombre), su primer Vínculo. El grado de reconocimiento público de las demás no está fijado.  
+**Preparación principal:** Umbrafen, Gelápagos, Tenguro y Gremorak, todos NV 100 como corte de referencia conservado (DEC-028).
 
 ## Aspecto y vestimenta
 
@@ -4706,15 +4717,15 @@ Alto (aproximadamente 1,84 m), delgado y atlético, de rostro alargado, ojos gri
 
 ## Personalidad y voz
 
-Cortés, curioso, paciente, observador e independiente. Posee educación aristocrática, conocimientos de diplomacia, administración, contratos y esgrima. Su humor seco nace de las contradicciones sociales y no de la necesidad de humillar. Adapta su registro a sus interlocutores; no habla de manera arcaica por su edad. Valora la lealtad voluntaria y distingue autoridad legítima de obediencia personal. Su independencia puede convertirse en obstinación y su longevidad lo lleva a conceder demasiado tiempo a problemas urgentes para otros. Le cuesta compartir su intimidad después de haber sobrevivido a varias generaciones de allegados. Le interesan la historia, cartografía, tradiciones locales, arquitectura, música y fenómenos extraordinarios.
+Cortés, curioso, paciente, observador e independiente. Posee educación aristocrática, conocimientos de diplomacia, administración, contratos y esgrima. Su humor seco nace de las contradicciones sociales y no de la necesidad de humillar. Adapta su registro a sus interlocutores; no habla de manera arcaica por su edad. Valora la lealtad voluntaria y distingue autoridad legítima de obediencia personal. No siempre actuó de acuerdo con ese principio: conoce por experiencia la otra cara de la lealtad, el sometimiento mediante el miedo o la dependencia. Su Apoteosis de Tenguro acredita un episodio oscuro de su pasado en el que participó deliberadamente; no se ha fijado a quién sometió, por qué ni cuándo. Su valoración actual de la lealtad nace también del conocimiento de esa otra cara, no de una trayectoria moralmente impecable. Su independencia puede convertirse en obstinación y su longevidad lo lleva a conceder demasiado tiempo a problemas urgentes para otros. Le cuesta compartir su intimidad después de haber sobrevivido a varias generaciones de allegados. Le interesan la historia, cartografía, tradiciones locales, arquitectura, música y fenómenos extraordinarios.
 
 ## Historia y Casa Versants
 
-Es originario de Versants, localidad cuya economía depende principalmente de la minería y de los cultivos de los alrededores. Despertó a los catorce años y estableció su primer Vínculo con un Umbrín llamado Sombre. Ambos aprendieron a actuar por confianza y no por obediencia. Tras alcanzar el nivel necesario como Noctargo, vivieron una situación en la que cada uno pudo salvarse abandonando al otro; ambos se eligieron y sobrevivieron, completando la Apoteosis de la lealtad sin juramento. Los detalles del episodio permanecen abiertos. Etienne alcanzó el reconocimiento como Arconte aproximadamente a los sesenta años, después de décadas de formación. La Casa Versants tiene tradición nobiliaria de servicio y protección territorial; Etienne delega la administración cotidiana de sus tierras. Rechaza que sus criaturas o su persona sean patrimonio transmisible de la casa. Se lo conoce como el Marqués de las Sombras.
+Es originario de Versants, localidad cuya economía depende principalmente de la minería y de los cultivos de los alrededores. Despertó a los catorce años y estableció su primer Vínculo con un Umbrín llamado Sombre. Ambos aprendieron a actuar por confianza y no por obediencia. Tras alcanzar el nivel necesario como Noctargo, vivieron una situación en la que cada uno pudo salvarse abandonando al otro; ambos se eligieron y sobrevivieron, completando la Apoteosis de la lealtad sin juramento. Los detalles del episodio permanecen abiertos. Etienne alcanzó el reconocimiento como Arconte aproximadamente a los sesenta años, después de décadas de formación. La Casa Versants tiene tradición nobiliaria de servicio y protección territorial; Etienne delega la administración cotidiana de sus tierras. Rechaza que sus criaturas o su persona sean patrimonio transmisible de la casa. Se lo conoce como el Arconte de las Sombras; marqués de Anesi sigue siendo su título nobiliario.
 
 ## Preparación principal
 
-Los cuatro Vínculos están en NV 100. Cada criatura posee Fortaleza total +60% y dos Manifestaciones equipadas. Las estadísticas siguientes son estables, calculadas desde NV50 con factor 4/3 y Fortaleza, sin modificadores temporales. Complejidad total: 400.
+**Canon de autor (DEC-028):** Sombre (Umbrafen), Gelápagos, Tenguro y Gremorak sustituyen la composición anterior, que incluía Archelia y Vercosalvi. No se presupone que los dos Vínculos retirados se hayan roto ni siquiera que deban conservarse en la biografía revisada; su eventual existencia fuera de la Preparación queda abierta. Se conserva NV100 y el marco de Amplitud 400 de la ficha anterior. Sombre y Gremorak mantienen su equipamiento documentado (200 de Coste de Vínculo combinado). Las configuraciones de Gelápagos y Tenguro que figuran más abajo son propuestas técnicas pendientes de aceptación; el coste total objetivo es 400, no una certificación del nuevo equipamiento. La Fortaleza de referencia a NV100 es +60% y dos Manifestaciones como máximo por criatura. Estadísticas estables sin Manifestaciones ni modificadores temporales. Las cifras de Tenguro dependen de ISS-016; no se inventan.
 
 ### Umbrafen — Oscuro / Mítico — NV 100
 
@@ -4746,65 +4757,60 @@ Los cuatro Vínculos están en NV 100. Cada criatura posee Fortaleza total +60% 
 
 **Relación:** Primer Vínculo y compañero más antiguo; reservado, autónomo y poco amante de la corte. Ambos comparten hábitos e intuiciones sin perder su voluntad individual.
 
-### Archelia — Luz / Mítico — NV 100
+### Gelápagos — Agua / Luz — NV 100
 
-**Nombre individual:** No definido.  
-**Antigüedad del Vínculo:** No definida.
+**Nombre individual y antigüedad del Vínculo:** no definidos. Categoría Súper rara. Tipo natural Agua/Luz; Hielo/Luz mientras Corazón Glacial esté equipada, activa y la criatura completamente materializada.
+
+**Apoteósis (canon de autor):** Refugio cristalino. Etienne y Gelarion pasaron juntos una noche a la intemperie en frío intenso; Gelarion construyó voluntariamente una cúpula de hielo, la iluminó con su propia luz y la mantuvo hasta el amanecer. La localización exacta, fecha y motivo de aquella noche quedan abiertos. El despertar de Corazón Glacial es obligatorio al alcanzar Gelápagos (CANON-CREATURES > 154–155; CANON-MANIFESTATIONS > Corazón Glacial); conocerla no equivale a equiparla.
+
+**PROPUESTA TÉCNICA — pendiente de aceptación individual:**
 
 | Técnica | Coste de Vínculo |
 |---|---:|
-| Bajo mi amparo | 62,5 |
-| Guardia solar | 37,5 |
+| Cataclismo glacial | 50 |
+| Bóveda cristalina | 37,5 |
+| Haz de luz | 12,5 |
+| Impacto acorazado | 0 |
+| **Total propuesto** | **100** |
+
+**Manifestaciones propuestas:** Corazón Glacial · Intercesión.  
+**Fortaleza propuesta:** Defensa +25% · Defensa mágica +25% · Vitalidad +10%.  
+**Orientaciones propuestas:** Defensa y Defensa mágica.
+
+| Stat estable a NV 100 (propuesta) | Valor |
+|---|---:|
+| Ataque físico | 200 |
+| Ataque mágico | 280 |
+| Defensa | 392 |
+| Defensa mágica | 350 |
+| Velocidad | 67 |
+| Vitalidad | 1540 |
+
+**Uso previsto:** fortaleza glacial y presión mágica colectiva. Cataclismo glacial establece Campo Helado cuatro rondas; Bóveda cristalina protege exclusivamente al usuario y refleja daño. Intercesión conserva una herramienta de protección aliada sin reproducir Bajo mi amparo ni Negación Elemental. Impacto acorazado utiliza Defensa en lugar de Ataque físico; Haz de luz ofrece cobertura de Luz. No se afirma que el equipamiento ya se haya adquirido.
+
+### Tenguro — Aire / Oscuro — NV 100
+
+**Nombre individual y antigüedad del Vínculo:** no definidos. Categoría Súper rara. Los parámetros estadísticos, Factor de Profundización y equilibrio de sus exclusivas siguen pendientes (ISS-016).
+
+**Apoteósis (canon de autor):** La jaula invisible. En una etapa anterior de su vida, Etienne y Karasén provocaron deliberadamente miedo o dependencia en un individuo que, pese a disponer de una posibilidad real de marcharse, decidió permanecer bajo su dominio sin una barrera física inmediata. La identidad de esa persona, las circunstancias, el motivo, las consecuencias y la fecha quedan por desarrollar. No se presupone que fue un acto altruista, una necesidad inevitable, un accidente ni una prueba con consentimiento. Tampoco se presupone que esa conducta sea habitual en su presente. El episodio fundamenta su conocimiento del reverso de la lealtad voluntaria.
+
+**PROPUESTA TÉCNICA — pendiente de aceptación y de ISS-016:**
+
+| Técnica | Coste de Vínculo (provisional en exclusivas) |
+|---|---:|
+| Ciclón envolvente | 62,5 |
+| Salva de plumas | 37,5 |
 | Garra brutal | 0 |
-| Mordida brutal | 0 |
-| **Total** | **100** |
+| Descenso aéreo | 0 |
+| **Total propuesto** | **100** |
 
-**Manifestaciones:** Intercesión · Negación Elemental.  
-**Fortaleza:** Defensa +25% · Defensa mágica +25% · Vitalidad +10%.  
-**Orientaciones actuales:** Defensa y Defensa mágica.
+**Manifestaciones propuestas:** Formación de Caza · Golpe Desorientador.  
+**Fortaleza propuesta:** Ataque mágico +25% · Velocidad +25% · Vitalidad +10%.  
+**Orientaciones propuestas:** Ataque mágico y Velocidad.
 
-| Stat estable a NV 100 | Valor |
-|---|---:|
-| Ataque físico | 227 |
-| Ataque mágico | 247 |
-| Defensa | 250 |
-| Defensa mágica | 408 |
-| Velocidad | 160 |
-| Vitalidad | 953 |
+**Estadísticas:** pendientes de tabla NV50 aprobada de Tenguro. No se fijan valores ni se garantiza una Velocidad relativa a Sombre.
 
-**Uso:** Bajo mi amparo redirige ataques de objetivo único hasta la siguiente acción de Archelia y reduce un 25% el daño redirigido. Guardia solar reduce a la mitad el próximo daño del aliado protegido. Intercesión y Negación Elemental sostienen a los aliados.
-
-**Relación:** Protectora y más abierta que Sombre. Su Apoteosis exigió asumir conjuntamente una responsabilidad de protección y sostenerla pese al coste real; el acontecimiento concreto queda abierto.
-
-### Vercosalvi — Planta / Mítico — NV 100
-
-**Nombre individual:** No definido.  
-**Antigüedad del Vínculo:** No definida.
-
-| Técnica | Coste de Vínculo |
-|---|---:|
-| Bosque andante | 62,5 |
-| Cornamenta viva | 37,5 |
-| Cornada poderosa | 0 |
-| Embestida pesada | 0 |
-| **Total** | **100** |
-
-**Manifestaciones:** Raíces Invasoras · Corteza Ancestral.  
-**Fortaleza:** Ataque mágico +25% · Defensa +25% · Vitalidad +10%.  
-**Orientaciones actuales:** Ataque mágico y Defensa.
-
-| Stat estable a NV 100 | Valor |
-|---|---:|
-| Ataque físico | 160 |
-| Ataque mágico | 275 |
-| Defensa | 292 |
-| Defensa mágica | 347 |
-| Velocidad | 193 |
-| Vitalidad | 968 |
-
-**Uso:** Raíces Invasoras aplica Enraizado al entrar; Bosque andante golpea a todos los enemigos con 30% de aplicar Enraizado a cada uno. Cornamenta viva reduce el daño aliado un 25% durante dos rondas. Corteza Ancestral aumenta ambas defensas un 50%.
-
-**Relación:** Prefiere bosques antiguos y estancias prolongadas en las propiedades familiares. Como Varemar entregó una semilla propia a Etienne, quien la plantó; ambos se alejaron y regresaron cuando arraigó, cumpliendo su Apoteosis.
+**Uso previsto:** atacante mágico aéreo, restricción colectiva de retirada y apoyo ofensivo. Ciclón envolvente impediría la retirada voluntaria de los enemigos alcanzados durante dos rondas; Salva de plumas aprovecharía la restricción. Esos efectos y sus costes se mantienen como diseño provisional según CANON-TECHNIQUES > 160–161; no se elevan a parámetros definitivos por esta Preparación. Formación de Caza potencia la ofensiva aliada y Golpe Desorientador aplica Desorientado al entrar.
 
 ### Gremorak — Oscuro / Tierra — NV 100
 
@@ -4834,15 +4840,107 @@ Los cuatro Vínculos están en NV 100. Cada criatura posee Fortaleza total +60% 
 
 **Uso:** Fractura Sísmica aplica Agrietado a todos los enemigos al entrar. Monolito reduce a la mitad el daño físico y mágico recibido. Afilar aumenta dos etapas el Ataque, potenciando también el efecto de Saqueo, que causa un 25% de daño adicional por cada etapa positiva del usuario y roba una etapa positiva del objetivo después de golpear si la tiene. Esquirla de cuarzo aporta una opción mágica de Tierra y Puño preciso permite interrumpir en el primer turno tras materializarse.
 
-**Relación:** El Castillo de Mentón, residencia de Etienne, constituye la guarida de Gremorak. Los detalles de su Vínculo y de su Apoteosis quedan pendientes; se conserva la condición de transfiguración de la especie.
+**Relación y Apoteósis (DEC-028):** Etienne y Corvexan se apropiaron deliberadamente del Castillo de Mentón, que pertenecía a otro, y mantuvieron su posesión hasta que sólo podía utilizarse con su permiso, cumpliendo Robar lo que no cabe en un saco; Corvexan incorporó físicamente una parte del lugar al transfigurarse. El castillo es suyo por esa apropiación y constituye la guarida de Gremorak y la residencia de Etienne. Quedan abiertos el anterior propietario, la fecha, los métodos y la parte del castillo incorporada. No se deduce una adquisición legal, una conquista militar ni el destino del anterior ocupante.
 
-## Facultad oculta de Gremorak — conocimiento de autor
+## Preparación personal — Capacidades del Vínculo (DEC-029)
 
-Etienne puede teletransportarse al Castillo de Mentón, la guarida de su Gremorak, y regresar cuando quiere. Es una habilidad oculta de los usuarios de Gremorak. La facultad documentada se identifica como Umbral de la Guarida (NV60); mecanismo y límites en CANON-CREATURES > 167. Gremorak > Capacidades del Vínculo y CANON-MECHANICS > 38. No se fija aquí fecha de despertar.
+**Estado de autor:** los cuatro Vínculos de la Preparación de referencia se encuentran en su forma final, NV100 y Amplitud 400. Etienne ha despertado y posee íntegramente todos los grados que corresponden a Umbrafen, Gelápagos, Tenguro y Gremorak, incluida la magia elemental básica. No se fija la fecha de cada despertar. Poseer una facultad, tenerla disponible y llevarla equipada son estados distintos. Fuente normativa: CANON-CREATURES r17 > 24, 155, 161 y 167; CANON-TECHNIQUES r17 > Técnicas de Capacidad del Vínculo; CANON-MECHANICS r13 > 38.
+
+### Semilla estadística individual
+
+| Estadística | Semilla fijada por el autor |
+|---|---:|
+| Ataque físico | 20 |
+| Ataque mágico | 30 |
+| Defensa | 15 |
+| Defensa mágica | 15 |
+| Velocidad | 30 |
+| Vitalidad (HP) | 60 |
+
+Se interpreta Ataque mágico 30 como base personal **tras el Despertar**, antes del factor de Amplitud (no se vuelve a sumar 20); la semilla anterior al Despertar no se fija como dato biográfico. Perfil humano orientado a ataque mágico y velocidad, con aptitud física razonable. A Amplitud 400, el factor general es ×4. La Vitalidad humana efectiva V(400) sigue su curva propia, no ×4; el simulador fija el valor efectivo (banda orientativa de Arconte: 300–400). Valores de referencia, sin etapas ni modificadores temporales:
+
+| Estadística | Humano | Ascensión de las sombras | Caparazón de hielo | Alas de cuervo (no equipada) |
+|---|---:|---:|---:|---:|
+| Ataque físico | 80 | 220 | 100 | 100 |
+| Ataque mágico | 120 | 210 | 150 | 210 |
+| Defensa | 60 | 105 | 105 | 75 |
+| Defensa mágica | 60 | 105 | 105 | 75 |
+| Velocidad | 120 | 330 | 150 | 210 |
+| Vitalidad | V(400) | V(400)+420 | V(400)+60 | V(400)+60 |
+| Tipo corporal | Sin tipo | Oscuridad/Mítico | Hielo/Luz | Aire/Oscuridad |
+
+### Equipamiento personal habitual — confirmado
+
+| Espacio | Técnica o transformación | Fuente | Grado | Coste de Vínculo |
+|---|---|---|---|---:|
+| 1 | Ascensión de las sombras | Umbrafen | NV70 | 0 |
+| 2 | Caparazón de hielo | Gelápagos | NV60 | 0 |
+| 3 | Esquirlas de hielo | Gelápagos | NV50 | 0 |
+| 4 | Aullido de la noche | Umbrafen | NV60 | 0 |
+
+Cuatro de cuatro espacios. Vista y oído, Tránsito de las sombras y Umbral de la Guarida son facultades narrativas poseídas, no espacios equipados. Alas de cuervo, Trampa de barro y la magia elemental básica están desbloqueadas, pero no equipadas en la configuración habitual. Las técnicas fijas de cada transformación no consumen espacios adicionales. El coste personal total adicional es 0; no altera el presupuesto de las criaturas.
+
+### Repertorio completo desbloqueado
+
+| Fuente | Poder menor NV50 | Poder mayor NV60 | Forma completa NV70 | Magia elemental básica |
+|---|---|---|---|---|
+| Umbrafen | Tránsito de las sombras | Aullido de la noche | Ascensión de las sombras | Saeta oscura; Proyectil arcano |
+| Gelápagos | Esquirlas de hielo | Caparazón de hielo (Cúpula de hielo) | — | Toque sanador; Saeta de luz; Toque helador |
+| Tenguro | Vista y oído | Alas de cuervo (Plumas cortantes) | — | Cuchilla de aire; Saeta oscura |
+| Gremorak | Trampa de barro | Umbral de la Guarida | — | Puño de piedra; Saeta oscura |
+
+Siete básicas distintas; Saeta oscura se comparte sin duplicados. Toque sanador: Estado, potencia curativa 25; conversión exacta pendiente ISS-019. No equipadas habitualmente. Corazón Glacial es una Manifestación distinta de estas capacidades; su conocimiento está confirmado, su equipamiento en Gelápagos sigue propuesto.
+
+### Forma humana — magia preparada
+
+| Técnica | Tipo / clase | PB | Precisión | Prioridad | Objetivos |
+|---|---|---:|---:|---:|---|
+| Esquirlas de hielo | Hielo / Mágica | 25 × 3 (75 efectivo) | 100% por impacto | +0 | Un enemigo |
+| Aullido de la noche | Oscuridad / Estado | 0 | 100% | +0 | Todos los enemigos capaces de oírlo en alcance |
+
+**Esquirlas de hielo:** Etienne puede proyectar los tres fragmentos desde las puntas de los dedos; cada uno tiene comprobación de Precisión y daño independientes. Es su ataque mágico personal habitual, no necesariamente el de mayor daño absoluto de todo su repertorio. Hielo inflige ×2 contra Agua y Planta, mientras Oscuridad inflige ×0,5 contra Agua y Tierra; los tipos duales pueden cambiar esos multiplicadores. No requiere Corazón Glacial equipada ni establece Campo Helado. Si Gelápagos genera Campo Helado, las técnicas de Hielo reciben +50% de daño conforme a CANON-MECHANICS > 25.4.
+
+**Aullido de la noche:** baja una etapa el Ataque físico de los enemigos alcanzados capaces de oírlo. No causa daño directo. Ambas técnicas son independientes de la transformación y se ejecutan en forma humana.
+
+### Ascensión de las sombras — forma completa equipada
+
+Umbrafen, NV70; Oscuridad/Mítico. Licántropo humanoide con cabeza y garras de lobo y pelaje de oscuridad; dominio de los dos planos correspondientes. Incrementos sobre la semilla (aditivos a Amplitud): Ataque físico, Velocidad y Vitalidad +700%; Ataque mágico, Defensa y Defensa mágica +300%.
+
+| Técnica fija | Tipo / clase | PB | Precisión | Prioridad | Objetivo y efecto |
+|---|---|---:|---:|---:|---|
+| Emboscada sombría | Mítico / Física | 110 | 90% | +1 | Un enemigo; garra a corta distancia o salida por sombra válida adyacente tras recorrer previamente la distancia correspondiente. |
+| Fauces de la noche | Oscuridad / Física | 120 | 85% | +0 | Un enemigo; 50% Desvinculado; si causa daño impide la retirada voluntaria durante sus próximos dos turnos, una aplicación activa. |
+| Manto de penumbra | Oscuridad / Estado | 0 | 100% | +1 | Todos los enemigos alcanzados; Precisión −25% durante sus próximos tres turnos, una aplicación activa. |
+
+Puede trasladar un conjunto material continuo, incluso un edificio con mobiliario y ocupantes, a su posición correspondiente del Mundo de las Sombras. Exige sombra continua que abarque el perímetro y concentración proporcional al tamaño. El autor determina el intervalo. El mantenimiento exige Umbrafen disponible; la pérdida de la fuente fuerza el retorno priorizando la integridad. Puede devolverlo cuando el emplazamiento material esté libre. No consta que Etienne haya trasladado Mentón. No se concede teletransporte instantáneo por el Mundo de las Sombras.
+
+### Caparazón de hielo — forma media equipada
+
+Gelápagos, NV60; Hielo/Luz. Caparazón cristalino espinoso sobre la espalda, sin peso para el usuario. Defensa y Defensa mágica +300% de sus semillas; restantes cuatro estadísticas +100%. La técnica fija es **Cúpula de hielo** (Hielo / Estado; PB0, Precisión 100%, Prioridad +2, usuario): reduce el 100% de todo daño recibido desde su resolución hasta el final de esa ronda. Consume la acción personal; no protege automáticamente a otros ni establece Campo Helado.
+
+### Capacidades no equipadas habitualmente
+
+- **Alas de cuervo (Tenguro, NV60):** transformación media Aire/Oscuridad, cabeza y alas de cuervo, resto humanoide; permite volar y usar Plumas cortantes (Aire/Mágica, PB10 × 10, Precisión 95% por impacto, Prioridad +0, Multiobjetivo). Ataque mágico y Velocidad +300% de sus semillas; restantes cuatro +100%. La conoce y puede seleccionarla en otra configuración; no puede adoptarla en un combate con el repertorio habitual comprometido.
+- **Trampa de barro (Gremorak, NV50):** Tierra/Mágica, PB85, Precisión 100%, Prioridad +0, un enemigo, 25% de Agrietar; requiere suelo existente. Conocida, no equipada.
+- **Magia elemental básica:** las siete técnicas de la tabla anterior están despiertas; ninguna ocupa un espacio habitual. Pueden elegirse en otra configuración bajo las reglas de Preparación.
+
+### Facultades narrativas poseídas — sin espacio de equipamiento
+
+- **Tránsito de las sombras (Umbrafen, NV50):** atraviesa una sombra suficiente para entrar al Mundo de las Sombras, reflejo preexistente de la realidad material. Recorre físicamente las distancias (correspondencia uno a uno de distancia y tiempo) y sale por otra sombra correspondiente. Puede transportar y depositar pertenencias personales. Entrar o regresar consume una acción durante combate; el recorrido sigue su velocidad efectiva. No precisa Ascensión para el tránsito ordinario.
+- **Vista y oído (Tenguro, NV50):** agudeza visual y auditiva extraordinaria, útil para distinguir detalles a gran distancia y detectar sonidos; pasiva narrativa que no ocupa espacio ni acción por sí misma. Alcance y detalle según contexto, sin distancia numérica universal, visión a través de obstáculos ni ventaja mecánica automática inventada. No requiere Alas de cuervo.
+- **Umbral de la Guarida (Gremorak, NV60):** abre un túnel de lodo y oscuridad entre Mentón y el punto alcanzado físicamente. Un único paso por Vínculo; Etienne y Gremorak pueden cruzarlo repetidamente con pertenencias personales. Para trasladar el extremo exterior debe cerrar el anterior y alcanzar el nuevo punto. Abrir o cruzar en combate ocupa acción. Los cruces iniciados se completan al cerrarse; la guarida debe conservarse como ancla. Facultad poseída y utilizada, sin fecha de despertar definida.
+
+### Límites de uso y coherencia mecánica
+
+Las facultades narrativas anteriores no necesitan equipamiento y están disponibles mientras su fuente siga en la Preparación, vinculada, consciente y con Vitalidad positiva, materializada o en el Intermedio. La derrota, inconsciencia, exclusión o ruptura suspende la disponibilidad; no borra el grado despertado. Desvinculado no desactiva estas capacidades. Las aplicaciones narrativas que produzcan ventaja mecánica relevante consumen acción personal; la percepción pasiva acompaña la acción ordinaria. En combate Normal Etienne dirige criaturas, sin posición combatiente personal; en A vida o muerte o Batalla puede participar con una acción personal por ronda y hasta dos criaturas activas en sus posiciones propias.
+
+**No se superponen las transformaciones.** CANON-MECHANICS > 38.4 y 38.7 establece exclusión mutua y repertorio cerrado. Etienne alterna gratuitamente entre humano, Ascensión y Caparazón antes de resolver acciones de cada ronda; no puede tener a la vez cuerpo de licántropo y caparazón ni lanzar Esquirlas o Aullido desde una de las formas transformadas. Vista y oído y las demás facultades narrativas no ocupan espacios, sin perjuicio de sus condiciones propias. Cambiar de forma reinicia las etapas estadísticas de la forma abandonada, conserva los problemas de estado y la fracción exacta de Vitalidad restante. No hereda las Manifestaciones de sus criaturas como equipamiento personal. La imagen del licántropo con caparazón y esquirlas simultáneos se registra como idea visual no ejecutable con las reglas vigentes; no se crea una excepción particular sin una decisión expresa de modificar ese régimen. No se altera el canon general.
+
+**Especialización:** combate humano con Esquirlas de hielo y Aullido para ofensiva mágica y control físico; Ascensión para ofensiva física, movilidad y control; Caparazón como respuesta defensiva. La percepción y los dos tránsitos amplían sus posibilidades narrativas. La resolución efectiva corresponde al simulador y su registro aprobado.
 
 ## Lógica de combate
 
-Controla alternativas en vez de buscar destrucción indiscriminada. Sombre castiga cambios; Vercosalvi restringe retiradas; Archelia protege posiciones vulnerables; Gremorak debilita la ofensiva física enemiga y aprovecha las etapas positivas mediante Saqueo. No mantiene más de dos criaturas activas. La Preparación carece de campo, clima o anomalía equipada. Sus cuatro criaturas conservan voluntad propia.
+Controla alternativas en vez de buscar destrucción indiscriminada. Sombre castiga cambios; Gremorak debilita la ofensiva física enemiga y aprovecha las etapas positivas mediante Saqueo. Gelápagos introduce protección glacial y contrapeso de Luz; Tenguro aporta control aéreo y restricción de retirada en el diseño previsto. Si se acepta Cataclismo glacial, la Preparación podrá generar Campo Helado mediante técnica; no equivale a una Manifestación ambiental equipada. No mantiene más de dos criaturas activas. Sus cuatro criaturas conservan voluntad propia. La composición incorpora tres criaturas de tipo natural Oscuro y una Agua/Luz; la oscuridad no define por completo su moral ni su poder.
 
 ## Relaciones políticas y familiares
 
