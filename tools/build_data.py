@@ -227,7 +227,7 @@ def parse_techniques(lines, offset):
                 "name": name,
                 "category": category,
                 "type": type_id(tm.group(1)),
-                "class": CLASSES[norm(tm.group(2))],
+                "class": CLASSES[norm(tm.group(2).split("·", 1)[0])],
                 "power": parse_power(row[0]),
                 "accuracy": int(accuracy) if accuracy.isdigit() else row[1],
                 "bondCost": num(row[2]),

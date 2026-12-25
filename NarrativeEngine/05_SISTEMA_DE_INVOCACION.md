@@ -1,8 +1,8 @@
 # Sistema de invocación, técnicas y Manifestaciones
 
 SOURCE_ID: SYSTEM-CORPUS
-REVISION: 17
-FECHA_ACTUALIZACION: 2026-12-16
+REVISION: 25
+FECHA_ACTUALIZACION: 2026-12-25
 TIPO: contenedor de fuentes completas con revisiones aceptadas del autor
 FUENTES: CANON-MECHANICS, CANON-TECHNIQUES, CANON-MANIFESTATIONS
 
@@ -10,23 +10,39 @@ Tres especialistas con fronteras conservadas. CANON-MECHANICS rige la resolució
 
 Los bloques entre INICIO_FUENTE y FIN_FUENTE contienen las fuentes completas. La importación r1 identifica su procedencia; REVISION_ACTIVA conserva las decisiones previas e incorpora DEC-015/016: CANON-MECHANICS r13, CANON-TECHNIQUES r17 y CANON-MANIFESTATIONS r6 (DEC-020), con el orden de DEC-019 preservado. La metadata y la navegación permanecen fuera del cuerpo de cada fuente. El contenido ajeno a esos cambios se conserva; la autoridad pertenece a cada especialista y a sus secciones.
 
+Actualización DEC-030 (21/12/2026): CANON-MECHANICS r14, CANON-TECHNIQUES r18. Las referencias de actualizaciones anteriores corresponden a su estado histórico.
+
+Actualización DEC-031 (21/12/2026): CANON-MECHANICS r15, CANON-TECHNIQUES r19; CANON-MANIFESTATIONS r6 sin cambios. Los registros previos conservan su valor histórico.
+
 ## Fuente CANON-MECHANICS
 
 SOURCE_ID: CANON-MECHANICS
 REVISION_IMPORTACION: r1
-REVISION_ACTIVA: r13
-CAMBIOS_APLICADOS: DEC-001, DEC-003, DEC-006, DEC-015, DEC-016, DEC-017, DEC-018, DEC-019, DEC-020, DEC-021, DEC-022, DEC-023, DEC-024, DEC-026
+REVISION_ACTIVA: r19
+CAMBIOS_APLICADOS: DEC-001, DEC-003, DEC-006, DEC-015, DEC-016, DEC-017, DEC-018, DEC-019, DEC-020, DEC-021, DEC-022, DEC-023, DEC-024, DEC-026, DEC-030, DEC-031; DEC-046–050 según alcance
 NOMBRE_FISICO_OBSERVADO: mecanicas_de_invocacion(2).md
 TIPO: Fuente normativa especializada
 AUTORIDAD: Referencia general de invocación, Vínculo, progresión y combate; declara precedencia mecánica
 ALCANCE: Reglas generales; aplicación según estado narrativo
 RELACION_DE_VERSION: Sin revisión interna numerada. Mantiene ejemplos y excepciones íntegros. Revisión activa r2: actualizada por decisiones explícitas del autor; véase CANON-DECISIONS. Actualización 14/12/2026 (DEC-015): excepción de despertar, compatibilidad, prioridades excepcionales, Hielo, Campo Helado y resolución de Bóveda cristalina. DEC-016: Inmunidad de Hielo a Saturado y resistencia ×0,5 a Agua. DEC-017: localizador de Gelarion actualizado a 127 y desambiguado respecto a la técnica homónima de Talifano (104); ninguna regla ni multiplicador modificado. Actualización DEC-018: nuevas criaturas, contrapartes y dependencias según nuevas_criaturas.md; propuestas pendientes en ISS-016. DEC-019: renumeración y localizadores actualizados; sin cambios de parámetros. DEC-020: integración de Capacidades del Vínculo (revisión 18). DEC-021: cuatro espacios humanos, ausencia de tipo en las formas menores y referencia de Amplitud según dominio. DEC-022: progresión lineal, perfiles explícitos y repertorio de Amra. DEC-023: tres especializaciones completas obligatorias, cuatro perfiles confirmados y ocho pendientes (ISS-018). DEC-024: cierre de ISS-018; 18 perfiles NV70 definitivos. DEC-026: Magia elemental básica compartida, acceso por tipo y equipamiento.
 
+CAMBIO_R14: DEC-030; integración de decisiones aprobadas de Poderes de dominio y trascendencia, r22 (21/12/2026). Los antecedentes históricos conservan su revisión original.
+
+CAMBIO_R15: DEC-031; actualización de las capacidades de Valdrakar y sus referencias (21/12/2026).
+
+CAMBIO_R16: DEC-034, DEC-037 a DEC-039, DEC-042: acreditación, colonias, reflejos, traslado y recuperación.
+
+CAMBIO_R17: DEC-046–050 según alcance, localizadores regenerados.
+
+CAMBIO_R18: DEC-053, rebalanceo elemental y referencias de Preparación según alcance.
+
+CAMBIO_R19: DEC-055–058 según alcance, delta v2.1. Localizadores regenerados.
+
 ### Navegación local de CANON-MECHANICS
 
-Índice de encabezados, no resumen ni segunda autoridad. Líneas relativas al cuerpo de esta fuente en su **revisión activa r13**, tomando como línea 1 el primer encabezado del cuerpo tras INICIO_FUENTE. No son líneas del contenedor. La importación r1 permanece como procedencia; los cambios aceptados se registran en CANON-DECISIONS.
+Índice de encabezados del cuerpo íntegro en **revisión activa r19**. Línea 1 = primera línea de contenido del cuerpo tras INICIO_FUENTE (sin las líneas en blanco iniciales). No son líneas del contenedor. Los encabezados sólo localizan; consultar el pasaje original.
 
-| Línea de la fuente r13 | Ruta / encabezado literal |
+| Línea de la fuente r19 | Ruta / encabezado literal |
 |---:|---|
 | 1 | Mecánicas de invocación de Somundar |
 | 3 | Mecánicas de invocación de Somundar > Propósito y criterio de uso |
@@ -34,247 +50,308 @@ RELACION_DE_VERSION: Sin revisión interna numerada. Mantiene ejemplos y excepci
 | 25 | 1. Palabras clave > Vínculo |
 | 33 | 1. Palabras clave > Criatura vinculada |
 | 37 | 1. Palabras clave > Intermedio |
-| 49 | 1. Palabras clave > Preparación |
-| 63 | 1. Palabras clave > Criatura preparada |
-| 69 | 1. Palabras clave > Criatura activa |
-| 75 | 1. Palabras clave > Posición activa |
-| 81 | 1. Palabras clave > Materialización |
-| 89 | 1. Palabras clave > Materialización dirigida |
-| 95 | 1. Palabras clave > Materialización en acción |
-| 101 | 1. Palabras clave > Materialización parcial |
-| 126 | 1. Palabras clave > Entrada |
-| 134 | 1. Palabras clave > Salida |
-| 140 | 1. Palabras clave > Retirada |
-| 144 | 1. Palabras clave > Intercambio |
-| 150 | 1. Palabras clave > Intercambio voluntario |
-| 156 | 1. Palabras clave > Intercambio forzado |
-| 162 | 1. Palabras clave > Reemplazo forzado |
-| 168 | 1. Palabras clave > Técnica |
-| 178 | 1. Palabras clave > Técnica anatómica |
-| 184 | 1. Palabras clave > Técnica de carga |
-| 190 | 1. Palabras clave > Capacidad del Vínculo |
-| 194 | 1. Palabras clave > Manifestación del Vínculo |
-| 200 | 1. Palabras clave > Profundidad del Vínculo |
-| 204 | 1. Palabras clave > Nivel de Vínculo |
-| 208 | 1. Palabras clave > Factor de Profundización |
-| 214 | 1. Palabras clave > Orientación |
-| 220 | 1. Palabras clave > Fortaleza |
-| 226 | 1. Palabras clave > Capacidad de Fortaleza |
-| 230 | 1. Palabras clave > Complejidad |
-| 234 | 1. Palabras clave > Coste de Vínculo |
-| 240 | 1. Palabras clave > Amplitud |
-| 246 | 1. Palabras clave > Estamento |
-| 254 | 1. Palabras clave > Ronda |
-| 262 | 1. Palabras clave > Turno |
-| 268 | 1. Palabras clave > Acción |
-| 274 | 1. Palabras clave > Objetivo |
-| 286 | 1. Palabras clave > Prioridad |
-| 292 | 1. Palabras clave > Velocidad |
-| 296 | 1. Palabras clave > Precisión |
-| 300 | 1. Palabras clave > Esquiva |
-| 304 | 1. Palabras clave > Etapa |
-| 310 | 1. Palabras clave > Problema de estado |
-| 314 | 1. Palabras clave > Campo, Clima y Anomalía |
-| 318 | 1. Palabras clave > Derrota |
-| 322 | 1. Palabras clave > Presencia |
-| 328 | 1. Palabras clave > Proyección de patrón |
-| 341 | 2. Principios fundamentales |
-| 343 | 2. Principios fundamentales > 2.1. Desarrollo de abajo hacia arriba |
-| 351 | 2. Principios fundamentales > 2.2. El Vínculo no es una reserva consumible |
-| 367 | 2. Principios fundamentales > 2.3. Las progresiones son independientes |
-| 379 | 2. Principios fundamentales > 2.4. Las criaturas son individuos |
-| 387 | 2. Principios fundamentales > 2.5. Límite de línea de Transfiguración |
-| 395 | 3. Establecimiento del Vínculo |
-| 397 | 3. Establecimiento del Vínculo > 3.1. Vincular no equivale a derrotar |
-| 403 | 3. Establecimiento del Vínculo > 3.2. Nivel inicial |
-| 417 | 3. Establecimiento del Vínculo > 3.3. Comunicación |
-| 434 | 4. Profundidad y Nivel de Vínculo |
-| 436 | 4. Profundidad y Nivel de Vínculo > 4.1. Factor de Profundización |
-| 452 | 4. Profundidad y Nivel de Vínculo > 4.2. Fórmulas de Profundidad |
-| 462 | 4. Profundidad y Nivel de Vínculo > 4.3. Obtención de Profundidad |
-| 497 | 5. Curva estadística de NV1 a NV100 |
-| 503 | 5. Curva estadística de NV1 a NV100 > 5.1. Factor de Nivel |
-| 528 | 5. Curva estadística de NV1 a NV100 > 5.2. Orden de construcción de una estadística |
-| 542 | 6. Transfiguración, Apoteosis y criaturas salvajes |
-| 544 | 6. Transfiguración, Apoteosis y criaturas salvajes > 6.1. La Transfiguración pertenece al Vínculo |
-| 550 | 6. Transfiguración, Apoteosis y criaturas salvajes > 6.2. Apoteosis |
-| 556 | 6. Transfiguración, Apoteosis y criaturas salvajes > 6.3. Criaturas salvajes normales |
-| 576 | 6. Transfiguración, Apoteosis y criaturas salvajes > 6.4. Criaturas salvajes transfiguradas |
-| 589 | 6. Transfiguración, Apoteosis y criaturas salvajes > 6.5. Nuevo Vínculo con una criatura transfigurada salvaje |
-| 603 | 7. Preparación |
-| 605 | 7. Preparación > 7.1. Límite absoluto |
-| 611 | 7. Preparación > 7.2. Vinculada no significa preparada |
-| 623 | 7. Preparación > 7.3. Cambio de Preparación |
-| 633 | 8. Técnicas, Complejidad, Coste de Vínculo y Amplitud |
-| 635 | 8. Técnicas, Complejidad, Coste de Vínculo y Amplitud > 8.1. Cuatro técnicas por criatura |
-| 641 | 8. Técnicas, Complejidad, Coste de Vínculo y Amplitud > 8.2. Coste local máximo |
-| 656 | 8. Técnicas, Complejidad, Coste de Vínculo y Amplitud > 8.3. El Coste no se paga por uso |
-| 662 | 8. Técnicas, Complejidad, Coste de Vínculo y Amplitud > 8.4. Técnicas aprendidas pero no equipadas |
-| 668 | 8. Técnicas, Complejidad, Coste de Vínculo y Amplitud > 8.5. Amplitud global |
-| 687 | 8. Técnicas, Complejidad, Coste de Vínculo y Amplitud > 8.6. Arconte y Complejidad máxima |
-| 699 | 9. Orientación y Fortaleza |
-| 701 | 9. Orientación y Fortaleza > 9.1. Filosofía |
-| 707 | 9. Orientación y Fortaleza > 9.2. Dos Orientaciones activas |
-| 718 | 9. Orientación y Fortaleza > 9.3. Ganancia de Fortaleza |
-| 730 | 9. Orientación y Fortaleza > 9.4. Capacidad total y límite por estadística |
-| 749 | 9. Orientación y Fortaleza > 9.5. Reorientación |
-| 774 | 10. Manifestaciones del Vínculo |
-| 776 | 10. Manifestaciones del Vínculo > 10.1. Naturaleza |
-| 784 | 10. Manifestaciones del Vínculo > 10.2. Capacidad por Nivel de Vínculo |
-| 815 | 10. Manifestaciones del Vínculo > 10.3. Compatibilidad elemental |
-| 823 | 10. Manifestaciones del Vínculo > 10.4. Equipamiento único |
-| 831 | 10. Manifestaciones del Vínculo > 10.5. Manifestaciones Globales |
-| 835 | 10. Manifestaciones del Vínculo > 10.6. Coste y Amplitud |
-| 839 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación |
-| 843 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación > Pasivas |
-| 858 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación > De Materialización o Entrada |
-| 876 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación > De Salida o Retirada |
-| 884 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación > De Respuesta |
-| 888 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación > De fin de turno o fin de ronda |
-| 892 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación > De Campo, Clima o Anomalía |
-| 896 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación > Otros desencadenantes |
-| 902 | 10. Manifestaciones del Vínculo > 10.8. Manifestaciones en el despliegue inicial |
-| 916 | 10. Manifestaciones del Vínculo > 10.9. Efectos simultáneos |
-| 928 | 10. Manifestaciones del Vínculo > 10.10. «Hasta sus últimas consecuencias» |
-| 938 | 10. Manifestaciones del Vínculo > 10.11. Transmisión de Manifestaciones |
-| 953 | 10. Manifestaciones del Vínculo > 10.11. Transmisión de Manifestaciones > Funcionamiento |
-| 979 | 10. Manifestaciones del Vínculo > 10.11. Transmisión de Manifestaciones > Consolidación |
-| 1003 | 10. Manifestaciones del Vínculo > 10.11. Transmisión de Manifestaciones > Dificultad según rareza |
-| 1015 | 10. Manifestaciones del Vínculo > 10.11. Transmisión de Manifestaciones > Coste de la transmisión |
-| 1036 | 10. Manifestaciones del Vínculo > 10.11. Transmisión de Manifestaciones > Límites |
-| 1050 | 11. Estamento de Invocadores |
-| 1054 | 11. Estamento de Invocadores > 11.1. Despertado |
-| 1064 | 11. Estamento de Invocadores > 11.2. Iniciado |
-| 1087 | 11. Estamento de Invocadores > 11.3. Adepto |
-| 1099 | 11. Estamento de Invocadores > 11.4. Invocador |
-| 1117 | 11. Estamento de Invocadores > 11.5. Magíster |
-| 1139 | 11. Estamento de Invocadores > 11.6. Arconte |
-| 1164 | 12. Simultaneidad |
-| 1166 | 12. Simultaneidad > 12.1. Máximo absoluto |
-| 1172 | 12. Simultaneidad > 12.2. Dificultad metafísica |
-| 1188 | 12. Simultaneidad > 12.3. Amplitud no equivale a simultaneidad |
-| 1196 | 13. Modelo de combate |
-| 1198 | 13. Modelo de combate > 13.0. Tiempo real y convención académica |
-| 1219 | 13. Modelo de combate > 13.1. Preparación comprometida |
-| 1225 | 13. Modelo de combate > 13.2. Número de posiciones |
-| 1237 | 13. Modelo de combate > 13.3. Una acción por posición y ronda |
-| 1249 | 13. Modelo de combate > 13.4. Despliegue inicial |
-| 1264 | 14. Declaración de acciones y objetivos |
-| 1266 | 14. Declaración de acciones y objetivos > 14.1. Declaración |
-| 1283 | 14. Declaración de acciones y objetivos > 14.2. Objetivos por posición |
-| 1297 | 14. Declaración de acciones y objetivos > 14.3. Acción que se vuelve ilegal |
-| 1309 | 15. Orden de una ronda |
-| 1325 | 16. Intercambios |
-| 1327 | 16. Intercambios > 16.1. Consumo de acción |
-| 1333 | 16. Intercambios > 16.2. Orden entre Intercambios |
-| 1341 | 16. Intercambios > 16.3. Cadena completa |
-| 1356 | 16. Intercambios > 16.4. Intercambio fallido |
-| 1362 | 16. Intercambios > 16.5. Intercambio forzado |
-| 1368 | 16. Intercambios > 16.6. Reemplazo por derrota |
-| 1381 | 17. Esquiva |
-| 1400 | 18. Prioridad, Velocidad y empates |
-| 1402 | 18. Prioridad, Velocidad y empates > 18.1. Prioridad |
-| 1423 | 18. Prioridad, Velocidad y empates > 18.2. Velocidad |
-| 1429 | 18. Prioridad, Velocidad y empates > 18.3. Empate exacto |
-| 1437 | 19. Técnicas |
-| 1439 | 19. Técnicas > 19.1. Física |
-| 1443 | 19. Técnicas > 19.2. Mágica |
-| 1447 | 19. Técnicas > 19.3. Estado |
-| 1451 | 19. Técnicas > 19.4. Técnicas multigolpe |
-| 1470 | 19. Técnicas > 19.5. Técnicas de carga |
-| 1478 | 19. Técnicas > 19.6. Retroceso |
-| 1484 | 20. Precisión |
-| 1486 | 20. Precisión > 20.1. Precisión base |
-| 1492 | 20. Precisión > 20.2. Modificadores |
-| 1506 | 20. Precisión > 20.3. Nunca falla |
-| 1512 | 21. Estadísticas |
-| 1523 | 21. Estadísticas > 21.1. Valor antes de modificadores temporales |
-| 1529 | 21. Estadísticas > 21.2. Etapas |
-| 1560 | 21. Estadísticas > 21.3. Modificadores porcentuales directos |
-| 1574 | 21. Estadísticas > 21.4. Salida y etapas |
-| 1585 | 22. Tipos |
-| 1609 | 22. Tipos > 22.1. Tabla de efectividad |
-| 1624 | 22. Tipos > 22.2. Tipos duales |
-| 1636 | 23. Daño |
-| 1638 | 23. Daño > 23.1. Fórmula base |
-| 1653 | 23. Daño > 23.2. Multiplicador acumulado |
-| 1663 | 23. Daño > 23.3. Divisores defensivos |
-| 1673 | 23. Daño > 23.4. Técnicas que ignoran Defensa |
-| 1679 | 23. Daño > 23.5. Límites |
-| 1705 | 23. Daño > 23.6. Ausencias deliberadas |
-| 1717 | 24. Problemas de estado |
-| 1719 | 24. Problemas de estado > 24.1. Regla general |
-| 1721 | 24. Problemas de estado > 24.1. Regla general > Coexistencia, restricciones e inmunidades |
-| 1750 | 24. Problemas de estado > 24.1. Regla general > Persistencia y curación |
-| 1758 | 24. Problemas de estado > 24.2. Contadores de turnos |
-| 1766 | 24. Problemas de estado > 24.3. Quemado |
-| 1773 | 24. Problemas de estado > 24.4. Saturado |
-| 1780 | 24. Problemas de estado > 24.5. Enraizado |
-| 1787 | 24. Problemas de estado > 24.6. Agrietado |
-| 1792 | 24. Problemas de estado > 24.7. Paralizado |
-| 1797 | 24. Problemas de estado > 24.8. Desorientado |
-| 1802 | 24. Problemas de estado > 24.9. Espíritu Cercenado |
-| 1810 | 24. Problemas de estado > 24.10. Desvinculado |
-| 1830 | 24. Problemas de estado > 24.11. Mítico |
-| 1836 | 25. Campos, Climas y Anomalías |
-| 1838 | 25. Campos, Climas y Anomalías > 25.1. Espacio ambiental global |
-| 1844 | 25. Campos, Climas y Anomalías > 25.2. Alcance |
-| 1852 | 25. Campos, Climas y Anomalías > 25.3. Efectos laterales |
-| 1856 | 25. Campos, Climas y Anomalías > 25.4. Campo Helado |
-| 1881 | 25. Campos, Climas y Anomalías > 25.5. Campo Magnético |
-| 1907 | 26. Derrota y final del combate |
-| 1909 | 26. Derrota y final del combate > 26.1. Derrota de una criatura |
-| 1923 | 26. Derrota y final del combate > 26.2. Derrota total del invocador |
-| 1931 | 26. Derrota y final del combate > 26.3. Rendición y huida |
-| 1939 | 27. Combate formal y combate real |
-| 1941 | 27. Combate formal y combate real > 27.1. Duelo formal |
-| 1945 | 27. Combate formal y combate real > 27.2. Combate real |
-| 1955 | 27. Combate formal y combate real > 27.3. Protección del invocador en combate abierto |
-| 1977 | 28. Orden absoluto de resolución |
-| 1981 | 28. Orden absoluto de resolución > 28.1. Despliegue inicial del combate |
-| 1995 | 28. Orden absoluto de resolución > 28.2. Inicio de ronda |
-| 2003 | 28. Orden absoluto de resolución > 28.3. Intercambios voluntarios |
-| 2018 | 28. Orden absoluto de resolución > 28.4. Esquivas |
-| 2022 | 28. Orden absoluto de resolución > 28.5. Técnicas y demás acciones |
-| 2046 | 28. Orden absoluto de resolución > 28.6. Cierre |
-| 2057 | 29. Ejemplo de despliegue inicial y Clima |
-| 2075 | 30. Ejemplo de Intercambio táctico |
-| 2098 | 31. Ejemplo de objetivo por posición |
-| 2116 | 32. Ejemplo de Materialización parcial |
-| 2135 | 33. Ejemplo de curva de Nivel y Fortaleza |
-| 2155 | 34. Reglas que nunca deben romperse al narrar un combate |
-| 2187 | 35. Tabla de tipos de invocaciones |
-| 2189 | 35. Tabla de tipos de invocaciones > Resumen por tipo |
-| 2202 | 35. Tabla de tipos de invocaciones > Multiplicadores |
-| 2210 | 35. Tabla de tipos de invocaciones > Tabla completa |
-| 2225 | 35. Tabla de tipos de invocaciones > Tipos duales |
-| 2237 | 36. Problemas de estado |
-| 2259 | 36. Problemas de estado > Coexistencia e inmunidades — resumen de 24.1 |
-| 2277 | 36. Problemas de estado > 🔥 Quemado - Fuego |
-| 2282 | 36. Problemas de estado > 💧 Saturado - Agua |
-| 2291 | 36. Problemas de estado > 🌿 Enraizado - Planta |
-| 2298 | 36. Problemas de estado > 🪨 Agrietado - Tierra |
-| 2303 | 36. Problemas de estado > 🌪️ Desorientado - Aire |
-| 2308 | 36. Problemas de estado > ⚡ Paralizado - Rayo |
-| 2313 | 36. Problemas de estado > ☀️ Espíritu Cercenado - Luz |
-| 2321 | 36. Problemas de estado > 🌑 Desvinculado - Oscuridad |
-| 2328 | 37. Criterio narrativo |
-| 2367 | 37. Criterio narrativo > 37.1. Reconstrucción causal de una ronda |
-| 2393 | 37. Criterio narrativo > 37.1. Reconstrucción causal de una ronda > Continuidad entre rondas |
-| 2409 | 37. Criterio narrativo > 37.1. Reconstrucción causal de una ronda > Causalidad visible |
-| 2427 | 37. Criterio narrativo > 37.1. Reconstrucción causal de una ronda > Principio de continuidad causal |
-| 2439 | 38. Capacidades del Vínculo (DEC-020) |
-| 2441 | 38. Capacidades del Vínculo (DEC-020) > 38.1. Naturaleza y grados de despertar |
-| 2459 | 38. Capacidades del Vínculo (DEC-020) > 38.2. Preparación y disponibilidad |
-| 2467 | 38. Capacidades del Vínculo (DEC-020) > 38.3. Desvinculado y naturaleza de las Capacidades del Vínculo |
-| 2475 | 38. Capacidades del Vínculo (DEC-020) > 38.4. Elementos y repertorios personales |
-| 2487 | 38. Capacidades del Vínculo (DEC-020) > 38.5. El Invocador combatiente |
-| 2501 | 38. Capacidades del Vínculo (DEC-020) > 38.6. Estadísticas humanas e Invocadores |
-| 2519 | 38. Capacidades del Vínculo (DEC-020) > 38.7. Transformaciones, estadísticas y Cuerpo elemental |
-| 2535 | 38. Capacidades del Vínculo (DEC-020) > 38.8. Esquiva mediante técnicas de Capacidad del Vínculo |
-| 2545 | 38. Capacidades del Vínculo (DEC-020) > 38.9. Protección del Invocador y Derrota total |
-| 2555 | 38. Capacidades del Vínculo (DEC-020) > 38.10. Autoridad del registro de combate y función narrativa |
-| 2563 | 38. Capacidades del Vínculo (DEC-020) > 38.11. Tránsito entre realidades |
+| 51 | 1. Palabras clave > Preparación |
+| 65 | 1. Palabras clave > Criatura preparada |
+| 71 | 1. Palabras clave > Criatura activa |
+| 77 | 1. Palabras clave > Posición activa |
+| 83 | 1. Palabras clave > Materialización |
+| 91 | 1. Palabras clave > Materialización dirigida |
+| 97 | 1. Palabras clave > Materialización en acción |
+| 103 | 1. Palabras clave > Materialización parcial |
+| 128 | 1. Palabras clave > Entrada |
+| 136 | 1. Palabras clave > Salida |
+| 142 | 1. Palabras clave > Retirada |
+| 146 | 1. Palabras clave > Intercambio |
+| 152 | 1. Palabras clave > Intercambio voluntario |
+| 158 | 1. Palabras clave > Intercambio forzado |
+| 164 | 1. Palabras clave > Reemplazo forzado |
+| 170 | 1. Palabras clave > Técnica |
+| 180 | 1. Palabras clave > Técnica anatómica |
+| 186 | 1. Palabras clave > Técnica de carga |
+| 192 | 1. Palabras clave > Capacidad del Vínculo |
+| 196 | 1. Palabras clave > Manifestación del Vínculo |
+| 202 | 1. Palabras clave > Profundidad del Vínculo |
+| 206 | 1. Palabras clave > Nivel de Vínculo |
+| 210 | 1. Palabras clave > Factor de Profundización |
+| 216 | 1. Palabras clave > Orientación |
+| 222 | 1. Palabras clave > Fortaleza |
+| 228 | 1. Palabras clave > Capacidad de Fortaleza |
+| 232 | 1. Palabras clave > Complejidad |
+| 236 | 1. Palabras clave > Coste de Vínculo |
+| 242 | 1. Palabras clave > Amplitud |
+| 248 | 1. Palabras clave > Estamento |
+| 256 | 1. Palabras clave > Ronda |
+| 264 | 1. Palabras clave > Turno |
+| 270 | 1. Palabras clave > Acción |
+| 276 | 1. Palabras clave > Objetivo |
+| 288 | 1. Palabras clave > Prioridad |
+| 294 | 1. Palabras clave > Velocidad |
+| 298 | 1. Palabras clave > Precisión |
+| 302 | 1. Palabras clave > Esquiva |
+| 306 | 1. Palabras clave > Etapa |
+| 312 | 1. Palabras clave > Problema de estado |
+| 316 | 1. Palabras clave > Campo, Clima y Anomalía |
+| 320 | 1. Palabras clave > Derrota |
+| 324 | 1. Palabras clave > Presencia |
+| 330 | 1. Palabras clave > Proyección de patrón |
+| 343 | 2. Principios fundamentales |
+| 345 | 2. Principios fundamentales > 2.1. Desarrollo de abajo hacia arriba |
+| 353 | 2. Principios fundamentales > 2.2. El Vínculo no es una reserva consumible |
+| 369 | 2. Principios fundamentales > 2.3. Las progresiones son independientes |
+| 381 | 2. Principios fundamentales > 2.4. Las criaturas son individuos |
+| 389 | 2. Principios fundamentales > 2.5. Límite de línea de Transfiguración |
+| 397 | 3. Establecimiento del Vínculo |
+| 399 | 3. Establecimiento del Vínculo > 3.1. Vincular no equivale a derrotar |
+| 405 | 3. Establecimiento del Vínculo > 3.2. Nivel inicial |
+| 419 | 3. Establecimiento del Vínculo > 3.3. Comunicación |
+| 436 | 4. Profundidad y Nivel de Vínculo |
+| 438 | 4. Profundidad y Nivel de Vínculo > 4.1. Factor de Profundización |
+| 454 | 4. Profundidad y Nivel de Vínculo > 4.2. Fórmulas de Profundidad |
+| 464 | 4. Profundidad y Nivel de Vínculo > 4.3. Obtención de Profundidad |
+| 502 | 5. Curva estadística de NV1 a NV100 |
+| 508 | 5. Curva estadística de NV1 a NV100 > 5.1. Factor de Nivel |
+| 533 | 5. Curva estadística de NV1 a NV100 > 5.2. Orden de construcción de una estadística |
+| 547 | 6. Transfiguración, Apoteosis y criaturas salvajes |
+| 549 | 6. Transfiguración, Apoteosis y criaturas salvajes > 6.1. La Transfiguración pertenece al Vínculo |
+| 555 | 6. Transfiguración, Apoteosis y criaturas salvajes > 6.2. Apoteosis |
+| 561 | 6. Transfiguración, Apoteosis y criaturas salvajes > 6.3. Criaturas salvajes normales |
+| 581 | 6. Transfiguración, Apoteosis y criaturas salvajes > 6.4. Criaturas salvajes transfiguradas |
+| 594 | 6. Transfiguración, Apoteosis y criaturas salvajes > 6.5. Nuevo Vínculo con una criatura transfigurada salvaje |
+| 608 | 7. Preparación |
+| 610 | 7. Preparación > 7.1. Límite absoluto |
+| 616 | 7. Preparación > 7.2. Vinculada no significa preparada |
+| 628 | 7. Preparación > 7.3. Cambio de Preparación |
+| 638 | 8. Técnicas, Complejidad, Coste de Vínculo y Amplitud |
+| 640 | 8. Técnicas, Complejidad, Coste de Vínculo y Amplitud > 8.1. Cuatro técnicas por criatura |
+| 646 | 8. Técnicas, Complejidad, Coste de Vínculo y Amplitud > 8.2. Coste local máximo |
+| 663 | 8. Técnicas, Complejidad, Coste de Vínculo y Amplitud > 8.3. El Coste no se paga por uso |
+| 669 | 8. Técnicas, Complejidad, Coste de Vínculo y Amplitud > 8.4. Técnicas aprendidas pero no equipadas |
+| 675 | 8. Técnicas, Complejidad, Coste de Vínculo y Amplitud > 8.5. Amplitud global |
+| 697 | 8. Técnicas, Complejidad, Coste de Vínculo y Amplitud > 8.6. Arconte y Complejidad máxima |
+| 709 | 9. Orientación y Fortaleza |
+| 711 | 9. Orientación y Fortaleza > 9.1. Filosofía |
+| 717 | 9. Orientación y Fortaleza > 9.2. Dos Orientaciones activas |
+| 728 | 9. Orientación y Fortaleza > 9.3. Ganancia de Fortaleza |
+| 740 | 9. Orientación y Fortaleza > 9.4. Capacidad total y límite por estadística |
+| 759 | 9. Orientación y Fortaleza > 9.5. Reorientación |
+| 784 | 10. Manifestaciones del Vínculo |
+| 786 | 10. Manifestaciones del Vínculo > 10.1. Naturaleza |
+| 794 | 10. Manifestaciones del Vínculo > 10.2. Capacidad por Nivel de Vínculo |
+| 825 | 10. Manifestaciones del Vínculo > 10.3. Compatibilidad elemental |
+| 833 | 10. Manifestaciones del Vínculo > 10.4. Equipamiento único |
+| 841 | 10. Manifestaciones del Vínculo > 10.5. Manifestaciones Globales |
+| 845 | 10. Manifestaciones del Vínculo > 10.6. Coste y Amplitud |
+| 849 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación |
+| 853 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación > Pasivas |
+| 868 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación > De Materialización o Entrada |
+| 886 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación > De Salida o Retirada |
+| 894 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación > De Respuesta |
+| 898 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación > De fin de turno o fin de ronda |
+| 902 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación > De Campo, Clima o Anomalía |
+| 906 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación > Otros desencadenantes |
+| 912 | 10. Manifestaciones del Vínculo > 10.8. Manifestaciones en el despliegue inicial |
+| 926 | 10. Manifestaciones del Vínculo > 10.9. Efectos simultáneos |
+| 938 | 10. Manifestaciones del Vínculo > 10.10. «Hasta sus últimas consecuencias» |
+| 948 | 10. Manifestaciones del Vínculo > 10.11. Transmisión de Manifestaciones |
+| 963 | 10. Manifestaciones del Vínculo > 10.11. Transmisión de Manifestaciones > Funcionamiento |
+| 989 | 10. Manifestaciones del Vínculo > 10.11. Transmisión de Manifestaciones > Consolidación |
+| 1013 | 10. Manifestaciones del Vínculo > 10.11. Transmisión de Manifestaciones > Dificultad según rareza |
+| 1025 | 10. Manifestaciones del Vínculo > 10.11. Transmisión de Manifestaciones > Coste de la transmisión |
+| 1046 | 10. Manifestaciones del Vínculo > 10.11. Transmisión de Manifestaciones > Límites |
+| 1060 | 11. Estamento de Invocadores |
+| 1064 | 11. Estamento de Invocadores > 11.1. Despertado |
+| 1074 | 11. Estamento de Invocadores > 11.2. Iniciado |
+| 1097 | 11. Estamento de Invocadores > 11.3. Adepto |
+| 1109 | 11. Estamento de Invocadores > 11.4. Invocador |
+| 1127 | 11. Estamento de Invocadores > 11.5. Magíster |
+| 1149 | 11. Estamento de Invocadores > 11.6. Arconte |
+| 1174 | 12. Simultaneidad |
+| 1176 | 12. Simultaneidad > 12.1. Máximo absoluto |
+| 1182 | 12. Simultaneidad > 12.2. Dificultad metafísica |
+| 1198 | 12. Simultaneidad > 12.3. Amplitud no equivale a simultaneidad |
+| 1209 | 13. Modelo de combate |
+| 1211 | 13. Modelo de combate > 13.0. Tiempo real y convención académica |
+| 1232 | 13. Modelo de combate > 13.1. Preparación comprometida |
+| 1238 | 13. Modelo de combate > 13.2. Número de posiciones |
+| 1250 | 13. Modelo de combate > 13.3. Una acción por posición y ronda |
+| 1262 | 13. Modelo de combate > 13.4. Despliegue inicial |
+| 1277 | 14. Declaración de acciones y objetivos |
+| 1279 | 14. Declaración de acciones y objetivos > 14.1. Declaración |
+| 1296 | 14. Declaración de acciones y objetivos > 14.2. Objetivos por posición |
+| 1310 | 14. Declaración de acciones y objetivos > 14.3. Acción que se vuelve ilegal |
+| 1322 | 15. Orden de una ronda |
+| 1338 | 16. Intercambios |
+| 1340 | 16. Intercambios > 16.1. Consumo de acción |
+| 1346 | 16. Intercambios > 16.2. Orden entre Intercambios |
+| 1354 | 16. Intercambios > 16.3. Cadena completa |
+| 1369 | 16. Intercambios > 16.4. Intercambio fallido |
+| 1375 | 16. Intercambios > 16.5. Intercambio forzado |
+| 1381 | 16. Intercambios > 16.6. Reemplazo por derrota |
+| 1394 | 17. Esquiva |
+| 1413 | 18. Prioridad, Velocidad y empates |
+| 1415 | 18. Prioridad, Velocidad y empates > 18.1. Prioridad |
+| 1436 | 18. Prioridad, Velocidad y empates > 18.2. Velocidad |
+| 1442 | 18. Prioridad, Velocidad y empates > 18.3. Empate exacto |
+| 1450 | 19. Técnicas |
+| 1452 | 19. Técnicas > 19.1. Física |
+| 1456 | 19. Técnicas > 19.2. Mágica |
+| 1460 | 19. Técnicas > 19.3. Estado |
+| 1464 | 19. Técnicas > 19.4. Técnicas multigolpe |
+| 1483 | 19. Técnicas > 19.5. Técnicas de carga |
+| 1491 | 19. Técnicas > 19.6. Retroceso |
+| 1497 | 20. Precisión |
+| 1499 | 20. Precisión > 20.1. Precisión base |
+| 1505 | 20. Precisión > 20.2. Modificadores |
+| 1519 | 20. Precisión > 20.3. Nunca falla |
+| 1525 | 21. Estadísticas |
+| 1536 | 21. Estadísticas > 21.1. Valor antes de modificadores temporales |
+| 1542 | 21. Estadísticas > 21.2. Etapas |
+| 1573 | 21. Estadísticas > 21.3. Modificadores porcentuales directos |
+| 1587 | 21. Estadísticas > 21.4. Salida y etapas |
+| 1598 | 22. Tipos |
+| 1622 | 22. Tipos > 22.1. Tabla de efectividad |
+| 1637 | 22. Tipos > 22.2. Tipos duales |
+| 1649 | 23. Daño |
+| 1651 | 23. Daño > 23.1. Fórmula base |
+| 1666 | 23. Daño > 23.2. Multiplicador acumulado |
+| 1676 | 23. Daño > 23.3. Divisores defensivos |
+| 1686 | 23. Daño > 23.4. Técnicas que ignoran Defensa |
+| 1692 | 23. Daño > 23.5. Límites |
+| 1718 | 23. Daño > 23.6. Ausencias deliberadas |
+| 1730 | 24. Problemas de estado |
+| 1732 | 24. Problemas de estado > 24.1. Regla general |
+| 1734 | 24. Problemas de estado > 24.1. Regla general > Coexistencia, restricciones e inmunidades |
+| 1763 | 24. Problemas de estado > 24.1. Regla general > Persistencia y curación |
+| 1771 | 24. Problemas de estado > 24.2. Contadores de turnos |
+| 1779 | 24. Problemas de estado > 24.3. Quemado |
+| 1786 | 24. Problemas de estado > 24.4. Saturado |
+| 1793 | 24. Problemas de estado > 24.5. Enraizado |
+| 1800 | 24. Problemas de estado > 24.6. Agrietado |
+| 1805 | 24. Problemas de estado > 24.7. Paralizado |
+| 1810 | 24. Problemas de estado > 24.8. Desorientado |
+| 1815 | 24. Problemas de estado > 24.9. Espíritu Cercenado |
+| 1823 | 24. Problemas de estado > 24.10. Desvinculado |
+| 1843 | 24. Problemas de estado > 24.11. Mítico |
+| 1849 | 25. Campos, Climas y Anomalías |
+| 1851 | 25. Campos, Climas y Anomalías > 25.1. Espacio ambiental global |
+| 1859 | 25. Campos, Climas y Anomalías > 25.2. Alcance |
+| 1867 | 25. Campos, Climas y Anomalías > 25.3. Efectos laterales |
+| 1871 | 25. Campos, Climas y Anomalías > 25.4. Campo Helado |
+| 1896 | 25. Campos, Climas y Anomalías > 25.5. Campo Magnético |
+| 1922 | 25. Campos, Climas y Anomalías > 25.6. Lluvia de piroclastos — fenómeno ambiental especial |
+| 1928 | 26. Derrota y final del combate |
+| 1930 | 26. Derrota y final del combate > 26.1. Derrota de una criatura |
+| 1944 | 26. Derrota y final del combate > 26.2. Derrota total del invocador |
+| 1955 | 26. Derrota y final del combate > 26.3. Rendición y huida |
+| 1963 | 26. Derrota y final del combate > 26.4. Colonias con varios cuerpos |
+| 1971 | 27. Combate formal y combate real |
+| 1973 | 27. Combate formal y combate real > 27.1. Duelo formal |
+| 1977 | 27. Combate formal y combate real > 27.2. Combate real |
+| 1987 | 27. Combate formal y combate real > 27.3. Protección del invocador en combate abierto |
+| 2009 | 28. Orden absoluto de resolución |
+| 2013 | 28. Orden absoluto de resolución > 28.1. Despliegue inicial del combate |
+| 2027 | 28. Orden absoluto de resolución > 28.2. Inicio de ronda |
+| 2035 | 28. Orden absoluto de resolución > 28.3. Intercambios voluntarios |
+| 2050 | 28. Orden absoluto de resolución > 28.4. Esquivas |
+| 2054 | 28. Orden absoluto de resolución > 28.5. Técnicas y demás acciones |
+| 2078 | 28. Orden absoluto de resolución > 28.6. Cierre |
+| 2089 | 29. Ejemplo de despliegue inicial y Clima |
+| 2107 | 30. Ejemplo de Intercambio táctico |
+| 2130 | 31. Ejemplo de objetivo por posición |
+| 2148 | 32. Ejemplo de Materialización parcial |
+| 2167 | 33. Ejemplo de curva de Nivel y Fortaleza |
+| 2187 | 34. Reglas que nunca deben romperse al narrar un combate |
+| 2219 | 35. Tabla de tipos de invocaciones |
+| 2221 | 35. Tabla de tipos de invocaciones > Resumen por tipo |
+| 2234 | 35. Tabla de tipos de invocaciones > Multiplicadores |
+| 2242 | 35. Tabla de tipos de invocaciones > Tabla completa |
+| 2257 | 35. Tabla de tipos de invocaciones > Tipos duales |
+| 2269 | 36. Problemas de estado |
+| 2291 | 36. Problemas de estado > Coexistencia e inmunidades — resumen de 24.1 |
+| 2309 | 36. Problemas de estado > 🔥 Quemado - Fuego |
+| 2314 | 36. Problemas de estado > 💧 Saturado - Agua |
+| 2323 | 36. Problemas de estado > 🌿 Enraizado - Planta |
+| 2330 | 36. Problemas de estado > 🪨 Agrietado - Tierra |
+| 2335 | 36. Problemas de estado > 🌪️ Desorientado - Aire |
+| 2340 | 36. Problemas de estado > ⚡ Paralizado - Rayo |
+| 2345 | 36. Problemas de estado > ☀️ Espíritu Cercenado - Luz |
+| 2353 | 36. Problemas de estado > 🌑 Desvinculado - Oscuridad |
+| 2360 | 37. Criterio narrativo |
+| 2399 | 37. Criterio narrativo > 37.1. Reconstrucción causal de una ronda |
+| 2425 | 37. Criterio narrativo > 37.1. Reconstrucción causal de una ronda > Continuidad entre rondas |
+| 2441 | 37. Criterio narrativo > 37.1. Reconstrucción causal de una ronda > Causalidad visible |
+| 2459 | 37. Criterio narrativo > 37.1. Reconstrucción causal de una ronda > Principio de continuidad causal |
+| 2471 | 38. Capacidades del Vínculo (DEC-020) |
+| 2473 | 38. Capacidades del Vínculo (DEC-020) > 38.1. Naturaleza y grados de despertar |
+| 2493 | 38. Capacidades del Vínculo (DEC-020) > 38.2. Preparación y disponibilidad |
+| 2501 | 38. Capacidades del Vínculo (DEC-020) > 38.3. Desvinculado y naturaleza de las Capacidades del Vínculo |
+| 2509 | 38. Capacidades del Vínculo (DEC-020) > 38.4. Elementos y repertorios personales |
+| 2521 | 38. Capacidades del Vínculo (DEC-020) > 38.5. El Invocador combatiente |
+| 2535 | 38. Capacidades del Vínculo (DEC-020) > 38.6. Estadísticas humanas e Invocadores |
+| 2553 | 38. Capacidades del Vínculo (DEC-020) > 38.7. Transformaciones, estadísticas y Cuerpo elemental |
+| 2569 | 38. Capacidades del Vínculo (DEC-020) > 38.8. Esquiva mediante técnicas de Capacidad del Vínculo |
+| 2579 | 38. Capacidades del Vínculo (DEC-020) > 38.9. Protección del Invocador y Derrota total |
+| 2591 | 38. Capacidades del Vínculo (DEC-020) > 38.10. Autoridad del registro de combate y función narrativa |
+| 2599 | 38. Capacidades del Vínculo (DEC-020) > 38.11. Tránsito entre realidades |
+| 2603 | 38. Capacidades del Vínculo (DEC-020) > 38.12. NV90 — naturaleza, disponibilidad y extinción |
+| 2613 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio |
+| 2615 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D1. Naturaleza y despertar |
+| 2638 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D2. Inmunidad, liberación y contrapartes naturales |
+| 2640 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D2. Inmunidad, liberación y contrapartes naturales > D2.1. Protección apoteósica |
+| 2648 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D2. Inmunidad, liberación y contrapartes naturales > D2.2. Ruptura por la contraparte |
+| 2666 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D3. Holómicor — Esporas de Devoción |
+| 2673 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D3. Holómicor — Esporas de Devoción > D3.1. Infección y efecto |
+| 2683 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D3. Holómicor — Esporas de Devoción > D3.2. Grados de devoción |
+| 2695 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D3. Holómicor — Esporas de Devoción > D3.3. Persistencia y extensión |
+| 2703 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D3. Holómicor — Esporas de Devoción > D3.4. Extinción y curación |
+| 2714 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D3. Holómicor — Esporas de Devoción > D3.5. Resistencia y evasión de personas corrientes |
+| 2720 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D4. Naugrima — Velo de la Realidad |
+| 2735 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D4. Naugrima — Velo de la Realidad > D4.1. Resistencia y evasión de personas corrientes |
+| 2741 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D5. Gremorak — Reino Usurpado |
+| 2758 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D5. Gremorak — Reino Usurpado > D5.1. Resistencia y evasión de personas corrientes |
+| 2764 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D6. Tenguro — Jaula Invisible |
+| 2777 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D6. Tenguro — Jaula Invisible > D6.1. Resistencia y evasión de personas corrientes |
+| 2782 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D7. Manticorax — Tributo de Sangre |
+| 2789 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D7. Manticorax — Tributo de Sangre > D7.1. Constitución del pacto |
+| 2795 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D7. Manticorax — Tributo de Sangre > D7.2. Transferencia de vida y sumisión |
+| 2801 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D7. Manticorax — Tributo de Sangre > D7.3. Ruptura y restitución |
+| 2807 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D7. Manticorax — Tributo de Sangre > D7.4. Resistencia y evasión de personas corrientes |
+| 2813 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D8. Omukade — Marionetas Vivientes |
+| 2826 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D8. Omukade — Marionetas Vivientes > D8.1. Resistencia y evasión de personas corrientes |
+| 2832 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D9. Umbrafen — Dominio de las Sombras |
+| 2838 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D9. Umbrafen — Dominio de las Sombras > D9.1. NV50 — Tránsito de las sombras |
+| 2844 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D9. Umbrafen — Dominio de las Sombras > D9.2. NV90 — Traslado de materia entre realidades |
+| 2859 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D9. Umbrafen — Dominio de las Sombras > D9.3. Resistencia y evasión de personas corrientes |
+| 2865 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D10. Archelia — Purga de Dominio |
+| 2885 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D10. Archelia — Purga de Dominio > D10.1. Resistencia y evasión de personas corrientes |
+| 2890 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D11. Gelápagos y Vhalgrim — Esferas glaciales |
+| 2892 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D11. Gelápagos y Vhalgrim — Esferas glaciales > D11.1. Propiedades comunes |
+| 2900 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D11. Gelápagos y Vhalgrim — Esferas glaciales > D11.2. Acceso y visita |
+| 2908 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D11. Gelápagos y Vhalgrim — Esferas glaciales > D11.3. Gelápagos — Refugio de Cristal |
+| 2920 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D11. Gelápagos y Vhalgrim — Esferas glaciales > D11.3. Gelápagos — Refugio de Cristal > Resistencia y evasión de personas corrientes |
+| 2925 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D11. Gelápagos y Vhalgrim — Esferas glaciales > D11.4. Vhalgrim — Cárcel de Hielo |
+| 2943 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D11. Gelápagos y Vhalgrim — Esferas glaciales > D11.4. Vhalgrim — Cárcel de Hielo > Resistencia y evasión de personas corrientes |
+| 2950 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D11. Gelápagos y Vhalgrim — Esferas glaciales > D11.5. Indestructibilidad y liberación |
+| 2956 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia |
+| 2958 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T1. Naturaleza y despertar |
+| 2986 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T2. Riftari — El Juicio de la Llama |
+| 2995 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T3. Undaria — Cuerpo sin Cauce |
+| 3003 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T4. Mairahda — Raíces del Legado |
+| 3016 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T5. Vajrakar — Instante Infinito |
+| 3024 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T6. Parohim — El Sendero de los Reflejos |
+| 3037 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T7. Amra — El Abismo Interior |
+| 3048 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T8. Valdrakar — Tesoro del Vínculo |
+| 3059 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T9. Maraviel — El Mar que Recuerda |
+| 3070 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T10. Vercosalvi — Sello de Ámbar |
+| 3081 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T11. Numegor — Memoria de la Piedra |
+| 3089 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T12. Nimburai — Espíritu Errante |
+| 3097 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T13. Lernyra — Nueve Encarnaciones |
+| 3107 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T14. Tamegona — La Arcilla del Mundo |
+| 3118 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T15. Anemarca — Desprendimiento Espiritual |
+| 3129 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T16. Nerakous — Corazón de la Tormenta |
+| 3141 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T18. Fényrax — Renacimiento (segundo retorno) |
+| 3156 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T19. Keraulí — Brújula Primordial |
+| 3165 | 38. Capacidades del Vínculo (DEC-020) > 38.15. Técnicas de los Primordiales |
 
 INICIO_FUENTE: CANON-MECHANICS
 
@@ -323,6 +400,8 @@ En el Intermedio la criatura **existe como Vínculo y conserva identidad, memori
 Los objetos que forman parte de algunas Transfiguraciones y quedan integrados en la criatura **pueden pasar con ella al Intermedio**. Targor, Dracendra y Corvexan son ejemplos de criaturas capaces de transportar de ese modo realidad material: esos objetos forman parte de la criatura y, por ello, de la relación metafísica entre invocador y criatura.
 
 El criterio es su integración en la criatura y el Vínculo. La regla no concede un inventario general para cualquier objeto que una criatura sostenga, lleve encima o encuentre.
+
+Tesoro compartido de Valdrakar (NV50) constituye una facultad específica: el Invocador y el dragón disponen de un espacio privado de almacenamiento en el Intermedio integrado en su Vínculo. Ambos pueden depositar, custodiar, recuperar y materializar sus objetos. La capacidad aumenta con la Profundidad y admite objetos colosales en grados superiores. En NV90, Tesoro del Vínculo permite conferir indestructibilidad a los objetos del tesoro y despertar y canalizar sus propiedades sobrenaturales inherentes. Se aplican las condiciones de CANON-MECHANICS > 38; no se generaliza esta facultad a otras líneas.
 
 Esta distinción explica, entre otras cosas, por qué los contadores medidos en turnos de una criatura no avanzan mientras permanece en el Intermedio.
 
@@ -561,7 +640,7 @@ Las técnicas poseen además una propiedad de alcance de objetivos definida en e
 - **Multiobjetivo**: genera varios impactos con independencia espacial suficiente para distribuirse entre objetivos distintos. La distribución o secuencia se declara antes de resolver la ronda. Puede declararse, por ejemplo, concentrar impactos sobre una posición hasta derrotar a su ocupante y continuar después con otra posición ya declarada.
 - **A todos**: afecta simultáneamente a todos los objetivos válidos del conjunto indicado por su descripción. No requiere elegirlos uno a uno. Cuando cause daño o aplique un efecto probabilístico, cada objetivo se resuelve por separado salvo indicación expresa.
 
-Ser **multigolpe** no implica ser **Multiobjetivo**. Una técnica puede golpear varias veces a una sola presa.
+Las técnicas multigolpe permiten concentrar o distribuir sus impactos entre objetivos válidos, también cuando son anatómicas. El jugador declara los destinos o la secuencia antes de resolver; la asignación de los impactos no constituye una acción adicional. Las limitaciones expresas de cada técnica siguen vigentes.
 
 ## Prioridad
 
@@ -740,6 +819,9 @@ Una Transfiguración no hace perder Profundidad ni recalcula hacia atrás la rel
 `5 × FP × N × (N − 1)`
 
 ## 4.3. Obtención de Profundidad
+
+La Profundidad progresa también mediante convivencia, juego, exploración, comunicación, comprensión mutua y entrenamiento. No se reduce al combate ni se identifica la Transfiguración con incremento automático de Amplitud.
+
 
 La Profundidad puede aumentar mediante:
 
@@ -931,7 +1013,9 @@ Ejemplo inválido:
 
 - `50 + 50 + 50 + 0 = 150`
 
-Las técnicas anatómicas de Coste 0 siguen ocupando espacio de técnica.
+Las técnicas anatómicas y las nueve técnicas elementales menores de Coste 0 (DEC-053) siguen ocupando espacio de técnica. El Coste 0 no elimina el requisito de aprendizaje, equipamiento, disponibilidad y resolución ordinaria ni convierte estas técnicas mágicas en anatómicas o Capacidades del Vínculo.
+
+**Excepción — Primordiales:** todas las técnicas que utilice una criatura Primordial tienen Coste de Vínculo 0, sean compartidas o exclusivas. Los costes de las técnicas compartidas para otros usuarios permanecen vigentes (§38.15).
 
 ## 8.3. El Coste no se paga por uso
 
@@ -950,6 +1034,9 @@ Una técnica perteneciente a una criatura vinculada pero no preparada tampoco oc
 La suma del Coste de Vínculo de todas las técnicas equipadas en las cuatro criaturas preparadas no puede superar la Amplitud del invocador.
 
 La Amplitud es una capacidad estable, no una reserva.
+
+La Amplitud real es una propiedad del Invocador, distinta de la carga demostrada y acreditada. La acreditación corresponde a una configuración mantenida y ejecutada de manera fiable, con comprobación pertinente de carga superior cuando proceda; una persona puede omitir Vínculos o capacidades. El desarrollo suele ser más fácil en tramos bajos y se ralentiza con la Amplitud elevada, pudiendo requerir años. No se fija función matemática ni experiencia por combate. Aprendizaje, comprensión de Manifestaciones, diversificación, entrenamiento y ejecución contribuyen al desarrollo. Técnicas anatómicas y elementales menores de coste 0 y Manifestaciones ordinarias no añaden coste por sí solas.
+
 
 Referencias habituales de desarrollo:
 
@@ -1467,6 +1554,9 @@ Por eso la simultaneidad no puede reducirse a «tener suficiente energía».
 
 ## 12.3. Amplitud no equivale a simultaneidad
 
+La acreditación del Estamento de Invocador es independiente de las mediciones ordinarias y puede solicitarse cuando se reúnen los requisitos; exige demostrar Simultaneidad y Materialización parcial. Una cifra acreditada no concede por sí sola el Estamento. Véase CANON-SOLMER > Calendario, progresión y evaluación.
+
+
 Tener Amplitud suficiente para mantener técnicas de dos criaturas no significa automáticamente saber sostener dos criaturas materializadas.
 
 La simultaneidad es una capacidad entrenada independiente.
@@ -1738,7 +1828,7 @@ Después de cada impacto se resuelven las respuestas inmediatas que puedan imped
 
 En una técnica multigolpe de **Objetivo único**, si el objetivo queda finalmente a 0 de Vitalidad, la secuencia dirigida contra él termina y los impactos que no hayan llegado a ejecutarse se pierden.
 
-En una técnica **Multiobjetivo**, los impactos siguen el reparto o la secuencia declarada al comienzo de la ronda. Si un objetivo queda finalmente a 0 de Vitalidad y la declaración inicial establecía continuar después sobre otro objetivo, los impactos restantes pasan a esa siguiente posición. Esto no constituye una nueva decisión tomada durante la resolución.
+En una técnica **Multiobjetivo**, el jugador puede seleccionar el destino de cada impacto antes de la resolución, incluido el caso de las anatómicas. Si el número es variable (1–5), puede declarar hasta cinco destinos en orden y se ejecuta el prefijo correspondiente al número obtenido, o una secuencia condicional de continuidad ya admitida. En una técnica de dos destinos distintos (Arrollar o Barrido de cornamenta) no puede repetir posición. Los impactos siguen el reparto o la secuencia declarada al comienzo de la ronda. Si un objetivo queda finalmente a 0 de Vitalidad y la declaración inicial establecía continuar después sobre otro objetivo, los impactos restantes pasan a esa siguiente posición. Esto no constituye una nueva decisión tomada durante la resolución.
 
 El Reemplazo forzado no ocurre entre impactos de una misma técnica. Las Derrotas producidas durante la secuencia se registran, pero los Reemplazos correspondientes esperan hasta que la técnica completa y sus consecuencias inmediatas hayan terminado. Los impactos restantes nunca golpean a un Reemplazo que no formase parte de una regla expresa de la técnica.
 
@@ -2121,6 +2211,8 @@ Sólo puede existir un gran Campo, Clima o Anomalía global a la vez, salvo que 
 
 Cuando se impone uno nuevo, sustituye al anterior.
 
+**Excepción:** Lluvia de piroclastos de Typherion coexiste con el espacio ambiental global, y la sustitución de un Campo, Clima o Anomalía no la elimina (§25.6).
+
 ## 25.2. Alcance
 
 En un duelo, el efecto abarca el espacio de combate.
@@ -2162,7 +2254,7 @@ Establecer nuevamente Campo Helado renueva su duración.
 
 **Clasificación:** Campo ambiental global.  
 **Origen:** técnicas exclusivas Pulso magnético de Omukade y Martillazo en picado de Bajrang.  
-**Duración propuesta (pendiente de confirmación, ISS-016):** cuatro rondas, incluida la ronda de activación (aproximadamente 24 segundos de combate continuo si no se sustituye antes).
+**Duración:** cuatro rondas, incluida la ronda de activación (aproximadamente 24 segundos de combate continuo si no se sustituye antes).
 
 Mientras permanece activo:
 
@@ -2183,6 +2275,12 @@ No se crea una Manifestación del Vínculo llamada Campo Magnético. Su acceso q
 **Resolución:** se establece tras resolver el daño de Pulso magnético o Martillazo en picado, aunque los objetivos eviten los impactos si la técnica se ejecuta. El daño inicial se calcula con el fenómeno ambiental previo; si ya estaba activo Campo Magnético, se aplican sus bonificaciones vigentes.
 
 ---
+
+## 25.6. Lluvia de piroclastos — fenómeno ambiental especial
+
+La técnica de Typherion establece una nube volcánica durante tres rondas, incluida la ronda de activación. Al final de cada ronda activa, todas las criaturas presentes, aliadas y enemigas, salvo Typherion, pierden el 15% de su Vitalidad máxima. La técnica tiene Prioridad +1 y su activación no causa daño inmediato. Cada pérdida de Vitalidad se resuelve en la fase de fin de ronda, sin tirada de acierto ni probabilidad; se aplica a las criaturas presentes en ese momento.
+
+Lluvia de piroclastos es una excepción expresa al espacio ambiental global único de CANON-MECHANICS §25.1: puede coexistir con Calima, Llovizna, Campos, Climas y Anomalías. La imposición o sustitución de esos fenómenos no elimina la nube ni interrumpe su duración. Su escala narrativa puede abarcar ciudades o, a máxima potencia, un continente, con consecuencias potencialmente mortales para la humanidad.
 
 # 26. Derrota y final del combate
 
@@ -2208,6 +2306,9 @@ No importa si la Preparación contenía una, dos, tres o cuatro criaturas.
 
 Una criatura vinculada pero no preparada no puede evitar esta derrota.
 
+La recuperación de la consciencia puede tardar varias horas, sin duración uniforme. Esta precisión corresponde a Derrota total, no a una rendición o huida sin ese disparador.
+
+
 ## 26.3. Rendición y huida
 
 Un combate puede terminar antes mediante rendición o huida si el contexto lo permite.
@@ -2215,6 +2316,14 @@ Un combate puede terminar antes mediante rendición o huida si el contexto lo pe
 Una huida no se considera automáticamente un Intercambio y puede requerir acciones físicas o técnicas apropiadas según la situación.
 
 ---
+
+## 26.4. Colonias con varios cuerpos
+
+Cada colonia de Mícora, Somícor u Holómicor constituye una criatura y un Vínculo, ocupa una sola posición de combate y posee una única reserva de Vitalidad máxima, independientemente de los cadáveres ocupados. El daño que recibe cualquiera de los cuerpos reduce la Vitalidad de la colonia; los cuerpos representan porciones de esa reserva y pueden quedar sanos, heridos o inutilizados según la Vitalidad restante. Por ejemplo, al perder el 50% de su Vitalidad una colonia de tres cuerpos puede tener uno inutilizado, otro herido y otro sano. El simulador calcula la distribución concreta, sin imponer aquí una fórmula de reparto o redondeo.
+
+Regeneración micelial recupera el 50% de la Vitalidad máxima de la colonia y recompone los cuerpos, pudiendo levantar de nuevo los caídos cuando la recuperación lo permita. Un cadáver totalmente destruido no se reconstruye mediante esta técnica. No se resucita a los huéspedes ni se recuperan sus poderes; Esporas de Devoción afecta seres vivos y es distinta de esta anatomía. Cada colonia dispone de una acción principal por ronda; Horda requiere tres cuerpos utilizables y conserva exactamente tres golpes. El número de cuerpos no multiplica la Vitalidad máxima de ficha ni concede acciones adicionales.
+
+**Infección (Holómicor):** afecta a todos los enemigos válidos presentes al resolverse (§14.2). Cada infectado pierde 12,5% de Vitalidad máxima al final de cada ronda mientras esté materializado. Durante las primeras dos rondas impide sólo el Intercambio voluntario; una técnica que permite salir pese a esta restricción puede hacerlo y toda salida efectiva elimina su infección. No se reaplica sobre un infectado: no se acumula daño ni se renueva el bloqueo; una vez eliminado puede infectarse de nuevo. Esporas de Devoción es una facultad distinta.
 
 # 27. Combate formal y combate real
 
@@ -2460,7 +2569,7 @@ Por tanto, alcanzar Ataque 400 no representa una mejora inmediata por rango. Exi
 24. **Una Manifestación de Entrada forma parte de la Materialización que la desencadena: debe resolverse antes de considerar completada esa Materialización o continuar con el siguiente Intercambio o acción, salvo la regla especial del despliegue inicial.**
 25. **Todos los problemas de estado pueden coexistir salvo inmunidad; sobre una misma estadística sólo rige la penalización más severa, mientras las restricciones independientes mantienen sus contadores.**
 26. **Cada tipo concede inmunidad a su propio estado; el duotipo conserva ambas y Mítico impide Espíritu Cercenado y Desvinculado. Hielo carece de estado propio y es inmune a Saturado; Corazón Glacial modifica el tipo actual, no los tipos naturales usados para equipamiento.**
-27. **Los objetos integrados en una criatura y en su Vínculo pueden pasar con ella al Intermedio; esto no habilita el transporte de cualquier carga.**
+27. **Los objetos integrados en una criatura y en su Vínculo pueden pasar con ella al Intermedio; esto no habilita el transporte de cualquier carga.** Tesoro compartido de Valdrakar (NV50) es una facultad específica de almacenamiento privado; véanse §38 y CANON-CREATURES > Valdrakar.
 
 ---
 
@@ -2722,11 +2831,13 @@ Si la única respuesta es «porque ahora le tocaba actuar» o «porque el autor 
 
 Una Capacidad del Vínculo es una facultad sobrenatural compartida por una criatura y su Invocador, nacida de la Profundidad de su relación. Constituye una familia de magia personal distinta de las Manifestaciones y de la Materialización parcial. Cada miembro del Vínculo ejerce la facultad directamente sobre la realidad mediante su propio cuerpo y voluntad.
 
-El despertar exige una criatura en su última forma de Transfiguración y un Invocador con Amplitud igual o superior a 250. A partir de ese umbral común, la Profundidad del Vínculo determina tres grados acumulativos:
+El despertar exige una criatura en su última forma de Transfiguración y un Invocador con Amplitud igual o superior a 250. A partir de ese umbral común, la Profundidad del Vínculo determina cuatro grados acumulativos:
 
 - **NV50 — poder menor y magia elemental básica:** las 71 líneas conceden un único poder menor propio, que puede consistir en una facultad narrativa, una técnica personal o una transformación menor que reúna ambas aplicaciones, según su ficha.
 - **NV60 — poder mayor:** las 37 líneas de tres formas conceden un segundo poder. En las ocho líneas elementales excepcionales este poder es el Cuerpo elemental; en las otras líneas corresponde a la especialidad concreta de la criatura, que puede incluir una transformación media con su repertorio propio de una o dos técnicas y, cuando proceda, una facultad narrativa.
 - **NV70 — transformación:** las ocho líneas elementales excepcionales y las diez míticas conceden una transformación completa con su perfil de estadísticas y tres técnicas propias.
+
+- **NV90 — Dominio y Trascendencia:** las 27 líneas cuya forma final requiere Apoteosis conceden la facultad narrativa propia de su especie. Véanse §§38.12–38.14; no ocupa espacios personales.
 
 Cada grado se despierta al reunir sus condiciones; una forma final alcanzada tardíamente concede de inmediato los grados correspondientes al NV existente. Un Invocador con Amplitud 250 y Amra NV65 ha despertado Paso Umbrío y la pasiva Cuerpo elemental (Oscuridad). Al alcanzar NV70 adquiere además las bonificaciones y las tres técnicas de su transformación completa. Paso Umbrío sigue siendo una técnica independiente de la forma humana. Los grados menores y mayores permanecen despertados al alcanzar el siguiente; su ejecución depende del repertorio y de la forma corporal activa.
 
@@ -2734,21 +2845,21 @@ Las técnicas y las propiedades de combate no progresan por sí mismas después 
 
 Los valores de Amplitud de referencia del Estamento son 250 para Invocador, 300 para Magíster y 400 de capacidad práctica para Arconte. El acceso a los grados depende de las condiciones anteriores; el Estamento describe el conjunto del dominio real de cada persona. Así, algunos Invocadores formados poseen magia menor, los Magísteres suelen disponer de repertorios más profundos y los Arcontes concentran las formas de poder más extraordinarias. El conocimiento detallado de las facultades circula principalmente entre especialistas, maestros y tradiciones locales. La población reconoce las proezas personales de grandes Invocadores y el alcance geopolítico de los Arcontes, tratados como asuntos de Estado.
 
-Al despertar NV50, cada una de las 71 líneas vinculables concede, además de su único poder menor propio, las técnicas elementales básicas de todos los tipos naturales de su forma final. Gelápagos y Vhalgrim conceden también Toque helador por su despertar especial de Corazón Glacial; ninguna otra criatura lo concede por equipar esa Manifestación. Los tres Primordiales quedan excluidos. Las básicas son técnicas compartidas de magia personal, no poderes menores propios adicionales; no se acumulan duplicados por disponer de varias fuentes del mismo tipo. Requieren al menos una fuente disponible de ese elemento, forma final, NV50 y Amplitud ≥250. Ocupan uno de los cuatro espacios humanos si se equipan, tienen Coste de Vínculo 0 y no amplían los repertorios cerrados de transformación. No modifican el tipo corporal ni el repertorio ordinario de las criaturas. Véase CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo > Magia elemental básica (NV50).
+Al despertar NV50, cada una de las 71 líneas vinculables concede, además de su único poder menor propio, las técnicas elementales básicas de todos los tipos naturales de su forma final. Gelápagos y Vhalgrim conceden también Toque helador por su despertar especial de Corazón Glacial; ninguna otra criatura lo concede por equipar esa Manifestación. Los nueve Primordiales quedan excluidos. Las básicas son técnicas compartidas de magia personal, no poderes menores propios adicionales; no se acumulan duplicados por disponer de varias fuentes del mismo tipo. Requieren al menos una fuente disponible de ese elemento, forma final, NV50 y Amplitud ≥250. Ocupan uno de los cuatro espacios humanos si se equipan, tienen Coste de Vínculo 0 y no amplían los repertorios cerrados de transformación. No modifican el tipo corporal ni el repertorio ordinario de las criaturas. Véase CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo > Magia elemental básica (NV50).
 
 ## 38.2. Preparación y disponibilidad
 
-El repertorio disponible procede de las cuatro criaturas de la Preparación actual. Cada fuente debe conservar el Vínculo, la consciencia y Vitalidad positiva, tanto materializada como en el Intermedio. La Derrota de la criatura fuente, su pérdida de consciencia, su exclusión de la Preparación o la ruptura del Vínculo suspenden la disponibilidad de sus facultades y técnicas de inmediato. Los grados ya despertados vuelven a estar disponibles cuando se recuperan las condiciones de uso.
+El repertorio disponible procede de las cuatro criaturas de la Preparación actual. Cada fuente debe conservar el Vínculo, la consciencia y Vitalidad positiva, tanto materializada como en el Intermedio. La Derrota de la criatura fuente, su pérdida de consciencia, su exclusión de la Preparación o la ruptura del Vínculo suspenden la disponibilidad de sus facultades y técnicas de inmediato. Los grados ya despertados vuelven a estar disponibles cuando se recuperan las condiciones de uso. La persistencia de un Dominio ya establecido se rige por §38.12 y no depende de la disponibilidad ordinaria de la fuente.
 
 El Renacimiento de Fényrax constituye la excepción: su activación exige muerte real del Invocador y la presencia de Fényrax en su Preparación al morir, con el grado correspondiente despertado. La facultad opera incluso durante la derrota o muerte de Fényrax.
 
-Los efectos sostenidos terminan al perder la fuente; las modificaciones materiales consumadas perduran. Los tránsitos espaciales siguen las reglas particulares de Gremorak y Umbrafen. La pérdida de una facultad de locomoción devuelve al cuerpo sus capacidades físicas actuales y deja al usuario sometido a su entorno.
+Salvo las reglas particulares de NV90 (§38.12), los efectos sostenidos terminan al perder la fuente; las modificaciones materiales consumadas perduran. Los tránsitos espaciales siguen las reglas particulares de Gremorak y Umbrafen. La pérdida de una facultad de locomoción devuelve al cuerpo sus capacidades físicas actuales y deja al usuario sometido a su entorno.
 
 ## 38.3. Desvinculado y naturaleza de las Capacidades del Vínculo
 
 Desvinculado conserva íntegramente todas las Capacidades del Vínculo. El Invocador adquiere estas facultades como parte de su propia existencia mediante la Profundidad del Vínculo con una criatura concreta. Su disponibilidad depende de los grados despertados, la Preparación y las condiciones de la criatura fuente establecidas anteriormente.
 
-La aplicación de Desvinculado sobre la criatura fuente o sobre el Invocador mantiene disponibles los poderes menores, los poderes mayores, el Cuerpo elemental, las transformaciones y todas las técnicas de Capacidad del Vínculo equipadas cuyas condiciones de uso se cumplan. También conserva los efectos y las bonificaciones personales de estas facultades.
+La aplicación de Desvinculado sobre la criatura fuente o sobre el Invocador mantiene disponibles los poderes menores, los poderes mayores, el Cuerpo elemental, las transformaciones y todas las técnicas de Capacidad del Vínculo equipadas cuyas condiciones de uso se cumplan. También conserva los Poderes de Dominio y Trascendencia de NV90; no extingue los Dominios ya establecidos. También conserva los efectos y las bonificaciones personales de estas facultades.
 
 Desvinculado mantiene sus efectos canónicos: curaciones recibidas -25%; durante los siguientes 5 turnos materializados de la criatura afectada, interrupción de la comunicación intencional normal y desactivación de sus Manifestaciones del Vínculo, con las excepciones expresas de dichas Manifestaciones. El Vínculo, su Profundidad y las facultades personales que nacen de él permanecen. La resolución concreta del Problema de estado corresponde al simulador.
 
@@ -2824,13 +2935,15 @@ Las reducciones de Precisión de objetivos enemigos constituyen efectos distinto
 
 ## 38.9. Protección del Invocador y Derrota total
 
+La recuperación de consciencia tras Derrota total puede tardar varias horas (§26.2); no se fija duración uniforme ni se extiende a rendición o huida sin ese disparador.
+
 Las criaturas vinculadas tienen como prioridad absoluta proteger la vida de su Invocador. Su propia relación con la realidad a través del Vínculo depende de él, y las criaturas comprenden el alcance de su muerte. Cuando el Invocador se encuentra en peligro genuino, la defensa de su persona se convierte en la prioridad de sus criaturas. En el modo a vida o muerte pueden intervenir en su protección mediante una acción adicional dentro del turno.
 
 Mientras su Preparación conserve criaturas viables, el Invocador permanece en combate con un mínimo de Vitalidad positiva, incluso cuando recibe daño suficiente para agotar su Vitalidad personal. Este principio representa la protección que le proporcionan sus criaturas. La resolución concreta de esa protección y de los impactos corresponde al simulador.
 
 La Derrota total conserva su definición canónica: cuando todas las criaturas de la Preparación actual han sido derrotadas, el Invocador pierde la consciencia. El derrumbe de sus Vínculos activos con la realidad provoca su colapso, con independencia de su Vitalidad personal, de su Estamento y de las Capacidades del Vínculo que haya desarrollado. Esta regla se aplica también a los Magísteres y Arcontes. La pérdida de cada criatura como fuente de una Capacidad del Vínculo se rige por las condiciones de disponibilidad de este documento.
 
-La muerte real del Invocador constituye un acontecimiento distinto de la Derrota total. Sus consecuencias metafísicas se rigen por CANON-WORLD > 8 y CANON-MECHANICS > 27. En caso de muerte, las criaturas supervivientes quedan libres conforme al canon. El Renacimiento de Fényrax responde exclusivamente a la muerte real según su propia definición.
+La muerte real del Invocador constituye un acontecimiento distinto de la Derrota total. Sus consecuencias metafísicas se rigen por CANON-WORLD > 8 y CANON-MECHANICS > 27. En caso de muerte, las criaturas supervivientes quedan libres conforme al canon, salvo exclusivamente Fényrax si se activa Renacimiento (§38.14, T18). El Renacimiento de Fényrax responde exclusivamente a la muerte real según su propia definición.
 
 ## 38.10. Autoridad del registro de combate y función narrativa
 
@@ -2842,7 +2955,573 @@ La derrota de cada participante, su permanencia en combate y su destino se narra
 
 ## 38.11. Tránsito entre realidades
 
-El Mundo de las Sombras es una realidad preexistente, reflejo espacial del mundo material, con correspondencia geográfica y temporal uno a uno. El Vínculo de Umbrafen permite franquear sus umbrales de sombra. Entrar o regresar ocupa una acción personal en combate; el recorrido entre umbrales exige desplazamiento físico. Cada realidad determina sus objetivos alcanzables. Las técnicas dirigidas desde una realidad a la otra requieren una facultad que las conecte expresamente. La magia de Umbrafen permite atacar a través de la sombra del rival, que no puede defenderse por sí misma. La resolución de estos ataques corresponde al simulador. Los efectos persistentes y la disponibilidad de las criaturas fuente se comprueban de manera ordinaria. La Emboscada sombría integra regreso y ataque. Al perder el acceso mientras permanece dentro, el usuario retorna al punto material libre correspondiente más próximo o al último umbral seguro. Los objetos depositados permanecen en su lugar hasta que se recupere el acceso; ante ruptura definitiva del Vínculo reaparecen en el punto material correspondiente. El cambio entre formas corporales desde el interior exige primero regresar al mundo material.
+El Mundo de las Sombras es una realidad preexistente, reflejo espacial del mundo material, con correspondencia geográfica y temporal uno a uno. El Vínculo de Umbrafen permite franquear sus umbrales de sombra. Entrar o regresar ocupa una acción personal en combate; el recorrido entre umbrales exige desplazamiento físico. Cada realidad determina sus objetivos alcanzables. Las técnicas dirigidas desde una realidad a la otra requieren una facultad que las conecte expresamente. La magia de Umbrafen permite atacar a través de la sombra del rival, que no puede defenderse por sí misma. La resolución de estos ataques corresponde al simulador. Los efectos persistentes y la disponibilidad de las criaturas fuente se comprueban de manera ordinaria, salvo el Dominio de las Sombras de NV90 y sus reglas de extinción (§38.12 y D9). La Emboscada sombría integra regreso y ataque. Al perder el acceso mientras permanece dentro, el usuario retorna al punto material libre correspondiente más próximo o al último umbral seguro. Los objetos depositados permanecen en su lugar hasta que se recupere el acceso; ante ruptura definitiva del Vínculo reaparecen en el punto material correspondiente. El cambio entre formas corporales desde el interior exige primero regresar al mundo material.
+
+## 38.12. NV90 — naturaleza, disponibilidad y extinción
+
+Los Poderes de Dominio y Trascendencia constituyen el grado NV90 de las Capacidades del Vínculo. Desvinculado (Oscuridad) conserva íntegramente todas las Capacidades del Vínculo, incluidos los poderes menores y mayores, las pasivas, el Cuerpo elemental, las transformaciones, las técnicas personales y los poderes de NV90, conforme a sus condiciones ordinarias de disponibilidad. Este Problema de estado no rompe el Vínculo ni modifica su Profundidad. Conserva exclusivamente sus efectos canónicos: curaciones recibidas −25%; durante los siguientes cinco turnos materializados de la criatura afectada, interrupción de la comunicación intencional normal y desactivación de sus Manifestaciones del Vínculo, salvo las excepciones expresas de dichas Manifestaciones. Conforme a §§24.10 y 38.3, la extinción de los Dominios por ruptura absoluta del Vínculo se distingue de esta alteración de estado.
+
+La muerte real del Invocador, la muerte definitiva de la criatura fuente o la ruptura absoluta y definitiva del Vínculo extinguen los efectos de Dominio sostenidos por esa unión. La Derrota conjunta también los extingue: exige que el Invocador quede inconsciente por Derrota total y que la criatura fuente, incluida en su Preparación, esté derrotada. La Derrota aislada de cualquiera de los dos no basta. Si la fuente permanece vinculada fuera de la Preparación, la Derrota del Invocador conserva el Dominio; su muerte real rompe la unión que lo sostiene y extingue el efecto. La exclusión de la fuente de la Preparación y el Problema de estado Desvinculado conservan los Dominios ya establecidos. La muerte definitiva de la fuente extingue el Dominio incluso si el Invocador permanece vivo. El Invocador puede desactivar voluntariamente sus Dominios: extinguir las esporas, disolver pactos restituyendo la Vitalidad, retirar la Jaula o cesar el campo magnético, según la facultad correspondiente. Las consecuencias materiales consumadas conservan su régimen propio.
+
+La protección apoteósica, la ruptura de las contrapartes, la purga de Archelia y las esferas glaciales siguen sus reglas particulares. Las transformaciones, los efectos materiales y las facultades de Trascendencia conservan la naturaleza propia descrita en §38.14; Raíces del Legado constituye una fusión irreversible por voluntad propia, no un efecto mantenido mediante una fuente separada. El traslado de estructuras de Umbrafen corresponde al grado NV90.
+
+Los parámetros narrativos —entre ellos cantidades de vida transferida, cláusulas pactadas, extensión de la Jaula, protecciones frente al magnetismo, capacidad interior de las esferas y detalles situacionales de las facultades de Trascendencia— se determinan en la obra según las condiciones establecidas para cada poder. No requieren una cuantificación universal en el sistema de combate.
+
+## 38.13. Catálogo de Poderes de Dominio
+
+### D1. Naturaleza y despertar
+
+Los Poderes de Dominio constituyen un grado adicional de las Capacidades del Vínculo. Son facultades de naturaleza principalmente narrativa capaces de intervenir sobre poblaciones, territorios, relaciones entre individuos y espacios materiales.
+
+El despertar exige que el Invocador alcance NV90 con una de las diez criaturas que figuran en la tabla, en su forma final, y una Amplitud igual o superior a 250. El grado se suma a las facultades y transformaciones adquiridas previamente. Su ejercicio es voluntario.
+
+| Elemento | Fuente | Poder de Dominio | Contraparte natural |
+|---|---|---|---|
+| Fuego | Manticorax | Tributo de Sangre | Valdrakar |
+| Agua | Naugrima | Velo de la Realidad | Maraviel |
+| Planta | Holómicor | Esporas de Devoción | Vercosalvi |
+| Tierra | Gremorak | Reino Usurpado | Numegor |
+| Aire | Tenguro | Jaula Invisible | Nimburai |
+| Rayo | Omukade | Marionetas Vivientes | Nerakous |
+| Oscuro / Mítico | Umbrafen | Dominio de las Sombras | Archelia |
+| Luz / Mítico | Archelia | Purga de Dominio | Umbrafen |
+| Agua / Luz (Hielo) | Gelápagos | Refugio de Cristal | Vhalgrim |
+| Agua / Oscuro (Hielo) | Vhalgrim | Cárcel de Hielo | Gelápagos |
+
+Las facultades exclusivamente narrativas se ejercen al margen de los cuatro espacios de técnicas personales. Su alcance, duración, intensidad y capacidad se determinan según la naturaleza de cada poder, el dominio del usuario y las circunstancias narrativas. Cada facultad posee sus propias condiciones. Sus posibles aplicaciones regladas en combate requieren una definición específica.
+
+Los poderes de NV90 nacen de la unión entre la naturaleza de la criatura y el conocimiento del Invocador: en Dominio, el humano amplifica y dirige el potencial de sometimiento de la criatura; en Trascendencia, comprende y aplica su relación con el mundo. La criatura posee la capacidad natural y el humano aporta comprensión y voluntad. El Vínculo hace posible ese desarrollo. El Invocador decide cuándo ejercer y cuándo cesar voluntariamente sus poderes, respetando las condiciones particulares de cada facultad y los efectos materiales ya consumados.
+
+### D2. Inmunidad, liberación y contrapartes naturales
+
+#### D2.1. Protección apoteósica
+
+El Vínculo con una criatura que haya alcanzado su forma final mediante una Transfiguración por Apoteosis concede al Invocador inmunidad frente a los efectos personales de los Poderes de Dominio. La protección se adquiere en el momento de completar la Apoteosis, con independencia del elemento, la rareza y el NV posterior al evento. La condición determinante es el carácter apoteósico de la Transfiguración final.
+
+Cuando una criatura completa esa Transfiguración mientras su Invocador está sometido a un Poder de Dominio, la protección adquirida rompe el efecto personal. En el caso de las Esporas de Devoción, extingue la colonia implantada y restituye su libertad afectiva.
+
+La protección tiene alcance individual. Los demás afectados conservan su situación hasta recibir su propia liberación. Las consecuencias materiales consumadas permanecen sujetas a las propiedades físicas correspondientes. La Cárcel de Hielo de Vhalgrim constituye una excepción personal expresa: la inmunidad a su captura corresponde a la propia criatura que ha completado una Apoteosis. Su Invocador sigue siendo susceptible de captura. El confinamiento y la liberación se rigen por el apartado D11.4 y 11.5.
+
+#### D2.2. Ruptura por la contraparte
+
+Las contrapartes naturales de las seis fuentes elementales originales poseen la facultad de romper los Poderes de Dominio de su pareja antagónica. La propia criatura en su forma final puede ejercer esta facultad y liberar a terceros, incluso durante la vida del Invocador responsable y la vigencia de su Vínculo.
+
+| Contraparte | Facultad de ruptura |
+|---|---|
+| Valdrakar | Disuelve los pactos de Manticorax y restituye la vida y la libertad de los sometidos. |
+| Maraviel | Deshace las ilusiones de Naugrima. |
+| Vercosalvi | Extingue las colonias implantadas de Esporas de Devoción. |
+| Numegor | Rompe el dominio espacial de Gremorak. |
+| Nimburai | Deshace la Jaula de Tenguro y libera a sus habitantes. |
+| Nerakous | Restituye el control corporal a los sometidos por Omukade. |
+| Archelia | Purga el traslado de materia de Umbrafen y los demás Dominios enumerados en el apartado D10. |
+
+La ruptura es una intervención activa. Su alcance depende de la facultad ejercida y de las circunstancias. Cada Dominio posee además sus propias condiciones de aplicación y evasión, descritas en las secciones correspondientes. La liberación conserva los recuerdos, las decisiones y las consecuencias consumadas de lo ocurrido durante el sometimiento.
+
+Las esferas de Gelápagos y Vhalgrim poseen un régimen propio de indestructibilidad, acceso y liberación, recogido en el apartado D11.
+
+### D3. Holómicor — Esporas de Devoción
+
+**Tipo natural:** Oscuro / Planta.  
+**Despertar:** NV90.  
+**Naturaleza:** infección fúngica sobrenatural y sometimiento afectivo persistente.  
+**Contraparte:** Vercosalvi.
+
+#### D3.1. Infección y efecto
+
+Holómicor produce esporas capaces de instalarse en organismos vivos susceptibles y desarrollar en ellos una colonia micelial vinculada mágicamente a la colonia de origen y a su Invocador. El Invocador puede dispersar las esporas producidas por su Holómicor mediante la facultad compartida por el Vínculo.
+
+La colonia altera los sentimientos de la persona infectada hacia el Invocador, generando una lealtad creciente que puede llegar al sometimiento absoluto. La persona conserva su inteligencia, sus recuerdos, sus conocimientos, su personalidad, su capacidad de iniciativa y el control físico de su cuerpo. El ámbito de influencia de las esporas es su relación afectiva con el Invocador. Los pensamientos, recuerdos y percepciones de cada infectado pertenecen a su propia consciencia.
+
+La implantación exige que las esporas arraiguen durante la exposición inicial. Un catarro u otra afección que provoque estornudos continuos en ese momento permite expulsar las esporas antes de que arraiguen. Esta protección corresponde exclusivamente al momento de la implantación; las colonias ya establecidas se rigen por las vías de curación de el apartado D3.4.
+
+La víctima experimenta la devoción como un sentimiento propio. Reinterpreta sus convicciones, decisiones y relaciones personales a partir de la importancia que concede al Invocador. Incluso puede discrepar de él cuando considera sinceramente que esa discrepancia favorece sus intereses.
+
+#### D3.2. Grados de devoción
+
+La influencia se expresa mediante cuatro grados narrativos. El ritmo de progresión depende del individuo y de las circunstancias.
+
+**I. Simpatía.** La persona encuentra al Invocador especialmente agradable, razonable y digno de confianza. Sus palabras y actuaciones despiertan una predisposición favorable.
+
+**II. Adhesión.** Concede mayor credibilidad a sus argumentos, empieza a justificar sus errores y defiende sus intereses incluso cuando entran en conflicto con sus propias preferencias.
+
+**III. Devoción.** El bienestar y los intereses del Invocador adquieren prioridad sobre amistades, obligaciones y convicciones anteriores. La víctima llega a sacrificar sus intereses personales y vive esa decisión como una elección propia.
+
+**IV. Sometimiento absoluto.** La lealtad hacia el Invocador puede imponerse sobre cualquier otro afecto o compromiso. La persona puede traicionar a sus seres queridos, incluidas las personas que más ama, destruir relaciones fundamentales, sacrificar su posición o arriesgar su propia vida si considera que con ello beneficia al Invocador. Su inteligencia y su iniciativa permanecen intactas; sus decisiones se organizan alrededor de esa prioridad afectiva impuesta.
+
+#### D3.3. Persistencia y extensión
+
+La infección persiste hasta que concurre una de las condiciones de extinción o liberación de §3.4. Una vez implantada, la colonia se mantiene por sí misma y sostiene la devoción mediante su presencia en el organismo. Una única infección basta para establecer una influencia duradera y susceptible de alcanzar el sometimiento absoluto.
+
+Holómicor puede infectar una cantidad ilimitada de individuos. Cada colonia implantada posee la capacidad de desarrollar los cuatro grados de devoción, lo que permite extender el sometimiento absoluto a poblaciones de escala nacional.
+
+Holómicor constituye la fuente exclusiva de las esporas infectivas. Su Invocador puede dispersarlas y cada nueva infección procede de esa fuente original. Las colonias implantadas se desarrollan dentro de sus respectivos huéspedes.
+
+#### D3.4. Extinción y curación
+
+La muerte real del Invocador, la muerte definitiva de Holómicor, la ruptura absoluta de su Vínculo o la Derrota conjunta de ambos provocan la extinción de las colonias implantadas. La Derrota conjunta exige que el Invocador pierda el conocimiento por Derrota total y que Holómicor esté incluido en su Preparación y derrotado. La Derrota de Holómicor mientras el Invocador continúa combatiendo conserva las esporas; también las conserva la Derrota aislada del Invocador mientras Holómicor siga sin ser derrotado. Desvinculado no extingue las colonias. El Invocador puede extinguirlas voluntariamente. La exclusión de Holómicor de la Preparación conserva las colonias ya implantadas mientras subsista el Vínculo. La influencia desaparece prácticamente al instante, en el transcurso de unos segundos; quince a treinta segundos constituyen la referencia narrativa.
+
+Durante la vigencia del Vínculo de Holómicor, los infectados pueden recuperar su libertad por dos vías:
+
+- La Transfiguración final por Apoteosis de una de sus propias criaturas extingue la infección y concede protección apoteósica.
+- La intervención de Vercosalvi extingue la colonia implantada de la persona afectada, sea esta invocadora o una persona común.
+
+La liberación devuelve al individuo su autonomía afectiva y conserva el recuerdo de lo vivido. Las relaciones, los sentimientos auténticos y las consecuencias de sus actos forman parte de su situación personal después de la curación.
+
+#### D3.5. Resistencia y evasión de personas corrientes
+
+- **Prevención:** un catarro u otra afección que provoque estornudos continuos durante la exposición inicial permite expulsar las esporas antes de su implantación.
+- **Autonomía durante la infección:** el individuo conserva su capacidad de iniciativa y puede discrepar del Invocador cuando considera que actúa en beneficio de este.
+- **Liberación:** la intervención de Vercosalvi o la extinción de la colonia de origen conforme a el apartado D3.4 restituyen la libertad afectiva. Los estornudos actúan como prevención durante la implantación.
+
+### D4. Naugrima — Velo de la Realidad
+
+**Tipo natural:** Agua / Oscuro.  
+**Despertar:** NV90.  
+**Naturaleza:** ilusión sensorial colectiva y territorial.  
+**Contraparte:** Maraviel.
+
+Naugrima y su Invocador pueden crear y sostener simultáneamente una enorme cantidad de ilusiones sensoriales dentro de una extensión que puede alcanzar el tamaño de una ciudad. La facultad amplía el poder mayor Ilusión sensorial de NV60.
+
+El Velo altera lo que una población percibe de su entorno: imágenes, voces, sonidos, olores, temperaturas aparentes y sensaciones superficiales. Las ilusiones colectivas pueden adquirir cierta autonomía, reproducir comportamientos ordinarios y responder a las interacciones perceptivas de los afectados. El usuario dirige el conjunto y las figuras reproducen sus comportamientos con autonomía perceptiva.
+
+Permite ocultar una población completa, simular una ciudad inexistente, encubrir la destrucción de una población, representar ejércitos enteros o enmascarar la presencia de personas y objetos. Su ámbito es la percepción sensorial. La materia, los obstáculos físicos y los recuerdos auténticos conservan sus propiedades originales. El contraste con la realidad material permite descubrir incongruencias en la ilusión. Un individuo afectado puede atravesar un muro ilusorio, encontrar un obstáculo donde percibe un paso libre o experimentar una discordancia desagradable entre lo que ve y lo que toca. La experiencia simultánea de la ilusión y la materia real permite reconocer el engaño y orientarse mediante referencias físicas. El Velo conserva su efecto sensorial mientras el afectado aprende a distinguir esas incongruencias.
+
+La protección apoteósica permite percibir la realidad. Maraviel puede además deshacer activamente el Velo y restituir a los afectados la percepción de su entorno real.
+
+#### D4.1. Resistencia y evasión de personas corrientes
+
+- **Contraste material:** el contacto con superficies y objetos reales permite descubrir discrepancias con la ilusión y utilizar la materia como referencia para orientarse.
+- **Tránsito:** los muros y obstáculos ilusorios se pueden atravesar; los obstáculos materiales conservan sus propiedades.
+- **Alcance de la resistencia:** el individuo aprende a desenvolverse bajo el Velo mientras sigue experimentando sus efectos sensoriales. Maraviel puede restituir su percepción real.
+
+### D5. Gremorak — Reino Usurpado
+
+**Tipo natural:** Oscuro / Tierra.  
+**Despertar:** NV90.  
+**Naturaleza:** dominio territorial vinculado a una guarida políticamente reconocida.  
+**Contraparte:** Numegor.
+
+Gremorak extiende las propiedades sobrenaturales de su guarida a los territorios sometidos a una autoridad política ejercida desde ella. La guarida funciona como sede efectiva de poder: un castillo, palacio, fortaleza u otro centro desde el que se gobierne un dominio.
+
+La extensión del Reino Usurpado viene determinada por el reconocimiento político de los habitantes del territorio. Forman parte del dominio los lugares cuyos habitantes consideran que su señor o gobernante es quien ejerce la autoridad desde la guarida de Gremorak. El reconocimiento puede surgir de la aceptación, la costumbre, la obligación o la subordinación política. La extensión del poder cambia conforme evoluciona esa autoridad efectiva. Los enclaves y comunidades que reconocen una autoridad política independiente conservan su autonomía espacial respecto al Reino Usurpado. La emancipación política efectiva de una comunidad modifica el alcance del Dominio.
+
+Dentro del dominio, Gremorak y su Invocador pueden intervenir sobre sus espacios construidos, viviendas, puertas, accesos, caminos y recintos. Pueden abrir y cerrar accesos a distancia, clausurar salidas, crear obstáculos físicos, abrir túneles o conexiones espaciales entre lugares del territorio y percibir la entrada de personas en determinados recintos.
+
+Las conexiones territoriales pertenecen al Reino Usurpado de NV90. El poder mayor Umbral de la Guarida de NV60 conserva su régimen ordinario de un único portal por Vínculo.
+
+Los habitantes conservan su autonomía mental y afectiva. La protección apoteósica resiste las imposiciones sobrenaturales personales; los obstáculos materiales conservan sus propiedades físicas. Numegor puede romper el dominio espacial sobrenatural y las modificaciones materiales consumadas mantienen su existencia física.
+
+#### D5.1. Resistencia y evasión de personas corrientes
+
+- **Independencia política:** las comunidades y enclaves que reconocen una autoridad política independiente conservan su autonomía espacial.
+- **Emancipación:** la emancipación política efectiva de una comunidad modifica el alcance del Reino Usurpado y permite recuperar su autonomía territorial.
+- **Liberación:** Numegor puede romper el dominio espacial sobrenatural.
+
+### D6. Tenguro — Jaula Invisible
+
+**Tipo natural:** Aire / Oscuro.  
+**Despertar:** NV90.  
+**Naturaleza:** confinamiento sobrenatural de un territorio.  
+**Contraparte:** Nimburai.
+
+Tenguro y su Invocador pueden elegir una extensión de terreno y establecer sobre ella una jaula sobrenatural que confina a sus habitantes afectados. La extensión puede abarcar desde un recinto reducido hasta una región amplia, según las capacidades del usuario y las circunstancias narrativas.
+
+La frontera actúa mediante la manipulación sobrenatural de las trayectorias. Cuando una persona sometida intenta atravesarla, su desplazamiento queda restringido al territorio y puede ser redirigida hacia el interior. Dentro de la Jaula, los afectados conservan su libertad de pensamiento, sus sentimientos, su iniciativa y sus posibilidades de movimiento. La Jaula recae sobre los habitantes del territorio. Los visitantes conservan su libertad de tránsito y pueden entrar y salir de la región enjaulada.
+
+La protección apoteósica permite atravesar la frontera sobrenatural. Nimburai puede deshacer la Jaula y liberar a sus habitantes.
+
+#### D6.1. Resistencia y evasión de personas corrientes
+
+- **Condición de visitante:** los visitantes conservan su libertad de tránsito y pueden atravesar la frontera de la Jaula en ambos sentidos.
+- **Liberación de habitantes:** Nimburai puede deshacer la Jaula y devolver a los habitantes afectados su libertad de tránsito.  
+
+### D7. Manticorax — Tributo de Sangre
+
+**Tipo natural:** Oscuro / Fuego.  
+**Despertar:** NV90.  
+**Naturaleza:** pacto sobrenatural de sumisión y transferencia de vida.  
+**Contraparte:** Valdrakar.
+
+#### D7.1. Constitución del pacto
+
+El Invocador de Manticorax puede establecer un pacto sobrenatural con una persona a la que concede un beneficio. La contraprestación puede adoptar cualquier forma: protección, dinero, propiedades, tierras, un título, un favor o cualquier otra cosa que las partes acuerden.
+
+A cambio del beneficio recibido, la persona entrega su sumisión y su propia vida a Manticorax y a su Invocador. La aceptación del intercambio establece el pacto y vincula sobrenaturalmente al beneficiario con ambos. La entrega de vida constituye el precio del beneficio concedido y el fundamento de la obligación de obediencia.
+
+#### D7.2. Transferencia de vida y sumisión
+
+El pacto transfiere fuerza vital del sometido a Manticorax y a su Invocador. Ambos prolongan su propia vida gracias a la vida recibida. La acumulación de pactos amplía la cantidad de vida que reciben y permite sostener una estructura de poder basada en los beneficios concedidos a cambio de la sumisión de sus beneficiarios.
+
+La persona sometida conserva sus pensamientos, sentimientos y capacidad de iniciativa. Puede odiar a quien le concedió el beneficio, desear recuperar su libertad o conspirar contra él. El pacto convierte su propia vida en la garantía de su sumisión.
+
+#### D7.3. Ruptura y restitución
+
+La persona que decide romper unilateralmente su pacto paga con su propia vida. El Invocador de Manticorax posee la facultad de disolverlo y devolver al sometido la fuerza vital que le corresponde, restituyendo también su libertad.
+
+Valdrakar siente un rechazo natural hacia esta apropiación de la vida ajena. Su facultad de ruptura disuelve el pacto, devuelve al individuo su vida y le restituye su libertad. Puede ejercerla mientras Manticorax y su Invocador continúan vivos y vinculados.
+
+#### D7.4. Resistencia y evasión de personas corrientes
+
+- **Prevención:** la persona conserva su vida y libertad al declinar el intercambio; la aceptación constituye el pacto.
+- **Negociación:** los términos del pacto se acuerdan entre las partes.
+- **Liberación:** el Invocador de Manticorax o Valdrakar pueden disolver el pacto y restituir la vida y la libertad del sometido.
+
+### D8. Omukade — Marionetas Vivientes
+
+**Tipo natural:** Rayo / Oscuro.  
+**Despertar:** NV90.  
+**Naturaleza:** control físico del cuerpo de seres vivos.  
+**Contraparte:** Nerakous.
+
+Omukade y su Invocador establecen un campo magnético sobrenatural dentro de un radio cuya extensión determina el autor. El campo les concede el control físico total de las personas, animales y criaturas susceptibles que se encuentran dentro de su alcance.
+
+El cuerpo ejecuta los movimientos impuestos por el usuario. La víctima conserva la consciencia, los pensamientos, los recuerdos y los sentimientos, y experimenta su propio sometimiento. Su capacidad de realizar acciones voluntarias queda enteramente subordinada al control del Dominio, incluidas las acciones necesarias para alimentarse, beber, atender sus necesidades fisiológicas y cuidar de sí misma. La permanencia bajo el control puede conducir al deterioro físico y a un comportamiento semejante al de un autómata, mientras el individuo sigue consciente.
+
+Una protección que consiga aislar al individuo del campo magnético o neutralizar su influencia permite conservar el control corporal. Nerakous puede interrumpir el control y restituir a los individuos el dominio de sus cuerpos.
+
+#### D8.1. Resistencia y evasión de personas corrientes
+
+- **Distancia:** permanecer fuera del radio de acción del campo magnético permite conservar el control corporal.
+- **Aislamiento magnético:** una protección capaz de aislar el cuerpo del campo o neutralizar su influencia permite conservar el control corporal dentro del radio.
+- **Liberación:** Nerakous puede restituir el control corporal a los afectados.
+
+### D9. Umbrafen — Dominio de las Sombras
+
+**Tipo natural:** Oscuro / Mítico.  
+**Despertar:** NV90.  
+**Contraparte:** Archelia.
+
+#### D9.1. NV50 — Tránsito de las sombras
+
+Umbrafen y su Invocador pueden acceder al Mundo de las Sombras a través de umbrales de sombra, recorrer físicamente su geografía reflejada y regresar al mundo material por un umbral correspondiente al punto alcanzado. El Mundo de las Sombras es una realidad preexistente, con correspondencia espacial y temporal uno a uno respecto al mundo material. El usuario puede transportar y depositar sus pertenencias personales conforme a la regla ordinaria.
+
+NV60 conserva Aullido de la noche. NV70 conserva Ascensión de las sombras, su perfil, repertorio y facultad de ejercer fuerza sobre ambos planos, incluida su aplicación mediante Fauces de la noche. El traslado de estructuras pertenece al grado NV90.
+
+#### D9.2. NV90 — Traslado de materia entre realidades
+
+Umbrafen y su Invocador pueden extender un umbral de sombra sobre objetos y conjuntos materiales, incluidos edificios completos con su mobiliario y sus ocupantes, y trasladarlos íntegramente al Mundo de las Sombras. El alcance puede abarcar una ciudad entera. La materia trasladada ocupa físicamente su posición correspondiente en la realidad reflejada.
+
+El traslado exige abarcar el perímetro mediante una sombra continua y concentrarse durante un intervalo proporcional al tamaño. El autor determina el alcance y la duración según las circunstancias. El proceso conserva la integridad de las estructuras y sus ocupantes. El traslado tiene carácter absoluto frente a la resistencia ordinaria: una vez ejercido, el conjunto material pasa al Mundo de las Sombras. La salida individual y la purga posterior constituyen las vías de evasión y ruptura descritas a continuación.
+
+La aplicación aprobada de Etienne al transporte discreto de acompañantes y de Tenguro se rige por D9.2 (NV90), no por el tránsito personal NV50. Tras cruzar, los viajeros recorren físicamente la geografía reflejada a lomos de Tenguro y salen por un umbral adecuado; se conservan el perímetro, la continuidad de sombra y las condiciones de retorno. No concede tránsito colectivo ilimitado ni acceso a Tenguro por sí solo. No fija duración o inmunidad frente a facultades entre planos.
+
+
+El retorno se efectúa en el emplazamiento material correspondiente cuando este se encuentra libre. La extinción del Dominio conforme a §38.12 fuerza el regreso, priorizando la integridad de lo trasladado. El tránsito personal conserva su régimen de desplazamiento físico entre umbrales.
+
+Los ocupantes trasladados pueden abandonar por sus propios medios el perímetro del conjunto atrapado, alcanzar una sombra válida fuera de ese radio y regresar al mundo material por ella. Esta salida permite llevar consigo los objetos que puedan cargar; el resto de la materia trasladada permanece en el Mundo de las Sombras. El acceso posterior a esa realidad requiere una facultad propia que lo permita, como el Tránsito de las sombras de NV50.
+
+Archelia puede romper el traslado y devolver al mundo material aquello que se encuentre sometido a él, aplicando las reglas de retorno seguro. El Mundo de las Sombras conserva su existencia como realidad preexistente.
+
+#### D9.3. Resistencia y evasión de personas corrientes
+
+- **Evasión tras el traslado:** el ocupante puede caminar hasta superar el perímetro del conjunto trasladado y atravesar una sombra válida para regresar al mundo material.
+- **Recuperación de pertenencias:** durante la salida puede llevar consigo los objetos que sea capaz de cargar. El resto permanece en el Mundo de las Sombras hasta su retorno por las vías previstas.
+- **Alcance de la evasión:** esta vía permite escapar después de un traslado absoluto; el acceso posterior exige una facultad propia de tránsito. Archelia puede devolver la materia trasladada.
+
+### D10. Archelia — Purga de Dominio
+
+**Tipo natural:** Luz / Mítico.  
+**Despertar:** NV90.  
+**Contraparte:** Umbrafen.
+
+Archelia y su Invocador pueden purgar activamente los siguientes Poderes de Dominio:
+
+- Tributo de Sangre de Manticorax: disolución de los pactos de sometimiento.
+- Velo de la Realidad de Naugrima: restitución de la percepción real.
+- Esporas de Devoción de Holómicor: extinción de las colonias implantadas.
+- Reino Usurpado de Gremorak: ruptura del dominio espacial sobrenatural.
+- Jaula Invisible de Tenguro: restitución de la libertad de tránsito.
+- Marionetas Vivientes de Omukade: restitución del control corporal.
+- Dominio de las Sombras de Umbrafen: retorno de la materia trasladada a su realidad de origen.
+
+La purga es una intervención voluntaria de proximidad. Archelia y su Invocador purgan los efectos de Dominio que afectan a las personas presentes dentro de un radio cuya extensión determina el autor según las circunstancias. La purga posee eficacia absoluta sobre los Dominios sujetos a ella, incluso durante la vigencia del Vínculo responsable. Su efecto recae sobre el fenómeno sobrenatural alcanzado y conserva los recuerdos y las consecuencias consumadas. La liberación de personas situadas en otros lugares exige llegar al ámbito de alcance correspondiente. Las aplicaciones sobre territorio, estructuras y materia trasladada siguen este principio de proximidad: cada purga elimina el Dominio en el área alcanzada y permite avanzar por sectores sucesivos. El control eliminado por la purga no se restablece al alejarse Archelia ni por subsistir el Vínculo responsable.
+
+Las esferas glaciales de Gelápagos y Vhalgrim conservan su integridad y su régimen exclusivo de liberación frente a la Purga de Dominio.
+
+#### D10.1. Resistencia y evasión de personas corrientes
+
+- **Proximidad:** la Purga de Dominio alcanza a las personas afectadas por un Dominio dentro de su radio. Los efectos situados fuera de ese alcance conservan su vigencia hasta una intervención que los alcance.
+- **Naturaleza de la intervención:** una persona corriente recibe la liberación de los Dominios sujetos a la purga cuando se encuentra dentro de su alcance. Las esferas glaciales conservan su régimen particular.
+
+### D11. Gelápagos y Vhalgrim — Esferas glaciales
+
+#### D11.1. Propiedades comunes
+
+Ambos Poderes de Dominio se despiertan al NV90 y se suman a las Capacidades del Vínculo de NV50 y NV60 y al despertar especial de Corazón Glacial.
+
+Cada Vínculo con Gelápagos o Vhalgrim da origen a una esfera glacial única e irrepetible, del tamaño aproximado de una bola de Navidad. Es un objeto físico, transportable e indestructible que contiene un espacio material real. El espacio interior posee una capacidad finita cuya extensión concreta determina el autor según las necesidades narrativas.
+
+El Invocador suele llevar consigo su esfera. Puede depositarla en otro lugar y conserva la facultad de enviar personas y objetos a su interior a distancia. El traslado a la esfera y la captura carcelaria constituyen actos distintos. La captura de seres vivos por Vhalgrim exige contacto con el objetivo, conforme a el apartado D11.4.
+
+#### D11.2. Acceso y visita
+
+El contacto físico con cualquiera de las dos esferas permite visitar su espacio interior. La esfera constituye por sí misma el acceso y la visita es independiente de la voluntad del Invocador.
+
+Los visitantes pueden recorrer el espacio interior. En la Cárcel de Hielo, la visita y la captura son situaciones distintas: el visitante conserva su movilidad y su libertad de visita mientras el Invocador reserva el confinamiento para los seres susceptibles a los que decide atrapar deliberadamente mediante contacto.
+
+El traslado remoto es una facultad propia del Invocador; el acceso por contacto está al alcance de quienes tienen la esfera físicamente a su disposición.
+
+#### D11.3. Gelápagos — Refugio de Cristal
+
+**Tipo natural:** Agua / Luz; afinidad glacial.  
+**Despertar:** NV90.  
+**Contraparte:** Vhalgrim.
+
+Gelápagos y su Invocador crean una realidad material habitable y protegida dentro de su esfera. Pueden introducir en ella personas, objetos y otros elementos materiales.
+
+Quienes permanecen en el refugio pueden vivir, moverse y relacionarse normalmente. El espacio mantiene unas condiciones ambientales confortables, protege a sus ocupantes de las amenazas exteriores y satisface sobrenaturalmente sus necesidades de subsistencia, incluidas la alimentación y la protección frente al frío. El envejecimiento sigue su curso natural y la materia conserva su comportamiento ordinario.
+
+Toda persona puede entrar y salir libremente del Refugio de Cristal, incluidos quienes hayan sido enviados a distancia por su Invocador. El refugio posee una naturaleza exclusivamente protectora y sus ocupantes conservan su libertad de tránsito. Permanece activo durante la vida de Gelápagos y su Invocador y la vigencia de su Vínculo, conforme a el apartado D11.5.
+
+##### Resistencia y evasión de personas corrientes
+
+- **Acceso y salida libres:** cualquier persona puede entrar mediante contacto con la esfera y abandonar el refugio por voluntad propia, incluso cuando haya sido trasladada a distancia por el Invocador.
+- **Naturaleza protectora:** todos los ocupantes conservan su movilidad, autonomía y libertad de tránsito.
+
+#### D11.4. Vhalgrim — Cárcel de Hielo
+
+**Tipo natural:** Agua / Oscuro; afinidad glacial.  
+**Despertar:** NV90.  
+**Contraparte:** Gelápagos.
+
+Vhalgrim y su Invocador crean una realidad material de confinamiento y preservación dentro de su esfera. La prisión se organiza en un número finito de celdas, fijado por el autor según las circunstancias narrativas. Cada persona o animal cautivo ocupa una celda. La captura de nuevos seres vivos con todas las celdas ocupadas exige liberar previamente a un cautivo. Los objetos pueden trasladarse a distancia dentro de los límites materiales de la esfera.
+
+La captura de un ser vivo exige que el Invocador lo elija conscientemente, establezca contacto físico con él y que el objetivo sea susceptible al Dominio. Un Invocador puede ser capturado en pleno uso de sus facultades, con independencia de su Vitalidad o del estado del combate. Las criaturas que hayan completado una Apoteosis poseen inmunidad propia a la captura. Sus Invocadores siguen siendo susceptibles, incluso cuando mantienen un Vínculo apoteósico. Esta regla particular prevalece sobre la protección apoteósica general.
+
+Cuando un Invocador es capturado, su cuerpo pasa a la Cárcel de Hielo y las criaturas que tenga materializadas permanecen en el mundo material. Sus Vínculos se conservan; el confinamiento restringe su ejercicio ordinario mediante una separación entre realidades semejante a la del Intermedio.
+
+La captura inmoviliza y congela al individuo dentro de la cárcel. Su cuerpo permanece intacto en el estado físico en el que fue encerrado, con el envejecimiento, el deterioro y las necesidades biológicas suspendidos. Los objetos atrapados permanecen igualmente inmóviles y se conservan intactos.
+
+Los cautivos conservan la consciencia durante todo su encierro. Perciben su situación y comprenden que están atrapados. La inmovilidad de su cuerpo les impide actuar y liberarse por sus propios medios. El transcurso del tiempo exterior sigue su curso habitual.
+
+Los visitantes mantienen la movilidad propia de la visita y pueden acceder al espacio donde se encuentran los cautivos. La captura constituye un acto deliberado y separado del acceso a la esfera.
+
+##### Resistencia y evasión de personas corrientes
+
+- **Visita libre:** tocar la esfera permite acceder como visitante y conservar la movilidad y la libertad de visita. La captura constituye un acto independiente.
+- **Prevención por distancia:** mantener la separación física respecto al Invocador impide que se cumpla la condición de contacto necesaria para la captura.
+- **Capacidad de la cárcel:** cuando todas las celdas están ocupadas, la captura de otro ser vivo exige liberar previamente a un cautivo.
+- **Liberación:** un cautivo recupera su libertad mediante la decisión de su carcelero, la muerte real del Invocador responsable, su Derrota total con Vhalgrim incluido y derrotado en la Preparación o la pérdida definitiva del Vínculo que sostiene la esfera. La visita permite llegar hasta el cautivo; el rescate forzoso se rige por el apartado D11.5.
+
+#### D11.5. Indestructibilidad y liberación
+
+Ambas esferas poseen una integridad absoluta frente a la intervención externa, incluida la facultad de su contraparte natural y la Purga de Dominio de Archelia. El Refugio de Cristal permite la salida voluntaria de cualquiera de sus ocupantes. Su apertura forzosa desde el exterior y el rescate forzoso de los cautivos de la Cárcel de Hielo exigen la muerte real del Invocador o su Derrota total con la criatura fuente incluida y derrotada en la Preparación, conforme a §38.12. La pérdida definitiva del Vínculo pone igualmente fin al mantenimiento del espacio.
+
+El Invocador de Vhalgrim puede liberar voluntariamente a sus cautivos y disponer así de las celdas correspondientes. El acceso de visitantes permite llegar hasta las personas encerradas; la liberación de un cautivo exige la intervención de su carcelero o el fin del confinamiento por las condiciones indicadas. La protección apoteósica propia de las criaturas actúa frente a la captura, mientras la susceptibilidad de los Invocadores se rige por el apartado D11.4.
+
+## 38.14. Catálogo de Poderes de Trascendencia
+
+### T1. Naturaleza y despertar
+
+Los Poderes de Trascendencia constituyen la segunda familia de facultades narrativas del grado NV90 de las Capacidades del Vínculo. Desarrollan la relación del Invocador con su cuerpo, la materia, la percepción y las realidades que puede alcanzar. Cada facultad expresa la naturaleza de su criatura y posee condiciones particulares de ejercicio.
+
+El despertar exige una criatura en su forma final, el Nivel de Vínculo 90 y Amplitud igual o superior a 250. El grado se suma a las facultades previas y su ejercicio es voluntario. Las aplicaciones narrativas siguen el régimen general de disponibilidad y espacios personales de §§38.12–38.13 y §38. Los perfiles y efectos reglados de combate conservan su definición vigente; las aplicaciones específicas de estas facultades en combate quedan sujetas a integración mecánica.
+
+Las reglas de inmunidad y ruptura del apartado D2 corresponden a los Poderes de Dominio. Las seis contrapartes míticas elementales conservan sus facultades de liberación frente a sus parejas naturales, con independencia del desarrollo de su Poder de Trascendencia.
+
+| Fuente | Tipo | Poder de Trascendencia |
+|---|---|---|
+| Riftari | Fuego | El Juicio de la Llama |
+| Undaria | Agua | Cuerpo sin Cauce |
+| Mairahda | Planta | Raíces del Legado |
+| Tamegona | Tierra | La Arcilla del Mundo |
+| Anemarca | Aire | Desprendimiento Espiritual |
+| Vajrakar | Rayo | Instante Infinito |
+| Parohim | Luz | El Sendero de los Reflejos |
+| Amra | Oscuro | El Abismo Interior |
+| Valdrakar | Fuego / Mítico | Tesoro del Vínculo |
+| Maraviel | Agua / Mítico | El Mar que Recuerda |
+| Vercosalvi | Planta / Mítico | Sello de Ámbar |
+| Numegor | Tierra / Mítico | Memoria de la Piedra |
+| Nimburai | Aire / Mítico | Espíritu Errante |
+| Nerakous | Rayo / Mítico | Corazón de la Tormenta |
+| Lernyra | Mítico | Nueve Encarnaciones |
+| Fényrax | Fuego / Aire | Renacimiento — segundo retorno |
+| Keraulí | Rayo / Mítico | Brújula Primordial |
+
+### T2. Riftari — El Juicio de la Llama
+
+**Fundamento:** El fuego que aprende dónde detenerse.  
+**Naturaleza:** selección precisa de la combustión.
+
+Durante su transformación, el Invocador determina voluntariamente qué seres vivos, objetos y materias consumen sus técnicas de Fuego y cuáles quedan preservados. La selección se extiende a las técnicas de Fuego de sus criaturas de Fuego. El Invocador puede discriminar objetivos y materiales dentro de una misma extensión alcanzada por sus llamas, incluso cuando se encuentran en contacto entre sí.
+
+La facultad permite utilizar el fuego con precisión extraordinaria: incendiar una parte concreta de una estructura, consumir una sustancia entre otras, atacar a determinados adversarios en presencia de aliados y preservar aquello que el Invocador desea proteger. La elección pertenece al Invocador y expresa el discernimiento adquirido en la Apoteosis de Riftari.
+
+### T3. Undaria — Cuerpo sin Cauce
+
+**Naturaleza:** existencia acuática distribuida.
+
+El Invocador integra voluntariamente su cuerpo y su consciencia en una masa de agua. Percibe sus alteraciones como sensaciones de su propio cuerpo, se desplaza a través de ella y recompone su forma humana en un punto de la masa acuática conectada.
+
+La continuidad física del agua determina el espacio por el que puede desplazarse. Su capacidad de percepción, extensión y desplazamiento depende de su dominio del Vínculo y de las circunstancias narrativas. La facultad permite la exploración, ocultación y supervivencia en entornos acuáticos.
+
+### T4. Mairahda — Raíces del Legado
+
+**Fundamento:** La paciencia.  
+**Naturaleza:** existencia arbórea consciente, longevidad y transmisión de la memoria.
+
+El Invocador y Mairahda se fusionan voluntariamente en una sola esencia y consciencia, y se enraízan en forma de árbol vivo. Su rostro permanece reconocible en el tronco. La transformación establece una forma de existencia duradera, cuya reversión queda fuera de las facultades del propio Invocador.
+
+En su forma arbórea conserva su identidad, su consciencia, su memoria y los conocimientos adquiridos a lo largo de su vida. Adquiere la longevidad propia de su naturaleza arbórea, con un ciclo vital finito que puede prolongarse durante décadas o siglos. Percibe su entorno a través de su cuerpo vegetal y puede atender a quienes acudan a visitarlo. Decide voluntariamente cuándo comunicarse con ellos, compartir sus recuerdos, transmitir sus enseñanzas u ofrecer consejo.
+
+Mairahda deja de existir como criatura vinculada separada y su consciencia se fusiona con la del Invocador. Los demás Vínculos que mantiene en el momento de la transformación conservan su vigencia. El árbol constituye la existencia conjunta de ambos y puede convocar a sus otras criaturas para los fines que estime oportunos. El ejercicio de la invocación se rige por las condiciones ordinarias aplicables a sus Vínculos. La muerte del árbol constituye la muerte del Invocador y extingue sus Vínculos conforme a las reglas ordinarias.
+
+La facultad permite preservar la existencia del Invocador y transmitir su experiencia a las generaciones futuras. El acto de enraizarse constituye una elección de vida que prolonga su relación con el mundo y con las criaturas vinculadas.
+
+### T5. Vajrakar — Instante Infinito
+
+**Naturaleza:** dilatación subjetiva del tiempo.
+
+El Invocador acelera extraordinariamente su actividad mental y experimenta intervalos breves del tiempo exterior como periodos subjetivos mucho más extensos. Durante ese intervalo puede examinar la información que percibe, reconstruir recuerdos, calcular trayectorias, valorar alternativas y elaborar decisiones complejas.
+
+El tiempo exterior conserva su ritmo y el organismo responde de acuerdo con sus capacidades físicas. La duración subjetiva depende del dominio del Invocador y de la situación narrativa. Constituye una profundización de Instante dilatado, la facultad de NV50.
+
+### T6. Parohim — El Sendero de los Reflejos
+
+**Naturaleza:** desplazamiento entre superficies reflectantes vinculadas.
+
+El Invocador establece una red personal de superficies reflectantes mediante contacto físico y elección consciente. Cualquier superficie capaz de reflejar puede constituir un espejo de la red, incluidos charcos, lagos y otras superficies de agua; no se exige un espejo fabricado. El portador puede entrar por una y salir por cualquiera de las demás, o trasladar a otros seres vivos (personas, invocadores o criaturas) entre los umbrales. No se concede transporte independiente de objetos inertes.
+
+Cada umbral corresponde a la posición actual del espejo que lo constituye. El desplazamiento de un espejo vinculado desplaza también su umbral. Esta propiedad permite llevar consigo un espejo de mano para regresar a un lugar donde haya dejado otro espejo vinculado o para alcanzar otros destinos de su red. El espejo de destino determina el punto de llegada, incluidos los lugares a los que haya sido transportado.
+
+La red posee una capacidad limitada cuya magnitud se establece narrativamente según el Invocador y las circunstancias.
+
+No se fija número de pasajeros, radio, duración ni vinculación remota. En Verdalrin, el traslado previsto de Adriano por el Parohim de un guardián utiliza dos superficies de su red, sin revelar cómo se vincularon. Raíces del Legado no concede por sí misma el Sendero.
+
+
+### T7. Amra — El Abismo Interior
+
+**Fundamento:** Cuando ya no queda ningún miedo detrás.  
+**Naturaleza:** percepción e intervención onírica.
+
+El Invocador entra conscientemente en el mundo de sus propios sueños y recorre los espacios construidos por su mente. Mediante un contacto voluntario previamente establecido, puede acompañar a otra persona dormida en su realidad onírica. Los recuerdos, deseos, temores y experiencias del soñador adquieren formas perceptibles con las que puede interactuar. Las escenas oníricas expresan el mundo interior y la percepción subjetiva del soñador.
+
+El Invocador puede configurar sueños recurrentes e introducirlos en el descanso de otras personas. Puede extender esa recurrencia a una población dentro del alcance narrativo de su poder, creando experiencias oníricas compartidas o repetidas. La facultad permite tanto la exploración íntima como la intervención colectiva a través del sueño.
+
+La configuración de sueños y el tránsito consciente por el mundo onírico constituyen aplicaciones de la misma facultad.
+
+### T8. Valdrakar — Tesoro del Vínculo
+
+**Fundamento:** El tesoro.  
+**Naturaleza:** almacenamiento compartido y protección y canalización sobrenaturales del tesoro.
+
+La Apoteosis de Dracendra exige la entrega voluntaria de un gran tesoro y su aceptación y custodia por el dragón. El grado NV50 de Valdrakar despierta Tesoro compartido: el Invocador y el dragón disponen de un espacio privado en el Intermedio integrado en su Vínculo, donde pueden depositar, custodiar, recuperar y materializar objetos. La capacidad aumenta progresivamente con la Profundidad del Vínculo, desde un espacio reducido hasta admitir objetos colosales. Se trata de una facultad narrativa que no ocupa espacios equipables. La integración metafísica de objetos propios de Dracendra se conserva según la regla general de Intermedio.
+
+Al despertar NV90, Tesoro del Vínculo permite a ambos conferir indestructibilidad a los objetos del tesoro compartido y despertar y canalizar las propiedades sobrenaturales inherentes a cualquiera de ellos. La facultad comprende el conjunto del tesoro, con independencia del número de objetos, y su potencial depende de las propiedades de los objetos reunidos. El almacenamiento corresponde a NV50; la indestructibilidad y la canalización sobrenatural corresponden a NV90.
+
+**Aplicación singular aprobada — Cristal del Tiempo (DEC-050):** las veinte piezas de savia áurea constituyen un único sello multipartito. La reunión de las veinte en el Tesoro compartido y la canalización por Adriano y Risco a NV90 de la propiedad inherente del conjunto son las condiciones de apertura de ese sello concreto y reconstitución del cristal. No se convierte en una facultad general para abrir cualquier sello de Vercosalvi, ni se concede acceso anticipado.
+
+### T9. Maraviel — El Mar que Recuerda
+
+**Fundamento:** Cerrar la ruta.  
+**Naturaleza:** transporte de una masa acuática cohesionada.
+
+El Invocador y Maraviel pueden delimitar una masa de agua y trasladarla como una unidad de navegación. Dentro de ella, el agua permanece tranquila mientras el conjunto se desplaza por el océano. La masa de agua constituye la propia embarcación y puede transportar pasajeros, objetos, embarcaciones y estructuras acordes con su extensión. La facultad admite navegación en superficie y sumersión del conjunto, conservando las condiciones de habitabilidad de sus ocupantes durante la navegación submarina.
+
+El rumbo se encuentra ligado a la ruta real recorrida y completada por Talassar y su Invocador durante la Apoteosis. La ruta adquirida mediante el Vínculo determina el itinerario por el que pueden transportar la masa de agua. El viaje transcurre mediante desplazamiento físico a lo largo de ese itinerario, con su geografía y sus distancias. El tamaño de la masa y las condiciones concretas de navegación dependen de la capacidad del Invocador, Maraviel y las circunstancias narrativas.
+
+La facultad sostiene el espacio interior de agua calmada de Morante y explica la importancia extraordinaria de sus Arcontes en la navegación colectiva. Las rutas de sus respectivos Vínculos condicionan las posibilidades de desplazamiento de la ciudad y la coordinación entre sus Arcontes. La navegación submarina amplía la exploración marítima de sus Invocadores.
+
+### T10. Vercosalvi — Sello de Ámbar
+
+**Fundamento:** La semilla y el regreso.  
+**Naturaleza:** sellado y custodia de materia y propiedades sobrenaturales.
+
+Vercosalvi y su Invocador pueden sellar materia y propiedades sobrenaturales dentro de piezas elaboradas con la savia áurea de la criatura. El sello preserva la integridad y la identidad de lo contenido, aísla sus propiedades y restringe su manifestación exterior mientras permanece vigente.
+
+La custodia puede establecerse en una pieza única o mediante varias piezas independientes que formen conjuntamente un mismo sello. Las condiciones de constitución, integridad y apertura del sello dependen de su naturaleza y de aquello que se custodia. El sello cosmogónico de las veinte monedas del Vercosalvi se abre conforme a la condición singular establecida en T8 (DEC-050); no supone que la facultad ordinaria de Vínculo se pueda ejecutar sin Invocador.
+
+La facultad expresa la preservación de la individualidad de aquello que se confía a Vercosalvi. Su capacidad de extinguir las colonias de Holómicor conserva su definición específica en los apartados D2 y D3.
+
+### T11. Numegor — Memoria de la Piedra
+
+**Naturaleza:** percepción de impresiones del pasado.
+
+El Invocador accede a las impresiones que los acontecimientos materiales han dejado en la tierra, las piedras y los objetos minerales. Mediante el contacto con el material, puede reconstruir fragmentos de imágenes, vibraciones y sucesos ocurridos en sus proximidades.
+
+La claridad de las impresiones depende de la conservación del material, la antigüedad de los acontecimientos y el dominio del Invocador. La facultad permite explorar vestigios históricos, reconstruir acontecimientos y descubrir información conservada en lugares y objetos antiguos. Las impresiones constituyen fragmentos cuya interpretación corresponde al Invocador.
+
+### T12. Nimburai — Espíritu Errante
+
+**Naturaleza:** proyección espiritual de la consciencia.
+
+Mediante la meditación, el Invocador separa voluntariamente su consciencia de su cuerpo y recorre el mundo como una presencia espiritual vinculada al aire. Su cuerpo permanece en reposo durante el viaje y su consciencia puede observar, escuchar, explorar lugares distantes y regresar voluntariamente a él.
+
+Las criaturas especialmente sensibles a la magia pueden percibir su presencia. El cuerpo original permanece físicamente expuesto en el lugar de meditación. El alcance del viaje y sus circunstancias dependen del dominio del Invocador y de las necesidades narrativas.
+
+### T13. Lernyra — Nueve Encarnaciones
+
+**Fundamento:** Por cada cabeza que cae, nacen dos.  
+**Naturaleza:** proyección de clones corporales controlados por una consciencia.
+
+Mientras permanece meditando, el Invocador puede crear y controlar simultáneamente hasta nueve clones físicos de sí mismo, además de su cuerpo original. Cada clon puede desplazarse, conversar y realizar actividades en lugares distintos bajo la dirección de la consciencia del Invocador. La multiplicidad corporal permite atender simultáneamente numerosos asuntos y adquirir información a través de las distintas presencias.
+
+La meditación del cuerpo original sostiene el control de los clones. El Invocador constituye el centro de consciencia de todas las encarnaciones y reúne las experiencias que obtiene por medio de ellas. La facultad se fundamenta en la coordinación de las nueve cabezas de Lernyra, que comparten una memoria y una voluntad común.
+
+
+### T14. Tamegona — La Arcilla del Mundo
+
+**Fundamento:** La piedra que encuentra el paso.  
+**Naturaleza:** comprensión y modelado de la materia mineral.
+
+El Invocador comprende intuitivamente la composición, densidad, resistencia e impurezas de los materiales afines a Tierra que toca. Bajo sus manos, la materia adquiere la maleabilidad de la arcilla y toma la forma que desea conferirle. Puede modelar piedra, minerales y metales, incluido el oro, con una precisión extraordinaria. Las piezas acabadas recuperan las propiedades físicas propias de sus materiales.
+
+La facultad permite tallar, unir y ajustar piezas, reparar fracturas y fabricar mecanismos complejos a partir de las materias primas correspondientes. La afinidad con Tierra delimita los materiales susceptibles de modelado. Su repertorio comprende una amplia variedad de materiales de interés artesanal e industrial; la compatibilidad concreta de otros materiales se determina por su naturaleza y las necesidades narrativas.
+
+El conocimiento técnico y el ingenio del Invocador determinan las formas y mecanismos que es capaz de concebir y construir. La facultad favorece el desarrollo de la artesanía, la arquitectura, la metalurgia y la ingeniería de precisión. Expresa la comprensión de la materia y la capacidad de trabajar con ella adquiridas durante la Apoteosis de Tamegona.
+
+### T15. Anemarca — Desprendimiento Espiritual
+
+**Fundamento:** Contra el viento.  
+**Naturaleza:** existencia corporal incorpórea.
+
+El Invocador puede desprenderse voluntariamente de su materialidad y adquirir una forma etérea que conserva su consciencia, su identidad y su apariencia. Durante este estado puede desplazarse por el mundo, atravesar materia sólida, manifestar su voz y elegir cuándo hacerse perceptible ante otras personas.
+
+La facultad transforma la existencia del propio cuerpo. El Invocador puede recuperar su materialidad en el lugar alcanzado. Su desplazamiento es corporal y continuo, realizado bajo una naturaleza incorpórea. El viaje espiritual de Nimburai (apartado T12), por su parte, proyecta la consciencia desde un cuerpo que permanece meditando.
+
+La duración y el alcance del desprendimiento dependen del dominio del Invocador y de las circunstancias narrativas.
+
+### T16. Nerakous — Corazón de la Tormenta
+
+**Fundamento:** Lo que une cielo y tierra.  
+**Naturaleza:** acumulación, almacenamiento y suministro de energía eléctrica.
+
+Nerakous y su Invocador pueden conferir a objetos elaborados con materiales compatibles la propiedad sobrenatural de almacenar energía eléctrica y liberarla de manera gradual, estable y controlada. Un cristal preparado mediante esta facultad puede actuar como núcleo energético recargable, capaz de alimentar mecanismos mediante la entrega de la energía que contiene.
+
+Los núcleos pueden cargarse mediante electricidad canalizada por Nerakous, incluidas las descargas de tormentas naturales. La energía almacenada queda disponible para alimentar instrumentos y máquinas construidos por artesanos e ingenieros. Su capacidad, ritmo de carga y suministro dependen del material, la preparación del núcleo y las circunstancias narrativas.
+
+La facultad establece una base energética para el desarrollo de tecnologías eléctricas en Somundar: iluminación, motores, transportes, mecanismos industriales, sistemas de comunicación y autómatas. Su funcionamiento práctico depende de la ingeniería de cada mecanismo. El modelado preciso de materiales mediante La Arcilla del Mundo de Tamegona ofrece una vía complementaria para la fabricación de sus componentes.
+
+La facultad expresa la conexión entre el cielo y la tierra, transformando la energía de las tormentas en un recurso utilizable en el mundo material.
+### T18. Fényrax — Renacimiento (segundo retorno)
+
+**Fundamento:** El renacer de las cenizas.  
+**Naturaleza:** ampliación del poder mayor Renacimiento.  
+**Despertar:** NV90.
+
+El despertar de NV60 concede al Invocador una resurrección. Al alcanzar NV90, su capacidad de Renacimiento se amplía a dos resurrecciones acumuladas durante su existencia. Si ha utilizado la primera antes de alcanzar NV90, dispone del segundo retorno tras despertar este grado. El nuevo grado conserva las condiciones particulares del Renacimiento: muerte real del Invocador, Fényrax en la Preparación en el momento de morir, retorno tres días después junto a la mayor parte de sus cenizas, conservación excepcional únicamente del Vínculo con Fényrax durante ese intervalo y restauración del cuerpo vivo con su edad biológica. La facultad mantiene su eficacia durante la Derrota o muerte de Fényrax.
+
+**Muerte real y ruptura de Vínculos.** Al morir el Invocador, todos sus Vínculos terminan inmediatamente salvo el de Fényrax cuando Renacimiento puede activarse. Las demás criaturas supervivientes quedan libres conforme al régimen ordinario de muerte y liberación, conservando su forma mientras permanezcan libres. Las criaturas muertas permanecen muertas. La ruptura es efectiva y definitiva respecto a esas relaciones: el retorno del Invocador no restaura ninguno de los Vínculos perdidos. Tras los tres días de Renacimiento, el único Vínculo conservado es el de Fényrax. Esta excepción es común a ambos retornos. La liberación de las otras criaturas proporciona indicios reales de la muerte del Invocador, aunque el conocimiento y las conclusiones de los testigos dependen de la escena.
+
+El Renacimiento constituye un nuevo comienzo: el Invocador conserva exclusivamente a Fényrax, y las consciencias de las demás criaturas dejan de estar presentes a través de sus Vínculos. Para recuperar una criatura anterior debe reencontrar al mismo individuo superviviente y establecer un Vínculo nuevo. La criatura vuelve a su forma primaria al vincularse; la Profundidad se construye nuevamente y debe repetir las Transfiguraciones y Apoteosis correspondientes. Se mantiene la excepción de activación con Fényrax derrotado o muerto.
+
+El segundo retorno constituye una extensión de la facultad anterior, con un máximo acumulado de dos resurrecciones. El estado de consumo de los retornos de cada personaje requiere evidencia o decisión de autor.
+
+
+### T19. Keraulí — Brújula Primordial
+
+**Fundamento:** condición preprimordial de Keraulí y Apoteosis Atravesar la tormenta.  
+**Naturaleza:** búsqueda y localización de los Primordiales.  
+**Despertar:** NV90.
+
+Keraulí posee la capacidad de encontrar a los Primordiales. Conoce la manera de hallarlos y, mediante la profundidad alcanzada por su Vínculo, puede guiar a su Invocador en su búsqueda. Esta facultad se fundamenta en la singular condición preprimordial de la criatura. Comprende los nueve Primordiales, incluida la búsqueda espacio-temporal de Chronoboros. No acredita que un Invocador conozca ya sus localizaciones ni que haya efectuado la búsqueda.
+
+
+## 38.15. Técnicas de los Primordiales
+
+Todas las técnicas utilizadas por cualquiera de los nueve Primordiales tienen Coste de Vínculo 0, tanto ordinarias como exclusivas. La excepción se aplica al usuario Primordial; los costes de las técnicas compartidas para los demás usuarios permanecen intactos. Son criaturas de existencia independiente, no vinculables. Véanse CANON-CREATURES y CANON-TECHNIQUES.
 
 FIN_FUENTE: CANON-MECHANICS
 
@@ -2850,8 +3529,8 @@ FIN_FUENTE: CANON-MECHANICS
 
 SOURCE_ID: CANON-TECHNIQUES
 REVISION_IMPORTACION: r1
-REVISION_ACTIVA: r17
-CAMBIOS_APLICADOS: DEC-001, DEC-006, DEC-010, DEC-014, DEC-015, DEC-016, DEC-017, DEC-018, DEC-019, DEC-020, DEC-021, DEC-022, DEC-023, DEC-024, DEC-025, DEC-026, DEC-027
+REVISION_ACTIVA: r25
+CAMBIOS_APLICADOS: DEC-001, DEC-006, DEC-010, DEC-014, DEC-015, DEC-016, DEC-017, DEC-018, DEC-019, DEC-020, DEC-021, DEC-022, DEC-023, DEC-024, DEC-025, DEC-026, DEC-027, DEC-030, DEC-031; DEC-046–050 según alcance
 NOMBRE_FISICO_OBSERVADO: compendio_de_tecnicas_somundar(2).md
 TIPO: Fuente normativa especializada
 AUTORIDAD: Efectos, parámetros y excepciones de técnicas; reglas generales bajo CANON-MECHANICS
@@ -2859,595 +3538,639 @@ ALCANCE: Repertorio completo del documento
 RELACION_DE_VERSION: Compendio revisión 3 aportado el 10/12/2026: se añaden las dos exclusivas de Chronoboros; se conserva el catálogo previo. Defensa Especial se normaliza a Defensa mágica; Prioridad +6 se conserva como valor particular, sin extender el sistema. ISS-013. Actualización 14/12/2026 (DEC-015): exclusivas 123–125, técnicas glaciales compartidas y Anular prioridad; revisión interna 4. DEC-016: Regla de inmunidad a Saturado; fichas y posiciones intactas. DEC-017: revisión interna 6, nuevas exclusivas 98–100 y renumeración de las anteriores 98–164 a 101–167; precisión descriptiva de Cataclismo glacial sin cambio de parámetros ni efectos. Actualización DEC-018: nuevas criaturas, contrapartes y dependencias según nuevas_criaturas.md; propuestas pendientes en ISS-016. DEC-019: renumeración y localizadores actualizados; sin cambios de parámetros. DEC-020: integración de Capacidades del Vínculo (revisión 18). DEC-021: cuatro espacios humanos, ausencia de tipo en las formas menores y referencia de Amplitud según dominio. DEC-022: progresión lineal, perfiles explícitos y repertorio de Amra. DEC-023: tres especializaciones completas obligatorias, cuatro perfiles confirmados y ocho pendientes (ISS-018). DEC-024: cierre de ISS-018; 18 perfiles NV70 definitivos. DEC-025: revisión de los poderes menores de Bramentor y Litófis. DEC-026: Catálogo básico NV50; Pulso eléctrico de Fulguilla; supresión de Choque eléctrico de Bramentor; Esquiva de Impulso de raíces. DEC-027: Zarza espinosa definitiva, Toque sanador de clase Estado y descripción de Impulso de raíces.
 NOMBRE_ACTUALIZACION_OBSERVADO: nuevas_criaturas.md
 
+CAMBIO_R18: DEC-030; integración de decisiones aprobadas de Poderes de dominio y trascendencia, r22 (21/12/2026). Los antecedentes históricos conservan su revisión original.
+
+CAMBIO_R19: DEC-031; actualización de las capacidades de Valdrakar y sus referencias (21/12/2026).
+
+CAMBIO_R20: DEC-037 y DEC-045: Regeneración micelial y Aliento de fuego.
+
+CAMBIO_R21: DEC-046–050 según alcance, localizadores regenerados.
+
+CAMBIO_R22: DEC-053, rebalanceo elemental y referencias de Preparación según alcance.
+
+CAMBIO_R23: DEC-055–058 según alcance, delta v2.1. Localizadores regenerados.
+
+CAMBIO_R24: DEC-059, Choque acorazado T2 y criterio de acceso T3. Localizadores regenerados.
+
 ### Navegación local de CANON-TECHNIQUES
 
-Índice de encabezados del cuerpo íntegro en **revisión activa r17**. Línea 1 = primera línea de contenido del cuerpo tras INICIO_FUENTE (sin las líneas en blanco iniciales). No son líneas del contenedor. Los encabezados sólo localizan; consultar el pasaje original.
+Índice de encabezados del cuerpo íntegro en **revisión activa r25**. Línea 1 = primera línea de contenido del cuerpo tras INICIO_FUENTE (sin las líneas en blanco iniciales). No son líneas del contenedor. Los encabezados sólo localizan; consultar el pasaje original.
 
-| Línea de la fuente r17 | Ruta / encabezado literal |
+| Línea de la fuente r25 | Ruta / encabezado literal |
 |---:|---|
-| 1 | Compendio de técnicas Somundar — revisión 16 |
-| 5 | Compendio de técnicas Somundar — revisión 16 > Terminología |
-| 20 | Compendio de técnicas Somundar — revisión 16 > Reglas de uso |
-| 38 | Compendio de técnicas Somundar — revisión 16 > Coste de Vínculo y equipamiento |
-| 48 | Compendio de técnicas Somundar — revisión 16 > Principio de refinamiento elemental |
-| 54 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas |
-| 59 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Arañazo |
-| 68 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Picoteo frenético |
-| 77 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Ráfaga de zarpazos |
-| 86 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Golpe tentáculo |
-| 95 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Mordisco |
-| 104 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Picotazo |
-| 113 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Puñetazo |
-| 122 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Coletazo |
-| 131 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Embestida |
-| 140 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Golpe de ala |
-| 149 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Golpe de aleta |
-| 158 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Patada |
-| 167 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Colmillazo |
-| 176 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Cornada |
-| 185 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Desgarrar |
-| 194 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Impacto de caparazón |
-| 203 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Latigazo |
-| 212 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Pisotón |
-| 221 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Zarpazo |
-| 230 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Gancho ascendente |
-| 239 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Mordisco de presa |
-| 248 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Taladrar |
-| 257 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Aleta cortante |
-| 266 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Descenso aéreo |
-| 275 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Patadón |
-| 284 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Puño preciso |
-| 293 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Embestida pesada |
-| 302 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Garra perforante |
-| 311 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Impacto acorazado |
-| 320 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Cornada poderosa |
-| 329 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Garra brutal |
-| 338 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Mordida brutal |
-| 347 | Compendio de técnicas Somundar — revisión 16 > Técnicas anatómicas > Pisotón aplastante |
-| 356 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales |
-| 362 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego |
-| 364 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego > Prender |
-| 373 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego > Llama |
-| 382 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego > Proyectil ígneo |
-| 391 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego > Proyectiles ígneos |
-| 400 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego > Llamarada |
-| 409 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego > Fauces en llamas |
-| 418 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego > Martillo magmático |
-| 427 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego > Paso de ceniza |
-| 436 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego > Bomba de magma |
-| 445 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego > Bola de fuego |
-| 454 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego > Incinerar |
-| 463 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego > Aliento de fuego |
-| 472 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego > Envite ardiente |
-| 481 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego > Conflagración |
-| 490 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Fuego > Aliento de dragón |
-| 499 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Agua |
-| 501 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Agua > Agua curativa |
-| 510 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Agua > Depurar |
-| 519 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Agua > Saturar |
-| 528 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Agua > Chorro |
-| 537 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Agua > Salva a presión |
-| 546 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Agua > Vapor abrasador |
-| 555 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Agua > Cola de agua |
-| 564 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Agua > Descarga de presión |
-| 573 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Agua > Gelifracción |
-| 582 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Agua > Cavitación |
-| 591 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Agua > Lanza de hielo |
-| 600 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Agua > Helar |
-| 609 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Agua > Impulso hidráulico |
-| 618 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta |
-| 620 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Presa de raíces |
-| 629 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Rebrotar |
-| 638 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Renovar |
-| 647 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Semilla acerada |
-| 656 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Lluvia de espinas |
-| 665 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Látigo de lianas |
-| 674 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Raíz de agarre |
-| 683 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Polen urticante |
-| 692 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Liana de retorno |
-| 701 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Maraña |
-| 710 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Drenar |
-| 719 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Fruto explosivo |
-| 728 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Martillo de raíces |
-| 737 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Lanza de espinas |
-| 746 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Tronco arrollador |
-| 755 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Planta > Florecer |
-| 764 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Tierra |
-| 766 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Tierra > Fractura |
-| 775 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Tierra > Esquirla de cuarzo |
-| 784 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Tierra > Salva de esquirlas |
-| 793 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Tierra > Embate de roca |
-| 802 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Tierra > Granalla mineral |
-| 811 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Tierra > Maza de basalto |
-| 820 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Tierra > Salto de arena |
-| 829 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Tierra > Jabalina de hierro |
-| 838 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Tierra > Bala de plata |
-| 847 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Tierra > Sacudida |
-| 856 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Tierra > Prensa tectónica |
-| 865 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Tierra > Avalancha |
-| 874 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Tierra > Terremoto |
-| 883 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Aire |
-| 885 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Aire > Desorientar |
-| 894 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Aire > Ráfaga |
-| 903 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Aire > Cortes de viento |
-| 912 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Aire > Onda sónica |
-| 921 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Aire > Corrientes cambiantes |
-| 930 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Aire > Turbulencia |
-| 939 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Aire > Hoja de viento |
-| 948 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Aire > Vendaval cortante |
-| 957 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Aire > Tornado |
-| 966 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Rayo |
-| 968 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Rayo > Calambre |
-| 977 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Rayo > Chispa |
-| 986 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Rayo > Cadena de chispas |
-| 995 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Rayo > Arco eléctrico |
-| 1004 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Rayo > Garra de tormenta |
-| 1013 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Rayo > Carga excesiva |
-| 1022 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Rayo > Salto de voltaje |
-| 1031 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Rayo > Relámpago |
-| 1040 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Rayo > Lanza de plasma |
-| 1049 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Rayo > Rayo |
-| 1058 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Luz |
-| 1060 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Luz > Corte espiritual |
-| 1069 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Luz > Purificar |
-| 1078 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Luz > Recomponer |
-| 1087 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Luz > Sacramento |
-| 1096 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Luz > Haz de luz |
-| 1105 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Luz > Salva radiante |
-| 1114 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Luz > Oleada sagrada |
-| 1123 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Luz > Envite radiante |
-| 1132 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Luz > Centelleo |
-| 1141 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Luz > Rayo purificador |
-| 1150 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Luz > Filo del alba |
-| 1159 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Luz > Orbe del alba |
-| 1168 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Luz > Lanza prismática |
-| 1177 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Luz > Columna sagrada |
-| 1186 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Oscuro |
-| 1188 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Oscuro > Corte de vínculo |
-| 1197 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Oscuro > Pacto de sangre |
-| 1206 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Oscuro > Saeta umbría |
-| 1215 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Oscuro > Absorber vida |
-| 1224 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Oscuro > Salva de saetas |
-| 1233 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Oscuro > Ectoplasma corrosivo |
-| 1242 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Oscuro > Desgarro maldito |
-| 1251 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Oscuro > Desvanecerse |
-| 1260 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Oscuro > Pisar la sombra |
-| 1269 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Oscuro > Drenar vida |
-| 1278 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Oscuro > Calavera maldita |
-| 1287 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Oscuro > Mal de ojo |
-| 1296 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Oscuro > Hueste espectral |
-| 1305 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Oscuro > Arremetida suicida |
-| 1314 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Mítico |
-| 1316 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Mítico > Proyectil arcano |
-| 1325 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Mítico > Pulso primordial |
-| 1334 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Mítico > Ruptura primordial |
-| 1343 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Mítico > Embate primordial |
-| 1352 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Mítico > Salva arcana |
-| 1361 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Mítico > Paso imposible |
-| 1370 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Mítico > Golpe soberano |
-| 1379 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Mítico > Impacto soberano |
-| 1388 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Mítico > Desborde mítico |
-| 1397 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Mítico > Fuerza titánica |
-| 1406 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Mítico > Fractura de esencia |
-| 1415 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Mítico > Retorno arcano |
-| 1424 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Mítico > Colisión primordial |
-| 1433 | Compendio de técnicas Somundar — revisión 16 > Técnicas elementales > Mítico > Ruptura absoluta |
-| 1442 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento |
-| 1446 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Aumentos de características |
-| 1448 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Aumentos de características > Ataque |
-| 1450 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Enfado |
-| 1459 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Afilar |
-| 1468 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Danza de combate |
-| 1477 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Danza de combate > Ataque mágico |
-| 1479 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Canalizar |
-| 1488 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Concentración intensa |
-| 1497 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Impulso mágico |
-| 1506 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Impulso mágico > Defensa |
-| 1508 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Endurecer |
-| 1517 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Fortificar |
-| 1526 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Postura firme |
-| 1535 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Postura firme > Defensa mágica |
-| 1537 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Resguardo |
-| 1546 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Mente firme |
-| 1555 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Mente firme > Velocidad |
-| 1557 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Acelerar |
-| 1566 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Aceleración |
-| 1575 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Reducciones de características |
-| 1577 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Reducciones de características > Ataque |
-| 1579 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Debilitar |
-| 1588 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Intimidar |
-| 1597 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Intimidar > Ataque mágico |
-| 1599 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Dispersar energía |
-| 1608 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Disrupción |
-| 1617 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Disrupción > Defensa |
-| 1619 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Romper guardia |
-| 1628 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Quebrar postura |
-| 1637 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Quebrar postura > Defensa mágica |
-| 1639 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Desconcentrar |
-| 1648 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Romper concentración |
-| 1657 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Romper concentración > Velocidad |
-| 1659 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Frenar |
-| 1668 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Desestabilizar |
-| 1677 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Control, protección y otras técnicas de Estado |
-| 1679 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Anular impulso |
-| 1688 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Anular prioridad |
-| 1699 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Barrera de fuerza |
-| 1710 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Consumir el vínculo |
-| 1719 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Estela |
-| 1730 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Velocidad invertida |
-| 1741 | Compendio de técnicas Somundar — revisión 16 > Técnicas sin elemento > Zona antimagia |
-| 1752 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales |
-| 1756 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 1. Brasal — Golpe candente |
-| 1765 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 2. Dracendra — Ariete dracónico |
-| 1774 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 3. Valdrakar — Fauces incandescentes |
-| 1783 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 4. Neril — Sentir la corriente |
-| 1792 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 5. Talassar — Chorro a reacción |
-| 1801 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 6. Maraviel — Marea inversa |
-| 1810 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 7. Velarc — Rocío de astas |
-| 1819 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 8. Varemar — Cornamenta viva |
-| 1828 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 9. Vercosalvi — Bosque andante |
-| 1837 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 10. Gorim — Puño de piedra |
-| 1846 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 11. Targor — Cuerpo monolítico |
-| 1855 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 12. Numegor — Desprendimiento |
-| 1864 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 13. Nimburu — Rebufo |
-| 1873 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 14. Nimbaro — Quiebro |
-| 1882 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 15. Nimburai — Nueve corrientes |
-| 1891 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 16. Zairu — Arranque |
-| 1900 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 17. Keraul — Arco serpentino |
-| 1909 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 18. Nerakous — Cielo conductor |
-| 1918 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 19. Nulem — Fogonazo |
-| 1927 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 20. Aureon — Guardia solar |
-| 1936 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 21. Archelia — Bajo mi amparo |
-| 1945 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 22. Umbrín — Rastro |
-| 1954 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 23. Noctargo — Caza de sombra |
-| 1963 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 24. Umbrafen — Caza espectral |
-| 1972 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 25. Broncian — Hollín ardiente |
-| 1981 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 26. Vetamur — Veta incandescente |
-| 1990 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 27. Bráscajo — Caparazón incandescente |
-| 1999 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 28. Cervolasto — Tenaza voltaica |
-| 2008 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 29. Cauzarzas — Espinas candentes |
-| 2017 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 30. Zarpiroza — Espinas de rebrote |
-| 2026 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 31. Florain — Lumbre ventral |
-| 2035 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 32. Solandra — Llama blanca |
-| 2044 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 33. Ascuil — Cola de brasa |
-| 2053 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 34. Aurascuil — Estela dorada |
-| 2062 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 35. Pantarin — Panzazo |
-| 2071 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 36. Darnalo — Salto sísmico |
-| 2080 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 37. Juncel — Impulso elástico |
-| 2089 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 38. Batrioma — Jardín dorsal |
-| 2098 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 39. Brumel — Campana de presión |
-| 2107 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 40. Belusamunda — Nube osmótica |
-| 2116 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 41. Linganui — Latigazo sinuoso |
-| 2125 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 42. Fulguilla — Abrazo voltaico |
-| 2134 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 43. Brotalí — Hocico de brotes |
-| 2143 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 44. Rizabal — Arado de raíces |
-| 2152 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 45. Camalín — Sesteo |
-| 2161 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 46. Camabara — Remanso |
-| 2170 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 47. Sonderir — Hoja trampa |
-| 2179 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 48. Nerponterre — Digestión |
-| 2188 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 49. Rolfel — Polen nutritivo |
-| 2197 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 50. Flarosol — Flor solar |
-| 2206 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 51. Estapel — Garra paralizante |
-| 2217 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 52. Raflegor — Mordisco radicular |
-| 2228 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 53. Zeropid — Rodar en placas |
-| 2237 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 54. Musgarma — Caparazón fértil |
-| 2246 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 55. Nipto — Socavar |
-| 2255 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 56. Palmatagma — Taladro al rojo |
-| 2264 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 57. Ofelito — Muda de pizarra |
-| 2273 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 58. Litófis — Muralla quebrada |
-| 2282 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 59. Zercual — Cristal opaco |
-| 2291 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 60. Luminax — Prisma de retorno |
-| 2300 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 61. Álverin — Rasante |
-| 2309 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 62. Torvalán — Estampido |
-| 2318 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 63. Lenipon — Polvillo de alas |
-| 2327 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 64. Verdálula — Siembra al vuelo |
-| 2336 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 65. Cirrín — Deshilado |
-| 2345 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 66. Zanolah — Instinto adoptado |
-| 2354 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 67. Curmin — Eco exacto |
-| 2363 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 68. Noctivelo — Silencio de alas |
-| 2372 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 69. Fulmus — Chisporroteo |
-| 2381 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 70. Centelox — Estela eléctrica |
-| 2390 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 71. Pardochis — Cornada estática |
-| 2399 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 72. Fulgurom — Cuerno mineral |
-| 2408 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 73. Zulpin — Pulso intermitente |
-| 2417 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 74. Valdoroi — Arco blanco |
-| 2426 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 75. Noxilo — Reflejo galvánico |
-| 2435 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 76. Bramentor — Apagón |
-| 2444 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 77. Lucilo — Salto de luz |
-| 2453 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 78. Heliacris — Rebote solar |
-| 2462 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 79. Irisela — Escamas prismáticas |
-| 2471 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 80. Halaria — Cinta de luz |
-| 2480 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 81. Pelnir — Señal de banco |
-| 2489 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 82. Zularem — Faro profundo |
-| 2498 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 83. Vitrel — Escama espejo |
-| 2507 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 84. Talifano — Bóveda cristalina |
-| 2516 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 85. Bural — Cabeza baja |
-| 2525 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 86. Leucauro — Carga cegadora |
-| 2534 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 87. Murrín — Mordida baja |
-| 2543 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 88. Palutra — Arrastre de corriente |
-| 2552 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 89. Velín — Borrar el contorno |
-| 2561 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 90. Lacumbra — Jirón cortante |
-| 2570 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 91. Calánima — Mueca |
-| 2579 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 92. Calignis — Boca del brasero |
-| 2588 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 93. Kairil — Puño de marea |
-| 2597 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 94. Kairomar — Estallido térmico |
-| 2606 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 95. Kairathor — Doble ruptura |
-| 2615 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 96. Lurigan — Disparo gular |
-| 2624 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 97. Pelaskos — Cañón gular |
-| 2633 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 98. Pelagón — Bombardeo hidráulico |
-| 2642 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 99. Dalgoni — Prenderse |
-| 2651 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 100. Copolusa — Polen anestésico |
-| 2660 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 101. Velaflora — Dispersión |
-| 2669 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 102. Nairen — Patada rasante |
-| 2678 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 103. Valeduno — Quiebro aéreo |
-| 2687 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 104. Brelatadire — Salto balístico |
-| 2696 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 105. Melín — Encajar |
-| 2705 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 106. Barramel — Carga excavadora |
-| 2714 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 107. Megalés — No ceder |
-| 2723 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 108. Eosmis — Compresión |
-| 2732 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 109. Brumarina — Lluvia propia |
-| 2741 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 110. Tempestral — Tormenta encarnada |
-| 2750 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 111. Fulgocerno — Embestida de chispa |
-| 2759 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 112. Voltacerno — Cuerno al rojo |
-| 2768 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 113. Brontocerno — Carga de tormenta |
-| 2777 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 114. Anjí — Electroestimulación |
-| 2788 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 115. Raján — Placaje eléctrico |
-| 2799 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 116. Bajrang — Martillazo en picado |
-| 2814 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 117. Cornelín — Cuerno sereno |
-| 2823 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 118. Unisylva — Savia luminosa |
-| 2832 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 119. Silvakeros — Lanza vital |
-| 2841 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 120. Néspira — Seda umbría |
-| 2850 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 121. Deinarach — Trama quebradiza |
-| 2859 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 122. Aracnoir — Telaraña de ruina |
-| 2868 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 123. Prunel — Brasa desprendida |
-| 2877 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 124. Ignar — Fuego guiado |
-| 2886 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 125. Riftari — Punto blanco |
-| 2895 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 126. Gútula — Ceder |
-| 2904 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 127. Náyara — Licuar |
-| 2913 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 128. Undaria — Forma de ola |
-| 2922 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 129. Talíade — Arraigo |
-| 2931 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 130. Dariad — Aguardar |
-| 2940 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 131. Mairahda — Momento justo |
-| 2949 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 132. Artelar — Aletazo de pala |
-| 2958 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 133. Litharra — Cuchillas cruzadas |
-| 2967 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 134. Tamegona — Marea mineral |
-| 2976 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 135. Filsin — Sin inercia |
-| 2985 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 136. Foceri — Retorno |
-| 2994 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 137. Anemarca — Cizalla |
-| 3003 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 138. Cistra — Salto estático |
-| 3012 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 139. Raigral — Púas cargadas |
-| 3021 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 140. Vajrakar — Asalto del rayo |
-| 3030 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 141. Aelio — Corona de motas |
-| 3039 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 142. Lefaries — Velo luminoso |
-| 3048 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 143. Parohim — Revelar |
-| 3057 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 144. Sargot — Aprovechar hueco |
-| 3066 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 145. Sedopan — Tu miedo |
-| 3075 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 146. Amra — Forma del miedo |
-| 3084 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 147. Pirarín — Pluma ígnea |
-| 3093 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 148. Faresban — Lágrimas de fénix |
-| 3102 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 149. Fényrax — Canto final |
-| 3111 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 150. Murlín — Pulso abisal |
-| 3120 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 151. Abisalia — Acecho |
-| 3129 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 152. Naugrima — Pavor abisal |
-| 3138 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 153. Gelarín — Salva cristalina |
-| 3147 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 154. Gelarion — Bóveda cristalina |
-| 3173 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 155. Gelápagos — Cataclismo glacial |
-| 3192 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 156. Vhal — Tentáculos umbríos |
-| 3203 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 157. Vhalok — Látigo de hielo |
-| 3214 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 158. Vhalgrim — Prisión de hielo |
-| 3227 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 159. Karún — Remolino de plumas |
-| 3238 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 160. Karasén — Salva de plumas |
-| 3249 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 161. Tenguro — Ciclón envolvente |
-| 3260 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 162. Mukiri — Atracción magnética |
-| 3271 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 163. Mukarón — Cañón de inducción |
-| 3282 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 164. Omukade — Pulso magnético |
-| 3295 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 165. Grotín — Mano larga |
-| 3304 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 166. Corvexan — Blindaje de despojos |
-| 3313 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 167. Gremorak — Saqueo |
-| 3322 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 168. Mícora — Infección |
-| 3331 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 169. Somícor — Regeneración micelial |
-| 3340 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 170. Holómicor — Horda |
-| 3349 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 171. Nilloh — Salto de hollín |
-| 3358 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 172. Cinthera — Asalto ahumado |
-| 3367 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 173. Manticorax — Aguijón drenante |
-| 3378 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 174. Telnice — Chispa fugaz |
-| 3387 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 175. Astrapí — Cruce relámpago |
-| 3396 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 176. Keraulí — Línea de relámpago |
-| 3405 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 177. Nirdih — Tres mordiscos |
-| 3414 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 178. Karydha — Regenerar cabezas |
-| 3423 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 179. Lernyra — Cerco de nueve |
-| 3432 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 180. Photerion |
-| 3434 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 180. Photerion > Revelación absoluta |
-| 3443 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 180. Photerion > Mediodía |
-| 3452 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 181. Skoterion |
-| 3454 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 181. Skoterion > Negación |
-| 3463 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 181. Skoterion > Colapso |
-| 3472 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 182. Chronoboros |
-| 3474 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 182. Chronoboros > Cristal del Tiempo |
-| 3483 | Compendio de técnicas Somundar — revisión 16 > Técnicas especiales > 182. Chronoboros > Devorar el tiempo |
-| 3494 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo |
-| 3498 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > Reglas del repertorio y palabras clave |
-| 3524 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) |
-| 3530 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Toque de fuego |
-| 3538 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Toque sanador |
-| 3546 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Zarza espinosa |
-| 3554 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Puño de piedra |
-| 3562 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Cuchilla de aire |
-| 3570 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Toque eléctrico |
-| 3578 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Saeta de luz |
-| 3586 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Saeta oscura |
-| 3594 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Proyectil arcano |
-| 3602 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Toque helador |
-| 3610 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 |
-| 3612 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Arco de descarga |
-| 3620 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Esfera luminosa |
-| 3628 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Manto de niebla |
-| 3636 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Pulso eléctrico |
-| 3644 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Piel de roca |
-| 3652 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Estampido sónico |
-| 3660 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Sutura vegetal |
-| 3668 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Velo de invisibilidad |
-| 3676 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Sobreaceleración |
-| 3684 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Pulso magnético |
-| 3692 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Cepo de raíces |
-| 3700 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Perfume hipnótico |
-| 3710 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Savia solar |
-| 3720 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Haz luminoso |
-| 3728 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Escudo prismático |
-| 3736 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Velo de silencio |
-| 3744 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Garras paralizantes |
-| 3754 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Reflejo ilusorio |
-| 3762 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Destello |
-| 3770 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Onda ígnea |
-| 3778 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Espejismo sensorial |
-| 3786 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Presión descendente |
-| 3794 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Descarga de tormenta |
-| 3802 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Absorción cinética |
-| 3810 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Presa flotante |
-| 3818 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Luz restauradora |
-| 3826 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Trampa de barro |
-| 3834 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Suelo quebradizo |
-| 3842 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Esquirlas de hielo |
-| 3850 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Cañón de agua |
-| 3858 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Telaraña |
-| 3866 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Impulso muscular |
-| 3874 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Lanza glacial |
-| 3882 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Propulsión ígnea |
-| 3890 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Agua sanadora |
-| 3898 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Paso aéreo |
-| 3906 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Instante dilatado |
-| 3914 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Paso Umbrío |
-| 3922 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Vigor dracónico |
-| 3930 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Rayo dirigido |
-| 3938 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Rugido de valor |
-| 3946 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Regeneración reptiliana |
-| 3954 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Impulso eléctrico |
-| 3962 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Prisión de espinas |
-| 3970 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Zarpazo excavador |
-| 3980 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Tensión muscular |
-| 3988 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 |
-| 3990 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Manto de borrasca |
-| 3998 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Rayo de plasma |
-| 4008 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Drenaje micelial |
-| 4018 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Polen parasitario |
-| 4028 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Corriente protectora |
-| 4036 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Raíz guardiana |
-| 4044 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Muralla mineral |
-| 4052 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Suspensión aérea |
-| 4060 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Pararrayos |
-| 4068 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Barrera luminosa |
-| 4076 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Aullido de la noche |
-| 4084 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Invocar lluvia |
-| 4092 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Hilos cortantes |
-| 4100 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Puño de cavitación |
-| 4110 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Puñetazo eléctrico |
-| 4120 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Zarpazo de fuego |
-| 4130 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Cúpula de hielo |
-| 4140 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Prisión glacial |
-| 4150 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Plumas cortantes |
-| 4160 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Descarga eléctrica |
-| 4170 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Rayo de Brontocerno |
-| 4180 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Aguijón drenante |
-| 4190 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 |
-| 4192 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Impulso de fuego |
-| 4202 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Lanza de fuego |
-| 4212 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Manto de llamas |
-| 4222 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Látigo de agua |
-| 4232 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Reflujo |
-| 4242 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Corriente envolvente |
-| 4252 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Deslizamiento terrestre |
-| 4262 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Coraza mineral |
-| 4272 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Salva de roca |
-| 4282 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Cuchilla de viento |
-| 4292 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Quiebro de viento |
-| 4302 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Viento a favor |
-| 4312 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Respuesta nerviosa |
-| 4322 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Percepción acelerada |
-| 4332 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Arco conductor |
-| 4342 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Impulso de raíces |
-| 4352 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Corteza reforzada |
-| 4362 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Bosque de espinas |
-| 4372 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Teletransporte |
-| 4382 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Pilar de luz |
-| 4392 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Luz interior |
-| 4402 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Bala del vacío |
-| 4412 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Manto de oscuridad |
-| 4422 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Salto del vacío |
-| 4432 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Aliento ígneo |
-| 4442 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Garra incandescente |
-| 4452 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Escamas de dragón |
-| 4462 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Marea creciente |
-| 4472 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Lanza de profundidad |
-| 4482 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Corriente reparadora |
-| 4492 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Corteza protectora |
-| 4502 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Abrazo del bosque |
-| 4512 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Arboleda reparadora |
-| 4522 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Puño de obsidiana |
-| 4532 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Bastión mineral |
-| 4542 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Fractura terrestre |
-| 4552 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Vendaval de nueve colas |
-| 4562 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Salto de las nubes |
-| 4572 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Corte del horizonte |
-| 4582 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Rayo de tormenta |
-| 4592 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Lluvia de rayos |
-| 4602 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Nube de tormenta |
-| 4612 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Rugido del alba |
-| 4622 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Santuario luminoso |
-| 4632 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Garra luminosa |
-| 4642 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Emboscada sombría |
-| 4652 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Fauces de la noche |
-| 4662 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Manto de penumbra |
-| 4672 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Triple mordida |
-| 4682 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Renovación de la hidra |
-| 4692 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Guardia de tres cabezas |
-| 4702 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Embestida relámpago |
-| 4712 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Lluvia de centellas |
-| 4722 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Vuelo relámpago |
-| 4732 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) |
-| 4736 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Fuego) |
-| 4742 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Agua) |
-| 4748 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Tierra) |
-| 4754 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Aire) |
-| 4760 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Rayo) |
-| 4766 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Planta) |
-| 4772 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Luz) |
-| 4778 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Oscuridad) |
-| 4784 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) |
-| 4788 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Garras de topo |
-| 4802 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Flor hipnótica |
-| 4816 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma solar |
-| 4830 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Garras paralizantes (transformación) |
-| 4844 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma de rinoceronte |
-| 4858 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma micelial |
-| 4872 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Caparazón de hielo |
-| 4886 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Pinzas de mantis |
-| 4900 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma de gorila |
-| 4914 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Rostro tentacular |
-| 4928 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Alas de cuervo |
-| 4942 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma de ciempiés |
-| 4956 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma de manticora |
-| 4970 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación del fuego |
-| 4984 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación del agua |
-| 4998 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación terrestre |
-| 5012 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación del aire |
-| 5026 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación del rayo |
-| 5040 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación vegetal |
-| 5054 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación de la luz |
-| 5068 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación de la oscuridad |
-| 5082 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión dracónica |
-| 5096 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión marina |
-| 5110 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión del bosque |
-| 5124 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión mineral |
-| 5138 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión de las nueve colas |
-| 5152 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión de la tormenta |
-| 5166 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión leonina |
-| 5180 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión de las sombras |
-| 5194 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión de la hidra |
-| 5208 | Compendio de técnicas Somundar — revisión 16 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión del relámpago |
+| 1 | Compendio de técnicas Somundar — revisión 25 |
+| 5 | Compendio de técnicas Somundar — revisión 25 > Terminología |
+| 20 | Compendio de técnicas Somundar — revisión 25 > Reglas de uso |
+| 38 | Compendio de técnicas Somundar — revisión 25 > Coste de Vínculo y equipamiento |
+| 50 | Compendio de técnicas Somundar — revisión 25 > Principio de refinamiento elemental |
+| 56 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas |
+| 60 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Arañazo |
+| 69 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Picoteo frenético |
+| 78 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Ráfaga de zarpazos |
+| 87 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Golpe tentáculo |
+| 96 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Mordisco |
+| 105 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Picotazo |
+| 114 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Puñetazo |
+| 123 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Coletazo |
+| 132 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Embestida |
+| 141 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Golpe de ala |
+| 150 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Golpe de aleta |
+| 159 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Patada |
+| 168 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Colmillazo |
+| 177 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Cornada |
+| 186 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Impacto de caparazón |
+| 195 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Latigazo |
+| 204 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Pisotón |
+| 213 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Zarpazo |
+| 222 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Puño preciso |
+| 231 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Desgarrar |
+| 240 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Gancho ascendente |
+| 249 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Mordisco de presa |
+| 258 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Taladrar |
+| 267 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Aleta cortante |
+| 276 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Descenso aéreo |
+| 285 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Patadón |
+| 294 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Barrido de cola |
+| 303 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Garra hendiente |
+| 312 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Mordisco profundo |
+| 321 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Puño cruzado |
+| 330 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Golpe circular |
+| 339 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Barrido de ala |
+| 348 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Arrollar |
+| 357 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Barrido de cornamenta |
+| 366 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Doble impacto |
+| 375 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Azote tentacular |
+| 384 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Choque acorazado |
+| 393 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Embestida pesada |
+| 402 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Garra perforante |
+| 411 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Impacto acorazado |
+| 420 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Cornada poderosa |
+| 429 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Garra brutal |
+| 438 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Mordida brutal |
+| 447 | Compendio de técnicas Somundar — revisión 25 > Técnicas anatómicas > Pisotón aplastante |
+| 456 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales |
+| 464 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Fuego |
+| 466 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Fuego > Prender |
+| 475 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Fuego > Llama |
+| 484 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Fuego > Proyectil ígneo |
+| 493 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Fuego > Proyectiles ígneos |
+| 502 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Fuego > Llamarada |
+| 511 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Fuego > Fauces en llamas |
+| 520 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Fuego > Martillo magmático |
+| 529 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Fuego > Paso de ceniza |
+| 538 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Fuego > Bomba de magma |
+| 547 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Fuego > Bola de fuego |
+| 556 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Fuego > Incinerar |
+| 565 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Fuego > Aliento de fuego |
+| 574 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Fuego > Envite ardiente |
+| 583 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Fuego > Conflagración |
+| 594 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Agua |
+| 596 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Agua > Agua curativa |
+| 605 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Agua > Depurar |
+| 614 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Agua > Saturar |
+| 623 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Agua > Empapar |
+| 632 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Agua > Chorro |
+| 641 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Agua > Salva a presión |
+| 650 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Agua > Vapor abrasador |
+| 659 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Agua > Cola de agua |
+| 668 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Agua > Descarga de presión |
+| 677 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Agua > Gelifracción |
+| 686 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Agua > Cavitación |
+| 695 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Agua > Lanza de hielo |
+| 704 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Agua > Helar |
+| 713 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Agua > Impulso hidráulico |
+| 722 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Planta |
+| 724 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Planta > Presa de raíces |
+| 733 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Planta > Rebrotar |
+| 742 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Planta > Renovar |
+| 751 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Planta > Púa |
+| 760 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Planta > Semilla acerada |
+| 769 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Planta > Lluvia de espinas |
+| 778 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Planta > Látigo de lianas |
+| 787 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Planta > Raíz de agarre |
+| 796 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Planta > Polen urticante |
+| 805 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Planta > Liana de retorno |
+| 814 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Planta > Maraña |
+| 823 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Planta > Drenar |
+| 832 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Planta > Fruto explosivo |
+| 841 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Planta > Martillo de raíces |
+| 850 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Planta > Lanza de espinas |
+| 859 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Planta > Tronco arrollador |
+| 868 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Planta > Florecer |
+| 877 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Tierra |
+| 879 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Tierra > Fractura |
+| 888 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Tierra > Pedrada |
+| 897 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Tierra > Esquirla de cuarzo |
+| 906 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Tierra > Salva de esquirlas |
+| 915 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Tierra > Embate de roca |
+| 924 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Tierra > Granalla mineral |
+| 933 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Tierra > Maza de basalto |
+| 942 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Tierra > Salto de arena |
+| 951 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Tierra > Jabalina de hierro |
+| 960 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Tierra > Bala de plata |
+| 969 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Tierra > Sacudida |
+| 978 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Tierra > Prensa tectónica |
+| 987 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Tierra > Avalancha |
+| 996 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Tierra > Terremoto |
+| 1005 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Aire |
+| 1007 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Aire > Desorientar |
+| 1016 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Aire > Corte Viento |
+| 1025 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Aire > Ráfaga |
+| 1034 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Aire > Cortes de viento |
+| 1043 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Aire > Onda sónica |
+| 1052 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Aire > Corrientes cambiantes |
+| 1061 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Aire > Turbulencia |
+| 1070 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Aire > Hoja de viento |
+| 1079 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Aire > Vendaval cortante |
+| 1088 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Aire > Tornado |
+| 1097 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Rayo |
+| 1099 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Rayo > Calambre |
+| 1108 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Rayo > Estática |
+| 1117 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Rayo > Chispa |
+| 1126 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Rayo > Cadena de chispas |
+| 1135 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Rayo > Arco eléctrico |
+| 1144 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Rayo > Garra de tormenta |
+| 1153 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Rayo > Carga excesiva |
+| 1162 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Rayo > Salto de voltaje |
+| 1171 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Rayo > Relámpago |
+| 1180 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Rayo > Lanza de plasma |
+| 1189 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Rayo > Rayo |
+| 1198 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Luz |
+| 1200 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Luz > Corte espiritual |
+| 1209 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Luz > Purificar |
+| 1218 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Luz > Recomponer |
+| 1227 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Luz > Sacramento |
+| 1236 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Luz > Resplandor |
+| 1245 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Luz > Haz de luz |
+| 1254 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Luz > Salva radiante |
+| 1263 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Luz > Oleada sagrada |
+| 1272 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Luz > Envite radiante |
+| 1281 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Luz > Centelleo |
+| 1290 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Luz > Rayo purificador |
+| 1299 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Luz > Filo del alba |
+| 1308 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Luz > Orbe del alba |
+| 1317 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Luz > Lanza prismática |
+| 1326 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Luz > Columna sagrada |
+| 1335 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Oscuro |
+| 1337 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Oscuro > Corte de vínculo |
+| 1346 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Oscuro > Pacto de sangre |
+| 1355 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Oscuro > Tinieblas |
+| 1364 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Oscuro > Saeta umbría |
+| 1373 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Oscuro > Absorber vida |
+| 1382 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Oscuro > Salva de saetas |
+| 1391 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Oscuro > Ectoplasma corrosivo |
+| 1400 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Oscuro > Desgarro maldito |
+| 1409 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Oscuro > Desvanecerse |
+| 1418 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Oscuro > Pisar la sombra |
+| 1427 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Oscuro > Drenar vida |
+| 1436 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Oscuro > Calavera maldita |
+| 1445 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Oscuro > Mal de ojo |
+| 1454 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Oscuro > Hueste espectral |
+| 1463 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Oscuro > Arremetida suicida |
+| 1472 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Mítico |
+| 1474 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Mítico > Bala arcana |
+| 1483 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Mítico > Proyectil arcano |
+| 1492 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Mítico > Pulso primordial |
+| 1501 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Mítico > Ruptura primordial |
+| 1510 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Mítico > Embate primordial |
+| 1519 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Mítico > Salva arcana |
+| 1528 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Mítico > Paso imposible |
+| 1537 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Mítico > Golpe soberano |
+| 1546 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Mítico > Impacto soberano |
+| 1555 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Mítico > Desborde mítico |
+| 1564 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Mítico > Fuerza titánica |
+| 1573 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Mítico > Fractura de esencia |
+| 1582 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Mítico > Retorno arcano |
+| 1591 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Mítico > Colisión primordial |
+| 1600 | Compendio de técnicas Somundar — revisión 25 > Técnicas elementales > Mítico > Ruptura absoluta |
+| 1609 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento |
+| 1613 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Aumentos de características |
+| 1615 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Aumentos de características > Ataque |
+| 1617 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Enfado |
+| 1626 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Afilar |
+| 1635 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Danza de combate |
+| 1644 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Danza de combate > Ataque mágico |
+| 1646 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Canalizar |
+| 1655 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Concentración intensa |
+| 1664 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Impulso mágico |
+| 1673 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Impulso mágico > Defensa |
+| 1675 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Endurecer |
+| 1684 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Fortificar |
+| 1693 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Postura firme |
+| 1702 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Postura firme > Defensa mágica |
+| 1704 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Resguardo |
+| 1713 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Mente firme |
+| 1722 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Mente firme > Velocidad |
+| 1724 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Acelerar |
+| 1733 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Aceleración |
+| 1742 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Reducciones de características |
+| 1744 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Reducciones de características > Ataque |
+| 1746 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Debilitar |
+| 1755 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Intimidar |
+| 1764 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Intimidar > Ataque mágico |
+| 1766 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Dispersar energía |
+| 1775 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Disrupción |
+| 1784 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Disrupción > Defensa |
+| 1786 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Romper guardia |
+| 1795 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Quebrar postura |
+| 1804 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Quebrar postura > Defensa mágica |
+| 1806 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Desconcentrar |
+| 1815 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Romper concentración |
+| 1824 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Romper concentración > Velocidad |
+| 1826 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Frenar |
+| 1835 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Desestabilizar |
+| 1844 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Control, protección y otras técnicas de Estado |
+| 1846 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Anular impulso |
+| 1855 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Anular prioridad |
+| 1866 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Barrera de fuerza |
+| 1877 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Consumir el vínculo |
+| 1886 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Estela |
+| 1897 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Velocidad invertida |
+| 1908 | Compendio de técnicas Somundar — revisión 25 > Técnicas sin elemento > Zona antimagia |
+| 1919 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales |
+| 1923 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 1. Brasal — Golpe candente |
+| 1932 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 2. Dracendra — Ariete dracónico |
+| 1941 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 3. Valdrakar — Fauces incandescentes |
+| 1950 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 4. Neril — Sentir la corriente |
+| 1959 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 5. Talassar — Chorro a reacción |
+| 1968 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 6. Maraviel — Marea inversa |
+| 1977 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 7. Velarc — Rocío de astas |
+| 1986 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 8. Varemar — Cornamenta viva |
+| 1995 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 9. Vercosalvi — Bosque andante |
+| 2004 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 10. Gorim — Puño de piedra |
+| 2013 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 11. Targor — Cuerpo monolítico |
+| 2022 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 12. Numegor — Desprendimiento |
+| 2031 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 13. Nimburu — Rebufo |
+| 2040 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 14. Nimbaro — Quiebro |
+| 2049 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 15. Nimburai — Nueve corrientes |
+| 2058 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 16. Zairu — Arranque |
+| 2067 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 17. Keraul — Arco serpentino |
+| 2076 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 18. Nerakous — Cielo conductor |
+| 2085 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 19. Nulem — Fogonazo |
+| 2094 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 20. Aureon — Guardia solar |
+| 2103 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 21. Archelia — Bajo mi amparo |
+| 2112 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 22. Umbrín — Rastro |
+| 2121 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 23. Noctargo — Caza de sombra |
+| 2130 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 24. Umbrafen — Caza espectral |
+| 2139 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 25. Broncian — Hollín ardiente |
+| 2148 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 26. Vetamur — Veta incandescente |
+| 2157 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 27. Bráscajo — Caparazón incandescente |
+| 2166 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 28. Cervolasto — Tenaza voltaica |
+| 2175 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 29. Cauzarzas — Espinas candentes |
+| 2184 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 30. Zarpiroza — Espinas de rebrote |
+| 2193 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 31. Florain — Lumbre ventral |
+| 2202 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 32. Solandra — Llama blanca |
+| 2211 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 33. Ascuil — Cola de brasa |
+| 2220 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 34. Aurascuil — Estela dorada |
+| 2229 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 35. Pantarin — Panzazo |
+| 2238 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 36. Darnalo — Salto sísmico |
+| 2247 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 37. Juncel — Impulso elástico |
+| 2256 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 38. Batrioma — Jardín dorsal |
+| 2265 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 39. Brumel — Campana de presión |
+| 2274 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 40. Belusamunda — Nube osmótica |
+| 2283 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 41. Linganui — Latigazo sinuoso |
+| 2292 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 42. Fulguilla — Abrazo voltaico |
+| 2301 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 43. Brotalí — Hocico de brotes |
+| 2310 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 44. Rizabal — Arado de raíces |
+| 2319 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 45. Camalín — Sesteo |
+| 2328 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 46. Camabara — Remanso |
+| 2337 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 47. Sonderir — Hoja trampa |
+| 2346 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 48. Nerponterre — Digestión |
+| 2355 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 49. Rolfel — Polen nutritivo |
+| 2364 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 50. Flarosol — Flor solar |
+| 2373 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 51. Estapel — Garra paralizante |
+| 2384 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 52. Raflegor — Mordisco radicular |
+| 2395 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 53. Zeropid — Rodar en placas |
+| 2404 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 54. Musgarma — Caparazón fértil |
+| 2413 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 55. Nipto — Socavar |
+| 2422 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 56. Palmatagma — Taladro al rojo |
+| 2431 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 57. Ofelito — Muda de pizarra |
+| 2440 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 58. Litófis — Muralla quebrada |
+| 2449 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 59. Zercual — Cristal opaco |
+| 2458 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 60. Luminax — Prisma de retorno |
+| 2467 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 61. Álverin — Rasante |
+| 2476 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 62. Torvalán — Estampido |
+| 2485 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 63. Lenipon — Polvillo de alas |
+| 2494 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 64. Verdálula — Siembra al vuelo |
+| 2503 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 65. Cirrín — Deshilado |
+| 2512 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 66. Zanolah — Instinto adoptado |
+| 2521 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 67. Curmin — Eco exacto |
+| 2530 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 68. Noctivelo — Silencio de alas |
+| 2539 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 69. Fulmus — Chisporroteo |
+| 2548 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 70. Centelox — Estela eléctrica |
+| 2557 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 71. Pardochis — Cornada estática |
+| 2566 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 72. Fulgurom — Cuerno mineral |
+| 2575 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 73. Zulpin — Pulso intermitente |
+| 2584 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 74. Valdoroi — Arco blanco |
+| 2593 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 75. Noxilo — Reflejo galvánico |
+| 2602 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 76. Bramentor — Apagón |
+| 2611 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 77. Lucilo — Salto de luz |
+| 2620 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 78. Heliacris — Rebote solar |
+| 2629 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 79. Irisela — Escamas prismáticas |
+| 2638 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 80. Halaria — Cinta de luz |
+| 2647 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 81. Pelnir — Señal de banco |
+| 2656 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 82. Zularem — Faro profundo |
+| 2665 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 83. Vitrel — Escama espejo |
+| 2674 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 84. Talifano — Bóveda cristalina |
+| 2683 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 85. Bural — Cabeza baja |
+| 2692 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 86. Leucauro — Carga cegadora |
+| 2701 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 87. Murrín — Mordida baja |
+| 2710 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 88. Palutra — Arrastre de corriente |
+| 2719 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 89. Velín — Borrar el contorno |
+| 2728 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 90. Lacumbra — Jirón cortante |
+| 2737 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 91. Calánima — Mueca |
+| 2746 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 92. Calignis — Boca del brasero |
+| 2755 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 93. Kairil — Puño de marea |
+| 2764 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 94. Kairomar — Estallido térmico |
+| 2773 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 95. Kairathor — Doble ruptura |
+| 2782 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 96. Lurigan — Disparo gular |
+| 2791 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 97. Pelaskos — Cañón gular |
+| 2800 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 98. Pelagón — Bombardeo hidráulico |
+| 2809 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 99. Dalgoni — Prenderse |
+| 2818 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 100. Copolusa — Polen anestésico |
+| 2827 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 101. Velaflora — Dispersión |
+| 2836 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 102. Nairen — Patada rasante |
+| 2845 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 103. Valeduno — Quiebro aéreo |
+| 2854 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 104. Brelatadire — Salto balístico |
+| 2863 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 105. Melín — Encajar |
+| 2872 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 106. Barramel — Carga excavadora |
+| 2881 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 107. Megalés — No ceder |
+| 2890 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 108. Eosmis — Compresión |
+| 2899 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 109. Brumarina — Lluvia propia |
+| 2908 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 110. Tempestral — Tormenta encarnada |
+| 2917 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 111. Fulgocerno — Embestida de chispa |
+| 2926 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 112. Voltacerno — Cuerno al rojo |
+| 2935 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 113. Brontocerno — Carga de tormenta |
+| 2944 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 114. Anjí — Electroestimulación |
+| 2955 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 115. Raján — Placaje eléctrico |
+| 2966 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 116. Bajrang — Martillazo en picado |
+| 2981 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 117. Cornelín — Cuerno sereno |
+| 2990 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 118. Unisylva — Savia luminosa |
+| 2999 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 119. Silvakeros — Lanza vital |
+| 3008 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 120. Néspira — Seda umbría |
+| 3017 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 121. Deinarach — Trama quebradiza |
+| 3026 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 122. Aracnoir — Telaraña de ruina |
+| 3035 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 123. Prunel — Brasa desprendida |
+| 3044 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 124. Ignar — Fuego guiado |
+| 3053 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 125. Riftari — Punto blanco |
+| 3062 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 126. Gútula — Ceder |
+| 3071 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 127. Náyara — Licuar |
+| 3080 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 128. Undaria — Forma de ola |
+| 3089 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 129. Talíade — Arraigo |
+| 3098 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 130. Dariad — Aguardar |
+| 3107 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 131. Mairahda — Momento justo |
+| 3116 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 132. Artelar — Aletazo de pala |
+| 3125 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 133. Litharra — Cuchillas cruzadas |
+| 3134 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 134. Tamegona — Marea mineral |
+| 3143 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 135. Filsin — Sin inercia |
+| 3152 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 136. Foceri — Retorno |
+| 3161 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 137. Anemarca — Cizalla |
+| 3170 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 138. Cistra — Salto estático |
+| 3179 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 139. Raigral — Púas cargadas |
+| 3188 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 140. Vajrakar — Asalto del rayo |
+| 3197 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 141. Aelio — Corona de motas |
+| 3206 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 142. Lefaries — Velo luminoso |
+| 3215 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 143. Parohim — Revelar |
+| 3224 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 144. Sargot — Aprovechar hueco |
+| 3233 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 145. Sedopan — Tu miedo |
+| 3242 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 146. Amra — Forma del miedo |
+| 3251 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 147. Pirarín — Pluma ígnea |
+| 3260 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 148. Faresban — Lágrimas de fénix |
+| 3269 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 149. Fényrax — Canto final |
+| 3278 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 150. Murlín — Pulso abisal |
+| 3287 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 151. Abisalia — Acecho |
+| 3296 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 152. Naugrima — Pavor abisal |
+| 3305 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 153. Gelarín — Salva cristalina |
+| 3314 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 154. Gelarion — Bóveda cristalina |
+| 3340 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 155. Gelápagos — Cataclismo glacial |
+| 3359 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 156. Vhal — Tentáculos umbríos |
+| 3370 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 157. Vhalok — Látigo de hielo |
+| 3381 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 158. Vhalgrim — Prisión de hielo |
+| 3394 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 159. Karún — Remolino de plumas |
+| 3405 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 160. Karasén — Salva de plumas |
+| 3416 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 161. Tenguro — Ciclón envolvente |
+| 3427 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 162. Mukiri — Atracción magnética |
+| 3438 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 163. Mukarón — Cañón de inducción |
+| 3449 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 164. Omukade — Pulso magnético |
+| 3462 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 165. Grotín — Mano larga |
+| 3471 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 166. Corvexan — Blindaje de despojos |
+| 3480 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 167. Gremorak — Saqueo |
+| 3489 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 168. Mícora — Regeneración micelial |
+| 3498 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 169. Somícor — Horda |
+| 3507 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 170. Holómicor — Infección |
+| 3516 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 171. Nilloh — Salto de hollín |
+| 3525 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 172. Cinthera — Asalto ahumado |
+| 3534 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 173. Manticorax — Aguijón drenante |
+| 3545 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 174. Telnice — Chispa fugaz |
+| 3554 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 175. Astrapí — Cruce relámpago |
+| 3563 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 176. Keraulí — Línea de relámpago |
+| 3572 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 177. Nirdih — Tres mordiscos |
+| 3581 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 178. Karydha — Regenerar cabezas |
+| 3590 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 179. Lernyra — Cerco de nueve |
+| 3599 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 180. Typherion |
+| 3601 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 180. Typherion > Lluvia de piroclastos |
+| 3610 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 181. Thaumarion |
+| 3612 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 181. Thaumarion > Ola primordial |
+| 3621 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 182. Genethor |
+| 3623 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 182. Genethor > A la vida, lo que es de la vida |
+| 3632 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 183. Ouregon |
+| 3634 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 183. Ouregon > Mazazo primordial |
+| 3643 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 184. Delphyreon |
+| 3645 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 184. Delphyreon > Hipercán |
+| 3654 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 185. Keraunippos |
+| 3656 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 185. Keraunippos > Carga de las Valquirias |
+| 3665 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 186. Photerion |
+| 3667 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 186. Photerion > Revelación absoluta |
+| 3676 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 186. Photerion > Mediodía |
+| 3685 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 187. Skoterion |
+| 3687 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 187. Skoterion > Negación |
+| 3696 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 187. Skoterion > Colapso |
+| 3705 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 188. Chronoboros |
+| 3707 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 188. Chronoboros > Cristal del Tiempo |
+| 3716 | Compendio de técnicas Somundar — revisión 25 > Técnicas especiales > 188. Chronoboros > Devorar el tiempo |
+| 3729 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo |
+| 3733 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > Reglas del repertorio y palabras clave |
+| 3759 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) |
+| 3765 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Toque de fuego |
+| 3773 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Toque sanador |
+| 3781 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Zarza espinosa |
+| 3789 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Puño de piedra |
+| 3797 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Cuchilla de aire |
+| 3805 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Toque eléctrico |
+| 3813 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Saeta de luz |
+| 3821 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Saeta oscura |
+| 3829 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Proyectil arcano |
+| 3837 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Toque helador |
+| 3845 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 |
+| 3847 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Arco de descarga |
+| 3855 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Esfera luminosa |
+| 3863 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Manto de niebla |
+| 3871 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Pulso eléctrico |
+| 3879 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Piel de roca |
+| 3887 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Estampido sónico |
+| 3895 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Sutura vegetal |
+| 3903 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Velo de invisibilidad |
+| 3911 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Sobreaceleración |
+| 3919 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Pulso magnético |
+| 3927 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Cepo de raíces |
+| 3935 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Perfume hipnótico |
+| 3945 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Savia solar |
+| 3955 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Haz luminoso |
+| 3963 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Escudo prismático |
+| 3971 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Velo de silencio |
+| 3979 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Garras paralizantes |
+| 3989 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Reflejo ilusorio |
+| 3997 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Destello |
+| 4005 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Onda ígnea |
+| 4013 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Espejismo sensorial |
+| 4021 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Presión descendente |
+| 4029 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Descarga de tormenta |
+| 4037 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Absorción cinética |
+| 4045 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Presa flotante |
+| 4053 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Luz restauradora |
+| 4061 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Trampa de barro |
+| 4069 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Suelo quebradizo |
+| 4077 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Esquirlas de hielo |
+| 4085 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Cañón de agua |
+| 4093 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Telaraña |
+| 4101 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Impulso muscular |
+| 4109 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Lanza glacial |
+| 4117 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Propulsión ígnea |
+| 4125 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Agua sanadora |
+| 4133 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Paso aéreo |
+| 4141 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Instante dilatado |
+| 4149 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Paso Umbrío |
+| 4157 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Rayo dirigido |
+| 4165 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Rugido de valor |
+| 4173 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Regeneración reptiliana |
+| 4181 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Impulso eléctrico |
+| 4189 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Prisión de espinas |
+| 4197 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Zarpazo excavador |
+| 4207 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Tensión muscular |
+| 4215 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 |
+| 4217 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Sangre de la forja |
+| 4225 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Manto de borrasca |
+| 4233 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Rayo de plasma |
+| 4243 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Drenaje micelial |
+| 4253 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Polen parasitario |
+| 4263 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Corriente protectora |
+| 4271 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Raíz guardiana |
+| 4279 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Muralla mineral |
+| 4287 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Suspensión aérea |
+| 4295 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Pararrayos |
+| 4303 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Barrera luminosa |
+| 4311 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Aullido de la noche |
+| 4319 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Invocar lluvia |
+| 4327 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Hilos cortantes |
+| 4335 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Puño de cavitación |
+| 4345 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Puñetazo eléctrico |
+| 4355 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Zarpazo de fuego |
+| 4365 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Cúpula de hielo |
+| 4375 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Prisión glacial |
+| 4385 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Plumas cortantes |
+| 4395 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Descarga eléctrica |
+| 4405 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Rayo de Brontocerno |
+| 4415 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Aguijón drenante |
+| 4425 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 |
+| 4427 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Impulso de fuego |
+| 4437 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Lanza de fuego |
+| 4447 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Manto de llamas |
+| 4457 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Látigo de agua |
+| 4467 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Reflujo |
+| 4477 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Corriente envolvente |
+| 4487 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Deslizamiento terrestre |
+| 4497 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Coraza mineral |
+| 4507 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Salva de roca |
+| 4517 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Cuchilla de viento |
+| 4527 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Quiebro de viento |
+| 4537 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Viento a favor |
+| 4547 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Respuesta nerviosa |
+| 4557 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Percepción acelerada |
+| 4567 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Arco conductor |
+| 4577 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Impulso de raíces |
+| 4587 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Corteza reforzada |
+| 4597 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Bosque de espinas |
+| 4607 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Teletransporte |
+| 4617 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Pilar de luz |
+| 4627 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Luz interior |
+| 4637 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Bala del vacío |
+| 4647 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Manto de oscuridad |
+| 4657 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Salto del vacío |
+| 4667 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Aliento ígneo |
+| 4677 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Garra incandescente |
+| 4687 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Escamas de dragón |
+| 4697 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Marea creciente |
+| 4707 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Lanza de profundidad |
+| 4717 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Corriente reparadora |
+| 4727 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Corteza protectora |
+| 4737 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Abrazo del bosque |
+| 4747 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Arboleda reparadora |
+| 4757 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Puño de obsidiana |
+| 4767 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Bastión mineral |
+| 4777 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Fractura terrestre |
+| 4787 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Vendaval de nueve colas |
+| 4797 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Salto de las nubes |
+| 4807 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Corte del horizonte |
+| 4817 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Rayo de tormenta |
+| 4827 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Lluvia de rayos |
+| 4837 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Nube de tormenta |
+| 4847 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Rugido del alba |
+| 4857 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Santuario luminoso |
+| 4867 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Garra luminosa |
+| 4877 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Emboscada sombría |
+| 4887 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Fauces de la noche |
+| 4897 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Manto de penumbra |
+| 4907 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Triple mordida |
+| 4917 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Renovación de la hidra |
+| 4927 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Guardia de tres cabezas |
+| 4937 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Embestida relámpago |
+| 4947 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Lluvia de centellas |
+| 4957 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Vuelo relámpago |
+| 4967 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) |
+| 4971 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Fuego) |
+| 4977 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Agua) |
+| 4983 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Tierra) |
+| 4989 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Aire) |
+| 4995 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Rayo) |
+| 5001 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Planta) |
+| 5007 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Luz) |
+| 5013 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Oscuridad) |
+| 5019 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) |
+| 5023 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Garras de topo |
+| 5037 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Flor hipnótica |
+| 5051 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma solar |
+| 5065 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Garras paralizantes (transformación) |
+| 5079 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma de rinoceronte |
+| 5093 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma micelial |
+| 5107 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Caparazón de hielo |
+| 5121 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Pinzas de mantis |
+| 5135 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma de gorila |
+| 5149 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Rostro tentacular |
+| 5163 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Alas de cuervo |
+| 5177 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma de ciempiés |
+| 5191 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma de manticora |
+| 5205 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación del fuego |
+| 5219 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación del agua |
+| 5233 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación terrestre |
+| 5247 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación del aire |
+| 5261 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación del rayo |
+| 5275 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación vegetal |
+| 5289 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación de la luz |
+| 5303 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación de la oscuridad |
+| 5317 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión dracónica |
+| 5331 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión marina |
+| 5345 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión del bosque |
+| 5359 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión mineral |
+| 5373 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión de las nueve colas |
+| 5387 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión de la tormenta |
+| 5401 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión leonina |
+| 5415 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión de las sombras |
+| 5429 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión de la hidra |
+| 5443 | Compendio de técnicas Somundar — revisión 25 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión del relámpago |
 
 INICIO_FUENTE: CANON-TECHNIQUES
 
-# Compendio de técnicas Somundar — revisión 16
+# Compendio de técnicas Somundar — revisión 25
 
 Este documento reorganiza el sistema de técnicas de Somundar sin convertir los tipos en repertorios automáticos. Una criatura sólo puede aprender las técnicas que su especie, anatomía, afinidad y desarrollo permitan. El objetivo del catálogo es que las técnicas compartidas proporcionen un lenguaje común al sistema mientras las técnicas especiales definan funciones de combate propias para cada especie.
 
@@ -3464,7 +4187,7 @@ Este documento reorganiza el sistema de técnicas de Somundar sin convertir los 
 - **Objetivo único**: la técnica se dirige a una sola posición, criatura o usuario según indique su descripción.
 - **Multiobjetivo**: la técnica genera varios impactos con independencia espacial suficiente para repartirse entre objetivos distintos. Al declarar la acción se fija el reparto o la secuencia de objetivos. Puede declararse, por ejemplo, concentrar impactos sobre un objetivo hasta derrotarlo y continuar con el siguiente; esa decisión no puede cambiarse después por información nueva de la misma ronda.
 - **A todos**: la técnica afecta simultáneamente a todos los objetivos válidos del conjunto indicado por su descripción (por ejemplo, todos los enemigos, todos los aliados o todas las criaturas presentes). Cuando cause daño o aplique un efecto probabilístico, cada objetivo se resuelve por separado salvo indicación expresa.
-- Una técnica **multigolpe** puede ser de Objetivo único o Multiobjetivo. Ser multigolpe no implica por sí mismo poder repartir impactos: una sucesión corporal como Picoteo frenético o Ráfaga de zarpazos continúa dirigida contra una sola presa.
+- En las técnicas multigolpe el jugador puede asignar los impactos a objetivos distintos o concentrarlos, incluidas las anatómicas. El reparto o secuencia se declara antes de la resolución; no se introducen Reemplazos entre impactos. Una técnica que golpea a todos con un solo impacto por enemigo no permite concentrar impactos. Las restricciones expresas de una técnica (p. ej., Horda o dos posiciones distintas) se conservan.
 
 ## Reglas de uso
 
@@ -3488,11 +4211,13 @@ Este documento reorganiza el sistema de técnicas de Somundar sin convertir los 
 
 Cada criatura puede llevar equipadas un máximo de **4 técnicas** y dispone de **100 puntos de Coste de Vínculo**. El coste representa el esfuerzo permanente necesario para mantener una técnica integrada en el Vínculo; **no se paga cada vez que se utiliza**.
 
-Las técnicas anatómicas de Coste 0 ocupan un espacio de técnica, pero no consumen presupuesto de Vínculo.
+Las técnicas anatómicas y las nueve técnicas mágicas elementales menores de Coste 0 ocupan un espacio de técnica, pero no consumen presupuesto de Vínculo.
 
 Las técnicas **anatómicas**, **elementales** y **sin elemento** son repertorios posibles, no listas de acceso automático. Compartir un tipo no concede todas las técnicas de ese tipo. La progresión de cada criatura determina cuáles puede aprender.
 
 Las **técnicas especiales** pertenecen a una especie o forma concreta y están diseñadas para darle una función de combate propia. Una forma posterior puede conservar técnicas especiales de etapas anteriores cuando su anatomía siga permitiéndolas.
+
+**Excepción primordial:** todas las técnicas de los nueve Primordiales tienen Coste de Vínculo 0, incluidas las compartidas cuando el usuario es Primordial. Las técnicas compartidas conservan sus costes habituales para los demás usuarios (CANON-MECHANICS > 8.2 y 38.15).
 
 ## Principio de refinamiento elemental
 
@@ -3502,307 +4227,407 @@ Agua y Tierra pueden producir interacciones materiales que se aparten de la tabl
 
 ## Técnicas anatómicas
 
-Estas técnicas formalizan acciones físicas. Se ordenan por Poder Base efectivo. En multigolpes se utiliza el daño medio de la secuencia: **1–5 impactos = 2,5 impactos medios**; si el número de impactos es fijo, se suma el PB de todos ellos.
-
+Estas técnicas formalizan acciones físicas. Se agrupan por grado T1/T2/T3 según desarrollo anatómico y, dentro de cada grado, según el catálogo aprobado. T1 puede aprenderse en cualquier forma compatible; T2 sólo desde la primera Transfiguración; T3 es habitual en terceras formas; también puede aprenderse en segundas formas cuando su desarrollo anatómico y su identidad lo justifiquen expresamente en su ficha (DEC-059). Para ordenar multigolpes, 1–5 impactos equivalen a 2,5 impactos medios; los impactos fijos suman sus PB. Todas ocupan un espacio. El grado no modifica el coste ni la regla de Mundano.
 
 ### Arañazo
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 45 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 45 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Ataque con garras o uñas.
 
 ### Picoteo frenético
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 20 × 1–5 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 20 × 1–5 | 100% | 0 | +0 | Multiobjetivo | T1 |
 
-**Descripción de efectos:** Golpea entre 1 y 5 veces.
+**Descripción de efectos:** Golpea entre 1 y 5 veces. Los impactos pueden concentrarse o repartirse según la secuencia declarada; cada uno tiene su propia comprobación de Precisión.
 
 ### Ráfaga de zarpazos
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 20 × 1–5 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 20 × 1–5 | 100% | 0 | +0 | Multiobjetivo | T1 |
 
-**Descripción de efectos:** Golpea entre 1 y 5 veces.
+**Descripción de efectos:** Golpea entre 1 y 5 veces. Los impactos pueden concentrarse o repartirse según la secuencia declarada; cada uno tiene su propia comprobación de Precisión.
 
 ### Golpe tentáculo
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 50 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 50 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpea con un tentáculo.
 
 ### Mordisco
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 50 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 50 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Ataque con las mandíbulas.
 
 ### Picotazo
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 50 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 50 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Ataque con el pico.
 
 ### Puñetazo
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 50 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 50 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpe con el puño.
 
 ### Coletazo
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 55 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 55 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpea con la cola.
 
 ### Embestida
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 55 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 55 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Carga corporal contra el objetivo.
 
 ### Golpe de ala
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 55 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 55 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpea con un ala.
 
 ### Golpe de aleta
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 55 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 55 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpea con una aleta.
 
 ### Patada
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 55 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 55 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpea con las patas.
 
 ### Colmillazo
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Ataque con colmillos o defensas.
 
 ### Cornada
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Ataque con cuernos.
-
-### Desgarrar
-**Tipo:** Ninguno · **Clase:** Física
-
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 | 100% | 0 | +0 | Objetivo único |
-
-**Descripción de efectos:** Golpea desgarrando al objetivo. La curación que reciba se reduce un 25% hasta que se retire.
 
 ### Impacto de caparazón
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpea con el caparazón o las placas del cuerpo.
 
 ### Latigazo
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpea usando el movimiento completo del cuerpo.
 
 ### Pisotón
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Pisotea al objetivo.
 
 ### Zarpazo
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpe potente con las garras.
+
+### Puño preciso
+**Tipo:** Ninguno · **Clase:** Física
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 15 | 100% | 0 | +3 | Objetivo único | T1 |
+
+**Descripción de efectos:** La criatura lanza un puñetazo rápido contra un punto vulnerable del oponente. Si impacta, causa daño y, si el objetivo todavía no ha actuado, lo hace retroceder y le impide actuar durante ese turno. Solo funciona en el primer turno tras cada materialización; en los turnos posteriores falla, aunque no se haya utilizado antes. Para volver a usarla, la criatura debe retirarse al Intermedio y materializarse de nuevo.
+
+### Desgarrar
+**Tipo:** Ninguno · **Clase:** Física
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 0 | +0 | Objetivo único | T2 |
+
+**Descripción de efectos:** Golpea desgarrando al objetivo. La curación que reciba se reduce un 25% hasta que se retire.
 
 ### Gancho ascendente
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 70 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 70 | 100% | 0 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Ignora la Defensa del objetivo.
 
 ### Mordisco de presa
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 70 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 70 | 100% | 0 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Tras impactar, el objetivo no puede ser sustituido durante el siguiente turno.
 
 ### Taladrar
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 70 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 70 | 100% | 0 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Perfora al objetivo con un pico, aguijón u otra punta anatómica.
 
 ### Aleta cortante
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 75 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 70 | 100% | 0 | +0 | A todos los enemigos | T2 |
 
-**Descripción de efectos:** Golpea con una aleta endurecida o afilada.
+**Descripción de efectos:** Barre con una aleta endurecida o afilada y golpea una vez a cada enemigo presente; Precisión independiente por objetivo.
 
 ### Descenso aéreo
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 75 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 75 | 100% | 0 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Golpea con toda la fuerza del ala.
 
 ### Patadón
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 75 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 75 | 100% | 0 | +0 | A todos los enemigos | T2 |
 
-**Descripción de efectos:** Patada ejecutada con toda la fuerza del usuario.
+**Descripción de efectos:** Gira o desplaza la pata con toda su fuerza y alcanza una vez a cada enemigo presente; Precisión independiente por objetivo.
 
-### Puño preciso
+### Barrido de cola
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 15 | 100% | 0 | +3 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 75 | 100% | 0 | +0 | A todos los enemigos | T2 |
 
-**Descripción de efectos:** La criatura lanza un puñetazo rápido contra un punto vulnerable del oponente. Si impacta, causa daño y, si el objetivo todavía no ha actuado, lo hace retroceder y le impide actuar durante ese turno. Solo funciona en el primer turno tras cada materialización; en los turnos posteriores falla, aunque no se haya utilizado antes. Para volver a usarla, la criatura debe retirarse al Intermedio y materializarse de nuevo.
+**Descripción de efectos:** Barre con la cola y golpea a todos los rivales presentes. Requiere una cola capaz de realizar ese movimiento. Ocupa un espacio de técnica, sin consumir Coste de Vínculo.
+
+### Garra hendiente
+**Tipo:** Ninguno · **Clase:** Física
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 75 | 100% | 0 | +0 | Objetivo único | T2 |
+
+**Descripción de efectos:** Golpe con una garra desarrollada, apoyando el peso del miembro. Sin efecto adicional.
+
+### Mordisco profundo
+**Tipo:** Ninguno · **Clase:** Física
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 75 | 100% | 0 | +0 | Objetivo único | T2 |
+
+**Descripción de efectos:** Cierra las mandíbulas con fuerza en un solo impacto. Sin retención ni penetración de Defensa.
+
+### Puño cruzado
+**Tipo:** Ninguno · **Clase:** Física
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 75 | 100% | 0 | +0 | Objetivo único | T2 |
+
+**Descripción de efectos:** Puñetazo recto cruzado que aprovecha la rotación de hombro, torso y cadera; requiere brazo y puño aptos. No ignora Defensa ni interrumpe.
+
+### Golpe circular
+**Tipo:** Ninguno · **Clase:** Física
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 0 | +0 | A todos los enemigos | T2 |
+
+**Descripción de efectos:** Barre con el brazo o antebrazo mediante rotación corporal. Un impacto por enemigo. Precisión independiente por objetivo.
+
+### Barrido de ala
+**Tipo:** Ninguno · **Clase:** Física
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 0 | +0 | A todos los enemigos | T2 |
+
+**Descripción de efectos:** Golpe físico transversal con un ala ancha y resistente; no proyecta Aire. Un impacto por enemigo. Precisión independiente por objetivo.
+
+### Arrollar
+**Tipo:** Ninguno · **Clase:** Física
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 0 | +0 | Multiobjetivo | T2 |
+
+**Descripción de efectos:** Carga ancha con la masa corporal. Un impacto por posición, no dos golpes sobre la misma.
+
+### Barrido de cornamenta
+**Tipo:** Ninguno · **Clase:** Física
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 0 | +0 | Multiobjetivo | T2 |
+
+**Descripción de efectos:** Barre lateralmente con astas de anchura suficiente. Un impacto por posición.
+
+### Doble impacto
+**Tipo:** Ninguno · **Clase:** Física
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 35 × 2 | 100% | 0 | +0 | Multiobjetivo | T2 |
+
+**Descripción de efectos:** Dos impactos de miembros distintos, concentrables o distribuibles. Tiradas de Precisión independientes; una sola acción.
+
+### Azote tentacular
+**Tipo:** Ninguno · **Clase:** Física
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 35 × 2 | 100% | 0 | +0 | Multiobjetivo | T2 |
+
+**Descripción de efectos:** Dos tentáculos distintos ejecutan sendos golpes, concentrables o distribuibles. Tiradas de Precisión independientes; una sola acción.
+
+### Choque acorazado
+**Tipo:** Ninguno · **Clase:** Física
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 0 | +0 | Objetivo único | T2 |
+
+**Descripción de efectos:** Golpea al adversario utilizando las estructuras protectoras de su cuerpo. Utiliza la Defensa del usuario en lugar de su Ataque físico para calcular el daño. Requiere placas, caparazón, armadura natural u otras estructuras corporales suficientemente resistentes; acceso según la ficha de especie.
 
 ### Embestida pesada
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 80 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 80 | 100% | 0 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Carga usando todo el peso del cuerpo.
 
 ### Garra perforante
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 80 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 80 | 100% | 0 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Golpea con una garra excavadora de gran potencia.
 
 ### Impacto acorazado
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 80 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 80 | 100% | 0 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Usa la Defensa del usuario en lugar de su Ataque físico para calcular el daño.
 
 ### Cornada poderosa
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 85 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 85 | 100% | 0 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Cornada ejecutada con toda la fuerza del usuario.
 
 ### Garra brutal
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 85 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 85 | 100% | 0 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Golpe con todo el peso y fuerza de las garras.
 
 ### Mordida brutal
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 90 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 90 | 100% | 0 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Ignora la Defensa del objetivo.
 
 ### Pisotón aplastante
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 90 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 90 | 100% | 0 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Aplasta al objetivo usando todo el peso del cuerpo.
 
 ## Técnicas elementales
+
+DEC-053: las nueve técnicas mágicas elementales menores tienen Coste 0, PB20 (Mítico PB30), precisión 100%, prioridad +0 y objetivo único, sin efectos secundarios. Son una excepción expresa al coste de magia ordinaria. Sus equivalentes de Coste 6,25 conservan PB30 (Mítico PB40) y efectos particulares. La magia personal de NV50 pertenece a un catálogo distinto.
 
 Las técnicas elementales se agrupan por elemento y, dentro de cada elemento, se ordenan por Poder Base efectivo. En multigolpes se emplea el daño medio de la secuencia (**1–5 = 2,5 impactos medios**) o la suma total cuando el número de impactos es fijo. Las técnicas de Estado, al carecer de PB, aparecen antes de las técnicas de daño.
 
@@ -3824,16 +4649,16 @@ Las técnicas glaciales compartidas permanecen en el repertorio derivado de Agua
 
 | Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
 |---:|---:|---:|---:|---|
-| 30 | 100% | 6,25 | +0 | Objetivo único |
+| 20 | 100% | 0 | +0 | Objetivo único |
 
-**Descripción de efectos:** Lanza una pequeña masa de fuego.
+**Descripción de efectos:** Proyecta una pequeña llama contra el objetivo.
 
 #### Proyectil ígneo
 **Tipo:** Fuego · **Clase:** Mágica
 
 | Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
 |---:|---:|---:|---:|---|
-| 40 | 100% | 12,5 | +0 | Objetivo único |
+| 30 | 100% | 6,25 | +0 | Objetivo único |
 
 **Descripción de efectos:** Condensa el fuego en un único proyectil estable y dirigido.
 
@@ -3914,9 +4739,9 @@ Las técnicas glaciales compartidas permanecen en el repertorio derivado de Agua
 
 | Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
 |---:|---:|---:|---:|---|
-| 95 | 100% | 37,5 | +0 | A todos |
+| 140 | 100% | 37,5 | +0 | A todos los enemigos |
 
-**Descripción de efectos:** Mantiene un chorro continuo de fuego y lo barre sobre los objetivos. Requiere una anatomía capaz de exhalar o canalizar fuego de forma sostenida. 20% de Quemado.
+**Descripción de efectos:** Primer turno: acumula fuego. Segundo turno: mantiene un chorro continuo de fuego y lo barre sobre los objetivos. Requiere una anatomía capaz de exhalar o canalizar fuego de forma sostenida. 20% de Quemado. Se aplican las reglas ordinarias de carga de CANON-MECHANICS §19.5, incluida la excepción general de Materialización parcial.
 
 #### Envite ardiente
 **Tipo:** Fuego · **Clase:** Física
@@ -3936,14 +4761,7 @@ Las técnicas glaciales compartidas permanecen en el repertorio derivado de Agua
 
 **Descripción de efectos:** Después de usarla, baja su Ataque mágico.
 
-#### Aliento de dragón
-**Tipo:** Fuego · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 180 | 100% | 62,5 | +0 | Objetivo único |
-
-**Descripción de efectos:** Primer turno: carga. Segundo turno: ataca. Con Calima activa, ataca en el primer turno.
 
 ### Agua
 
@@ -3974,12 +4792,21 @@ Las técnicas glaciales compartidas permanecen en el repertorio derivado de Agua
 
 **Descripción de efectos:** Aplica Saturado.
 
+#### Empapar
+**Tipo:** Agua · **Clase:** Mágica
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
+|---:|---:|---:|---:|---|
+| 20 | 100% | 0 | +0 | Objetivo único |
+
+**Descripción de efectos:** Proyecta una pequeña cantidad de agua contra el objetivo; no aplica Saturado.
+
 #### Chorro
 **Tipo:** Agua · **Clase:** Mágica
 
 | Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
 |---:|---:|---:|---:|---|
-| 30 | 100% | 12,5 | +0 | Objetivo único |
+| 30 | 100% | 6,25 | +0 | Objetivo único |
 
 **Descripción de efectos:** Lanza un chorro de agua a presión.
 
@@ -4093,12 +4920,21 @@ Las técnicas glaciales compartidas permanecen en el repertorio derivado de Agua
 
 **Descripción de efectos:** Elimina todos los problemas de estado de una criatura aliada.
 
+#### Púa
+**Tipo:** Planta · **Clase:** Mágica
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
+|---:|---:|---:|---:|---|
+| 20 | 100% | 0 | +0 | Objetivo único |
+
+**Descripción de efectos:** Proyecta una pequeña púa vegetal creada mediante magia.
+
 #### Semilla acerada
 **Tipo:** Planta · **Clase:** Mágica
 
 | Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
 |---:|---:|---:|---:|---|
-| 30 | 100% | 12,5 | +0 | Objetivo único |
+| 30 | 100% | 6,25 | +0 | Objetivo único |
 
 **Descripción de efectos:** Dispara una semilla endurecida.
 
@@ -4221,12 +5057,21 @@ Las técnicas glaciales compartidas permanecen en el repertorio derivado de Agua
 
 **Descripción de efectos:** Aplica Agrietado.
 
+#### Pedrada
+**Tipo:** Tierra · **Clase:** Mágica
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
+|---:|---:|---:|---:|---|
+| 20 | 100% | 0 | +0 | Objetivo único |
+
+**Descripción de efectos:** Proyecta una pequeña piedra impulsada mediante magia.
+
 #### Esquirla de cuarzo
 **Tipo:** Tierra · **Clase:** Mágica
 
 | Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
 |---:|---:|---:|---:|---|
-| 30 | 100% | 12,5 | +0 | Objetivo único |
+| 30 | 100% | 6,25 | +0 | Objetivo único |
 
 **Descripción de efectos:** Dispara una esquirla de cuarzo.
 
@@ -4340,12 +5185,21 @@ Las técnicas glaciales compartidas permanecen en el repertorio derivado de Agua
 
 **Descripción de efectos:** Aplica Desorientado.
 
+#### Corte Viento
+**Tipo:** Aire · **Clase:** Mágica
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
+|---:|---:|---:|---:|---|
+| 20 | 100% | 0 | +0 | Objetivo único |
+
+**Descripción de efectos:** Proyecta un pequeño corte de aire contra el objetivo.
+
 #### Ráfaga
 **Tipo:** Aire · **Clase:** Mágica
 
 | Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
 |---:|---:|---:|---:|---|
-| 30 | 100% | 12,5 | +0 | Objetivo único |
+| 30 | 100% | 6,25 | +0 | Objetivo único |
 
 **Descripción de efectos:** Lanza una ráfaga de aire comprimido.
 
@@ -4423,12 +5277,21 @@ Las técnicas glaciales compartidas permanecen en el repertorio derivado de Agua
 
 **Descripción de efectos:** Aplica Paralizado.
 
+#### Estática
+**Tipo:** Rayo · **Clase:** Mágica
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
+|---:|---:|---:|---:|---|
+| 20 | 100% | 0 | +0 | Objetivo único |
+
+**Descripción de efectos:** Proyecta una descarga electrostática leve; no aplica Paralizado.
+
 #### Chispa
 **Tipo:** Rayo · **Clase:** Mágica
 
 | Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
 |---:|---:|---:|---:|---|
-| 30 | 100% | 12,5 | +0 | Objetivo único |
+| 30 | 100% | 6,25 | +0 | Objetivo único |
 
 **Descripción de efectos:** Dispara una chispa concentrada.
 
@@ -4542,12 +5405,21 @@ Las técnicas glaciales compartidas permanecen en el repertorio derivado de Agua
 
 **Descripción de efectos:** Recupera 50% de la Vitalidad máxima del usuario.
 
+#### Resplandor
+**Tipo:** Luz · **Clase:** Mágica
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
+|---:|---:|---:|---:|---|
+| 20 | 100% | 0 | +0 | Objetivo único |
+
+**Descripción de efectos:** Proyecta un breve destello de luz que causa daño directo.
+
 #### Haz de luz
 **Tipo:** Luz · **Clase:** Mágica
 
 | Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
 |---:|---:|---:|---:|---|
-| 30 | 100% | 12,5 | +0 | Objetivo único |
+| 30 | 100% | 6,25 | +0 | Objetivo único |
 
 **Descripción de efectos:** Dispara un haz breve de luz concentrada. 10% de Espíritu Cercenado.
 
@@ -4652,12 +5524,21 @@ Las técnicas glaciales compartidas permanecen en el repertorio derivado de Agua
 
 **Descripción de efectos:** Pierde 50% de su Vitalidad actual y su Ataque mágico sube al máximo.
 
+#### Tinieblas
+**Tipo:** Oscuro · **Clase:** Mágica
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
+|---:|---:|---:|---:|---|
+| 20 | 100% | 0 | +0 | Objetivo único |
+
+**Descripción de efectos:** Proyecta una pequeña concentración de oscuridad que causa daño directo.
+
 #### Saeta umbría
 **Tipo:** Oscuro · **Clase:** Mágica
 
 | Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
 |---:|---:|---:|---:|---|
-| 30 | 100% | 12,5 | +0 | Objetivo único |
+| 30 | 100% | 6,25 | +0 | Objetivo único |
 
 **Descripción de efectos:** Dispara una saeta de oscuridad condensada. 10% de Desvinculado.
 
@@ -4762,12 +5643,21 @@ Las técnicas glaciales compartidas permanecen en el repertorio derivado de Agua
 
 ### Mítico
 
+#### Bala arcana
+**Tipo:** Mítico · **Clase:** Mágica
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
+|---:|---:|---:|---:|---|
+| 30 | 100% | 0 | +0 | Objetivo único |
+
+**Descripción de efectos:** Proyecta una pequeña concentración de energía mítica.
+
 #### Proyectil arcano
 **Tipo:** Mítico · **Clase:** Mágica
 
 | Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
 |---:|---:|---:|---:|---|
-| 40 | 100% | 12,5 | +0 | Objetivo único |
+| 40 | 100% | 6,25 | +0 | Objetivo único |
 
 **Descripción de efectos:** Dispara un único proyectil de energía Mítica.
 
@@ -5200,464 +6090,464 @@ Estas técnicas tampoco son universales: deben ser asignadas expresamente a una 
 
 ## Técnicas especiales
 
-Cada entrada corresponde a la técnica característica de esa especie o forma. Están ordenadas por el número de especie de la guía de criaturas.
+Cada entrada corresponde a la técnica característica de esa especie o forma. Están ordenadas por el número de especie de la guía de criaturas. La columna Grado indica la forma de origen de cada exclusiva: T1 primera, T2 segunda, T3 tercera. Las exclusivas primordiales se rotulan T3 como clasificación editorial avanzada, no como etapa evolutiva. Una exclusiva heredada conserva su grado de origen y su acceso particular. Esta clasificación no altera niveles, costes ni requisitos de aprendizaje.
 
 ### 1. Brasal — Golpe candente
 **Tipo:** Fuego · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 65 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Brasal eleva bruscamente la temperatura de su cuerpo antes de lanzarse contra el adversario. El calor acelera su movimiento y refuerza la violencia del impacto, concentrándose en el instante del choque. Sin efecto adicional.
 
 ### 2. Dracendra — Ariete dracónico
 **Tipo:** Fuego · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 95 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 95 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Dracendra concentra su fuego alrededor del torso y lo libera hacia atrás en el momento de atacar, impulsando todo su cuerpo contra el adversario como un ariete. La combustión aumenta enormemente la velocidad y la fuerza de la embestida. Sin efecto adicional.
 
 ### 3. Valdrakar — Fauces incandescentes
 **Tipo:** Fuego · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 140 | 100% | 62,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 140 | 100% | 62,5 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Valdrakar acumula fuego y gases abrasadores dentro de la boca antes de atrapar al adversario entre sus mandíbulas. Al cerrar las fauces, comprime violentamente ese calor en el reducido espacio que queda entre ellas, provocando un aumento súbito de presión y temperatura. La fuerza de la mordida y la energía térmica se concentran así en un mismo impacto, capaz de deformar o fundir aquello que queda atrapado entre sus dientes. Sin efecto adicional.
 
 ### 4. Neril — Sentir la corriente
 **Tipo:** Agua · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 12,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 12,5 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Hasta terminar la ronda reduce 50% el primer daño que reciba. Si recibe ese daño y continúa en pie, sube la Velocidad.
 
 ### 5. Talassar — Chorro a reacción
 **Tipo:** Agua · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 70 | 100% | 37,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 70 | 100% | 37,5 | +1 | Objetivo único | T2 |
 
 **Descripción de efectos:** Talassar comprime agua frente a las mandíbulas y la expulsa en un chorro extremadamente estrecho y veloz. Si impacta, aplica Saturado con 100% de probabilidad.
 
 ### 6. Maraviel — Marea inversa
 **Tipo:** Agua · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 170 | 100% | 62,5 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 170 | 100% | 62,5 | +0 | A todos | T3 |
 
 **Descripción de efectos:** Genera por sí mismo una masa descomunal de agua que barre a todos los enemigos. Después elimina todas sus subidas de Velocidad.
 
 ### 7. Velarc — Rocío de astas
 **Tipo:** Planta · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 12,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 12,5 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Produce savia y humedad en la cornamenta y recupera 25% de la Vitalidad máxima de una criatura aliada.
 
 ### 8. Varemar — Cornamenta viva
 **Tipo:** Planta · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | A todos | T2 |
 
 **Descripción de efectos:** Hace crecer y entrelaza su cornamenta alrededor del lado aliado, creando una barrera que reduce 25% el daño recibido durante 2 rondas.
 
 ### 9. Vercosalvi — Bosque andante
 **Tipo:** Planta · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 160 | 100% | 62,5 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 160 | 100% | 62,5 | +0 | A todos | T3 |
 
 **Descripción de efectos:** Expande de forma explosiva ramas y raíces nacidas de su propio cuerpo y cornamenta. Golpea a todos los enemigos y tiene 30% de aplicar Enraizado a cada uno.
 
 ### 10. Gorim — Puño de piedra
 **Tipo:** Tierra · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 50 | 100% | 12,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 50 | 100% | 12,5 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpea con uno de sus bloques principales. Para calcular el daño utiliza la Defensa del usuario en lugar de su Ataque físico.
 
 ### 11. Targor — Cuerpo monolítico
 **Tipo:** Tierra · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Compacta y alinea las piezas de su cuerpo hasta convertirlo en una masa casi indivisible. Sube la Defensa 3 etapas.
 
 ### 12. Numegor — Desprendimiento
 **Tipo:** Tierra · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 150 | 100% | 62,5 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 150 | 100% | 62,5 | +0 | A todos | T3 |
 
 **Descripción de efectos:** Arranca y proyecta contra todos los enemigos parte de los materiales que integran su propio cuerpo. Después baja su Defensa una etapa.
 
 ### 13. Nimburu — Rebufo
 **Tipo:** Aire · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 55 | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 55 | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpea con una corriente generada por sus dos colas. Después de resolver el ataque puede retirarse voluntariamente y ser sustituido.
 
 ### 14. Nimbaro — Quiebro
 **Tipo:** Aire · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 95 | 100% | 37,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 95 | 100% | 37,5 | +1 | Objetivo único | T2 |
 
 **Descripción de efectos:** Cambia de trayectoria durante el ataque. Hasta terminar la siguiente ronda, la Precisión del próximo ataque dirigido contra él se reduce 25%.
 
 ### 15. Nimburai — Nueve corrientes
 **Tipo:** Aire · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 18 × 9 | 100% | 62,5 | +1 | Multiobjetivo |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 18 × 9 | 100% | 62,5 | +1 | Multiobjetivo | T3 |
 
 **Descripción de efectos:** Sus nueve colas mantienen nueve corrientes independientes. Realiza nueve impactos que pueden repartirse libremente entre los enemigos presentes.
 
 ### 16. Zairu — Arranque
 **Tipo:** Rayo · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 55 | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 55 | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Libera una descarga para impulsarse mientras ataca. Después de causar daño, sube la Velocidad.
 
 ### 17. Keraul — Arco serpentino
 **Tipo:** Rayo · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 100 | 100% | 37,5 | +1 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 100 | 100% | 37,5 | +1 | A todos | T2 |
 
 **Descripción de efectos:** La descarga atraviesa al objetivo principal y salta a un segundo enemigo, que recibe 50% del daño final.
 
 ### 18. Nerakous — Cielo conductor
 **Tipo:** Rayo · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 175 | 100% | 62,5 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 175 | 100% | 62,5 | +0 | A todos | T3 |
 
 **Descripción de efectos:** Extiende su carga por el aire y descarga simultáneamente sobre todos los enemigos. Cada objetivo tiene 30% de quedar Paralizado.
 
 ### 19. Nulem — Fogonazo
 **Tipo:** Luz · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 50 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 50 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Libera un destello súbito. El próximo ataque del objetivo pierde 25% de Precisión.
 
 ### 20. Aureon — Guardia solar
 **Tipo:** Luz · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Envuelve a una criatura aliada en luz. El próximo daño que reciba se reduce 50%.
 
 ### 21. Archelia — Bajo mi amparo
 **Tipo:** Luz · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 62,5 | +3 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 62,5 | +3 | A todos | T3 |
 
 **Descripción de efectos:** Hasta la siguiente acción de Archelia, todos los ataques de objetivo único dirigidos contra sus aliados se redirigen hacia ella. El daño recibido por esta redirección se reduce 25%.
 
 ### 22. Umbrín — Rastro
 **Tipo:** Oscuro · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Marca a una presa. El objetivo no puede retirarse voluntariamente durante las siguientes 2 rondas.
 
 ### 23. Noctargo — Caza de sombra
 **Tipo:** Oscuro · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 80 | 100% | 37,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 80 | 100% | 37,5 | +1 | Objetivo único | T2 |
 
 **Descripción de efectos:** Contra un objetivo afectado por Rastro, ignora reducciones de Precisión y causa +50% de daño.
 
 ### 24. Umbrafen — Caza espectral
 **Tipo:** Oscuro · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 100 | 100% | 62,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 100 | 100% | 62,5 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Si el rival declara un cambio de invocación, golpea a la criatura saliente antes de que el cambio se resuelva y causa +100% de daño. Si sobrevive, el cambio continúa. La intercepción no utiliza Prioridad.
 
 ### 25. Broncian — Hollín ardiente
 **Tipo:** Fuego · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 45 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 45 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Expulsa por el hocico una bocanada de humo y partículas incandescentes producidas por su propio cuerpo. Reduce 25% la Precisión del próximo ataque del objetivo y tiene 20% de Quemado.
 
 ### 26. Vetamur — Veta incandescente
 **Tipo:** Fuego · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 100 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 100 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Lleva al rojo las placas minerales integradas en el cuerpo antes de golpear. 30% de Quemado.
 
 ### 27. Bráscajo — Caparazón incandescente
 **Tipo:** Fuego · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Acumula calor bajo los élitros. Hasta su siguiente acción, cada técnica de contacto que lo alcance hace perder al atacante 12,5% de su Vitalidad máxima y tiene 25% de Quemarlo.
 
 ### 28. Cervolasto — Tenaza voltaica
 **Tipo:** Rayo · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 105 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 105 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Atrapa con las grandes mandíbulas ramificadas y descarga electricidad a través de ellas. 30% de Paralizado.
 
 ### 29. Cauzarzas — Espinas candentes
 **Tipo:** Fuego · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 20 × 1–5 | 100% | 25 | +0 | Multiobjetivo |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 20 × 1–5 | 100% | 25 | +0 | Multiobjetivo | T1 |
 
 **Descripción de efectos:** Dispara entre 1 y 5 espinas dorsales calentadas al rojo. Cada impacto tiene 10% de Quemado.
 
 ### 30. Zarpiroza — Espinas de rebrote
 **Tipo:** Planta · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 20 × 1–5 | 100% | 37,5 | +0 | Multiobjetivo |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 20 × 1–5 | 100% | 37,5 | +0 | Multiobjetivo | T2 |
 
 **Descripción de efectos:** Dispara entre 1 y 5 espinas que germinan después de clavarse. Si al menos tres impactos aciertan al mismo objetivo, aplica Enraizado.
 
 ### 31. Florain — Lumbre ventral
 **Tipo:** Fuego · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Acumula calor detrás de la membrana translúcida del vientre. La siguiente técnica de Fuego que cause daño obtiene +50% de potencia.
 
 ### 32. Solandra — Llama blanca
 **Tipo:** Fuego · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 110 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 110 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Concentra la combustión hasta producir una llama blanca y casi sin humo. Ignora 25% de la Defensa mágica del objetivo.
 
 ### 33. Ascuil — Cola de brasa
 **Tipo:** Fuego · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Recalienta la enorme cola y golpea con ella. 20% de Quemado.
 
 ### 34. Aurascuil — Estela dorada
 **Tipo:** Luz · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 100 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 100 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Golpea mediante la cola luminosa. Después de resolver el ataque puede retirarse voluntariamente y ser sustituida.
 
 ### 35. Pantarin — Panzazo
 **Tipo:** Agua · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 70 | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 70 | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Llena mágicamente de agua su cuerpo rechoncho y se lanza de vientre contra el rival. Si recibió daño antes de actuar esta ronda, causa +50% de daño.
 
 ### 36. Darnalo — Salto sísmico
 **Tipo:** Tierra · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 105 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 105 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Refuerza mágicamente las patas, salta y descarga el impacto contra el objetivo y el terreno inmediato. 30% de Agrietado.
 
 ### 37. Juncel — Impulso elástico
 **Tipo:** Agua · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Se proyecta con las patas traseras desproporcionadas. Después de causar daño, sube la Velocidad.
 
 ### 38. Batrioma — Jardín dorsal
 **Tipo:** Planta · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Acelera el crecimiento de la colonia vegetal que forma parte de su lomo. Recupera 12,5% de Vitalidad máxima al final de cada ronda durante 3 rondas.
 
 ### 39. Brumel — Campana de presión
 **Tipo:** Agua · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Comprime agua dentro de su campana y la libera de golpe. Si recibió daño antes de actuar, causa +50% de daño.
 
 ### 40. Belusamunda — Nube osmótica
 **Tipo:** Agua · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Condensa sobre el objetivo una nube de humedad que altera su circulación mágica. Aplica Saturado.
 
 ### 41. Linganui — Latigazo sinuoso
 **Tipo:** Agua · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 70 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 70 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Recubre el cuerpo en agua y azota con él. Contra un objetivo Saturado causa +50% de daño.
 
 ### 42. Fulguilla — Abrazo voltaico
 **Tipo:** Rayo · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 30 × 3 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 30 × 3 | 100% | 37,5 | +0 | Multiobjetivo | T2 |
 
-**Descripción de efectos:** Se enrolla sobre la presa y descarga mientras mantiene el contacto. Golpea exactamente 3 veces; cada impacto tiene 15% de Paralizado.
+**Descripción de efectos:** Encadena exactamente tres contactos físicos con descarga sobre la misma presa o sobre distintas presas, según la secuencia declarada. Cada impacto tiene 15% de Paralizado.
 
 ### 43. Brotalí — Hocico de brotes
 **Tipo:** Planta · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 65 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Embiste endureciendo los brotes del lomo. 20% de Enraizado.
 
 ### 44. Rizabal — Arado de raíces
 **Tipo:** Tierra · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 105 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 105 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Arrastra tierra y raíces con colmillos y hombros durante la carga. 30% de Enraizado.
 
 ### 45. Camalín — Sesteo
 **Tipo:** Planta · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Se tumba y recupera 33% de la Vitalidad máxima. Hasta terminar la ronda su Defensa baja una etapa.
 
 ### 46. Camabara — Remanso
 **Tipo:** Agua · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Recupera 25% de su Vitalidad máxima y 12,5% de la Vitalidad máxima del aliado con menos Vitalidad.
 
 ### 47. Sonderir — Hoja trampa
 **Tipo:** Planta · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Hasta su siguiente acción, si recibe una técnica de contacto la hoja se cierra sobre el atacante: este pierde 12,5% de Vitalidad máxima y queda Enraizado.
 
 ### 48. Nerponterre — Digestión
 **Tipo:** Planta · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 105 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 105 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Contra un objetivo Enraizado causa +50% de daño y recupera Vitalidad equivalente al 25% del daño infligido.
 
 ### 49. Rolfel — Polen nutritivo
 **Tipo:** Planta · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Cura 25% de la Vitalidad máxima de una criatura aliada y elimina una de sus bajadas de características.
 
 ### 50. Flarosol — Flor solar
 **Tipo:** Luz · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 80 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 80 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Concentra luz en las flores del cuerpo. Después de causar daño, cura al aliado con menos Vitalidad una cantidad equivalente al 25% del daño infligido.
 
 ### 51. Estapel — Garra paralizante
 **Tipo:** Planta · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 65 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Estado de integración:** ficha de diseño; parámetros de equilibrio pendientes de validación (ISS-016). Aprendizaje propuesto: 10.
 
@@ -5666,9 +6556,9 @@ Cada entrada corresponde a la técnica característica de esa especie o forma. E
 ### 52. Raflegor — Mordisco radicular
 **Tipo:** Planta · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 95 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 95 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Estado de integración:** ficha de diseño; parámetros de equilibrio pendientes de validación (ISS-016). Aprendizaje propuesto: 30.
 
@@ -5677,558 +6567,558 @@ Cada entrada corresponde a la técnica característica de esa especie o forma. E
 ### 53. Zeropid — Rodar en placas
 **Tipo:** Tierra · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 65 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Se enrolla y arrolla con su armadura de guijarros. Hasta su siguiente acción, el daño físico que recibe se reduce 25%.
 
 ### 54. Musgarma — Caparazón fértil
 **Tipo:** Planta · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Entrelaza tierra, musgo y vegetación del propio caparazón formando una barrera durante 2 rondas; mientras permanezca activa, recupera 6,25% de Vitalidad máxima al final de cada ronda.
 
 ### 55. Nipto — Socavar
 **Tipo:** Tierra · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Remueve y debilita el terreno inmediatamente bajo la presa. La siguiente técnica de daño del usuario contra ese objetivo ignora Barreras y todas sus subidas de Defensa.
 
 ### 56. Palmatagma — Taladro al rojo
 **Tipo:** Tierra · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 105 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 105 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Hace girar y recalienta sus enormes garras mientras perfora. 30% de Quemado.
 
 ### 57. Ofelito — Muda de pizarra
 **Tipo:** Tierra · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Se desprende de placas dañadas. Baja su Defensa una etapa, sube mucho la Velocidad y elimina Agrietado.
 
 ### 58. Litófis — Muralla quebrada
 **Tipo:** Tierra · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 105 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 105 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Se pliega y se despliega contra el objetivo como una sección de muralla en movimiento. Con 75% o más de Vitalidad causa +50% de daño.
 
 ### 59. Zercual — Cristal opaco
 **Tipo:** Tierra · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Sus cristales absorben 50% del siguiente daño mágico que reciba. La energía absorbida queda almacenada hasta que use otra técnica o se retire.
 
 ### 60. Luminax — Prisma de retorno
 **Tipo:** Luz · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 105 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 105 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Para calcular el daño utiliza la Defensa mágica del usuario en lugar de su Ataque mágico. Si el usuario tiene energía almacenada por Cristal opaco, causa además +50% de daño y consume esa energía.
 
 ### 61. Álverin — Rasante
 **Tipo:** Aire · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Ataca durante un vuelo bajo. Después de resolver el ataque puede retirarse voluntariamente y ser sustituido.
 
 ### 62. Torvalán — Estampido
 **Tipo:** Aire · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 110 | 100% | 37,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 110 | 100% | 37,5 | +1 | Objetivo único | T2 |
 
 **Descripción de efectos:** Pasa junto al objetivo a velocidad supersónica. Si actúa antes que el objetivo, tiene 30% de aplicar Desorientado.
 
 ### 63. Lenipon — Polvillo de alas
 **Tipo:** Aire · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 12,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 12,5 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Sacude las partículas retenidas en la pelusa alrededor del objetivo. Su próximo ataque pierde 25% de Precisión.
 
 ### 64. Verdálula — Siembra al vuelo
 **Tipo:** Planta · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 20 × 1–5 | 100% | 37,5 | +1 | Multiobjetivo |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 20 × 1–5 | 100% | 37,5 | +1 | Multiobjetivo | T2 |
 
 **Descripción de efectos:** Libera entre 1 y 5 semillas endurecidas transportadas por sus propias corrientes.
 
 ### 65. Cirrín — Deshilado
 **Tipo:** Aire · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Convierte gran parte del cuerpo en corriente. El siguiente daño que reciba se reduce 50%.
 
 ### 66. Zanolah — Instinto adoptado
 **Tipo:** Ninguno · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Cada Zanolah fija durante su transfiguración una aptitud dominante de la forma animal adoptada: Ataque, Defensa o Velocidad. Esta técnica sube mucho esa característica. La elección es permanente para ese individuo.
 
 ### 67. Curmin — Eco exacto
 **Tipo:** Aire · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | — | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | — | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Localiza completamente al objetivo mediante ecolocalización. La siguiente técnica del usuario contra él no puede fallar por reducciones de Precisión, ocultación o Esquiva.
 
 ### 68. Noctivelo — Silencio de alas
 **Tipo:** Oscuro · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 100 | — | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 100 | — | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Ataca desde una trayectoria silenciosa. Si el objetivo falló su última técnica de daño, causa +75% de daño.
 
 ### 69. Fulmus — Chisporroteo
 **Tipo:** Rayo · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 50 | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 50 | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpe rápido acompañado por una descarga. 15% de Paralizado.
 
 ### 70. Centelox — Estela eléctrica
 **Tipo:** Rayo · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 100 | 100% | 37,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 100 | 100% | 37,5 | +1 | Objetivo único | T2 |
 
 **Descripción de efectos:** Atraviesa al objetivo dejando aire ionizado. Por cada etapa positiva de Velocidad del usuario, causa +25% de daño.
 
 ### 71. Pardochis — Cornada estática
 **Tipo:** Rayo · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 65 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Embiste con los cuernos cargados de electricidad. 30% de Paralizado.
 
 ### 72. Fulgurom — Cuerno mineral
 **Tipo:** Tierra · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 105 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 105 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Descarga la masa mineralizada de sus cuernos contra el objetivo. 30% de Agrietado.
 
 ### 73. Zulpin — Pulso intermitente
 **Tipo:** Rayo · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 65 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Sus usos alternan dos fases. En la primera actúa con Prioridad +1; en la segunda causa +50% de daño. Después vuelve a la primera fase.
 
 ### 74. Valdoroi — Arco blanco
 **Tipo:** Luz · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 105 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 105 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Libera una descarga luminosa atravesada por electricidad. 30% de Paralizado.
 
 ### 75. Noxilo — Reflejo galvánico
 **Tipo:** Rayo · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Hasta su siguiente acción, si recibe una técnica Física reduce ese daño 25% y sube la Velocidad.
 
 ### 76. Bramentor — Apagón
 **Tipo:** Oscuro · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +2 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +2 | Objetivo único | T2 |
 
 **Descripción de efectos:** Apaga reflejos y distorsiona durante un instante la conexión perceptiva con el Vínculo. Aplica Desvinculado.
 
 ### 77. Lucilo — Salto de luz
 **Tipo:** Luz · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpea durante un salto envuelto en luz. 20% de Espíritu Cercenado.
 
 ### 78. Heliacris — Rebote solar
 **Tipo:** Fuego · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 45 × 2 | 100% | 37,5 | +1 | Multiobjetivo |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 45 × 2 | 100% | 37,5 | +1 | Multiobjetivo | T2 |
 
 **Descripción de efectos:** Utiliza calor y luz para cambiar de dirección en pleno salto y golpear dos veces.
 
 ### 79. Irisela — Escamas prismáticas
 **Tipo:** Luz · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 20 × 1–5 | 100% | 25 | +0 | Multiobjetivo |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 20 × 1–5 | 100% | 25 | +0 | Multiobjetivo | T1 |
 
 **Descripción de efectos:** Proyecta entre 1 y 5 haces desde las escamas prismáticas de las alas.
 
 ### 80. Halaria — Cinta de luz
 **Tipo:** Luz · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 95 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 95 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Atraviesa al objetivo dejando una estela luminosa. Después de resolver el ataque puede retirarse voluntariamente y ser sustituida.
 
 ### 81. Pelnir — Señal de banco
 **Tipo:** Luz · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Marca al objetivo con pulsos luminosos. La siguiente técnica de una criatura aliada contra él no puede fallar por Precisión o Esquiva.
 
 ### 82. Zularem — Faro profundo
 **Tipo:** Luz · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | A todos | T2 |
 
 **Descripción de efectos:** Durante 2 rondas, las criaturas aliadas reciben 25% menos de daño Mágico.
 
 ### 83. Vitrel — Escama espejo
 **Tipo:** Luz · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** El siguiente daño Mágico que reciba se reduce 50% y el atacante recibe daño equivalente al 25% del daño finalmente sufrido.
 
 ### 84. Talifano — Bóveda cristalina
 **Tipo:** Luz · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | A todos | T2 |
 
 **Descripción de efectos:** Crea una barrera sobre el lado aliado durante 3 rondas. Mientras permanezca activa, reduce 25% todo daño recibido.
 
 ### 85. Bural — Cabeza baja
 **Tipo:** Luz · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 65 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Concentra luz en la frente durante la carga. Si recibió daño antes de actuar, causa +50% de daño.
 
 ### 86. Leucauro — Carga cegadora
 **Tipo:** Luz · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 110 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 110 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Se envuelve completamente en luz antes de embestir. 30% de Espíritu Cercenado.
 
 ### 87. Murrín — Mordida baja
 **Tipo:** Oscuro · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 65 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Si el objetivo tiene al menos una característica reducida, causa +50% de daño.
 
 ### 88. Palutra — Arrastre de corriente
 **Tipo:** Agua · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 100 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 100 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Atrapa a la presa en una corriente alrededor del cuerpo. La siguiente técnica del objetivo recibe Prioridad -1.
 
 ### 89. Velín — Borrar el contorno
 **Tipo:** Oscuro · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** El próximo ataque dirigido contra el usuario pierde 50% de Precisión.
 
 ### 90. Lacumbra — Jirón cortante
 **Tipo:** Aire · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 100 | 100% | 37,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 100 | 100% | 37,5 | +1 | Objetivo único | T2 |
 
 **Descripción de efectos:** Si el objetivo falló su última técnica de daño, causa el doble de daño.
 
 ### 91. Calánima — Mueca
 **Tipo:** Oscuro · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 12,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 12,5 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Adopta una de tres expresiones. Al usarla elige bajar una etapa el Ataque, el Ataque mágico o reducir 25% la Precisión del objetivo.
 
 ### 92. Calignis — Boca del brasero
 **Tipo:** Fuego · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 105 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 105 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Abre la cavidad ardiente de su cuerpo y expulsa la llama interior. Por debajo de 50% de Vitalidad causa +50% de daño.
 
 ### 93. Kairil — Puño de marea
 **Tipo:** Agua · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 55 | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 55 | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Kairil concentra agua alrededor de uno de sus apéndices de impacto y lo despliega mediante una contracción explosiva. El golpe genera una burbuja de cavitación cuyo colapso refuerza el impacto inicial. Sin efecto adicional.
 
 ### 94. Kairomar — Estallido térmico
 **Tipo:** Agua · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 90 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 90 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Kairomar comprime una masa de agua entre sus apéndices de impacto y eleva su temperatura mediante su afinidad con Fuego. Proyecta el agua sobrecalentada contra el objetivo y la liberación repentina de presión provoca una violenta expansión de vapor. Causa daño de Agua. Tiene un 25% de probabilidad de aplicar Quemado.
 
 ### 95. Kairathor — Doble ruptura
 **Tipo:** Agua · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 × 2 | 100% | 50 | +0 | Multiobjetivo |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 × 2 | 100% | 50 | +0 | Multiobjetivo | T3 |
 
 **Descripción de efectos:** Kairathor despliega los dos apéndices retráctiles alojados en sus hombros, extendiéndolos varios metros. Cada apéndice concentra agua sobrecalentada en su extremo y golpea, generando una onda de presión reforzada por cavitación. Ejecuta exactamente dos impactos, cada uno de PB 60, con comprobación independiente de Precisión y un 25% de probabilidad de aplicar Quemado por impacto que alcance a su objetivo. Los impactos pueden concentrarse en un adversario o repartirse entre dos según la distribución o secuencia declarada; se aplican las reglas generales de resolución de técnicas multigolpe y Multiobjetivo, incluidos efectos secundarios, inmunidades y Reemplazos. No produce una acción adicional.
 
 ### 96. Lurigan — Disparo gular
 **Tipo:** Agua · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 55 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 55 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Expulsa desde la bolsa gular un único chorro rápido de agua comprimida.
 
 ### 97. Pelaskos — Cañón gular
 **Tipo:** Agua · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 95 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 95 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Utiliza la bolsa como cámara hidráulica y libera un chorro de enorme presión. 30% de Saturado.
 
 ### 98. Pelagón — Bombardeo hidráulico
 **Tipo:** Agua · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 45 × 3 | 100% | 50 | +0 | Multiobjetivo |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 45 × 3 | 100% | 50 | +0 | Multiobjetivo | T3 |
 
 **Descripción de efectos:** Divide la presión almacenada en tres grandes proyectiles que pueden dirigirse a objetivos distintos.
 
 ### 99. Dalgoni — Prenderse
 **Tipo:** Planta · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Sus fibras se adhieren a la presa. Aplica Enraizado.
 
 ### 100. Copolusa — Polen anestésico
 **Tipo:** Planta · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +1 | Objetivo único | T2 |
 
 **Descripción de efectos:** Libera un polen que baja el Ataque y el Ataque mágico del objetivo una etapa.
 
 ### 101. Velaflora — Dispersión
 **Tipo:** Aire · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 62,5 | +1 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 62,5 | +1 | A todos | T3 |
 
 **Descripción de efectos:** Extiende fibras sobre el lado aliado: el siguiente daño recibido por cada aliado se reduce 25%. Después el usuario se retira obligatoriamente y es sustituido.
 
 ### 102. Nairen — Patada rasante
 **Tipo:** Tierra · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpea con las enormes patas traseras en un movimiento rápido. 20% de Agrietado.
 
 ### 103. Valeduno — Quiebro aéreo
 **Tipo:** Aire · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 90 | 100% | 37,5 | +2 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 90 | 100% | 37,5 | +2 | Objetivo único | T2 |
 
 **Descripción de efectos:** Corrige el salto a mitad del movimiento. Después de golpear, la Precisión del siguiente ataque dirigido contra él se reduce 25%.
 
 ### 104. Brelatadire — Salto balístico
 **Tipo:** Aire · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 125 | 100% | 62,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 125 | 100% | 62,5 | +1 | Objetivo único | T3 |
 
 **Descripción de efectos:** Convierte el impulso de sus patas y corrientes en fuerza de impacto. Para calcular el daño utiliza la Velocidad del usuario en lugar de su Ataque físico.
 
 ### 105. Melín — Encajar
 **Tipo:** Tierra · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Compacta las placas de tierra del lomo. El siguiente daño Físico que reciba se reduce 50%; si recibe ese golpe y continúa en pie, sube el Ataque.
 
 ### 106. Barramel — Carga excavadora
 **Tipo:** Tierra · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 105 | 100% | 37,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 105 | 100% | 37,5 | +1 | Objetivo único | T2 |
 
 **Descripción de efectos:** Clava las garras y atraviesa al objetivo con la fuerza de una excavación. Ignora las subidas de Defensa del objetivo.
 
 ### 107. Megalés — No ceder
 **Tipo:** Tierra · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 50 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 50 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Durante 3 rondas no puede ser forzado a retirarse y todo daño que recibe se reduce 50%.
 
 ### 108. Eosmis — Compresión
 **Tipo:** Aire · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Reduce violentamente el volumen de su cuerpo de vapor. Sube la Defensa mágica y la siguiente técnica de daño que use causa +25%.
 
 ### 109. Brumarina — Lluvia propia
 **Tipo:** Agua · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 105 | 100% | 37,5 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 105 | 100% | 37,5 | +0 | A todos | T2 |
 
 **Descripción de efectos:** Condensa parte de su propio cuerpo nuboso. Golpea a todos los enemigos y cura 12,5% de la Vitalidad máxima del aliado con menos Vitalidad.
 
 ### 110. Tempestral — Tormenta encarnada
 **Tipo:** Rayo · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 30 × 1–5 | 100% | 62,5 | +1 | Multiobjetivo |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 30 × 1–5 | 100% | 62,5 | +1 | Multiobjetivo | T3 |
 
 **Descripción de efectos:** Los fragmentos atmosféricos y las nubes que constituyen su cuerpo producen entre 1 y 5 descargas independientes. Si al menos tres impactos alcanzan al mismo objetivo, tiene 30% de quedar Paralizado.
 
 ### 111. Fulgocerno — Embestida de chispa
 **Tipo:** Rayo · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 65 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Carga con electricidad acumulada en los cuernos. Con 75% o más de Vitalidad causa +25% de daño.
 
 ### 112. Voltacerno — Cuerno al rojo
 **Tipo:** Fuego · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 100 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 100 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Sobrecalienta el cuerno antes de embestir. 30% de Quemado.
 
 ### 113. Brontocerno — Carga de tormenta
 **Tipo:** Rayo · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 140 | 100% | 62,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 140 | 100% | 62,5 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Embiste con toda su masa mientras descarga electricidad desde los cuernos. Después de usarla baja su Velocidad una etapa.
 
 ### 114. Anjí — Electroestimulación
 **Tipo:** Rayo · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Usuario |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Usuario | T1 |
 
 **Estado de integración:** ficha de diseño; parámetros de equilibrio pendientes de validación (ISS-016). Aprendizaje propuesto: 10.
 
@@ -6237,9 +7127,9 @@ Cada entrada corresponde a la técnica característica de esa especie o forma. E
 ### 115. Raján — Placaje eléctrico
 **Tipo:** Rayo · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 95 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 95 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Estado de integración:** ficha de diseño; parámetros de equilibrio pendientes de validación (ISS-016). Aprendizaje propuesto: 30.
 
@@ -6248,9 +7138,9 @@ Cada entrada corresponde a la técnica característica de esa especie o forma. E
 ### 116. Bajrang — Martillazo en picado
 **Tipo:** Rayo · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 120 | 100% | 62,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 120 | 100% | 62,5 | +0 | Objetivo único | T3 |
 
 **Estado de integración:** ficha de diseño; parámetros de equilibrio pendientes de validación (ISS-016). Aprendizaje propuesto: 45.
 
@@ -6263,342 +7153,342 @@ Los nombres Placaje eléctrico y Martillazo en picado, el alcance de la última 
 ### 117. Cornelín — Cuerno sereno
 **Tipo:** Luz · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Cura 33% de la Vitalidad máxima de una criatura aliada. Si sufre Espíritu Cercenado, lo elimina.
 
 ### 118. Unisylva — Savia luminosa
 **Tipo:** Planta · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Cura 33% de la Vitalidad máxima de una criatura aliada y elimina todos sus problemas de estado.
 
 ### 119. Silvakeros — Lanza vital
 **Tipo:** Luz · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 140 | 100% | 62,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 140 | 100% | 62,5 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Después de causar daño, reparte entre los aliados una curación total equivalente al 25% del daño infligido.
 
 ### 120. Néspira — Seda umbría
 **Tipo:** Oscuro · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 40 | 100% | 12,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 40 | 100% | 12,5 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Proyecta una masa de seda oscura y adherente que envuelve parcialmente al objetivo y le causa daño. Sin efecto adicional.
 
 ### 121. Deinarach — Trama quebradiza
 **Tipo:** Tierra · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 50 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 50 | 100% | 25 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Proyecta una telaraña impregnada de partículas minerales que se adhieren al cuerpo del objetivo. Al tensarse, los filamentos endurecidos provocan pequeñas fracturas en su estructura física y mágica. Causa daño y aplica Agrietado.
 
 ### 122. Aracnoir — Telaraña de ruina
 **Tipo:** Tierra · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 35 | 100% | 75 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 35 | 100% | 75 | +0 | A todos | T3 |
 
 **Descripción de efectos:** Extiende una inmensa telaraña de filamentos oscuros y mineralizados por todo el campo de combate. Los hilos se adhieren a todos los enemigos presentes y se tensan violentamente, provocando fracturas en sus cuerpos y dificultando sus movimientos. Causa daño, aplica Agrietado y baja mucho la Velocidad de todos los enemigos alcanzados. No crea un Campo persistente.
 
 ### 123. Prunel — Brasa desprendida
 **Tipo:** Fuego · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 50 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 50 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Separa una parte de su propio cuerpo ígneo, la estabiliza y la lanza.
 
 ### 124. Ignar — Fuego guiado
 **Tipo:** Fuego · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 30 × 3 | 100% | 37,5 | +0 | Multiobjetivo |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 30 × 3 | 100% | 37,5 | +0 | Multiobjetivo | T2 |
 
 **Descripción de efectos:** Mantiene tres proyectiles de fuego simultáneos y puede dirigir cada uno contra un objetivo diferente.
 
 ### 125. Riftari — Punto blanco
 **Tipo:** Fuego · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 190 | 100% | 62,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 190 | 100% | 62,5 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Primer turno: comprime fuego hasta formar un núcleo blanco diminuto. Segundo turno: libera toda la energía contra el objetivo.
 
 ### 126. Gútula — Ceder
 **Tipo:** Agua · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Deforma el cuerpo alrededor del siguiente impacto. El próximo daño Físico que reciba se reduce 50%.
 
 ### 127. Náyara — Licuar
 **Tipo:** Agua · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +1 | Objetivo único | T2 |
 
 **Descripción de efectos:** Durante la ronda licua casi por completo su cuerpo: el daño Físico recibido se reduce 75% y sube la Velocidad.
 
 ### 128. Undaria — Forma de ola
 **Tipo:** Agua · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 125 | 100% | 50 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 125 | 100% | 50 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Deshace todo el cuerpo en una masa de agua, la comprime y sale disparada contra el objetivo antes de recomponerse.
 
 ### 129. Talíade — Arraigo
 **Tipo:** Planta · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Hunde las raíces que forman parte de su cuerpo. Durante 3 rondas recupera 12,5% de Vitalidad máxima al final de cada ronda y no puede ser forzada a retirarse ni retirarse.
 
 ### 130. Dariad — Aguardar
 **Tipo:** Planta · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** No causa daño. Si recibe una técnica antes de su siguiente acción, sube la Defensa y la siguiente técnica de daño que use causa +50%.
 
 ### 131. Mairahda — Momento justo
 **Tipo:** Planta · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 120 | 100% | 50 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 120 | 100% | 50 | +0 | A todos | T3 |
 
 **Descripción de efectos:** Solo puede utilizarse si Mairahda no causó daño durante la ronda anterior. Entonces libera una expansión masiva de raíces propias que golpea a todos los enemigos.
 
 ### 132. Artelar — Aletazo de pala
 **Tipo:** Tierra · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 65 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpea con una de sus grandes aletas excavadoras. 20% de Agrietado.
 
 ### 133. Litharra — Cuchillas cruzadas
 **Tipo:** Tierra · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 50 × 2 | 100% | 37,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 50 × 2 | 100% | 37,5 | +1 | Multiobjetivo | T2 |
 
-**Descripción de efectos:** Golpea dos veces con las aletas minerales. Si ambos impactos alcanzan, tiene 30% de aplicar Agrietado.
+**Descripción de efectos:** Golpea dos veces con las aletas minerales, contra una o dos presas. Si ambos impactos alcanzan a la misma presa, tiene 30% de aplicar Agrietado a esa presa.
 
 ### 134. Tamegona — Marea mineral
 **Tipo:** Tierra · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 120 | 100% | 62,5 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 120 | 100% | 62,5 | +0 | A todos | T3 |
 
 **Descripción de efectos:** Convierte su cuerpo entero en una masa mineral fluida que atraviesa la formación enemiga. Golpea a todos los enemigos e ignora barreras.
 
 ### 135. Filsin — Sin inercia
 **Tipo:** Aire · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 65 | 100% | 25 | +2 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 25 | +2 | Objetivo único | T1 |
 
 **Descripción de efectos:** Cambia de dirección sin perder velocidad y golpea antes de que el objetivo pueda reajustarse.
 
 ### 136. Foceri — Retorno
 **Tipo:** Aire · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 45 × 2 | 100% | 37,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 45 × 2 | 100% | 37,5 | +1 | Multiobjetivo | T2 |
 
-**Descripción de efectos:** Lanza una corriente cortante que golpea, cambia de dirección y vuelve a atravesar al objetivo desde atrás.
+**Descripción de efectos:** Lanza una corriente cortante que golpea, cambia de dirección y regresa; el segundo impacto puede alcanzar al mismo objetivo desde atrás o dirigirse a otro objetivo según la secuencia declarada.
 
 ### 137. Anemarca — Cizalla
 **Tipo:** Aire · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 120 | 100% | 50 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 120 | 100% | 50 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Comprime dos corrientes opuestas sobre el objetivo. Para calcular el daño utiliza la Velocidad del usuario en lugar de su Ataque mágico.
 
 ### 138. Cistra — Salto estático
 **Tipo:** Rayo · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpea durante un salto acelerado por electricidad. 20% de Paralizado.
 
 ### 139. Raigral — Púas cargadas
 **Tipo:** Rayo · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +2 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +2 | Objetivo único | T2 |
 
 **Descripción de efectos:** Hasta su siguiente acción, cada técnica de contacto que lo alcance hace perder al atacante 12,5% de Vitalidad máxima y tiene 25% de Paralizarlo.
 
 ### 140. Vajrakar — Asalto del rayo
 **Tipo:** Rayo · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 120 | 100% | 50 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 120 | 100% | 50 | +1 | Objetivo único | T3 |
 
 **Descripción de efectos:** Salta sobre el objetivo con la potencia de sus extremidades delanteras. Si actúa antes que él, causa +50% de daño.
 
 ### 141. Aelio — Corona de motas
 **Tipo:** Luz · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 20 × 1–5 | 100% | 12,5 | +0 | Multiobjetivo |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 20 × 1–5 | 100% | 12,5 | +0 | Multiobjetivo | T1 |
 
 **Descripción de efectos:** Las partículas luminosas que orbitan su cabeza atacan entre 1 y 5 veces.
 
 ### 142. Lefaries — Velo luminoso
 **Tipo:** Luz · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | A todos | T2 |
 
 **Descripción de efectos:** Extiende un velo sobre el lado aliado. El siguiente daño Mágico que reciba cada aliado se reduce 50%.
 
 ### 143. Parohim — Revelar
 **Tipo:** Luz · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Elimina todas las subidas de características, aumentos de evasión y efectos de ocultación del objetivo y le aplica Espíritu Cercenado.
 
 ### 144. Sargot — Aprovechar hueco
 **Tipo:** Oscuro · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 65 | 100% | 12,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 12,5 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Si el objetivo ha declarado una técnica de Estado para esta ronda, causa el doble de daño.
 
 ### 145. Sedopan — Tu miedo
 **Tipo:** Oscuro · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Compara Ataque y Ataque mágico del objetivo y baja 2 etapas la característica que tenga el valor actual más alto.
 
 ### 146. Amra — Forma del miedo
 **Tipo:** Oscuro · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 120 | 100% | 50 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 120 | 100% | 50 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Para calcular el daño utiliza como valor ofensivo la característica actual más alta entre el Ataque y el Ataque mágico del propio objetivo.
 
 ### 147. Pirarín — Pluma ígnea
 **Tipo:** Fuego · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 50 | 100% | 12,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 50 | 100% | 12,5 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Arranca una pluma de llama y la lanza como proyectil.
 
 ### 148. Faresban — Lágrimas de fénix
 **Tipo:** Fuego · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Las lágrimas del Faresban restauran 33% de la Vitalidad máxima de una criatura aliada y eliminan uno de sus problemas de estado.
 
 ### 149. Fényrax — Canto final
 **Tipo:** Ninguno · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 50 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 50 | +0 | A todos | T3 |
 
 **Descripción de efectos:** Todas las criaturas presentes que oyen el canto quedan Marcadas por la Muerte, incluido Fényrax y sus aliados. Al final de la tercera ronda, cada marcada que siga en campo muere. Retirarse elimina la marca.
 
 ### 150. Murlín — Pulso abisal
 **Tipo:** Agua · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Comprime agua alrededor del cuerpo y la libera de forma explosiva. Causa +50% de daño por debajo de 50% de Vitalidad y +100% por debajo de 25%.
 
 ### 151. Abisalia — Acecho
 **Tipo:** Oscuro · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Marca a la presa. Al final de la primera ronda pierde 6,25% de su Vitalidad máxima; en cada ronda posterior la pérdida aumenta otros 6,25 puntos porcentuales. Retirarse elimina Acecho.
 
 ### 152. Naugrima — Pavor abisal
 **Tipo:** Oscuro · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 62,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 62,5 | +1 | Objetivo único | T3 |
 
 **Descripción de efectos:** Genera un terror reverencial inmediato. El objetivo pierde 12,5% de su Vitalidad máxima y queda Desvinculado.
 
 ### 153. Gelarín — Salva cristalina
 **Tipo:** Hielo · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 20 × 3 | 100% | 25 | +0 | Multiobjetivo |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 20 × 3 | 100% | 25 | +0 | Multiobjetivo | T1 |
 
 **Descripción de efectos:** Genera tres proyectiles de hielo compacto y los dispara sucesivamente contra los enemigos. Los impactos pueden repartirse entre distintos objetivos conforme a las reglas de las técnicas Multiobjetivo. Se considera una técnica glacial y utiliza el tipo Hielo con independencia del tipo del usuario y de sus Manifestaciones.
 
 ### 154. Gelarion — Bóveda cristalina
 **Tipo:** Hielo · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +5 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +5 | Objetivo único | T2 |
 
 **Descripción de efectos:** Levanta alrededor del usuario una cúpula de placas de hielo entrelazadas y recorridas por su luminiscencia. Las superficies cristalinas distribuyen la fuerza de los impactos y devuelven parte de la energía recibida hacia su origen.
 
@@ -6622,9 +7512,9 @@ La cúpula constituye una defensa personal y finaliza al terminar la ronda de ac
 ### 155. Gelápagos — Cataclismo glacial
 **Tipo:** Hielo · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 75 | 100% | 50 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 75 | 100% | 50 | +0 | A todos | T3 |
 
 **Descripción de efectos:** Concentra su poder elemental en las grandes formaciones cristalinas del caparazón y libera una expansión violenta de agua superenfriada, fragmentos de hielo y frío intenso que alcanza toda la formación enemiga.
 
@@ -6641,9 +7531,9 @@ Se considera una técnica glacial y utiliza el tipo Hielo con independencia del 
 ### 156. Vhal — Tentáculos umbríos
 **Tipo:** Oscuro · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 55 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 55 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Estado de integración:** ficha de diseño; parámetros de equilibrio pendientes de validación (ISS-016). Aprendizaje propuesto: 10.
 
@@ -6652,9 +7542,9 @@ Se considera una técnica glacial y utiliza el tipo Hielo con independencia del 
 ### 157. Vhalok — Látigo de hielo
 **Tipo:** Hielo · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 95 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 95 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Estado de integración:** ficha de diseño; parámetros de equilibrio pendientes de validación (ISS-016). Aprendizaje propuesto: 30.
 
@@ -6663,9 +7553,9 @@ Se considera una técnica glacial y utiliza el tipo Hielo con independencia del 
 ### 158. Vhalgrim — Prisión de hielo
 **Tipo:** Hielo · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 110 | 100% | 62,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 110 | 100% | 62,5 | +0 | Objetivo único | T3 |
 
 **Estado de integración:** ficha de diseño; parámetros de equilibrio pendientes de validación (ISS-016). Aprendizaje propuesto: Apoteosis.
 
@@ -6676,9 +7566,9 @@ Tras resolver el daño establece **Campo Helado** durante cuatro rondas, incluid
 ### 159. Karún — Remolino de plumas
 **Tipo:** Aire · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 55 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 55 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Estado de integración:** ficha de diseño; parámetros de equilibrio pendientes de validación (ISS-016). Aprendizaje propuesto: 10.
 
@@ -6687,9 +7577,9 @@ Tras resolver el daño establece **Campo Helado** durante cuatro rondas, incluid
 ### 160. Karasén — Salva de plumas
 **Tipo:** Oscuro · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 95 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 95 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Estado de integración:** ficha de diseño; parámetros de equilibrio pendientes de validación (ISS-016). Aprendizaje propuesto: 30.
 
@@ -6698,9 +7588,9 @@ Tras resolver el daño establece **Campo Helado** durante cuatro rondas, incluid
 ### 161. Tenguro — Ciclón envolvente
 **Tipo:** Aire · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 90 | 100% | 62,5 | +0 | A todos los enemigos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 90 | 100% | 62,5 | +0 | A todos los enemigos | T3 |
 
 **Estado de integración:** ficha de diseño; parámetros de equilibrio pendientes de validación (ISS-016). Aprendizaje propuesto: Apoteosis.
 
@@ -6709,33 +7599,33 @@ Tras resolver el daño establece **Campo Helado** durante cuatro rondas, incluid
 ### 162. Mukiri — Atracción magnética
 **Tipo:** Rayo · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 55 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 55 | 100% | 25 | +0 | Objetivo único | T1 |
 
-**Estado de integración:** ficha de diseño; parámetros de equilibrio pendientes de validación (ISS-016). Aprendizaje propuesto: 10.
+**Estado de integración:** Parámetros de integración conservados por criterio editorial al cerrar la línea (DEC-047); aprendizaje NV10.
 
 **Descripción de efectos:** Mukiri genera un impulso electromagnético que perturba el movimiento del objetivo. Si el objetivo posee una Velocidad superior a la del usuario al resolverse el efecto, baja su Velocidad una etapa. No aplica Paralizado; conserva la reducción ordinaria de características.
 
 ### 163. Mukarón — Cañón de inducción
 **Tipo:** Rayo · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 95 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 95 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
-**Estado de integración:** ficha de diseño; parámetros de equilibrio pendientes de validación (ISS-016). Aprendizaje propuesto: 30.
+**Estado de integración:** parámetros aprobados por DEC-047; aprendizaje NV30.
 
-**Descripción de efectos:** Mukarón concentra un campo electromagnético entre sus antenas, reúne fragmentos de materia ferromagnética y los acelera para proyectarlos contra el objetivo. Si el objetivo posee etapas negativas de Velocidad, causa un 50% de daño adicional. Sigue siendo una técnica Mágica de Rayo: la propulsión y el daño se calculan con Ataque mágico y Defensa mágica. No constituye por defecto una técnica multigolpe. Conviene precisar en la ficha definitiva si los fragmentos se obtienen del entorno o de reservas propias de la criatura para que la ejecución no dependa de un recurso accidental.
+**Descripción de efectos:** Mukarón concentra un campo electromagnético entre sus antenas, reúne fragmentos de materia ferromagnética y los acelera para proyectarlos contra el objetivo. Si el objetivo posee etapas negativas de Velocidad, causa un 50% de daño adicional. Sigue siendo una técnica Mágica de Rayo: la propulsión y el daño se calculan con Ataque mágico y Defensa mágica. No constituye por defecto una técnica multigolpe. La criatura canaliza y proyecta material ferromagnético disponible, incluidas sus reservas propias; no requiere que haya metal suelto en el campo.
 
 ### 164. Omukade — Pulso magnético
 **Tipo:** Rayo · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 90 | 100% | 62,5 | +0 | A todos los enemigos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 100 | 100% | 62,5 | +0 | A todos los enemigos | T3 |
 
-**Estado de integración:** ficha de diseño; parámetros de equilibrio pendientes de validación (ISS-016). Aprendizaje propuesto: Apoteosis.
+**Estado de integración:** parámetros aprobados por DEC-047; aprendizaje al transfigurarse.
 
 **Descripción de efectos:** Omukade acumula energía eléctrica a lo largo de los segmentos de su cuerpo y libera un pulso electromagnético que golpea a todos los enemigos. Tras resolver el daño establece **Campo Magnético** durante cuatro rondas, contando la de activación. Como precedente se utiliza Cataclismo glacial: el campo se establece aunque los enemigos eviten los impactos directos, siempre que Omukade haya conseguido ejecutar la técnica. El campo no altera el daño del pulso que lo establece; ese daño se resuelve con el efecto ambiental que estaba vigente en ese momento.
 
@@ -6744,81 +7634,81 @@ No aplica Paralizado, no elimina etapas, no reduce Velocidad, no altera gravedad
 ### 165. Grotín — Mano larga
 **Tipo:** Oscuro · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Roba una etapa positiva de una característica del objetivo y aplica esa misma etapa al usuario.
 
 ### 166. Corvexan — Blindaje de despojos
 **Tipo:** Tierra · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Elimina todas sus etapas positivas de Ataque y Ataque mágico. Por cada etapa eliminada sube una etapa de Defensa y una de Defensa mágica, hasta un máximo de +3 etapas por característica.
 
 ### 167. Gremorak — Saqueo
 **Tipo:** Oscuro · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 120 | 100% | 62,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 120 | 100% | 62,5 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Por cada etapa positiva de características que posea el usuario, causa +25% de daño. Después de golpear roba una etapa positiva del objetivo si la tiene.
 
-### 168. Mícora — Infección
+### 168. Mícora — Regeneración micelial
 **Tipo:** Planta · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 12,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 12,5 | +0 | Usuario | T1 |
 
-**Descripción de efectos:** Infecta al objetivo. Mientras permanezca en campo pierde 6,25% de Vitalidad máxima al final de cada ronda y no puede retirarse voluntariamente durante las primeras 2 rondas. Retirarse después elimina la infección.
+**Descripción de efectos:** El micelio recompone el tejido de los cadáveres ocupados por la colonia y recupera 50% de la Vitalidad máxima de la colonia, no un 50% por cada cuerpo. La recuperación recompone los cuerpos heridos y puede volver a levantar los inutilizados, en proporción a la Vitalidad recuperada. Los cadáveres totalmente destruidos no se reconstruyen; el simulador calcula el estado de cada cuerpo. No resucita al huésped.
 
-### 169. Somícor — Regeneración micelial
-**Tipo:** Planta · **Clase:** Estado
-
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | Objetivo único |
-
-**Descripción de efectos:** El micelio recompone el cadáver huésped y recupera 50% de la Vitalidad máxima.
-
-### 170. Holómicor — Horda
+### 169. Somícor — Horda
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| Variable × 3 | Según técnica | 50 | +0 | Multiobjetivo |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| Variable × 3 | Según técnica | 25 | +0 | Multiobjetivo | T2 |
 
-**Descripción de efectos:** Realiza exactamente 3 golpes con tres cadáveres distintos manifestados por la colonia. Cada golpe se resuelve por separado usando el Ataque físico y las capacidades anatómicas de la especie a la que pertenecía ese cadáver, escaladas al Nivel de Vínculo actual de Holómicor; puede usar una técnica anatómica compatible con ese cuerpo. Los cadáveres no recuperan magia elemental, Manifestaciones ni propiedades de su antiguo Vínculo.
+**Descripción de efectos:** Requiere tres cadáveres utilizables y realiza exactamente 3 golpes con tres cadáveres distintos manifestados por la colonia. Cada golpe se resuelve por separado usando el Ataque físico y las capacidades anatómicas de la especie a la que pertenecía ese cadáver, escaladas al Nivel de Vínculo actual de la colonia que ejecuta la técnica; puede usar una técnica anatómica compatible con ese cuerpo. Los cadáveres no recuperan magia elemental, Manifestaciones ni propiedades de su antiguo Vínculo. Para el encuentro de criaturas libres, utilizar el desarrollo equivalente elegido para el simulador, no un NV diegético. Conservar una acción y una Vitalidad compartida por colonia.
+
+### 170. Holómicor — Infección
+**Tipo:** Planta · **Clase:** Estado
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | A todos los enemigos | T3 |
+
+**Descripción de efectos:** Infecta a todos los enemigos válidos presentes al resolverse. Cada afectado pierde 12,5 % de su Vitalidad máxima al final de cada ronda mientras permanezca materializado. Durante las primeras dos rondas no puede retirarse voluntariamente; después expira sólo esa restricción, no el daño periódico. Cualquier salida efectiva elimina su infección individual, incluso durante esas dos rondas si una técnica permite ignorar la restricción de retirada (por ejemplo, Descarga de presión). Un objetivo ya infectado no puede volver a ser infectado: no se acumula daño, ni se reinicia o prolonga el bloqueo de retirada voluntaria. No confundir con Esporas de Devoción.
 
 ### 171. Nilloh — Salto de hollín
 **Tipo:** Oscuro · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 65 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpea desde una silueta casi invisible. Después, el próximo ataque dirigido contra el usuario pierde 25% de Precisión.
 
 ### 172. Cinthera — Asalto ahumado
 **Tipo:** Fuego · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 105 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 105 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Si actúa antes que el objetivo, tiene 30% de Quemarlo.
 
 ### 173. Manticorax — Aguijón drenante
 **Tipo:** Oscuro · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 120 | 100% | 62,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 120 | 100% | 62,5 | +0 | Objetivo único | T3 |
 
 **Estado de integración:** ficha de diseño; parámetros de equilibrio pendientes de validación (ISS-016). Aprendizaje propuesto: Apoteosis.
 
@@ -6827,118 +7717,186 @@ No aplica Paralizado, no elimina etapas, no reduce Velocidad, no altera gravedad
 ### 174. Telnice — Chispa fugaz
 **Tipo:** Rayo · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 50 | 100% | 12,5 | +2 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 50 | 100% | 12,5 | +2 | Objetivo único | T1 |
 
 **Descripción de efectos:** Pasa junto al objetivo como una descarga diminuta y extremadamente rápida.
 
 ### 175. Astrapí — Cruce relámpago
 **Tipo:** Rayo · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 95 | 100% | 37,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 95 | 100% | 37,5 | +1 | Objetivo único | T2 |
 
 **Descripción de efectos:** Astrapí atraviesa al objetivo convertido en una descarga. Después de causar daño, puede ser sustituido inmediatamente por otra criatura preparada; el intercambio forma parte de la resolución de la técnica.
 
 ### 176. Keraulí — Línea de relámpago
 **Tipo:** Rayo · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 180 | 100% | 62,5 | +2 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 180 | 100% | 62,5 | +2 | Objetivo único | T3 |
 
 **Descripción de efectos:** Acelera hasta desaparecer de la vista y atraviesa al objetivo dejando una línea eléctrica. Ignora barreras.
 
 ### 177. Nirdih — Tres mordiscos
 **Tipo:** Mítico · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 20 × 3 | 100% | 12,5 | +0 | Multiobjetivo |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 20 × 3 | 100% | 12,5 | +0 | Multiobjetivo | T1 |
 
 **Descripción de efectos:** Las tres cabezas muerden de forma independiente. Realiza exactamente tres impactos que pueden repartirse entre objetivos distintos.
 
 ### 178. Karydha — Regenerar cabezas
 **Tipo:** Mítico · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 50 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 50 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Regenera cuellos, escamas y tejidos compartidos. Recupera 33% de Vitalidad máxima; si está por debajo de 50%, recupera 50% en su lugar.
 
 ### 179. Lernyra — Cerco de nueve
 **Tipo:** Mítico · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 18 × 9 | 90% | 62,5 | +0 | Multiobjetivo |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 18 × 9 | 90% | 62,5 | +0 | Multiobjetivo | T3 |
 
 **Descripción de efectos:** Las nueve cabezas atacan desde ángulos independientes. Realiza nueve impactos que pueden repartirse entre los enemigos presentes.
 
-### 180. Photerion
+### 180. Typherion
+
+#### Lluvia de piroclastos
+**Tipo:** Fuego · **Clase:** Estado
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 0 | +1 | A todos | T3 |
+
+**Descripción de efectos:** Typherion expulsa piroclastos desde el volcán de su caparazón y genera una enorme nube de ceniza volcánica. Establece el fenómeno ambiental especial **Lluvia de piroclastos** durante tres rondas, contando la de activación. La activación no causa daño directo. Al final de cada una de esas rondas, todas las criaturas presentes de ambos bandos, salvo Typherion, pierden un 15% de su Vitalidad máxima. La pérdida de Vitalidad es fija, sin tirada de Precisión ni de probabilidad. El fenómeno coexiste con Campos, Climas y Anomalías y su imposición o sustitución no extingue la Lluvia de piroclastos. Véase CANON-MECHANICS > 25.6. Su alcance narrativo puede cubrir ciudades enteras e incluso un continente cuando Typherion lo desencadena a máxima potencia; constituye una amenaza potencialmente mortal para toda la humanidad.
+
+### 181. Thaumarion
+
+#### Ola primordial
+**Tipo:** Agua · **Clase:** Mágica
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 150 | 100% | 0 | +0 | A todos | T3 |
+
+**Descripción de efectos:** Thaumarion provoca un tsunami que golpea a todos los enemigos presentes.
+
+### 182. Genethor
+
+#### A la vida, lo que es de la vida
+**Tipo:** Planta · **Clase:** Mágica
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 110 | 100% | 0 | +0 | A todos | T3 |
+
+**Descripción de efectos:** Genethor reclama la fuerza vital de todos los enemigos presentes. Recupera Vitalidad equivalente al 50% del daño total efectivamente infligido.
+
+### 183. Ouregon
+
+#### Mazazo primordial
+**Tipo:** Tierra · **Clase:** Física
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 150 | 100% | 0 | +0 | A todos | T3 |
+
+**Descripción de efectos:** Ouregon descarga un puñetazo capaz de levantar montañas y golpea a todos los enemigos presentes. Para calcular el daño sustituye su Ataque físico por el mayor valor entre su Defensa y su Defensa mágica. Conserva la clase Física y utiliza la Defensa del objetivo para resolver el daño.
+
+### 184. Delphyreon
+
+#### Hipercán
+**Tipo:** Aire · **Clase:** Mágica
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 150 | 100% | 0 | +0 | A todos | T3 |
+
+**Descripción de efectos:** Delphyreon altera las corrientes atmosféricas y desencadena una tormenta de viento de violencia extraordinaria que golpea a todos los enemigos presentes. Su naturaleza permite modificar las condiciones atmosféricas a escala planetaria; el área de daño en combate abarca los enemigos presentes.
+
+### 185. Keraunippos
+
+#### Carga de las Valquirias
+**Tipo:** Rayo · **Clase:** Mágica
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 140 | 100% | 0 | +1 | A todos | T3 |
+
+**Descripción de efectos:** Keraunippos se impulsa mediante un salto y descarga una carga eléctrica extraordinaria que golpea a todos los enemigos presentes.
+
+### 186. Photerion
 
 #### Revelación absoluta
 **Tipo:** Luz · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 100 | +3 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 0 | +3 | A todos | T3 |
 
 **Descripción de efectos:** Durante 3 rondas no pueden mantenerse ni obtenerse aumentos de evasión, efectos de ocultación ni efectos que impidan distinguir la posición de una criatura. Al activarse elimina todos esos efectos y todas las subidas de características de los enemigos.
 
 #### Mediodía
 **Tipo:** Luz · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 300 | 100% | 100 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 300 | 100% | 0 | +0 | A todos | T3 |
 
 **Descripción de efectos:** Primer turno: Photerion concentra una cantidad descomunal de radiancia. Segundo turno: todo el campo queda inundado por una descarga de Luz que golpea a todos los enemigos. Después de usarla, baja mucho su Ataque mágico y no puede volver a utilizar Mediodía hasta retirarse y entrar de nuevo.
 
-### 181. Skoterion
+### 187. Skoterion
 
 #### Negación
 **Tipo:** Oscuro · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 100 | +3 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 0 | +3 | A todos | T3 |
 
 **Descripción de efectos:** Destruye Barrera de fuerza, Zona antimagia y cualquier barrera creada por una técnica en el lado enemigo, elimina los Campos de Luz activos y aplica Desvinculado a todos los enemigos presentes.
 
 #### Colapso
 **Tipo:** Oscuro · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 260 | 100% | 100 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 260 | 100% | 0 | +0 | A todos | T3 |
 
 **Descripción de efectos:** Concentra oscuridad en un punto que atrae violentamente cuerpos, proyectiles y magia hacia él. Golpea a todos los enemigos, destruye sus barreras antes de calcular el daño e impide toda retirada voluntaria durante la ronda en que se resuelve.
 
-### 182. Chronoboros
+### 188. Chronoboros
 
 #### Cristal del Tiempo
 **Tipo:** Mítico · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 50 | +6 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 0 | +6 | Objetivo único | T3 |
 
 **Descripción de efectos:** Durante la ronda de activación, el usuario evita todo daño y efectos de la primera técnica enemiga que fuera a afectarlo. Si evita una técnica de este modo, aumenta una etapa su Defensa, una etapa su Defensa mágica y una etapa su Ataque mágico. Funciona igual que la esquiva pero sólo para una técnica por turno.
 
 #### Devorar el tiempo
 **Tipo:** Mítico · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 180 | 100% | 100 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 180 | 100% | 0 | +0 | A todos | T3 |
 
 **Descripción de efectos:** Golpea a todos los enemigos. El usuario recupera Vitalidad equivalente al 50% del daño total efectivamente infligido. Los objetivos alcanzados que aún tengan pendiente su acción de la ronda la pierden. La técnica consume una fracción de la continuidad temporal de los enemigos; no elimina acciones ya resueltas ni revierte consecuencias materiales.
 
 ---
+
+**Primordiales:** todas sus técnicas tienen Coste de Vínculo 0, incluidas las compartidas cuando el usuario es Primordial. Las técnicas compartidas conservan sus costes generales para otros usuarios. Los poderes de NV90 son facultades narrativas, no técnicas equipables; catálogo en CANON-MECHANICS > 38.12–38.14.
 
 ## Técnicas de Capacidad del Vínculo
 
@@ -6972,7 +7930,7 @@ Los golpes corporales requieren contacto; las técnicas proyectadas, de área y 
 
 ### 0. Magia elemental básica (NV50)
 
-Al despertar NV50, cada una de las 71 líneas vinculables concede, además de su único poder menor propio, las técnicas elementales básicas de todos los tipos naturales de su forma final. Gelápagos y Vhalgrim conceden también Toque helador por su despertar especial de Corazón Glacial; ninguna otra criatura lo concede por equipar esa Manifestación. Los tres Primordiales quedan excluidos. Las básicas son técnicas compartidas de magia personal, no poderes menores propios adicionales; no se acumulan duplicados por disponer de varias fuentes del mismo tipo. Requieren al menos una fuente disponible de ese elemento, forma final, NV50 y Amplitud ≥250. Ocupan uno de los cuatro espacios humanos si se equipan, tienen Coste de Vínculo 0 y no amplían los repertorios cerrados de transformación. No modifican el tipo corporal ni el repertorio ordinario de las criaturas. Véase CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo > Magia elemental básica (NV50).
+Al despertar NV50, cada una de las 71 líneas vinculables concede, además de su único poder menor propio, las técnicas elementales básicas de todos los tipos naturales de su forma final. Gelápagos y Vhalgrim conceden también Toque helador por su despertar especial de Corazón Glacial; ninguna otra criatura lo concede por equipar esa Manifestación. Los nueve Primordiales quedan excluidos. Las básicas son técnicas compartidas de magia personal, no poderes menores propios adicionales; no se acumulan duplicados por disponer de varias fuentes del mismo tipo. Requieren al menos una fuente disponible de ese elemento, forma final, NV50 y Amplitud ≥250. Ocupan uno de los cuatro espacios humanos si se equipan, tienen Coste de Vínculo 0 y no amplían los repertorios cerrados de transformación. No modifican el tipo corporal ni el repertorio ordinario de las criaturas. Véase CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo > Magia elemental básica (NV50).
 
 Identidad de estas técnicas: familia magia elemental básica + elemento + nombre. No confundir con técnicas ordinarias homónimas. Todas tienen Precisión 100%, Prioridad +0, Coste de Vínculo 0, objetivo único y carecen de efectos secundarios adicionales. El PB de daño es 25 en todas las ofensivas. Toque sanador es la excepción curativa: potencia curativa 25 y PB de daño 0, de clase Estado como las demás técnicas de curación directa del compendio. El simulador resuelve la Vitalidad recuperada; la conversión exacta de potencia curativa 25 permanece pendiente (ISS-019). Zarza espinosa causa únicamente daño directo, sin Enraizado ni restricción de movimiento.
 
@@ -7368,14 +8326,6 @@ Identidad de estas técnicas: familia magia elemental básica + elemento + nombr
 
 **Descripción de efectos:** Se traslada instantáneamente entre dos sombras visibles, con espacio libre en el destino. Conserva su posición de combate. Durante la ronda de activación, desde que se resuelve la técnica, el usuario realiza una Esquiva con 100% de probabilidad de éxito.
 
-#### Vigor dracónico
-
-**Fuente:** Valdrakar. **Tipo:** Fuego. **Clase:** Estado. **Despertar:** NV50.
-
-**Poder Base:** 0. **Precisión:** 100%. **Prioridad:** +0. **Objetivos:** Objetivo único (usuario). **Coste de Vínculo:** 0.
-
-**Descripción de efectos:** Sube el Ataque físico y la Defensa del usuario mediante calor interno.
-
 #### Rayo dirigido
 
 **Fuente:** Nerakous. **Tipo:** Rayo. **Clase:** Mágica. **Despertar:** NV50.
@@ -7435,6 +8385,14 @@ Identidad de estas técnicas: familia magia elemental básica + elemento + nombr
 **Descripción de efectos:** Acumula energía en la musculatura mediante su afinidad con el Fuego y la libera de forma explosiva al moverse. Sube mucho la Velocidad del usuario (+2 etapas).
 
 ### 2. Técnicas de NV60
+
+#### Sangre de la forja
+
+**Fuente:** Valdrakar. **Tipo:** Fuego. **Clase:** Estado. **Despertar:** NV60.
+
+**Poder Base:** 0. **Precisión:** 100%. **Prioridad:** +0. **Objetivos:** Objetivo único (usuario). **Coste de Vínculo:** 0.
+
+**Descripción de efectos:** Recupera el 50% de la Vitalidad máxima del usuario consciente con Vitalidad positiva y sube su Defensa mágica (+1 etapa). Se aplican los límites y modificadores ordinarios de curación y etapas. La fuerza y resistencia dracónicas y la tolerancia al calor constituyen las aplicaciones narrativas de la facultad descrita en CANON-CREATURES > Valdrakar > Capacidades del Vínculo.
 
 #### Manto de borrasca
 
@@ -8534,7 +9492,7 @@ Son técnicas equipables de cambio de forma del Invocador (Estado, subtipo Trans
 
 **Activación:** gratuita; antes de resolver acciones. **Tipo corporal:** Fuego / Mítico. **Objetivo:** usuario.
 
-**Descripción de efectos:** Adopta la forma de un dracónido: cara y torso humanos, garras, piernas reptilianas de dragón, cola poderosa, dos alas membranosas y escamas negras extraordinariamente resistentes con acentos dorados. Vuela, genera y domina llamas y escupe fuego. Sus escamas resisten armas ordinarias; la resistencia frente a técnicas depende del perfil y Escamas de dragón.
+**Descripción de efectos:** Adopta la forma de un hombre dragón de postura bípeda, con cabeza y rostro reptilianos, torso humanoide, manos dracónicas con garras y pulgares oponibles, piernas de dragón, cola poderosa, dos alas membranosas y escamas negras extraordinariamente resistentes con acentos dorados. Vuela, genera y domina llamas y escupe fuego. Sus escamas resisten armas ordinarias; la resistencia frente a técnicas depende del perfil y Escamas de dragón.
 
 **Perfil de estadísticas:** Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +700%; Ataque mágico +300%; Defensa +700%; Defensa mágica +300%; Velocidad +300%; Vitalidad +700%.
 
@@ -8632,7 +9590,7 @@ Son técnicas equipables de cambio de forma del Invocador (Estado, subtipo Trans
 
 **Activación:** gratuita; antes de resolver acciones. **Tipo corporal:** Oscuridad / Mítico. **Objetivo:** usuario.
 
-**Descripción de efectos:** Adopta forma de licántropo humanoide, cabeza y garras de lobo y pelaje hecho de oscuridad. Domina sombras y puede ejercer fuerza sobre los dos planos correspondientes, como una pinza entre la realidad física y su reflejo. Esta doble presencia permite sujetar una presa durante el inicio de su Retirada hacia el Intermedio mediante Fauces de la noche. Puede extender un umbral sobre la sombra de un conjunto material continuo, incluidos edificios completos, su mobiliario y sus ocupantes, y trasladarlo íntegramente a la posición correspondiente del Mundo de las Sombras. Requiere abarcar su perímetro con una sombra continua y concentrarse durante un intervalo proporcional al tamaño; el autor determina la duración del traslado. El traslado conserva la estructura y a sus ocupantes. Puede devolverla al punto material correspondiente cuando éste esté libre; el acceso físico al perímetro reflejado permite iniciar el retorno. Mantener el traslado requiere la disponibilidad de Umbrafen; ante su pérdida se aplica el retorno forzoso al lugar material correspondiente, priorizando la integridad de la estructura y sus ocupantes.
+**Descripción de efectos:** Adopta forma de licántropo humanoide, cabeza y garras de lobo y pelaje hecho de oscuridad. Domina sombras y puede ejercer fuerza sobre los dos planos correspondientes, como una pinza entre la realidad física y su reflejo. Esta doble presencia permite sujetar una presa durante el inicio de su Retirada hacia el Intermedio mediante Fauces de la noche. El traslado de estructuras pertenece al Poder de Dominio de NV90 (CANON-MECHANICS > 38.13, D9). Puede devolverla al punto material correspondiente cuando éste esté libre; el acceso físico al perímetro reflejado permite iniciar el retorno. Mantener el traslado requiere la disponibilidad de Umbrafen; ante su pérdida se aplica el retorno forzoso al lugar material correspondiente, priorizando la integridad de la estructura y sus ocupantes.
 
 **Perfil de estadísticas:** Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +700%; Ataque mágico +300%; Defensa +300%; Defensa mágica +300%; Velocidad +700%; Vitalidad +700%.
 
@@ -8674,19 +9632,21 @@ FIN_FUENTE: CANON-TECHNIQUES
 
 SOURCE_ID: CANON-MANIFESTATIONS
 REVISION_IMPORTACION: r1
-REVISION_ACTIVA: r6
-CAMBIOS_APLICADOS: DEC-001, DEC-005, DEC-015, DEC-016, DEC-018, DEC-020
+REVISION_ACTIVA: r7
+CAMBIOS_APLICADOS: DEC-001, DEC-005, DEC-015, DEC-016, DEC-018, DEC-020; DEC-046–050 según alcance
 NOMBRE_FISICO_OBSERVADO: compendio_manifestaciones_del_vinculo_somundar(9).md
 TIPO: Fuente normativa especializada
 AUTORIDAD: Repertorio, efectos, acceso y restricciones de Manifestaciones; resolución general bajo CANON-MECHANICS
 ALCANCE: Existencia de autor; conocimiento distribuido
 RELACION_DE_VERSION: Título: compendio completo; sin número de revisión declarado. (9) no acredita versión. Ver ISS-004. Revisión activa r2: actualizada por decisiones explícitas del autor; véase CANON-DECISIONS. Actualización 14/12/2026 (DEC-015): Corazón Glacial, tipo derivado y Campo Helado como fenómeno generado por técnica, no Manifestación equipable. DEC-016: Corazón Glacial Súper rara, inmunidad y resistencia de Hielo. Actualización DEC-018: nuevas criaturas, contrapartes y dependencias según nuevas_criaturas.md; propuestas pendientes en ISS-016. DEC-020: integración de Capacidades del Vínculo (revisión 18).
 
+CAMBIO_R7: DEC-046–050 según alcance, localizadores regenerados.
+
 ### Navegación local de CANON-MANIFESTATIONS
 
-Índice de encabezados, no resumen ni segunda autoridad. Líneas relativas al cuerpo de esta fuente en su **revisión activa r6**, tomando como línea 1 el primer encabezado del cuerpo tras INICIO_FUENTE. No son líneas del contenedor. La importación r1 permanece como procedencia; los cambios aceptados se registran en CANON-DECISIONS.
+Índice de encabezados, no resumen ni segunda autoridad. Líneas relativas al cuerpo de esta fuente en su **revisión activa r7**, tomando como línea 1 el primer encabezado del cuerpo tras INICIO_FUENTE. No son líneas del contenedor. La importación r1 permanece como procedencia; los cambios aceptados se registran en CANON-DECISIONS.
 
-| Línea de la fuente r6 | Ruta / encabezado literal |
+| Línea de la fuente r7 | Ruta / encabezado literal |
 |---:|---|
 | 1 | Manifestaciones del Vínculo de Somundar — compendio completo |
 | 5 | Manifestaciones del Vínculo de Somundar — compendio completo > Introducción |
@@ -9482,7 +10442,7 @@ Los siguientes fenómenos no son Manifestaciones equipables; sus efectos se rige
 
 ### Campo Magnético
 
-Campo ambiental originado por Pulso magnético (Omukade) y Martillazo en picado (Bajrang), no Manifestación equipable. Rayo +50% de daño, Tierra −50% de daño, ambos bandos; sin efectos de vuelo ni gravedad. Resolución y duración propuesta en CANON-MECHANICS > 25.5 e ISS-016.
+Campo ambiental originado por Pulso magnético (Omukade) y Martillazo en picado (Bajrang), no Manifestación equipable. Rayo +50% de daño, Tierra −50% de daño, ambos bandos; sin efectos de vuelo ni gravedad. Resolución y duración de cuatro rondas en CANON-MECHANICS > 25.5 (DEC-047).
 
 ### Campo Helado
 **Campo · Fenómeno ambiental generado por técnica**
@@ -10383,6 +11343,10 @@ A partir del nivel 50, cuando cada criatura puede mantener dos Manifestaciones, 
 Encontrar un libro perdido, convencer a un maestro para que revele una técnica, descubrir una Manifestación accidentalmente o comprender una nueva forma de utilizar el vínculo puede cambiar por completo el desarrollo de un invocador.
 
 Y algunas Manifestaciones todavía esperan a que alguien descubra, por primera vez, que son posibles.
+
+FIN_FUENTE: CANON-MANIFESTATIONS
+
+lguien descubra, por primera vez, que son posibles.
 
 FIN_FUENTE: CANON-MANIFESTATIONS
 

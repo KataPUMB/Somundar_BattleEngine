@@ -1,9 +1,9 @@
 # Índice global de Somundar
 
 SOURCE_ID: GLOBAL-INDEX
-REVISION: 22
-FECHA_ACTUALIZACION: 2026-12-16
-FECHA: 2026-12-16
+REVISION: 34
+FECHA_ACTUALIZACION: 2026-12-25
+FECHA: 2026-12-25
 RESPONSABILIDAD: único mapa global de recuperación
 AUTORIDAD: índice derivado; no sustituye fuentes
 
@@ -17,8 +17,8 @@ SOURCE_ID identifica una responsabilidad estable. Un contenedor puede reunir var
 
 | Recurso | Estado vigente | Qué permite y qué no |
 |---|---|---|
-| Ocho fuentes de contenido vigentes | Cuerpos disponibles; parámetros nuevos pendientes según ISS-016. CANON-NOVELS r17, CANON-WORLD r12, CANON-CREATURES y CANON-TECHNIQUES r17; CANON-SOLMER r2, CANON-MECHANICS r13 y CANON-MANIFESTATIONS r6; STYLE-GUIDE íntegra r1 | Consultar normas, fichas, hitos documentados y estilo, con periodo y estado de cada sección. |
-| CANON-NOVELS | Dossier unificado presente, revisión activa r17 | Consultar su reconstrucción y conocimiento de autor; no reemplaza la evidencia narrativa ni acredita que hayamos leído los manuscritos. |
+| Ocho fuentes de contenido vigentes | Cuerpos disponibles; CANON-NOVELS r28, CANON-WORLD r16, CANON-CREATURES r26 y CANON-TECHNIQUES r25; CANON-SOLMER r5, CANON-MECHANICS r19 y CANON-MANIFESTATIONS r7; STYLE-GUIDE íntegra r1 | Consultar normas, fichas, hitos documentados y estilo, con periodo y estado de cada sección. |
+| CANON-NOVELS | Dossier unificado presente, revisión activa r28 | Consultar su reconstrucción y conocimiento de autor; no reemplaza la evidencia narrativa ni acredita que hayamos leído los manuscritos. |
 | NOVEL-DESPERTAR / NOVEL-VALERIO / NOVEL-UNIVERSIDAD | Referenciados por el dossier, cuerpos ausentes | No hay pasajes íntegros que puedan recuperarse de ellos en esta entrega. |
 | CONTINUITY-INDEX | SIN_INDEXAR en narrativa; controles de autor incorporados | No contiene escenas verificadas. Sí localiza el secreto de filiación, la planificación aprobada de IV y los controles de Etienne y Chronoboros, con su procedencia explícita. |
 | Mapas y guía de novelas separada | No adjuntos | No inventar lectura visual ni rellenar su contenido. Sí hay planificación dentro de CANON-NOVELS. |
@@ -35,15 +35,15 @@ Si una consulta se resuelve con el dossier, responde atribuyendo «según CANON-
 | EDITORIAL-PROCEDURES | Modos de tarea, alcance y mantenimiento | EDITORIAL-HANDBOOK | Usar sólo el procedimiento pertinente. |
 | SOURCE-MANIFEST | Identidad, revisión, procedencia y relaciones | EDITORIAL-HANDBOOK | Registro de fuentes, incluidas ausencias e históricos. |
 | SOURCE-ISSUES | Conflictos, límites y sustituciones detectadas | EDITORIAL-HANDBOOK | Registro inicial, ampliable; no auditoría exhaustiva. |
-| CANON-DECISIONS | Decisiones explícitas, alcance y aplicación | EDITORIAL-HANDBOOK | DEC-001 a DEC-029 documentadas; incluye promoción, Etienne, Corona Azur, Chronoboros, Gelápagos y DEC-017. |
+| CANON-DECISIONS | Decisiones explícitas, alcance y aplicación | EDITORIAL-HANDBOOK | DEC-001 a DEC-060 documentadas; incluye promoción, Etienne, Corona Azur, Chronoboros, Gelápagos, Valdrakar y Néspira de Maelle. |
 | CONTINUITY-STANDARD | Estructura y evidencia de índices narrativos | EDITORIAL-HANDBOOK | Para indexar, interpretar o reparar registros. |
 | INDEXING-PROMPT | Encargo reutilizable de indexación | EDITORIAL-HANDBOOK | Ejecutar por petición; no es una tarea automática al leerlo. |
 | CANON-WORLD | Mundo, culturas, metafísica, materiales y relaciones regionales | WORLD-CORPUS; «Somundar» | Marco general; restricciones y vacíos explícitos. |
 | CANON-SOLMER | Geografía, instituciones, política, economía y cultura imperial | WORLD-CORPUS; «Imperio de Solmer» | Presente declarado de novela II. |
 | CANON-NOVELS | Personajes, profesores, secretos e hitos reconstruidos | CHARACTER-CORPUS; tres partes originales | I–III; estados históricos y cierre III; planes IV–VIII separados por rótulos. |
-| CANON-CREATURES | Especies, anatomía, estadísticas, formas y aprendizaje | CREATURE-CORPUS; 182 fichas numeradas (r17) | No demuestra aprendizaje o estado de cada individuo. |
+| CANON-CREATURES | Especies, anatomía, estadísticas, formas y aprendizaje | CREATURE-CORPUS; 188 fichas numeradas (r26) | No demuestra aprendizaje o estado de cada individuo. |
 | CANON-MECHANICS | Regla general de invocación, progresión y resolución | SYSTEM-CORPUS; «Mecánicas de invocación de Somundar» | Prevalencia mecánica declarada. |
-| CANON-TECHNIQUES | Parámetros, efectos, condiciones y excepciones de técnicas | SYSTEM-CORPUS; «Compendio de técnicas Somundar — revisión 15» | Repertorio; no acceso universal por compartir elemento. |
+| CANON-TECHNIQUES | Parámetros, efectos, condiciones y excepciones de técnicas | SYSTEM-CORPUS; «Compendio de técnicas Somundar — revisión 24» | Repertorio; no acceso universal por compartir elemento. |
 | CANON-MANIFESTATIONS | Repertorio, efectos, acceso, equipamiento y transmisión | SYSTEM-CORPUS; «Manifestaciones del Vínculo…» | Existencia no implica conocimiento humano. |
 | NOVEL-* | Texto íntegro aceptado y hechos narrados | NARRATIVE-CORPUS | Inicialmente ausente; consulta su registro antes de atribuirle un pasaje. |
 | CONTINUITY-INDEX | Localización de escenas, estados y dependencias | CONTINUITY-INDEX | Cobertura narrativa SIN_INDEXAR; controles de autor separados en 4.1, 5.1, 9.1, 11 y 12. |
@@ -101,12 +101,12 @@ Los siguientes son términos de búsqueda, no declaraciones exhaustivas de ident
 | Silvia Vardana; Silvia | CANON-NOVELS > Promoción > 5. Silvia Vardana | Relación y trabajo con Adriano; Estela; escenas y cambios de confianza. |
 | Brenn Veyr; Brenn; familia Veyr; Hagen | CANON-NOVELS > 10. Brenn Veyr; Familia Veyr | Identidad pública, conocimiento de autor, relación con Adriano y criaturas individuales. |
 | Etienne de Versants; Ettiene; Arconte de las Sombras; antiguo sobrenombre Marqués de las Sombras; Casa Versants; marqués de Anesi | CANON-NOVELS > Etienne de Versants — Arconte de Corona Azur | DEC-028/029: Sombre, Gelápagos, Tenguro, Gremorak NV100; Preparación personal, semilla y capacidades despertadas; Apoteosis y pasado oscuro; Geraud/Maelle, familia; distinguir antes/después de 299 EI, ISS-012/020. |
-| Chronoboros; Cristal del Tiempo; Devorar el tiempo | CANON-CREATURES > 182. Chronoboros; CANON-TECHNIQUES > 182. Chronoboros | Criatura Primordial única; natural frente a técnicas equipadas; ISS-013; no atribuir Vínculo. |
+| Chronoboros; Cristal del Tiempo; Devorar el tiempo | CANON-CREATURES > 188. Chronoboros; CANON-TECHNIQUES > 188. Chronoboros | Criatura Primordial única; natural frente a técnicas equipadas; ISS-013; no atribuir Vínculo. |
 | Gelarín; Gelarion; Gelápagos; Refugio cristalino | CANON-CREATURES > 153–155; CANON-TECHNIQUES > 153–155; CANON-MANIFESTATIONS > Agua > Corazón Glacial | DEC-015: Apoteosis desde NV35; despertar especial de Agua, sin espacios adicionales. |
 | Kairil; Kairomar; Kairathor; Puño de marea; Estallido térmico; Doble ruptura | CANON-CREATURES > 93–95; CANON-TECHNIQUES > 93–95 | DEC-017: NV20/42, Exigente ×1,20; Agua y Fuego/Agua. |
 | Pelnir; Zularem; vuelo natural | CANON-CREATURES > 81–82; CANON-WORLD > Pelnir, luz viva en canales y puertos | DEC-017: vuelo innato por Luz, sin transportar cargas ajenas. |
 | Gremorak; túnel de lodo y oscuridad | CANON-CREATURES > 167. Gremorak; CANON-NOVELS > Facultad oculta de Gremorak | DEC-017: un paso abierto a la vez; tránsito de invocador y criatura. |
-| Maelle Vaurin; Maelle; Casa Auvrelle | CANON-NOVELS > 2. Maelle Vaurin; Familia real de Corona Azur | Cobertura, familia y secreto; no fusionar identidades sin leer el apartado. |
+| Maelle Vaurin; Maelle; Casa Auvrelle; Néspira de Maelle | CANON-NOVELS > 2. Maelle Vaurin > Vínculos y Preparación de ingreso (DEC-032), Néspira de Maelle — ficha individual al ingreso; Familia real de Corona Azur; ANEXO DE PREPARACIONES 349–350 EI > Maelle | Cobertura, familia y secreto; Noctargo NV19 y Néspira NV12, Noche Protectora; distinguir carga habitual 62,5 de prueba 37,5. Curmin posterior. |
 | Ciro (criatura: Lurigan); Valco; Flavia Valco; Sabina Cerio; Gabino Varo | CANON-NOVELS > Villa Ámbrela | Estados de vida/muerte, experiencias, relaciones y certificación, según momento. |
 | Naim; Haruen; Beltrán; Aulo; Lucano; Tacio; Celsa; Vibia; Maro; Mirea | CANON-NOVELS > Personajes incorporados o definidos en Valerio | Aulo de este bloque no se fusiona con Aulo Bragano. |
 | Tulia Severina; Gaio Marçal | CANON-NOVELS > apartados con esos nombres | Medición, evaluación, capacidades frente a certificación. |
@@ -149,7 +149,7 @@ No basta con leer la descripción de un ataque. Para un veredicto recupera el es
 | Coexistencia de estados; penalización más severa; Paralizado + Enraizado | CANON-MECHANICS > 24.1, 21.3 y 36; CANON-MANIFESTATIONS > Problemas de estado > Coexistencia e inmunidades; DEC-001. |
 | Inmunidad por tipo y duotipo; Mítico; Fuego/Oscuridad; Fuego/Mítico | CANON-MECHANICS > 24.1 y 24.11; CANON-CREATURES > Tipos, problemas de estado e inmunidades; CANON-MANIFESTATIONS > Coexistencia e inmunidades y Mítico. La inmunidad al estado no implica inmunidad al daño. |
 | Ruptura de Afinidad; adquisición por Adriano y Risco | CANON-MANIFESTATIONS > Mítico > Raras > Ruptura de Afinidad; CANON-NOVELS > Risco y Transfiguración central de IV; CANON-CREATURES > 3. Valdrakar. DEC-005 distingue efecto general y adquisición individual. |
-| Chronoboros: alimentación natural, discontinuidad espacial, exclusivas NV94/100 y prioridad +6 | CANON-CREATURES > 182; CANON-TECHNIQUES > 182; CANON-MECHANICS > 8, 17–18, 28; ISS-013/014; distinguir efectos naturales y técnicos. |
+| Chronoboros: alimentación natural, discontinuidad espacial, exclusivas NV94/100 y prioridad +6 | CANON-CREATURES > 188; CANON-TECHNIQUES > 188; CANON-MECHANICS > 8, 17–18, 28; ISS-013/014; distinguir efectos naturales y técnicos. |
 | Hielo / glacial; Corazón Glacial; Campo Helado; Gelifracción, Lanza de hielo, Helar, Cavitación | CANON-MECHANICS > 10.2–10.3, 22, 24.1, 25.4, 35–36; CANON-MANIFESTATIONS > Agua > Corazón Glacial y Campo Helado; CANON-TECHNIQUES > Agua | Hielo ofensivo intrínseco de las técnicas glaciales; defensa Hielo por Manifestación Súper rara; Hielo resiste Agua y es inmune a Saturado; Cavitación sigue siendo Agua. DEC-016. |
 | Salva cristalina, Bóveda cristalina, Cataclismo glacial; Anular prioridad | CANON-TECHNIQUES > 153–155 y Técnicas sin elemento > Anular prioridad; CANON-MECHANICS > 18.1, 23.5, 28.5 | Bóveda +5; Cristal del Tiempo +6; Anular prioridad abarca prioridades positivas excepcionales. Reflexión por impacto con cálculo independiente. |
 | Técnica: PB, tipo, clase, objetivo, prioridad, condiciones, efecto | CANON-TECHNIQUES > nombre exacto, incluidos anatómicas, elementales, sin elemento y especiales. |
@@ -198,9 +198,9 @@ Si se divide un contenedor para ocupar una plaza libre, conservar SOURCE_ID y ca
 
 ## Actualización de recuperación — clasificación del primer curso (DEC-011)
 
-- CANON-NOVELS @ r10 > Elvia Arven / Fausto Merro: cambios de Preparación propuestos, no hechos narrados.
+- CANON-NOVELS > Elvia Arven / Fausto Merro: Preparación de Elvia corregida por DEC-052; cifras históricas conservadas. No acredita hechos narrados.
 - CANON-DECISIONS @ r5 > DEC-011: decisión explícita de clasificación (Elvia cuarta inicial, tercera al cierre; Fausto fuera del cuarteto; Prisca cuarta al cierre).
-- **CANON-NOVELS @ r10 > ANEXO DE PREPARACIONES DE LA PROMOCIÓN 349–350 EI:** incluye las 16 Preparaciones completas, tablas de costes, sustituciones y tabla mensual. La tabla es canon (DEC-012); el diseño de aprendizajes nuevos no es aún narración aceptada. Los antiguos archivos `preparaciones_promocion_349_350.md` y `amplitudes_promocion_primer_ano.md` son copias de trabajo históricas y no fuentes operativas.
+- **CANON-NOVELS @ r20 > ANEXO DE PREPARACIONES DE LA PROMOCIÓN 349–350 EI:** incluye las 16 fichas de Preparación, tablas de costes, sustituciones y tabla mensual. La tabla es canon (DEC-012); el diseño de aprendizajes nuevos no es aún narración aceptada. DEC-032 añade a Néspira a la Preparación habitual de ingreso de Maelle y distingue la carga mostrada de la habitual; mediciones posteriores conservadas, sin fijar la revelación o evolución de Néspira. Los antiguos archivos `preparaciones_promocion_349_350.md` y `amplitudes_promocion_primer_ano.md` son copias de trabajo históricas y no fuentes operativas.
 
 ## Actualización de recuperación — clasificación y visita Vardana (2026-11-17)
 
@@ -238,7 +238,7 @@ Si se divide un contenedor para ocupar una plaza libre, conservar SOURCE_ID y ca
 
 ## Actualización DEC-018 (16/12/2026)
 
-182 fichas; las posiciones de la entrega DEC-018 se reorganizan por DEC-019. Las rutas de esta tabla son vigentes. Véanse CANON-DECISIONS > DEC-018, SOURCE-ISSUES > ISS-016 (parámetros pendientes).
+188 fichas; las posiciones de la entrega DEC-018 se reorganizan por DEC-019. Las rutas de esta tabla son vigentes. Véanse CANON-DECISIONS > DEC-018, SOURCE-ISSUES > ISS-016 (parámetros pendientes).
 
 | Entidad / concepto | Localizador |
 |---|---|
@@ -268,7 +268,7 @@ Las posiciones anteriores se conservan sólo como historia de sus entregas. Para
 | Elementales de tipo | 123–146 | 24 |
 | Dos Transfiguraciones con Apoteosis | 147–173 | 27 |
 | Míticas restantes | 174–179 | 6 |
-| Primordiales | 180–182 | 3 |
+| Primordiales | 180–188 | 9 |
 
 
 ## Actualización DEC-020 — Capacidades del Vínculo (revisión 18 del adjunto)
@@ -283,7 +283,7 @@ Las posiciones anteriores se conservan sólo como historia de sus entregas. Para
 | Gremorak, Umbral de la Guarida; Umbrafen, Mundo de las Sombras; Fényrax, Renacimiento | CANON-MECHANICS > 38; CANON-CREATURES > especie; CANON-NOVELS > Etienne para su caso particular |
 | Corazón Glacial | CANON-MANIFESTATIONS > Corazón Glacial; independiente de formas personales de Gelápagos y Vhalgrim |
 
-71 líneas vinculables, 179 criaturas y tres Primordiales excluidos. 122 técnicas propias de acción más diez entradas de magia básica (Zarza espinosa definitiva; conversión curativa de Agua pendiente según ISS-019), 31 técnicas de transformación y ocho pasivas; el bestiario y las 182 posiciones de exclusivas conservan el orden DEC-019. No deducir equipamiento o conocimiento individual por el catálogo. ISS-017 resuelta mediante DEC-022. Cuatro espacios humanos, formas menores sin tipo (T=1 defensivo), progresión lineal de Amplitud y bonificaciones explícitas de las 31 transformaciones; CANON-MECHANICS > 38.4, 38.6 y 38.7. Amra: Bala del vacío, Manto de oscuridad y Salto del vacío; consultar ficha y técnicas.
+71 líneas vinculables, 179 criaturas y nueve Primordiales excluidos. 122 técnicas propias de acción más diez entradas de magia básica (Zarza espinosa definitiva; conversión curativa de Agua pendiente según ISS-019), 31 técnicas de transformación y ocho pasivas; el bestiario y las 188 posiciones de exclusivas conservan el orden DEC-019. No deducir equipamiento o conocimiento individual por el catálogo. ISS-017 resuelta mediante DEC-022. Cuatro espacios humanos, formas menores sin tipo (T=1 defensivo), progresión lineal de Amplitud y bonificaciones explícitas de las 31 transformaciones; CANON-MECHANICS > 38.4, 38.6 y 38.7. Amra: Bala del vacío, Manto de oscuridad y Salto del vacío; consultar ficha y técnicas.
 
 DEC-024: las 18 formas completas tienen exactamente tres especializaciones definitivas. ISS-018 resuelta. Consultar CANON-CREATURES r15 y CANON-TECHNIQUES r15 para los seis porcentajes de cada transformación; CANON-MECHANICS r13 > 38.7 para su aplicación.
 
@@ -302,3 +302,114 @@ CANON-NOVELS r16 > Etienne de Versants > Preparación principal, Historia y Casa
 ## Actualización DEC-029 — Preparación personal de Etienne
 
 CANON-NOVELS r17 > Etienne de Versants > Preparación personal — Capacidades del Vínculo (DEC-029): semilla, cuatro espacios habituales, formas, poderes narrativos y no equipados. CANON-DECISIONS r21 > DEC-029; SOURCE-ISSUES r16 > ISS-020; CONTINUITY-INDEX r19 > 23. Contrastar CANON-MECHANICS > 38.1–38.7, CANON-CREATURES > 24/155/161/167 y CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo. Repertorio personal cerrado por forma; no se acumulan transformaciones. El resumen Preparación Etienne.md es derivado, no fuente operativa independiente. Se preservan las propuestas de criaturas pendientes de DEC-028.
+
+## Actualización DEC-030 — Poderes de Dominio y Trascendencia r22
+
+**Fuentes vigentes:** CANON-WORLD r13, CANON-SOLMER r3, CANON-NOVELS r18, CANON-CREATURES r18, CANON-MECHANICS r14 y CANON-TECHNIQUES r18; CANON-MANIFESTATIONS r6 se conserva. El catálogo comprende 188 especies (179 vinculables en 71 líneas y nueve Primordiales), 27 facultades narrativas NV90 y doce exclusivas primordiales. Las referencias fechadas de decisiones previas conservan su numeración histórica.
+
+| Consulta | Ruta especializada | Control |
+|---|---|---|
+| NV90; Dominio; Trascendencia; protección apoteósica; ruptura; Desvinculado | CANON-MECHANICS > 38.12–38.14 (D1–D11, T1–T19); CANON-CREATURES > especie | Efectos establecidos frente a disponibilidad; derrota conjunta o ruptura absoluta; estado alterado conserva capacidades. |
+| Esporas de Devoción; Cassaro; Meralda; Pacto de los Trece; Marena | CANON-MECHANICS > D3; CANON-NOVELS > 3.1–3.25; CANON-SOLMER > Consejo Imperial | Verdad de autor; no atribuir conocimiento ni escenas. |
+| Aster; Talassar NV18; Unisylva; Aureon; Náyara; Keraul; Karydha | CANON-NOVELS > 1.1 > Capacidades personales — Preparación principal | Vínculos secundarios aprobados, no destinos narrativos. |
+| Orsen; Mairahda; equipamiento humano | CANON-NOVELS > 1.3 > Preparación principal y Capacidades personales | Maraviel, Tempestral, Vajrakar y Mairahda NV100. Cuatro espacios personales. |
+| Sarah; Darian; Cassaro; Etienne | CANON-NOVELS > ficha individual > Capacidades personales — Preparación principal | Distinguir despertar, equipamiento, disponibilidad y uso. |
+| Fényrax; Renacimiento; segundo retorno; pérdida de Vínculos | CANON-MECHANICS > T18; CANON-CREATURES > 149; CANON-WORLD > 6.6 y 8 | Dos retornos acumulados a NV90; sólo Fényrax conserva el Vínculo. |
+| Keraulí; Brújula Primordial | CANON-MECHANICS > T19; CANON-CREATURES > 176; CANON-NOVELS > Sarah | Incluye búsqueda espacio-temporal de Chronoboros; sin inferir revelaciones. |
+| Cosmología circular; nueve Primordiales; localizaciones | CANON-WORLD > 7.6; CANON-CREATURES > 180–188 | Generación y tiempo circular; conocimiento de autor. |
+| Typherion; Islote de Nerion; Lluvia de piroclastos | CANON-CREATURES > 180; CANON-TECHNIQUES > 180; CANON-MECHANICS > 25.6; CANON-SOLMER > geografía | Identidad secreta de Nerion; 15% por ronda, tres rondas, ambos bandos salvo Typherion. |
+| Thaumarion; Genethor; Ouregon; Delphyreon; Keraunippos | CANON-CREATURES y CANON-TECHNIQUES > 181–185 | Anatomía, localización, estadísticas y exclusivas aprobadas. |
+| Photerion; Skoterion; Chronoboros | CANON-CREATURES y CANON-TECHNIQUES > 186–188 | Localización de Photerion y Chronoboros desconocida; Skoterion, Continente Baldío; único avistamiento registrado de Chronoboros en Aguja del Mediodía. |
+| Coste de Vínculo primordial | CANON-MECHANICS > 8.2, 38.15; CANON-TECHNIQUES > Coste de Vínculo y equipamiento y 180–188 | Todas sus técnicas, Coste 0; costes compartidos para otros usuarios intactos. |
+
+Registro de autoridad: CANON-DECISIONS > DEC-030; SOURCE-MANIFEST r23; CONTINUITY-INDEX r20 > 24. Los manuscritos siguen ausentes, por lo que no se acredita uso narrado ni transmisión de secretos.
+
+
+## Actualización DEC-031 — Valdrakar
+
+**Fuentes vigentes:** CANON-WORLD r14, CANON-SOLMER r3, CANON-NOVELS r19, CANON-CREATURES r19, CANON-MECHANICS r15 y CANON-TECHNIQUES r19; CANON-MANIFESTATIONS r6 se conserva.
+
+| Consulta | Ruta especializada | Control |
+|---|---|---|
+| Valdrakar; Tesoro compartido; Tesoro del Vínculo; almacenamiento | CANON-CREATURES > 3. Valdrakar > Capacidades del Vínculo; CANON-MECHANICS > Intermedio, 38.14 T8; CANON-WORLD > 4.1.1 | NV50 almacenamiento privado creciente; NV90 indestructibilidad y canalización de propiedades sobrenaturales de los objetos del tesoro. |
+| Sangre de la forja; Ascensión dracónica | CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60; 5. Técnicas de transformación; CANON-CREATURES > 3 | NV60 cura 50% Vitalidad máxima y sube Defensa mágica; NV70 hombre dragón reptiliano, repertorio fijo y estadísticas conservados. |
+| Adriano; Risco; montura colosal | CANON-NOVELS > 4.1.A. Risco; CONTINUITY-INDEX > 25 | Planificación futura, no uso narrado ni fecha fijada. |
+
+Registro: CANON-DECISIONS > DEC-031; SOURCE-MANIFEST r24; CONTINUITY-INDEX r21.
+
+
+## Actualización DEC-032 — Néspira de Maelle al ingreso
+
+**Fuentes vigentes:** CANON-NOVELS r20, CANON-WORLD r14, CANON-SOLMER r3, CANON-CREATURES r19, CANON-MECHANICS r15, CANON-TECHNIQUES r19 y CANON-MANIFESTATIONS r6.
+
+| Consulta | Ruta especializada | Control |
+|---|---|---|
+| Maelle; Vínculos al ingreso; Néspira individual | CANON-NOVELS > 2. Maelle Vaurin > Vínculos y Preparación de ingreso (DEC-032) > Néspira de Maelle — ficha individual al ingreso | Dos criaturas, Noctargo NV19 y Néspira NV12; Curmin posterior, en Valdir. No confundir especie con individuo. |
+| Néspira; Seda umbría; Noche Protectora | CANON-CREATURES > 120. Néspira; CANON-TECHNIQUES > Arañazo, Mordisco, Saeta umbría y 120. Néspira — Seda umbría; CANON-MANIFESTATIONS > Oscuridad > Comunes > Noche Protectora | Cuatro técnicas hasta NV12, coste 25; Manifestación sin coste, activa mientras esté presente. |
+| Maelle; prueba de ingreso; clasificación; Amplitud real | CANON-NOVELS > ANEXO DE PREPARACIONES DE LA PROMOCIÓN 349–350 EI > Maelle Vaurin; CONTINUITY-INDEX > 26; CANON-MECHANICS > §§7–8, 10.6–10.7 | Preparación habitual 62,5; sólo Noctargo mostrado, 37,5 registrados, 16.ª. La vergüenza explica que no materialice a Néspira; no acredita techo real ni conocimiento de otros. |
+| Maelle; mediciones posteriores y aparición de Néspira | SOURCE-ISSUES > ISS-021; CANON-NOVELS > Anexo > Maelle | Se conservan cifras mensuales de DEC-012; no se inventa fecha de aparición posterior ni configuración habitual de cierre. |
+
+Registro: CANON-DECISIONS > DEC-032; SOURCE-MANIFEST r25; CONTINUITY-INDEX r22. Manuscritos aún ausentes.
+
+## Actualización DEC-033 a DEC-045 — 23/12/2026
+
+| Consulta | Ruta y corte | Precaución |
+|---|---|---|
+| Cosmología, veinte monedas, profecía, bosque | CANON-WORLD §7.6, §7.6.1, §7.6.2 y §29.3; CANON-NOVELS arco final; CONTINUITY-INDEX §27 | Verdad de autor y tradición reservada, no conocimiento público; fusión definida en DEC-050. |
+| Verdalrin, guardabosques, permisos, Lurena/Cardújar/Maraviel/Arvensa/Salenor/Luricón | CANON-SOLMER §2.2–2.5 y §3 | Topónimos anteriores sustituidos; no mapa ni coordenadas inventados. |
+| Segundo curso, nuevos Vínculos y evaluaciones | CANON-NOVELS > ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI, CP-01–32; CANON-SOLMER > Calendario, progresión y evaluación | Planificación, no manuscrito aceptado; anexo 349–350 sigue histórico. |
+| Amplitud real/acreditada y Estamento | CANON-MECHANICS §§4.3,8.5,12.3; CANON-SOLMER > Universidad | No equivale al coste equipado ni al rango por cifra sola. |
+| Biblioteca, Mundano y Tratado de los Arcontes | CANON-SOLMER > Biblioteca de Invocadores de Lurena; CANON-NOVELS CP-24/30–31 | Media estrictamente >200; habilitación con clasificación oficial de julio (DEC-049). |
+| Mícora, Somícor, Holómicor | CANON-CREATURES 168–170; CANON-TECHNIQUES Regeneración micelial/Horda; CANON-MECHANICS §26.4 | 1, 3–5, indeterminado; una posición, Vitalidad compartida, recuperación de cuerpos (DEC-047). |
+| Parohim y Mundo de las Sombras | CANON-MECHANICS §38.14 T6 y §38.13 D9; CANON-CREATURES 143; CANON-NOVELS CP-13/20 | NV90, seres vivos por reflejos; traslado colectivo D9.2, no tránsito personal ilimitado. |
+| Hagen Veyr, Brenn y Valdrakar | CANON-NOVELS > Hagen Veyr y Brenn Veyr; CANON-CREATURES 3; ISS-025 | Arconte 178 años, cuatro NV100, equipo exacto confirmado (DEC-046). |
+| Aliento de fuego | CANON-TECHNIQUES > Fuego; CANON-CREATURES 2,3,180; CANON-NOVELS Risco/Hagen | 140, 37,5, todos enemigos, carga y ataque; Aliento de dragón retirado. |
+| Relaciones, secretos, rumor y conocimiento | CANON-NOVELS anexo CP-15–22; CONTINUITY-INDEX §28 | Separar autor, lector, personajes y estados futuros. |
+| Manuscritos reescritos | NARRATIVE-CORPUS r2; NOVEL-UNIVERSIDAD-PARTE-1 reservado | Cuerpos ausentes, SIN_INDEXAR; no aceptar guion como prosa. |
+
+Revisiones activas: GLOBAL-INDEX r34; EDITORIAL-HANDBOOK r33; SOURCE-ISSUES r25; CANON-DECISIONS r32; SOURCE-MANIFEST r34; WORLD-CORPUS r17; CANON-WORLD r16; CANON-SOLMER r5; CHARACTER-CORPUS r28; CANON-NOVELS r28; CREATURE-CORPUS r26; CANON-CREATURES r26; SYSTEM-CORPUS r25; CANON-MECHANICS r19; CANON-TECHNIQUES r25; CANON-MANIFESTATIONS r7; CONTINUITY-INDEX r30; NARRATIVE-CORPUS r2; EDITORIAL-PROCEDURES r3; CONTINUITY-STANDARD r2. Espejos sincronizados sin autoridad adicional. DEC-051–052; ISS-028/029 resueltas en diseño.
+
+## Actualización DEC-046 a DEC-050
+
+| Consulta | Ruta especializada | Control |
+|---|---|---|
+| Hagen, Impulso mágico | CANON-NOVELS > Hagen; CANON-CREATURES 3 | Preparación 400 confirmada. |
+| Mukiri–Omukade, Campo Magnético | CANON-CREATURES 162–164; CANON-TECHNIQUES exclusivas; CANON-MECHANICS 25.5 | Pulso PB100, Cañón PB95. |
+| Colonias | CANON-CREATURES 168–170; CANON-MECHANICS 26.4; Regeneración micelial/Horda | Una Vitalidad y posición; cuerpos restaurables. |
+| Barrido de cola, Mota | CANON-TECHNIQUES > anatómicas; CANON-CREATURES 31 fichas evolucionadas; CANON-NOVELS CP-08 | Barrido de cola vigente; equipo de cierre sustituido por DEC-054 (62,5 por criatura; total 250). |
+| Progresión | CANON-NOVELS CP-04A; ISS-028/029 | 160/160 cargas exactas; 16 cierres conservados (DEC-051). Elvia: Litharra y Eosmis; ISS-029 resuelta en diseño (DEC-052). |
+| Biblioteca | CANON-SOLMER > Universidad; CANON-NOVELS CP-24 | Clasificación oficial de julio. |
+| Cristal del Tiempo | CANON-WORLD 7.6/29.3; CANON-MECHANICS 38.14 T8/T10 | Sello único, veinte fragmentos, NV90. |
+
+## Actualización DEC-051–052
+
+CANON-NOVELS > CP-04/04A: 160 mediciones verificadas, ajustes intermedios sin cambiar julio. CANON-NOVELS > 8. Elvia Arven y ambos anexos: Litharra/Eosmis/Dalgoni; 150/225/225. ISS-028 y 029 resueltas en documentación; ISS-026 pendiente de cotejo narrativo.
+
+## Actualización DEC-053
+
+Magia elemental ordinaria: CANON-TECHNIQUES > Técnicas elementales, cada uno de los nueve elementos; CANON-MECHANICS > 8.2, Coste de Vínculo y espacios; CANON-CREATURES > Criterios de distribución de técnicas y Aprende por nivel/entrenamiento. CANON-NOVELS > CP-04A (160 mediciones verificadas), CP-08 y Hagen; anexo de primero, ISS-030. Diferenciar las técnicas elementales menores de las capacidades personales NV50 de §38.
+
+## Actualización DEC-054
+
+Preparación definitiva de Adriano al cierre de segundo: CANON-NOVELS r28 > fichas 4.1.A–D, anexo 350–351 EI CP-04A (mediciones) y CP-08 (equipo exacto y aprendizaje), CP-09 (función táctica). Cuatro criaturas con 62,5 cada una, total 250; Mundano, Fluidez Aérea, Formación de Caza y Marea Reparadora. Mota aplica Desorientado; Brumarina y Gútula conservan Puño preciso y adquieren funciones de pivote ofensivo y defensivo; Risco mantiene Llamarada. CONTINUITY-INDEX §32 registra el corte como planificación aprobada, no escena. CANON-DECISIONS > DEC-054.
+
+## Actualización DEC-055–058 — delta v2.1
+
+| Consulta | Ruta especializada | Alcance |
+|---|---|---|
+| Grados anatómicos y especiales | CANON-TECHNIQUES r25 > Técnicas anatómicas / Técnicas especiales; CANON-CREATURES r26 > Criterios de distribución | 44 anatómicas (19 T1, 18 T2, 7 T3); columna Grado; especiales por forma de origen; T3 posible en segunda por asignación expresa. Choque acorazado T2 PB65, usa Defensa; DEC-059. |
+| Reparto de multigolpes | CANON-MECHANICS r19 > Objetivo, 19.4, 28; CANON-TECHNIQUES r25 | Reparto declarado, tiradas independientes, sin Reemplazos entre impactos. |
+| Mícora, Somícor, Holómicor | CANON-CREATURES 168–170; CANON-TECHNIQUES especiales 168–170; CANON-MECHANICS 26.4; CANON-NOVELS Cassaro y CP-12/23C | Regeneración 12,5; Horda 25; Infección 37,5 no reaplicable; Corte de vínculo NV21 en segunda. |
+| Cauzarzas, Zarpiroza, Silvia | CANON-CREATURES 29–30; CANON-NOVELS ficha Silvia y CP-04A/12/23A; CANON-MANIFESTATIONS > Raíces Invasoras | Planta/Fuego desde primera forma; patrón tras Vínculo. |
+| Torneo y Verdalrin | CANON-NOVELS r28 CP-08/09/21/23/23A/23B/23C; CONTINUITY-INDEX §33 | 250 pretorneo; gana a Darío, pierde ante Lerio; equipos de trabajo y 160 cifras conservadas. Sin logs ni escenas indexadas. |
+| Pendientes delimitados | SOURCE-ISSUES ISS-031/032; CANON-DECISIONS DEC-055–058 | Selector dinámico y ratificación Garra hendiente de Risco; T3 de segundas formas resuelto por DEC-059; no se alteran manuscritos. |
+
+Revisiones activas: GLOBAL-INDEX r34, EDITORIAL-HANDBOOK r33, SOURCE-ISSUES r25, CANON-DECISIONS r32, SOURCE-MANIFEST r34, CANON-NOVELS r28, CANON-CREATURES r26, CANON-TECHNIQUES r25, CANON-MECHANICS r19, CANON-MANIFESTATIONS r7, CONTINUITY-INDEX r30. Mundo, Solmer y manuscritos sin cambios.
+
+## Actualización DEC-059 — anatomía y Defensa
+
+CANON-TECHNIQUES > Técnicas anatómicas > Choque acorazado (T2) / Impacto acorazado (T3). CANON-CREATURES > Criterios de distribución y fichas 11, 30, 42, 44, 58, 62, 86, 121, 133, 154, 163 y 166; 11 fichas modificadas, Litófis conserva Impacto acorazado. CANON-NOVELS > diseños de Targor y Corvexan. CANON-DECISIONS > DEC-059, SOURCE-ISSUES > ISS-031. GLOBAL-INDEX r33; EDITORIAL-HANDBOOK r32; SOURCE-ISSUES r24; CANON-DECISIONS r32; SOURCE-MANIFEST r33; CHARACTER-CORPUS/CANON-NOVELS r28; CREATURE-CORPUS/CANON-CREATURES r25; SYSTEM-CORPUS/CANON-TECHNIQUES r24; CANON-MECHANICS r19 y CANON-MANIFESTATIONS r7 intactos; CONTINUITY-INDEX r30. Espejos sincronizados: criaturas r25, técnicas r24. Mundo, Solmer, estilo y manuscritos sin cambios.
+
+## Actualización DEC-060 — estadísticas de especie
+
+CANON-CREATURES r25 > Estadísticas y Nivel de Vínculo / fichas afectadas (tabla completa en CANON-DECISIONS > DEC-060). CANON-NOVELS r28 > tablas individuales NV100 y CP-23C (Somícor). No se crean categorías defensivas mecánicas; Zanolah conserva sus cinco estadísticas de 100 y Vitalidad 415. GLOBAL-INDEX r33; EDITORIAL-HANDBOOK r32; SOURCE-ISSUES r24; CANON-DECISIONS r32; SOURCE-MANIFEST r33; CHARACTER-CORPUS/CANON-NOVELS r28; CREATURE-CORPUS/CANON-CREATURES r25; SYSTEM-CORPUS/CANON-TECHNIQUES r24; CANON-MECHANICS r19; CANON-MANIFESTATIONS r7; CONTINUITY-INDEX r30. Espejo de criaturas r25, espejo de técnicas r24. Mundo, Solmer, estilo y manuscritos sin cambios.

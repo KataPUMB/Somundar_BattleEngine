@@ -1,11 +1,11 @@
 # Índice de continuidad narrativa de Somundar
 
 SOURCE_ID: CONTINUITY-INDEX
-REVISION: 19
-FECHA_ACTUALIZACION: 2026-12-16
+REVISION: 30
+FECHA_ACTUALIZACION: 2026-12-24
 TIPO: índice especializado derivado
 ESTADO: SIN_INDEXAR; no se han aportado manuscritos íntegros
-ESTANDAR: CONTINUITY-STANDARD, revisión 1
+ESTANDAR: CONTINUITY-STANDARD, revisión 2
 
 ## 1. Cobertura
 
@@ -13,7 +13,8 @@ ESTANDAR: CONTINUITY-STANDARD, revisión 1
 |---|---|---|---|---|
 | NOVEL-DESPERTAR | No disponible | Ningún capítulo narrativo | SIN_INDEXAR | Manuscrito íntegro ausente |
 | NOVEL-VALERIO | No disponible | Ningún capítulo narrativo | SIN_INDEXAR | Manuscrito íntegro ausente |
-| NOVEL-UNIVERSIDAD | No disponible | Ningún capítulo narrativo | SIN_INDEXAR | Manuscrito íntegro ausente |
+| NOVEL-UNIVERSIDAD | Manuscrito anterior, no disponible | Ningún capítulo narrativo | SIN_INDEXAR | Antecedente; no acredita la nueva versión |
+| NOVEL-UNIVERSIDAD-PARTE-1 (reservado) | No disponible | Ningún capítulo narrativo | SIN_INDEXAR | Reescritura caps. 32–60 referenciada por CP, cuerpo ausente |
 
 CANON-NOVELS está presente y dispone de su propia navegación local. Sus fichas no se importan aquí como eventos narrativos verificados. Para consultar lo que establece ese dossier, GLOBAL-INDEX conduce a la sección y obliga a mantener su procedencia.
 
@@ -105,7 +106,7 @@ Tras una modificación aceptada: registrar revisión, marcar entradas dependient
 | *Universidad* | Inicio en 349 EI | Año de inicio fijado; la obra abarca varios ciclos |
 | *Conspiraciones* | 352 EI | Año fijado por el autor |
 | *Quinto Arconte* | 353 EI | Año fijado por el autor |
-| Curso universitario | 28/09–28/06 siguiente | Calendario institucional fijado |
+| Curso universitario | 28/09–finales de julio siguiente; vacaciones agosto/septiembre | DEC-034 sustituye cierre de DEC-008 |
 | Caelio | Fallece en 347 EI, 17 años | Nacimiento de referencia 330 EI |
 | Vermina | Fallece en 330 EI al dar a luz a Caelio, 31 años | Nacimiento de referencia 299 EI |
 | Terenio | Fallece en 344 EI, 19 años | Nacimiento de referencia 325 EI |
@@ -191,3 +192,111 @@ Son controles de autor, no escenas indexadas. No se ordenan las Apoteosis entre 
 | STATE-ETIENNE-FACULTADES | Tránsito de las sombras, Vista y oído, Umbral de la Guarida sin ocupar espacios; Alas de cuervo, Trampa de barro y básicas desbloqueadas no equipadas. | CANON-NOVELS r17 > Facultades narrativas / Capacidades no equipadas; disponibilidad CANON-MECHANICS > 38.2–38.7. |
 
 No se acredita escena, fecha de despertar ni superposición de formas. No se retroproyectan los estados. Las propuestas de Gelápagos y Tenguro y sus pendientes ISS-016/020 no se cierran por aceptar el repertorio personal.
+
+## 24. Control de autor — DEC-030, Poderes de Dominio y Trascendencia r22
+
+**Cobertura:** CANON-NOVELS r18, CANON-WORLD r13, CANON-SOLMER r3, CANON-CREATURES r18, CANON-MECHANICS r14, CANON-TECHNIQUES r18. SIN_INDEXAR; no se han aportado escenas narrativas.
+
+| Entidad / control | Estado de autor | Fuente y límites |
+|---|---|---|
+| Aster | Cuatro NV100; Talassar 18, Unisylva 32, Aureon 38, Náyara 40, Keraul 64, Karydha 76 | CANON-NOVELS > 1.1. No atribuir destino ni muerte de las criaturas; vinculación de las hidras en la misma época, sin fecha. |
+| Orsen | Maraviel, Tempestral, Vajrakar, Mairahda NV100; tres transformaciones y Descarga de tormenta | CANON-NOVELS > 1.3. Corrección de ficha, no evento de cambio de Vínculo. |
+| Seis Arcontes | Capacidades personales por fuente; NV90 en Preparación principal | CANON-NOVELS > fichas individuales; distinguir potencial, disponibilidad, equipamiento y uso narrado. |
+| Consejo y Pacto | Once infectados; Meralda grado IV; Decar inmune; once ajenos libres | CANON-NOVELS > 3.25; no inferir conocimiento o fecha de infección. |
+| Renacimiento | Retornos acumulados 1/2 según NV60/90; sólo Fényrax conserva Vínculo | CANON-MECHANICS > T18; número de retornos consumidos requiere evidencia. |
+| Dominio | Extinción por ruptura absoluta, muerte o Derrota conjunta; Desvinculado no extingue | CANON-MECHANICS > 38.12–38.13; no inferir que se usó. |
+| Mairahda | Fusión de consciencias y esencias, demás Vínculos conservados | CANON-MECHANICS > T4; no convertir la capacidad en uso narrado. |
+| Primordiales | Nueve, cosmología circular; identidad de Nerion; localizaciones | CANON-WORLD > 7.6; CANON-CREATURES > 180–188. Conocimiento de autor, sin atribución a personajes. |
+| Chronoboros / Etienne | Localización desconocida, un avistamiento en Aguja del Mediodía; alimentación recurrente conservada | CANON-CREATURES > 188; CANON-NOVELS > Etienne, corte 299 EI inalterado; no inferir lugar/instante, testigo o vía de transmisión. |
+
+DEC-030 modifica las fichas y normas vigentes; las actualizaciones fechadas de apartados anteriores conservan su valor histórico. No se amplía la cobertura narrativa.
+
+
+## 25. Valdrakar y el tesoro compartido (DEC-031)
+
+**Cobertura:** CANON-NOVELS r19; CANON-CREATURES r19; CANON-MECHANICS r15; CANON-TECHNIQUES r19; CANON-WORLD r14. SIN_INDEXAR.
+
+| Entidad / control | Estado de autor | Fuente y límites |
+|---|---|---|
+| Adriano y Risco | En su trayectoria futura, custodiará una montura colosal en el tesoro compartido y podrá materializarla cuando la necesite | CANON-NOVELS > 4.1.A. Risco. Planificación aprobada; no consta fecha, escena, despertar efectivo ni uso narrado. |
+| Valdrakar | NV50 almacenamiento creciente; NV60 Sangre de la forja; NV70 Ascensión dracónica reptiliana; NV90 indestructibilidad y canalización sobrenatural del tesoro | CANON-CREATURES > 3; CANON-MECHANICS > 38.14 T8; CANON-TECHNIQUES > NV60 y transformaciones. No se infiere equipamiento individual. |
+
+
+## 26. Maelle y Néspira al ingreso (DEC-032)
+
+**Cobertura:** CANON-NOVELS r20; CANON-CREATURES r19; CANON-TECHNIQUES r19; CANON-MECHANICS r15; CANON-MANIFESTATIONS r6. Corte de ingreso 28/09/349 EI. Control explícito de autor, no registro de escenas ni de conocimiento del lector. SIN_INDEXAR.
+
+| Entidad / control | Estado de autor | Fuente y límites |
+|---|---|---|
+| STATE-MAELLE-INGRESO-VINCULOS | Iniciada; Noctargo NV19 y Néspira NV12 vinculados y preparados al ingreso. | CANON-NOVELS > 2. Maelle Vaurin > Vínculos y Preparación de ingreso (DEC-032); no se fija fecha previa de vinculación. |
+| STATE-MAELLE-NESPIRA-INGRESO | Noche Protectora; Arañazo, Mordisco, Saeta umbría, Seda umbría; coste local 25. | CANON-NOVELS > Néspira de Maelle — ficha individual al ingreso; CANON-CREATURES > 120; CANON-TECHNIQUES > técnicas citadas; CANON-MANIFESTATIONS > Oscuridad > Comunes. |
+| STATE-MAELLE-PRUEBA-INGRESO | Preparación habitual 62,5; sólo materializa a Noctargo por vergüenza de mostrar a Néspira; carga registrada 37,5; posición 16.ª. | CANON-NOVELS > Anexo 349–350 EI > Maelle Vaurin; DEC-032. No se acredita techo real ni ensayo fallido. No se fija escena/capítulo, conocimiento de terceros o lector, ni causa específica de la vergüenza. |
+| STATE-MAELLE-CURMIN | Curmin se incorpora como nuevo Vínculo en junio de 350 EI, durante la excursión a Valdir; no formaba parte de su Preparación al ingreso. | CANON-NOVELS > Anexo > Anclajes temporales y límites; DEC-012 conservada. No equivale a escena verificada. |
+| STATE-MAELLE-MEDICIONES-POSTERIORES | Se mantienen los diez registros mensuales de DEC-012; 137,5 en junio es carga del diseño de medición. | CANON-NOVELS > Anexo > Clasificación mensual y ficha Maelle; ISS-021. No se deduce evolución de Néspira, presencia o ausencia en pruebas posteriores, ruptura de Vínculo ni configuración habitual completa en junio. |
+
+**Pendientes de continuidad:** primera materialización posterior de Néspira, quién conoce su existencia y desde cuándo, evolución individual y relación de su configuración habitual con las mediciones posteriores. No se han incorporado capítulos, escenas ni registros de adquisición de conocimiento sin pasaje narrativo. DEC-032 corrige la omisión inicial; las cifras y los controles históricos previos conservan su alcance.
+
+## 27. DEC-033 — cosmología y transmisión de conocimiento (control de autor, no escenas indexadas)
+
+| Tema | Verdad de autor / conocimiento documentado | Límite y localizador |
+|---|---|---|
+| Cristal del Tiempo | Vida engendra cristal; veinte fragmentos sellados por Vercosalvi; cadena Haruen → Marco → Adriano | CANON-WORLD §7.6/29.3 y CANON-NOVELS arco final; Valerio 12–13 citado por CP, no cotejado |
+| Monedas | Reconocimiento como savia áurea público especializado, no conocimiento del cristal | No inferir identificación por poseedor, comerciante o especie |
+| Skoterion | Tradición marítima pública; Aster y Darian conocen amenaza y defensa de Nerion | No atribuir cosmología completa ni difundir saber por rango; CANON-WORLD §22.1 |
+| Bosque de Arcontes | Tradición reservada, guardianes finitos con Mairahda y otros Vínculos | Núcleo de Verdalrin, defensa letal exclusiva de autor; CP-11/13 |
+| Profecía | Literal en CANON-WORLD §7.6.1 | No narrada aún en esta entrega; identidad del viajero no revelada |
+| Arco final | Reunión monedas en tesoro compartido, Photerion, equilibrio, nacimiento-muerte Chronoboros | Planificación; no reescribir estados anteriores; fusión definida por DEC-050 |
+
+## 28. Segundo curso 350–351 EI — controles de planificación aprobada (DEC-034–045)
+
+No se indexan eventos ni estados narrados. Fuente: CANON-NOVELS > ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI; CP-01–33. Las fechas y capítulos son referencias editoriales de guion.
+
+| Corte previsto | Tema | Conocimiento / estado previsto y límites |
+|---|---|---|
+| Ingreso a primero | Néspira | Ya vinculada a Maelle; CP-06 cita caps. 46–47 y 53 para revelación/materialización/uso; no cotejados directamente. 137,5 es medición, no techo real. |
+| Octubre segundo | Nilloh | Sigue a Silvia; reacción individual Risco sin comprender causa; vínculo voluntario posterior en biblioteca. |
+| Noviembre | Kairil | Brinco, Lucio; anuncio previo de relación Brenn/Maelle; no inferir que Adriano vio el beso con Elvia. |
+| Marzo | Medición | Empate Adriano/Brenn 237,5; resultados privados hasta clasificación de primavera. Galo ofrece atención excepcional; Tulia/Gaio tutores. Pareja de hecho de estos últimos sólo autor. |
+| Abril, Verdalrin | Permisos | Tulia entrega permisos personales a Adriano y Brenn; vigentes después, controles en puertas. Lurena autorización propia. |
+| Abril, Verdalrin | Guardianes | Adriano y Risco perciben atracción de la moneda sin entender origen; Adriano ve cadáveres sin filamentos, oye profecía y vuelve por reflejos. No reconoce Parohim ni sabe del círculo. |
+| Abril, regreso | Conocimiento dividido | Tutores reciben informe de separación, desorientación y retorno; amigos oyen relato privado y profecía. Hipótesis árbol/desapariciones; no finalidad del círculo. Brenn reconoce Valdrakar, no explica fuente ni conoce procedimiento. |
+| Abril, bosque | Nuevos vínculos | Lucio/Talíade, Maelle/Cornelín, Brenn/Filsin, Silvia/Cauzarzas tras combate. Encuentros no narrados; no asignar niveles o técnicas automáticamente. |
+| Después de Verdalrin | Puño preciso | Investigación de Adriano/Silvia no da método de Valdrakar; aprendizaje por entrenamiento de Brumarina, Gútula, Lefaries. No adelantar a primero. |
+| Junio | Evaluación/visita | Brenn no se acredita ni supera 237,5. Aveline y primer ministro llegan discretamente por Umbrafen/Tenguro (autor; lector no presencia). Adriano oye nombres en azurés y traducciones interesadas; no conoce rango real ni traslado. |
+| Junio | Rumor | Silvia oye confesión y atracción, no elección de Adriano; cuenta a Octavia/Prisca/Neria. Neria transforma en acusación, Marcia pregunta, Leandro cambia tema; no prueba de difusión por él ni infidelidad. |
+| Julio | Torneo y cierre | Resultados CP-23: Adriano vence a Crispo y Darío, pierde ante Lerio; Silvia pierde ante Lerio en segunda; recuperación puede tardar horas tras Derrota total. Adriano acredita 250 antes del torneo (82.3); prueba específica de Invocador y clasificación pública en 87; NV Risco35 Mota32 Brumarina30 Gútula18; configuración definitiva de coste 250 verificada (DEC-054). Ruptura Adriano/Silvia; reconciliación reservada a tercero. |
+| Verano | Biblioteca y viaje | Registro de Mundano accesible al publicarse la clasificación oficial de julio con media >200, volumen en Lurena. Adriano retira mil lucerios, viaja con Lucio, visita biblioteca unas veinte jornadas; deduce parentesco Hagen/Brenn, sin confirmación. No adquiere capacidad ni método de Valdrakar. |
+| Posterior | Villa Ámbrela | Regreso previsto entre tercero y cuarto, antes de Apoteosis de Risco, no en verano de segundo. |
+
+Las cifras y escenas de la reescritura sólo se incorporarán como registros de eventos cuando se recupere texto aceptado. Los hilos de continuidad quedan abiertos; ISS-022–029 recogen límites y pendientes.
+
+## 29. Controles de autor DEC-046–050
+
+Hagen: Preparación NV100/400 cerrada; no se retroproyecta a otros combates. Adriano: cierre de segundo 250; el equipamiento anterior de DEC-048/053 queda sustituido por DEC-054 (CP-08). Verdalrin: cinco Somícor con un mínimo de quince cuerpos (concreción de trabajo: 3/3/3/3/4); una Vitalidad por colonia. Las 160 cargas mensuales son compatibles con el diseño tras DEC-051; se preservan las 16 de julio. La biblioteca se abre tras la clasificación oficial de julio. Fusión futura: las veinte monedas del sello multipartito reunidas en el tesoro compartido y activadas por T8 a NV90. Ninguno de estos controles acredita una escena narrada.
+
+## 30. Controles de autor DEC-051–052
+
+Segundo curso: 35 mediciones intermedias reducidas en 6,25; se conservan los resultados de julio. Elvia conserva Eosmis, sustituye Nimbaro por Litharra y mantiene Dalgoni como tercer Vínculo previsto; 150 al ingreso, 225 al cierre de primero y durante segundo. El dossier define las configuraciones; no acredita que el manuscrito ausente contenga ya estas correcciones.
+
+## 31. Control de autor DEC-053
+
+Rebalanceo de magia elemental ordinaria. Los resultados históricos de primero y los objetivos de segundo no se alteran. CANON-NOVELS CP-04A contiene configuraciones de segundo recalculadas; CP-08 conserva 250. Los diseños históricos de primero requieren cotejo de las técnicas efectivamente narradas (ISS-030); no se adelanta aprendizaje ni se añade ninguna escena.
+
+## 32. Control de autor DEC-054
+
+Cierre de segundo, julio 351 EI, planificación aprobada: Risco NV35 (Mundano), Mota NV32 (Fluidez Aérea), Brumarina NV30 (Formación de Caza), Gútula NV18 (Marea Reparadora), 62,5 de carga cada uno, total 250. CANON-NOVELS r28 > CP-04A/08: equipo exacto y mediciones. Mota aplica Desorientado y pivota con Rebufo, Brumarina presiona y pivota, Gútula ya pivota con Descarga de presión y dispone de Depurar. Puño preciso se aprende después de la investigación posterior a Verdalrin; se conserva como técnica táctica en ambas. La Transfiguración a Náyara y el perfeccionamiento defensivo quedan para tercero. DEC-057 adelanta la medición individual de julio a 82.3 y permite el equipo de 250 en todo el torneo; no retroproyectarlo a primero; no acreditar escenas, conocimientos o técnicas efectivamente narrados.
+
+## 33. Controles de autor y diseño — DEC-055–058, delta v2.1
+
+- Abril: cinco Somícor, al menos quince cadáveres; diseño 16 (3/3/3/3/4). Ninguno tiene Infección. Cauzarzas Planta/Fuego establece su Vínculo después del combate; Raíces Invasoras sólo a partir de su primera Preparación posterior. No atribuir el patrón a la criatura libre. Véase CANON-NOVELS CP-12/23B/23C.
+- 65.2, 69.1, 78.2, 82.3: progresión de la rotación conforme a CP-09. El zorro de Lucio es Nimbaro NV27 en 82.3; no se anticipa Nimburai. Puño preciso se aprende tras Verdalrin y no se ejecuta en 82.3. Clase 63.1 sin cambios. No declarar estas escenas indexadas.
+- Julio: medición individual 250 antes del torneo, prueba de Invocador y publicación en 87. Adriano gana a Crispo y Darío, pierde ante Lerio en tercera; Silvia pierde ante Lerio en segunda. No se fija vencedor final. Talassar evoca el saqueo para Adriano, no implica conocimiento de Lerio ni efecto mecánico. Defensa de Maelle en 85.3 tras la recuperación de Adriano. Ruptura y verano sin cambio.
+- Las nuevas técnicas anatómicas y sus grados son disponibilidad de especie, no aprendizaje individual automático. Los equipos de trabajo CP-23A/B y CP-04A no constituyen narración aceptada. Zarpazo de DEC-054 conserva su vigencia hasta ratificación expresa de la variante Garra hendiente. No se añaden logs a las fuentes.
+
+## 34. Control de autor — DEC-059
+
+Choque acorazado (T2) e Impacto acorazado (T3) se consultan en CANON-TECHNIQUES r24; acceso por especie en CANON-CREATURES r25. Los diseños de Targor y Corvexan se reconcilian en CANON-NOVELS r28, sin cambio de carga ni de hechos narrados. El acceso T3 excepcional de segundas formas no acredita aprendizaje de ningún individuo. Se conserva el corte y equipo de Adriano de DEC-054/057. No hay nuevas escenas indexadas.
+
+## 35. Control de autor — DEC-060
+
+Estadísticas base NV50 actualizadas en CANON-CREATURES r25; referencias individuales en CANON-NOVELS r28 y CP-23C (Somícor). No se modifican el aprendizaje, las Preparaciones, la Fortaleza individual ni los hitos de torneo y Verdalrin. Las simulaciones pendientes deberán utilizar las cifras vigentes; no hay nuevos hechos narrados ni escenas indexadas.

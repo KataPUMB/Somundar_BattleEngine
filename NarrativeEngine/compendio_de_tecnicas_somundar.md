@@ -1,4 +1,9 @@
-# Compendio de técnicas Somundar — revisión 16
+# Compendio de técnicas Somundar — revisión 25
+
+SOURCE_ID: CANON-TECHNIQUES
+REVISION_ACTIVA: r25
+FECHA_ACTUALIZACION: 2026-12-25
+TIPO: copia sincronizada de consulta; autoridad operativa en 05_SISTEMA_DE_INVOCACION.md (DEC-059)
 
 Este documento reorganiza el sistema de técnicas de Somundar sin convertir los tipos en repertorios automáticos. Una criatura sólo puede aprender las técnicas que su especie, anatomía, afinidad y desarrollo permitan. El objetivo del catálogo es que las técnicas compartidas proporcionen un lenguaje común al sistema mientras las técnicas especiales definan funciones de combate propias para cada especie.
 
@@ -15,7 +20,7 @@ Este documento reorganiza el sistema de técnicas de Somundar sin convertir los 
 - **Objetivo único**: la técnica se dirige a una sola posición, criatura o usuario según indique su descripción.
 - **Multiobjetivo**: la técnica genera varios impactos con independencia espacial suficiente para repartirse entre objetivos distintos. Al declarar la acción se fija el reparto o la secuencia de objetivos. Puede declararse, por ejemplo, concentrar impactos sobre un objetivo hasta derrotarlo y continuar con el siguiente; esa decisión no puede cambiarse después por información nueva de la misma ronda.
 - **A todos**: la técnica afecta simultáneamente a todos los objetivos válidos del conjunto indicado por su descripción (por ejemplo, todos los enemigos, todos los aliados o todas las criaturas presentes). Cuando cause daño o aplique un efecto probabilístico, cada objetivo se resuelve por separado salvo indicación expresa.
-- Una técnica **multigolpe** puede ser de Objetivo único o Multiobjetivo. Ser multigolpe no implica por sí mismo poder repartir impactos: una sucesión corporal como Picoteo frenético o Ráfaga de zarpazos continúa dirigida contra una sola presa.
+- En las técnicas multigolpe el jugador puede asignar los impactos a objetivos distintos o concentrarlos, incluidas las anatómicas. El reparto o secuencia se declara antes de la resolución; no se introducen Reemplazos entre impactos. Una técnica que golpea a todos con un solo impacto por enemigo no permite concentrar impactos. Las restricciones expresas de una técnica (p. ej., Horda o dos posiciones distintas) se conservan.
 
 ## Reglas de uso
 
@@ -39,11 +44,13 @@ Este documento reorganiza el sistema de técnicas de Somundar sin convertir los 
 
 Cada criatura puede llevar equipadas un máximo de **4 técnicas** y dispone de **100 puntos de Coste de Vínculo**. El coste representa el esfuerzo permanente necesario para mantener una técnica integrada en el Vínculo; **no se paga cada vez que se utiliza**.
 
-Las técnicas anatómicas de Coste 0 ocupan un espacio de técnica, pero no consumen presupuesto de Vínculo.
+Las técnicas anatómicas y las nueve técnicas mágicas elementales menores de Coste 0 ocupan un espacio de técnica, pero no consumen presupuesto de Vínculo.
 
 Las técnicas **anatómicas**, **elementales** y **sin elemento** son repertorios posibles, no listas de acceso automático. Compartir un tipo no concede todas las técnicas de ese tipo. La progresión de cada criatura determina cuáles puede aprender.
 
 Las **técnicas especiales** pertenecen a una especie o forma concreta y están diseñadas para darle una función de combate propia. Una forma posterior puede conservar técnicas especiales de etapas anteriores cuando su anatomía siga permitiéndolas.
+
+**Excepción primordial:** todas las técnicas de los nueve Primordiales tienen Coste de Vínculo 0, incluidas las compartidas cuando el usuario es Primordial. Las técnicas compartidas conservan sus costes habituales para los demás usuarios (CANON-MECHANICS > 8.2 y 38.15).
 
 ## Principio de refinamiento elemental
 
@@ -53,307 +60,407 @@ Agua y Tierra pueden producir interacciones materiales que se aparten de la tabl
 
 ## Técnicas anatómicas
 
-Estas técnicas formalizan acciones físicas. Se ordenan por Poder Base efectivo. En multigolpes se utiliza el daño medio de la secuencia: **1–5 impactos = 2,5 impactos medios**; si el número de impactos es fijo, se suma el PB de todos ellos.
-
+Estas técnicas formalizan acciones físicas. Se agrupan por grado T1/T2/T3 según desarrollo anatómico y, dentro de cada grado, según el catálogo aprobado. T1 puede aprenderse en cualquier forma compatible; T2 sólo desde la primera Transfiguración; T3 es habitual en terceras formas; también puede aprenderse en segundas formas cuando su desarrollo anatómico y su identidad lo justifiquen expresamente en su ficha (DEC-059). Para ordenar multigolpes, 1–5 impactos equivalen a 2,5 impactos medios; los impactos fijos suman sus PB. Todas ocupan un espacio. El grado no modifica el coste ni la regla de Mundano.
 
 ### Arañazo
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 45 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 45 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Ataque con garras o uñas.
 
 ### Picoteo frenético
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 20 × 1–5 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 20 × 1–5 | 100% | 0 | +0 | Multiobjetivo | T1 |
 
-**Descripción de efectos:** Golpea entre 1 y 5 veces.
+**Descripción de efectos:** Golpea entre 1 y 5 veces. Los impactos pueden concentrarse o repartirse según la secuencia declarada; cada uno tiene su propia comprobación de Precisión.
 
 ### Ráfaga de zarpazos
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 20 × 1–5 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 20 × 1–5 | 100% | 0 | +0 | Multiobjetivo | T1 |
 
-**Descripción de efectos:** Golpea entre 1 y 5 veces.
+**Descripción de efectos:** Golpea entre 1 y 5 veces. Los impactos pueden concentrarse o repartirse según la secuencia declarada; cada uno tiene su propia comprobación de Precisión.
 
 ### Golpe tentáculo
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 50 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 50 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpea con un tentáculo.
 
 ### Mordisco
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 50 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 50 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Ataque con las mandíbulas.
 
 ### Picotazo
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 50 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 50 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Ataque con el pico.
 
 ### Puñetazo
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 50 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 50 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpe con el puño.
 
 ### Coletazo
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 55 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 55 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpea con la cola.
 
 ### Embestida
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 55 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 55 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Carga corporal contra el objetivo.
 
 ### Golpe de ala
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 55 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 55 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpea con un ala.
 
 ### Golpe de aleta
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 55 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 55 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpea con una aleta.
 
 ### Patada
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 55 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 55 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpea con las patas.
 
 ### Colmillazo
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Ataque con colmillos o defensas.
 
 ### Cornada
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Ataque con cuernos.
-
-### Desgarrar
-**Tipo:** Ninguno · **Clase:** Física
-
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 | 100% | 0 | +0 | Objetivo único |
-
-**Descripción de efectos:** Golpea desgarrando al objetivo. La curación que reciba se reduce un 25% hasta que se retire.
 
 ### Impacto de caparazón
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpea con el caparazón o las placas del cuerpo.
 
 ### Latigazo
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpea usando el movimiento completo del cuerpo.
 
 ### Pisotón
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Pisotea al objetivo.
 
 ### Zarpazo
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 0 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpe potente con las garras.
+
+### Puño preciso
+**Tipo:** Ninguno · **Clase:** Física
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 15 | 100% | 0 | +3 | Objetivo único | T1 |
+
+**Descripción de efectos:** La criatura lanza un puñetazo rápido contra un punto vulnerable del oponente. Si impacta, causa daño y, si el objetivo todavía no ha actuado, lo hace retroceder y le impide actuar durante ese turno. Solo funciona en el primer turno tras cada materialización; en los turnos posteriores falla, aunque no se haya utilizado antes. Para volver a usarla, la criatura debe retirarse al Intermedio y materializarse de nuevo.
+
+### Desgarrar
+**Tipo:** Ninguno · **Clase:** Física
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 0 | +0 | Objetivo único | T2 |
+
+**Descripción de efectos:** Golpea desgarrando al objetivo. La curación que reciba se reduce un 25% hasta que se retire.
 
 ### Gancho ascendente
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 70 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 70 | 100% | 0 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Ignora la Defensa del objetivo.
 
 ### Mordisco de presa
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 70 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 70 | 100% | 0 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Tras impactar, el objetivo no puede ser sustituido durante el siguiente turno.
 
 ### Taladrar
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 70 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 70 | 100% | 0 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Perfora al objetivo con un pico, aguijón u otra punta anatómica.
 
 ### Aleta cortante
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 75 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 70 | 100% | 0 | +0 | A todos los enemigos | T2 |
 
-**Descripción de efectos:** Golpea con una aleta endurecida o afilada.
+**Descripción de efectos:** Barre con una aleta endurecida o afilada y golpea una vez a cada enemigo presente; Precisión independiente por objetivo.
 
 ### Descenso aéreo
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 75 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 75 | 100% | 0 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Golpea con toda la fuerza del ala.
 
 ### Patadón
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 75 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 75 | 100% | 0 | +0 | A todos los enemigos | T2 |
 
-**Descripción de efectos:** Patada ejecutada con toda la fuerza del usuario.
+**Descripción de efectos:** Gira o desplaza la pata con toda su fuerza y alcanza una vez a cada enemigo presente; Precisión independiente por objetivo.
 
-### Puño preciso
+### Barrido de cola
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 15 | 100% | 0 | +3 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 75 | 100% | 0 | +0 | A todos los enemigos | T2 |
 
-**Descripción de efectos:** La criatura lanza un puñetazo rápido contra un punto vulnerable del oponente. Si impacta, causa daño y, si el objetivo todavía no ha actuado, lo hace retroceder y le impide actuar durante ese turno. Solo funciona en el primer turno tras cada materialización; en los turnos posteriores falla, aunque no se haya utilizado antes. Para volver a usarla, la criatura debe retirarse al Intermedio y materializarse de nuevo.
+**Descripción de efectos:** Barre con la cola y golpea a todos los rivales presentes. Requiere una cola capaz de realizar ese movimiento. Ocupa un espacio de técnica, sin consumir Coste de Vínculo.
+
+### Garra hendiente
+**Tipo:** Ninguno · **Clase:** Física
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 75 | 100% | 0 | +0 | Objetivo único | T2 |
+
+**Descripción de efectos:** Golpe con una garra desarrollada, apoyando el peso del miembro. Sin efecto adicional.
+
+### Mordisco profundo
+**Tipo:** Ninguno · **Clase:** Física
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 75 | 100% | 0 | +0 | Objetivo único | T2 |
+
+**Descripción de efectos:** Cierra las mandíbulas con fuerza en un solo impacto. Sin retención ni penetración de Defensa.
+
+### Puño cruzado
+**Tipo:** Ninguno · **Clase:** Física
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 75 | 100% | 0 | +0 | Objetivo único | T2 |
+
+**Descripción de efectos:** Puñetazo recto cruzado que aprovecha la rotación de hombro, torso y cadera; requiere brazo y puño aptos. No ignora Defensa ni interrumpe.
+
+### Golpe circular
+**Tipo:** Ninguno · **Clase:** Física
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 0 | +0 | A todos los enemigos | T2 |
+
+**Descripción de efectos:** Barre con el brazo o antebrazo mediante rotación corporal. Un impacto por enemigo. Precisión independiente por objetivo.
+
+### Barrido de ala
+**Tipo:** Ninguno · **Clase:** Física
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 0 | +0 | A todos los enemigos | T2 |
+
+**Descripción de efectos:** Golpe físico transversal con un ala ancha y resistente; no proyecta Aire. Un impacto por enemigo. Precisión independiente por objetivo.
+
+### Arrollar
+**Tipo:** Ninguno · **Clase:** Física
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 0 | +0 | Multiobjetivo | T2 |
+
+**Descripción de efectos:** Carga ancha con la masa corporal. Un impacto por posición, no dos golpes sobre la misma.
+
+### Barrido de cornamenta
+**Tipo:** Ninguno · **Clase:** Física
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 0 | +0 | Multiobjetivo | T2 |
+
+**Descripción de efectos:** Barre lateralmente con astas de anchura suficiente. Un impacto por posición.
+
+### Doble impacto
+**Tipo:** Ninguno · **Clase:** Física
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 35 × 2 | 100% | 0 | +0 | Multiobjetivo | T2 |
+
+**Descripción de efectos:** Dos impactos de miembros distintos, concentrables o distribuibles. Tiradas de Precisión independientes; una sola acción.
+
+### Azote tentacular
+**Tipo:** Ninguno · **Clase:** Física
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 35 × 2 | 100% | 0 | +0 | Multiobjetivo | T2 |
+
+**Descripción de efectos:** Dos tentáculos distintos ejecutan sendos golpes, concentrables o distribuibles. Tiradas de Precisión independientes; una sola acción.
+
+### Choque acorazado
+**Tipo:** Ninguno · **Clase:** Física
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 0 | +0 | Objetivo único | T2 |
+
+**Descripción de efectos:** Golpea al adversario utilizando las estructuras protectoras de su cuerpo. Utiliza la Defensa del usuario en lugar de su Ataque físico para calcular el daño. Requiere placas, caparazón, armadura natural u otras estructuras corporales suficientemente resistentes; acceso según la ficha de especie.
 
 ### Embestida pesada
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 80 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 80 | 100% | 0 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Carga usando todo el peso del cuerpo.
 
 ### Garra perforante
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 80 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 80 | 100% | 0 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Golpea con una garra excavadora de gran potencia.
 
 ### Impacto acorazado
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 80 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 80 | 100% | 0 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Usa la Defensa del usuario en lugar de su Ataque físico para calcular el daño.
 
 ### Cornada poderosa
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 85 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 85 | 100% | 0 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Cornada ejecutada con toda la fuerza del usuario.
 
 ### Garra brutal
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 85 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 85 | 100% | 0 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Golpe con todo el peso y fuerza de las garras.
 
 ### Mordida brutal
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 90 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 90 | 100% | 0 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Ignora la Defensa del objetivo.
 
 ### Pisotón aplastante
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 90 | 100% | 0 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 90 | 100% | 0 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Aplasta al objetivo usando todo el peso del cuerpo.
 
 ## Técnicas elementales
+
+DEC-053: las nueve técnicas mágicas elementales menores tienen Coste 0, PB20 (Mítico PB30), precisión 100%, prioridad +0 y objetivo único, sin efectos secundarios. Son una excepción expresa al coste de magia ordinaria. Sus equivalentes de Coste 6,25 conservan PB30 (Mítico PB40) y efectos particulares. La magia personal de NV50 pertenece a un catálogo distinto.
 
 Las técnicas elementales se agrupan por elemento y, dentro de cada elemento, se ordenan por Poder Base efectivo. En multigolpes se emplea el daño medio de la secuencia (**1–5 = 2,5 impactos medios**) o la suma total cuando el número de impactos es fijo. Las técnicas de Estado, al carecer de PB, aparecen antes de las técnicas de daño.
 
@@ -375,16 +482,16 @@ Las técnicas glaciales compartidas permanecen en el repertorio derivado de Agua
 
 | Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
 |---:|---:|---:|---:|---|
-| 30 | 100% | 6,25 | +0 | Objetivo único |
+| 20 | 100% | 0 | +0 | Objetivo único |
 
-**Descripción de efectos:** Lanza una pequeña masa de fuego.
+**Descripción de efectos:** Proyecta una pequeña llama contra el objetivo.
 
 #### Proyectil ígneo
 **Tipo:** Fuego · **Clase:** Mágica
 
 | Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
 |---:|---:|---:|---:|---|
-| 40 | 100% | 12,5 | +0 | Objetivo único |
+| 30 | 100% | 6,25 | +0 | Objetivo único |
 
 **Descripción de efectos:** Condensa el fuego en un único proyectil estable y dirigido.
 
@@ -465,9 +572,9 @@ Las técnicas glaciales compartidas permanecen en el repertorio derivado de Agua
 
 | Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
 |---:|---:|---:|---:|---|
-| 95 | 100% | 37,5 | +0 | A todos |
+| 140 | 100% | 37,5 | +0 | A todos los enemigos |
 
-**Descripción de efectos:** Mantiene un chorro continuo de fuego y lo barre sobre los objetivos. Requiere una anatomía capaz de exhalar o canalizar fuego de forma sostenida. 20% de Quemado.
+**Descripción de efectos:** Primer turno: acumula fuego. Segundo turno: mantiene un chorro continuo de fuego y lo barre sobre los objetivos. Requiere una anatomía capaz de exhalar o canalizar fuego de forma sostenida. 20% de Quemado. Se aplican las reglas ordinarias de carga de CANON-MECHANICS §19.5, incluida la excepción general de Materialización parcial.
 
 #### Envite ardiente
 **Tipo:** Fuego · **Clase:** Física
@@ -487,14 +594,7 @@ Las técnicas glaciales compartidas permanecen en el repertorio derivado de Agua
 
 **Descripción de efectos:** Después de usarla, baja su Ataque mágico.
 
-#### Aliento de dragón
-**Tipo:** Fuego · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 180 | 100% | 62,5 | +0 | Objetivo único |
-
-**Descripción de efectos:** Primer turno: carga. Segundo turno: ataca. Con Calima activa, ataca en el primer turno.
 
 ### Agua
 
@@ -525,12 +625,21 @@ Las técnicas glaciales compartidas permanecen en el repertorio derivado de Agua
 
 **Descripción de efectos:** Aplica Saturado.
 
+#### Empapar
+**Tipo:** Agua · **Clase:** Mágica
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
+|---:|---:|---:|---:|---|
+| 20 | 100% | 0 | +0 | Objetivo único |
+
+**Descripción de efectos:** Proyecta una pequeña cantidad de agua contra el objetivo; no aplica Saturado.
+
 #### Chorro
 **Tipo:** Agua · **Clase:** Mágica
 
 | Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
 |---:|---:|---:|---:|---|
-| 30 | 100% | 12,5 | +0 | Objetivo único |
+| 30 | 100% | 6,25 | +0 | Objetivo único |
 
 **Descripción de efectos:** Lanza un chorro de agua a presión.
 
@@ -644,12 +753,21 @@ Las técnicas glaciales compartidas permanecen en el repertorio derivado de Agua
 
 **Descripción de efectos:** Elimina todos los problemas de estado de una criatura aliada.
 
+#### Púa
+**Tipo:** Planta · **Clase:** Mágica
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
+|---:|---:|---:|---:|---|
+| 20 | 100% | 0 | +0 | Objetivo único |
+
+**Descripción de efectos:** Proyecta una pequeña púa vegetal creada mediante magia.
+
 #### Semilla acerada
 **Tipo:** Planta · **Clase:** Mágica
 
 | Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
 |---:|---:|---:|---:|---|
-| 30 | 100% | 12,5 | +0 | Objetivo único |
+| 30 | 100% | 6,25 | +0 | Objetivo único |
 
 **Descripción de efectos:** Dispara una semilla endurecida.
 
@@ -772,12 +890,21 @@ Las técnicas glaciales compartidas permanecen en el repertorio derivado de Agua
 
 **Descripción de efectos:** Aplica Agrietado.
 
+#### Pedrada
+**Tipo:** Tierra · **Clase:** Mágica
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
+|---:|---:|---:|---:|---|
+| 20 | 100% | 0 | +0 | Objetivo único |
+
+**Descripción de efectos:** Proyecta una pequeña piedra impulsada mediante magia.
+
 #### Esquirla de cuarzo
 **Tipo:** Tierra · **Clase:** Mágica
 
 | Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
 |---:|---:|---:|---:|---|
-| 30 | 100% | 12,5 | +0 | Objetivo único |
+| 30 | 100% | 6,25 | +0 | Objetivo único |
 
 **Descripción de efectos:** Dispara una esquirla de cuarzo.
 
@@ -891,12 +1018,21 @@ Las técnicas glaciales compartidas permanecen en el repertorio derivado de Agua
 
 **Descripción de efectos:** Aplica Desorientado.
 
+#### Corte Viento
+**Tipo:** Aire · **Clase:** Mágica
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
+|---:|---:|---:|---:|---|
+| 20 | 100% | 0 | +0 | Objetivo único |
+
+**Descripción de efectos:** Proyecta un pequeño corte de aire contra el objetivo.
+
 #### Ráfaga
 **Tipo:** Aire · **Clase:** Mágica
 
 | Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
 |---:|---:|---:|---:|---|
-| 30 | 100% | 12,5 | +0 | Objetivo único |
+| 30 | 100% | 6,25 | +0 | Objetivo único |
 
 **Descripción de efectos:** Lanza una ráfaga de aire comprimido.
 
@@ -974,12 +1110,21 @@ Las técnicas glaciales compartidas permanecen en el repertorio derivado de Agua
 
 **Descripción de efectos:** Aplica Paralizado.
 
+#### Estática
+**Tipo:** Rayo · **Clase:** Mágica
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
+|---:|---:|---:|---:|---|
+| 20 | 100% | 0 | +0 | Objetivo único |
+
+**Descripción de efectos:** Proyecta una descarga electrostática leve; no aplica Paralizado.
+
 #### Chispa
 **Tipo:** Rayo · **Clase:** Mágica
 
 | Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
 |---:|---:|---:|---:|---|
-| 30 | 100% | 12,5 | +0 | Objetivo único |
+| 30 | 100% | 6,25 | +0 | Objetivo único |
 
 **Descripción de efectos:** Dispara una chispa concentrada.
 
@@ -1093,12 +1238,21 @@ Las técnicas glaciales compartidas permanecen en el repertorio derivado de Agua
 
 **Descripción de efectos:** Recupera 50% de la Vitalidad máxima del usuario.
 
+#### Resplandor
+**Tipo:** Luz · **Clase:** Mágica
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
+|---:|---:|---:|---:|---|
+| 20 | 100% | 0 | +0 | Objetivo único |
+
+**Descripción de efectos:** Proyecta un breve destello de luz que causa daño directo.
+
 #### Haz de luz
 **Tipo:** Luz · **Clase:** Mágica
 
 | Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
 |---:|---:|---:|---:|---|
-| 30 | 100% | 12,5 | +0 | Objetivo único |
+| 30 | 100% | 6,25 | +0 | Objetivo único |
 
 **Descripción de efectos:** Dispara un haz breve de luz concentrada. 10% de Espíritu Cercenado.
 
@@ -1203,12 +1357,21 @@ Las técnicas glaciales compartidas permanecen en el repertorio derivado de Agua
 
 **Descripción de efectos:** Pierde 50% de su Vitalidad actual y su Ataque mágico sube al máximo.
 
+#### Tinieblas
+**Tipo:** Oscuro · **Clase:** Mágica
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
+|---:|---:|---:|---:|---|
+| 20 | 100% | 0 | +0 | Objetivo único |
+
+**Descripción de efectos:** Proyecta una pequeña concentración de oscuridad que causa daño directo.
+
 #### Saeta umbría
 **Tipo:** Oscuro · **Clase:** Mágica
 
 | Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
 |---:|---:|---:|---:|---|
-| 30 | 100% | 12,5 | +0 | Objetivo único |
+| 30 | 100% | 6,25 | +0 | Objetivo único |
 
 **Descripción de efectos:** Dispara una saeta de oscuridad condensada. 10% de Desvinculado.
 
@@ -1313,12 +1476,21 @@ Las técnicas glaciales compartidas permanecen en el repertorio derivado de Agua
 
 ### Mítico
 
+#### Bala arcana
+**Tipo:** Mítico · **Clase:** Mágica
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
+|---:|---:|---:|---:|---|
+| 30 | 100% | 0 | +0 | Objetivo único |
+
+**Descripción de efectos:** Proyecta una pequeña concentración de energía mítica.
+
 #### Proyectil arcano
 **Tipo:** Mítico · **Clase:** Mágica
 
 | Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
 |---:|---:|---:|---:|---|
-| 40 | 100% | 12,5 | +0 | Objetivo único |
+| 40 | 100% | 6,25 | +0 | Objetivo único |
 
 **Descripción de efectos:** Dispara un único proyectil de energía Mítica.
 
@@ -1751,464 +1923,464 @@ Estas técnicas tampoco son universales: deben ser asignadas expresamente a una 
 
 ## Técnicas especiales
 
-Cada entrada corresponde a la técnica característica de esa especie o forma. Están ordenadas por el número de especie de la guía de criaturas.
+Cada entrada corresponde a la técnica característica de esa especie o forma. Están ordenadas por el número de especie de la guía de criaturas. La columna Grado indica la forma de origen de cada exclusiva: T1 primera, T2 segunda, T3 tercera. Las exclusivas primordiales se rotulan T3 como clasificación editorial avanzada, no como etapa evolutiva. Una exclusiva heredada conserva su grado de origen y su acceso particular. Esta clasificación no altera niveles, costes ni requisitos de aprendizaje.
 
 ### 1. Brasal — Golpe candente
 **Tipo:** Fuego · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 65 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Brasal eleva bruscamente la temperatura de su cuerpo antes de lanzarse contra el adversario. El calor acelera su movimiento y refuerza la violencia del impacto, concentrándose en el instante del choque. Sin efecto adicional.
 
 ### 2. Dracendra — Ariete dracónico
 **Tipo:** Fuego · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 95 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 95 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Dracendra concentra su fuego alrededor del torso y lo libera hacia atrás en el momento de atacar, impulsando todo su cuerpo contra el adversario como un ariete. La combustión aumenta enormemente la velocidad y la fuerza de la embestida. Sin efecto adicional.
 
 ### 3. Valdrakar — Fauces incandescentes
 **Tipo:** Fuego · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 140 | 100% | 62,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 140 | 100% | 62,5 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Valdrakar acumula fuego y gases abrasadores dentro de la boca antes de atrapar al adversario entre sus mandíbulas. Al cerrar las fauces, comprime violentamente ese calor en el reducido espacio que queda entre ellas, provocando un aumento súbito de presión y temperatura. La fuerza de la mordida y la energía térmica se concentran así en un mismo impacto, capaz de deformar o fundir aquello que queda atrapado entre sus dientes. Sin efecto adicional.
 
 ### 4. Neril — Sentir la corriente
 **Tipo:** Agua · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 12,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 12,5 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Hasta terminar la ronda reduce 50% el primer daño que reciba. Si recibe ese daño y continúa en pie, sube la Velocidad.
 
 ### 5. Talassar — Chorro a reacción
 **Tipo:** Agua · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 70 | 100% | 37,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 70 | 100% | 37,5 | +1 | Objetivo único | T2 |
 
 **Descripción de efectos:** Talassar comprime agua frente a las mandíbulas y la expulsa en un chorro extremadamente estrecho y veloz. Si impacta, aplica Saturado con 100% de probabilidad.
 
 ### 6. Maraviel — Marea inversa
 **Tipo:** Agua · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 170 | 100% | 62,5 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 170 | 100% | 62,5 | +0 | A todos | T3 |
 
 **Descripción de efectos:** Genera por sí mismo una masa descomunal de agua que barre a todos los enemigos. Después elimina todas sus subidas de Velocidad.
 
 ### 7. Velarc — Rocío de astas
 **Tipo:** Planta · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 12,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 12,5 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Produce savia y humedad en la cornamenta y recupera 25% de la Vitalidad máxima de una criatura aliada.
 
 ### 8. Varemar — Cornamenta viva
 **Tipo:** Planta · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | A todos | T2 |
 
 **Descripción de efectos:** Hace crecer y entrelaza su cornamenta alrededor del lado aliado, creando una barrera que reduce 25% el daño recibido durante 2 rondas.
 
 ### 9. Vercosalvi — Bosque andante
 **Tipo:** Planta · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 160 | 100% | 62,5 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 160 | 100% | 62,5 | +0 | A todos | T3 |
 
 **Descripción de efectos:** Expande de forma explosiva ramas y raíces nacidas de su propio cuerpo y cornamenta. Golpea a todos los enemigos y tiene 30% de aplicar Enraizado a cada uno.
 
 ### 10. Gorim — Puño de piedra
 **Tipo:** Tierra · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 50 | 100% | 12,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 50 | 100% | 12,5 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpea con uno de sus bloques principales. Para calcular el daño utiliza la Defensa del usuario en lugar de su Ataque físico.
 
 ### 11. Targor — Cuerpo monolítico
 **Tipo:** Tierra · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Compacta y alinea las piezas de su cuerpo hasta convertirlo en una masa casi indivisible. Sube la Defensa 3 etapas.
 
 ### 12. Numegor — Desprendimiento
 **Tipo:** Tierra · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 150 | 100% | 62,5 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 150 | 100% | 62,5 | +0 | A todos | T3 |
 
 **Descripción de efectos:** Arranca y proyecta contra todos los enemigos parte de los materiales que integran su propio cuerpo. Después baja su Defensa una etapa.
 
 ### 13. Nimburu — Rebufo
 **Tipo:** Aire · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 55 | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 55 | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpea con una corriente generada por sus dos colas. Después de resolver el ataque puede retirarse voluntariamente y ser sustituido.
 
 ### 14. Nimbaro — Quiebro
 **Tipo:** Aire · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 95 | 100% | 37,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 95 | 100% | 37,5 | +1 | Objetivo único | T2 |
 
 **Descripción de efectos:** Cambia de trayectoria durante el ataque. Hasta terminar la siguiente ronda, la Precisión del próximo ataque dirigido contra él se reduce 25%.
 
 ### 15. Nimburai — Nueve corrientes
 **Tipo:** Aire · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 18 × 9 | 100% | 62,5 | +1 | Multiobjetivo |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 18 × 9 | 100% | 62,5 | +1 | Multiobjetivo | T3 |
 
 **Descripción de efectos:** Sus nueve colas mantienen nueve corrientes independientes. Realiza nueve impactos que pueden repartirse libremente entre los enemigos presentes.
 
 ### 16. Zairu — Arranque
 **Tipo:** Rayo · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 55 | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 55 | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Libera una descarga para impulsarse mientras ataca. Después de causar daño, sube la Velocidad.
 
 ### 17. Keraul — Arco serpentino
 **Tipo:** Rayo · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 100 | 100% | 37,5 | +1 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 100 | 100% | 37,5 | +1 | A todos | T2 |
 
 **Descripción de efectos:** La descarga atraviesa al objetivo principal y salta a un segundo enemigo, que recibe 50% del daño final.
 
 ### 18. Nerakous — Cielo conductor
 **Tipo:** Rayo · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 175 | 100% | 62,5 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 175 | 100% | 62,5 | +0 | A todos | T3 |
 
 **Descripción de efectos:** Extiende su carga por el aire y descarga simultáneamente sobre todos los enemigos. Cada objetivo tiene 30% de quedar Paralizado.
 
 ### 19. Nulem — Fogonazo
 **Tipo:** Luz · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 50 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 50 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Libera un destello súbito. El próximo ataque del objetivo pierde 25% de Precisión.
 
 ### 20. Aureon — Guardia solar
 **Tipo:** Luz · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Envuelve a una criatura aliada en luz. El próximo daño que reciba se reduce 50%.
 
 ### 21. Archelia — Bajo mi amparo
 **Tipo:** Luz · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 62,5 | +3 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 62,5 | +3 | A todos | T3 |
 
 **Descripción de efectos:** Hasta la siguiente acción de Archelia, todos los ataques de objetivo único dirigidos contra sus aliados se redirigen hacia ella. El daño recibido por esta redirección se reduce 25%.
 
 ### 22. Umbrín — Rastro
 **Tipo:** Oscuro · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Marca a una presa. El objetivo no puede retirarse voluntariamente durante las siguientes 2 rondas.
 
 ### 23. Noctargo — Caza de sombra
 **Tipo:** Oscuro · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 80 | 100% | 37,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 80 | 100% | 37,5 | +1 | Objetivo único | T2 |
 
 **Descripción de efectos:** Contra un objetivo afectado por Rastro, ignora reducciones de Precisión y causa +50% de daño.
 
 ### 24. Umbrafen — Caza espectral
 **Tipo:** Oscuro · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 100 | 100% | 62,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 100 | 100% | 62,5 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Si el rival declara un cambio de invocación, golpea a la criatura saliente antes de que el cambio se resuelva y causa +100% de daño. Si sobrevive, el cambio continúa. La intercepción no utiliza Prioridad.
 
 ### 25. Broncian — Hollín ardiente
 **Tipo:** Fuego · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 45 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 45 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Expulsa por el hocico una bocanada de humo y partículas incandescentes producidas por su propio cuerpo. Reduce 25% la Precisión del próximo ataque del objetivo y tiene 20% de Quemado.
 
 ### 26. Vetamur — Veta incandescente
 **Tipo:** Fuego · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 100 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 100 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Lleva al rojo las placas minerales integradas en el cuerpo antes de golpear. 30% de Quemado.
 
 ### 27. Bráscajo — Caparazón incandescente
 **Tipo:** Fuego · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Acumula calor bajo los élitros. Hasta su siguiente acción, cada técnica de contacto que lo alcance hace perder al atacante 12,5% de su Vitalidad máxima y tiene 25% de Quemarlo.
 
 ### 28. Cervolasto — Tenaza voltaica
 **Tipo:** Rayo · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 105 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 105 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Atrapa con las grandes mandíbulas ramificadas y descarga electricidad a través de ellas. 30% de Paralizado.
 
 ### 29. Cauzarzas — Espinas candentes
 **Tipo:** Fuego · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 20 × 1–5 | 100% | 25 | +0 | Multiobjetivo |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 20 × 1–5 | 100% | 25 | +0 | Multiobjetivo | T1 |
 
 **Descripción de efectos:** Dispara entre 1 y 5 espinas dorsales calentadas al rojo. Cada impacto tiene 10% de Quemado.
 
 ### 30. Zarpiroza — Espinas de rebrote
 **Tipo:** Planta · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 20 × 1–5 | 100% | 37,5 | +0 | Multiobjetivo |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 20 × 1–5 | 100% | 37,5 | +0 | Multiobjetivo | T2 |
 
 **Descripción de efectos:** Dispara entre 1 y 5 espinas que germinan después de clavarse. Si al menos tres impactos aciertan al mismo objetivo, aplica Enraizado.
 
 ### 31. Florain — Lumbre ventral
 **Tipo:** Fuego · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Acumula calor detrás de la membrana translúcida del vientre. La siguiente técnica de Fuego que cause daño obtiene +50% de potencia.
 
 ### 32. Solandra — Llama blanca
 **Tipo:** Fuego · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 110 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 110 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Concentra la combustión hasta producir una llama blanca y casi sin humo. Ignora 25% de la Defensa mágica del objetivo.
 
 ### 33. Ascuil — Cola de brasa
 **Tipo:** Fuego · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Recalienta la enorme cola y golpea con ella. 20% de Quemado.
 
 ### 34. Aurascuil — Estela dorada
 **Tipo:** Luz · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 100 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 100 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Golpea mediante la cola luminosa. Después de resolver el ataque puede retirarse voluntariamente y ser sustituida.
 
 ### 35. Pantarin — Panzazo
 **Tipo:** Agua · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 70 | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 70 | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Llena mágicamente de agua su cuerpo rechoncho y se lanza de vientre contra el rival. Si recibió daño antes de actuar esta ronda, causa +50% de daño.
 
 ### 36. Darnalo — Salto sísmico
 **Tipo:** Tierra · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 105 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 105 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Refuerza mágicamente las patas, salta y descarga el impacto contra el objetivo y el terreno inmediato. 30% de Agrietado.
 
 ### 37. Juncel — Impulso elástico
 **Tipo:** Agua · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Se proyecta con las patas traseras desproporcionadas. Después de causar daño, sube la Velocidad.
 
 ### 38. Batrioma — Jardín dorsal
 **Tipo:** Planta · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Acelera el crecimiento de la colonia vegetal que forma parte de su lomo. Recupera 12,5% de Vitalidad máxima al final de cada ronda durante 3 rondas.
 
 ### 39. Brumel — Campana de presión
 **Tipo:** Agua · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Comprime agua dentro de su campana y la libera de golpe. Si recibió daño antes de actuar, causa +50% de daño.
 
 ### 40. Belusamunda — Nube osmótica
 **Tipo:** Agua · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Condensa sobre el objetivo una nube de humedad que altera su circulación mágica. Aplica Saturado.
 
 ### 41. Linganui — Latigazo sinuoso
 **Tipo:** Agua · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 70 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 70 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Recubre el cuerpo en agua y azota con él. Contra un objetivo Saturado causa +50% de daño.
 
 ### 42. Fulguilla — Abrazo voltaico
 **Tipo:** Rayo · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 30 × 3 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 30 × 3 | 100% | 37,5 | +0 | Multiobjetivo | T2 |
 
-**Descripción de efectos:** Se enrolla sobre la presa y descarga mientras mantiene el contacto. Golpea exactamente 3 veces; cada impacto tiene 15% de Paralizado.
+**Descripción de efectos:** Encadena exactamente tres contactos físicos con descarga sobre la misma presa o sobre distintas presas, según la secuencia declarada. Cada impacto tiene 15% de Paralizado.
 
 ### 43. Brotalí — Hocico de brotes
 **Tipo:** Planta · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 65 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Embiste endureciendo los brotes del lomo. 20% de Enraizado.
 
 ### 44. Rizabal — Arado de raíces
 **Tipo:** Tierra · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 105 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 105 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Arrastra tierra y raíces con colmillos y hombros durante la carga. 30% de Enraizado.
 
 ### 45. Camalín — Sesteo
 **Tipo:** Planta · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Se tumba y recupera 33% de la Vitalidad máxima. Hasta terminar la ronda su Defensa baja una etapa.
 
 ### 46. Camabara — Remanso
 **Tipo:** Agua · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Recupera 25% de su Vitalidad máxima y 12,5% de la Vitalidad máxima del aliado con menos Vitalidad.
 
 ### 47. Sonderir — Hoja trampa
 **Tipo:** Planta · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Hasta su siguiente acción, si recibe una técnica de contacto la hoja se cierra sobre el atacante: este pierde 12,5% de Vitalidad máxima y queda Enraizado.
 
 ### 48. Nerponterre — Digestión
 **Tipo:** Planta · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 105 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 105 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Contra un objetivo Enraizado causa +50% de daño y recupera Vitalidad equivalente al 25% del daño infligido.
 
 ### 49. Rolfel — Polen nutritivo
 **Tipo:** Planta · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Cura 25% de la Vitalidad máxima de una criatura aliada y elimina una de sus bajadas de características.
 
 ### 50. Flarosol — Flor solar
 **Tipo:** Luz · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 80 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 80 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Concentra luz en las flores del cuerpo. Después de causar daño, cura al aliado con menos Vitalidad una cantidad equivalente al 25% del daño infligido.
 
 ### 51. Estapel — Garra paralizante
 **Tipo:** Planta · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 65 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Estado de integración:** ficha de diseño; parámetros de equilibrio pendientes de validación (ISS-016). Aprendizaje propuesto: 10.
 
@@ -2217,9 +2389,9 @@ Cada entrada corresponde a la técnica característica de esa especie o forma. E
 ### 52. Raflegor — Mordisco radicular
 **Tipo:** Planta · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 95 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 95 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Estado de integración:** ficha de diseño; parámetros de equilibrio pendientes de validación (ISS-016). Aprendizaje propuesto: 30.
 
@@ -2228,558 +2400,558 @@ Cada entrada corresponde a la técnica característica de esa especie o forma. E
 ### 53. Zeropid — Rodar en placas
 **Tipo:** Tierra · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 65 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Se enrolla y arrolla con su armadura de guijarros. Hasta su siguiente acción, el daño físico que recibe se reduce 25%.
 
 ### 54. Musgarma — Caparazón fértil
 **Tipo:** Planta · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Entrelaza tierra, musgo y vegetación del propio caparazón formando una barrera durante 2 rondas; mientras permanezca activa, recupera 6,25% de Vitalidad máxima al final de cada ronda.
 
 ### 55. Nipto — Socavar
 **Tipo:** Tierra · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Remueve y debilita el terreno inmediatamente bajo la presa. La siguiente técnica de daño del usuario contra ese objetivo ignora Barreras y todas sus subidas de Defensa.
 
 ### 56. Palmatagma — Taladro al rojo
 **Tipo:** Tierra · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 105 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 105 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Hace girar y recalienta sus enormes garras mientras perfora. 30% de Quemado.
 
 ### 57. Ofelito — Muda de pizarra
 **Tipo:** Tierra · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Se desprende de placas dañadas. Baja su Defensa una etapa, sube mucho la Velocidad y elimina Agrietado.
 
 ### 58. Litófis — Muralla quebrada
 **Tipo:** Tierra · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 105 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 105 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Se pliega y se despliega contra el objetivo como una sección de muralla en movimiento. Con 75% o más de Vitalidad causa +50% de daño.
 
 ### 59. Zercual — Cristal opaco
 **Tipo:** Tierra · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Sus cristales absorben 50% del siguiente daño mágico que reciba. La energía absorbida queda almacenada hasta que use otra técnica o se retire.
 
 ### 60. Luminax — Prisma de retorno
 **Tipo:** Luz · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 105 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 105 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Para calcular el daño utiliza la Defensa mágica del usuario en lugar de su Ataque mágico. Si el usuario tiene energía almacenada por Cristal opaco, causa además +50% de daño y consume esa energía.
 
 ### 61. Álverin — Rasante
 **Tipo:** Aire · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Ataca durante un vuelo bajo. Después de resolver el ataque puede retirarse voluntariamente y ser sustituido.
 
 ### 62. Torvalán — Estampido
 **Tipo:** Aire · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 110 | 100% | 37,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 110 | 100% | 37,5 | +1 | Objetivo único | T2 |
 
 **Descripción de efectos:** Pasa junto al objetivo a velocidad supersónica. Si actúa antes que el objetivo, tiene 30% de aplicar Desorientado.
 
 ### 63. Lenipon — Polvillo de alas
 **Tipo:** Aire · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 12,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 12,5 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Sacude las partículas retenidas en la pelusa alrededor del objetivo. Su próximo ataque pierde 25% de Precisión.
 
 ### 64. Verdálula — Siembra al vuelo
 **Tipo:** Planta · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 20 × 1–5 | 100% | 37,5 | +1 | Multiobjetivo |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 20 × 1–5 | 100% | 37,5 | +1 | Multiobjetivo | T2 |
 
 **Descripción de efectos:** Libera entre 1 y 5 semillas endurecidas transportadas por sus propias corrientes.
 
 ### 65. Cirrín — Deshilado
 **Tipo:** Aire · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Convierte gran parte del cuerpo en corriente. El siguiente daño que reciba se reduce 50%.
 
 ### 66. Zanolah — Instinto adoptado
 **Tipo:** Ninguno · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Cada Zanolah fija durante su transfiguración una aptitud dominante de la forma animal adoptada: Ataque, Defensa o Velocidad. Esta técnica sube mucho esa característica. La elección es permanente para ese individuo.
 
 ### 67. Curmin — Eco exacto
 **Tipo:** Aire · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | — | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | — | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Localiza completamente al objetivo mediante ecolocalización. La siguiente técnica del usuario contra él no puede fallar por reducciones de Precisión, ocultación o Esquiva.
 
 ### 68. Noctivelo — Silencio de alas
 **Tipo:** Oscuro · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 100 | — | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 100 | — | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Ataca desde una trayectoria silenciosa. Si el objetivo falló su última técnica de daño, causa +75% de daño.
 
 ### 69. Fulmus — Chisporroteo
 **Tipo:** Rayo · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 50 | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 50 | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpe rápido acompañado por una descarga. 15% de Paralizado.
 
 ### 70. Centelox — Estela eléctrica
 **Tipo:** Rayo · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 100 | 100% | 37,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 100 | 100% | 37,5 | +1 | Objetivo único | T2 |
 
 **Descripción de efectos:** Atraviesa al objetivo dejando aire ionizado. Por cada etapa positiva de Velocidad del usuario, causa +25% de daño.
 
 ### 71. Pardochis — Cornada estática
 **Tipo:** Rayo · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 65 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Embiste con los cuernos cargados de electricidad. 30% de Paralizado.
 
 ### 72. Fulgurom — Cuerno mineral
 **Tipo:** Tierra · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 105 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 105 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Descarga la masa mineralizada de sus cuernos contra el objetivo. 30% de Agrietado.
 
 ### 73. Zulpin — Pulso intermitente
 **Tipo:** Rayo · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 65 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Sus usos alternan dos fases. En la primera actúa con Prioridad +1; en la segunda causa +50% de daño. Después vuelve a la primera fase.
 
 ### 74. Valdoroi — Arco blanco
 **Tipo:** Luz · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 105 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 105 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Libera una descarga luminosa atravesada por electricidad. 30% de Paralizado.
 
 ### 75. Noxilo — Reflejo galvánico
 **Tipo:** Rayo · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Hasta su siguiente acción, si recibe una técnica Física reduce ese daño 25% y sube la Velocidad.
 
 ### 76. Bramentor — Apagón
 **Tipo:** Oscuro · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +2 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +2 | Objetivo único | T2 |
 
 **Descripción de efectos:** Apaga reflejos y distorsiona durante un instante la conexión perceptiva con el Vínculo. Aplica Desvinculado.
 
 ### 77. Lucilo — Salto de luz
 **Tipo:** Luz · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpea durante un salto envuelto en luz. 20% de Espíritu Cercenado.
 
 ### 78. Heliacris — Rebote solar
 **Tipo:** Fuego · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 45 × 2 | 100% | 37,5 | +1 | Multiobjetivo |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 45 × 2 | 100% | 37,5 | +1 | Multiobjetivo | T2 |
 
 **Descripción de efectos:** Utiliza calor y luz para cambiar de dirección en pleno salto y golpear dos veces.
 
 ### 79. Irisela — Escamas prismáticas
 **Tipo:** Luz · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 20 × 1–5 | 100% | 25 | +0 | Multiobjetivo |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 20 × 1–5 | 100% | 25 | +0 | Multiobjetivo | T1 |
 
 **Descripción de efectos:** Proyecta entre 1 y 5 haces desde las escamas prismáticas de las alas.
 
 ### 80. Halaria — Cinta de luz
 **Tipo:** Luz · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 95 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 95 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Atraviesa al objetivo dejando una estela luminosa. Después de resolver el ataque puede retirarse voluntariamente y ser sustituida.
 
 ### 81. Pelnir — Señal de banco
 **Tipo:** Luz · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Marca al objetivo con pulsos luminosos. La siguiente técnica de una criatura aliada contra él no puede fallar por Precisión o Esquiva.
 
 ### 82. Zularem — Faro profundo
 **Tipo:** Luz · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | A todos | T2 |
 
 **Descripción de efectos:** Durante 2 rondas, las criaturas aliadas reciben 25% menos de daño Mágico.
 
 ### 83. Vitrel — Escama espejo
 **Tipo:** Luz · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** El siguiente daño Mágico que reciba se reduce 50% y el atacante recibe daño equivalente al 25% del daño finalmente sufrido.
 
 ### 84. Talifano — Bóveda cristalina
 **Tipo:** Luz · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | A todos | T2 |
 
 **Descripción de efectos:** Crea una barrera sobre el lado aliado durante 3 rondas. Mientras permanezca activa, reduce 25% todo daño recibido.
 
 ### 85. Bural — Cabeza baja
 **Tipo:** Luz · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 65 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Concentra luz en la frente durante la carga. Si recibió daño antes de actuar, causa +50% de daño.
 
 ### 86. Leucauro — Carga cegadora
 **Tipo:** Luz · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 110 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 110 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Se envuelve completamente en luz antes de embestir. 30% de Espíritu Cercenado.
 
 ### 87. Murrín — Mordida baja
 **Tipo:** Oscuro · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 65 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Si el objetivo tiene al menos una característica reducida, causa +50% de daño.
 
 ### 88. Palutra — Arrastre de corriente
 **Tipo:** Agua · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 100 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 100 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Atrapa a la presa en una corriente alrededor del cuerpo. La siguiente técnica del objetivo recibe Prioridad -1.
 
 ### 89. Velín — Borrar el contorno
 **Tipo:** Oscuro · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** El próximo ataque dirigido contra el usuario pierde 50% de Precisión.
 
 ### 90. Lacumbra — Jirón cortante
 **Tipo:** Aire · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 100 | 100% | 37,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 100 | 100% | 37,5 | +1 | Objetivo único | T2 |
 
 **Descripción de efectos:** Si el objetivo falló su última técnica de daño, causa el doble de daño.
 
 ### 91. Calánima — Mueca
 **Tipo:** Oscuro · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 12,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 12,5 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Adopta una de tres expresiones. Al usarla elige bajar una etapa el Ataque, el Ataque mágico o reducir 25% la Precisión del objetivo.
 
 ### 92. Calignis — Boca del brasero
 **Tipo:** Fuego · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 105 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 105 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Abre la cavidad ardiente de su cuerpo y expulsa la llama interior. Por debajo de 50% de Vitalidad causa +50% de daño.
 
 ### 93. Kairil — Puño de marea
 **Tipo:** Agua · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 55 | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 55 | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Kairil concentra agua alrededor de uno de sus apéndices de impacto y lo despliega mediante una contracción explosiva. El golpe genera una burbuja de cavitación cuyo colapso refuerza el impacto inicial. Sin efecto adicional.
 
 ### 94. Kairomar — Estallido térmico
 **Tipo:** Agua · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 90 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 90 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Kairomar comprime una masa de agua entre sus apéndices de impacto y eleva su temperatura mediante su afinidad con Fuego. Proyecta el agua sobrecalentada contra el objetivo y la liberación repentina de presión provoca una violenta expansión de vapor. Causa daño de Agua. Tiene un 25% de probabilidad de aplicar Quemado.
 
 ### 95. Kairathor — Doble ruptura
 **Tipo:** Agua · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 × 2 | 100% | 50 | +0 | Multiobjetivo |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 × 2 | 100% | 50 | +0 | Multiobjetivo | T3 |
 
 **Descripción de efectos:** Kairathor despliega los dos apéndices retráctiles alojados en sus hombros, extendiéndolos varios metros. Cada apéndice concentra agua sobrecalentada en su extremo y golpea, generando una onda de presión reforzada por cavitación. Ejecuta exactamente dos impactos, cada uno de PB 60, con comprobación independiente de Precisión y un 25% de probabilidad de aplicar Quemado por impacto que alcance a su objetivo. Los impactos pueden concentrarse en un adversario o repartirse entre dos según la distribución o secuencia declarada; se aplican las reglas generales de resolución de técnicas multigolpe y Multiobjetivo, incluidos efectos secundarios, inmunidades y Reemplazos. No produce una acción adicional.
 
 ### 96. Lurigan — Disparo gular
 **Tipo:** Agua · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 55 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 55 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Expulsa desde la bolsa gular un único chorro rápido de agua comprimida.
 
 ### 97. Pelaskos — Cañón gular
 **Tipo:** Agua · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 95 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 95 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Utiliza la bolsa como cámara hidráulica y libera un chorro de enorme presión. 30% de Saturado.
 
 ### 98. Pelagón — Bombardeo hidráulico
 **Tipo:** Agua · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 45 × 3 | 100% | 50 | +0 | Multiobjetivo |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 45 × 3 | 100% | 50 | +0 | Multiobjetivo | T3 |
 
 **Descripción de efectos:** Divide la presión almacenada en tres grandes proyectiles que pueden dirigirse a objetivos distintos.
 
 ### 99. Dalgoni — Prenderse
 **Tipo:** Planta · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Sus fibras se adhieren a la presa. Aplica Enraizado.
 
 ### 100. Copolusa — Polen anestésico
 **Tipo:** Planta · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +1 | Objetivo único | T2 |
 
 **Descripción de efectos:** Libera un polen que baja el Ataque y el Ataque mágico del objetivo una etapa.
 
 ### 101. Velaflora — Dispersión
 **Tipo:** Aire · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 62,5 | +1 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 62,5 | +1 | A todos | T3 |
 
 **Descripción de efectos:** Extiende fibras sobre el lado aliado: el siguiente daño recibido por cada aliado se reduce 25%. Después el usuario se retira obligatoriamente y es sustituido.
 
 ### 102. Nairen — Patada rasante
 **Tipo:** Tierra · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpea con las enormes patas traseras en un movimiento rápido. 20% de Agrietado.
 
 ### 103. Valeduno — Quiebro aéreo
 **Tipo:** Aire · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 90 | 100% | 37,5 | +2 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 90 | 100% | 37,5 | +2 | Objetivo único | T2 |
 
 **Descripción de efectos:** Corrige el salto a mitad del movimiento. Después de golpear, la Precisión del siguiente ataque dirigido contra él se reduce 25%.
 
 ### 104. Brelatadire — Salto balístico
 **Tipo:** Aire · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 125 | 100% | 62,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 125 | 100% | 62,5 | +1 | Objetivo único | T3 |
 
 **Descripción de efectos:** Convierte el impulso de sus patas y corrientes en fuerza de impacto. Para calcular el daño utiliza la Velocidad del usuario en lugar de su Ataque físico.
 
 ### 105. Melín — Encajar
 **Tipo:** Tierra · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Compacta las placas de tierra del lomo. El siguiente daño Físico que reciba se reduce 50%; si recibe ese golpe y continúa en pie, sube el Ataque.
 
 ### 106. Barramel — Carga excavadora
 **Tipo:** Tierra · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 105 | 100% | 37,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 105 | 100% | 37,5 | +1 | Objetivo único | T2 |
 
 **Descripción de efectos:** Clava las garras y atraviesa al objetivo con la fuerza de una excavación. Ignora las subidas de Defensa del objetivo.
 
 ### 107. Megalés — No ceder
 **Tipo:** Tierra · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 50 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 50 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Durante 3 rondas no puede ser forzado a retirarse y todo daño que recibe se reduce 50%.
 
 ### 108. Eosmis — Compresión
 **Tipo:** Aire · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Reduce violentamente el volumen de su cuerpo de vapor. Sube la Defensa mágica y la siguiente técnica de daño que use causa +25%.
 
 ### 109. Brumarina — Lluvia propia
 **Tipo:** Agua · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 105 | 100% | 37,5 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 105 | 100% | 37,5 | +0 | A todos | T2 |
 
 **Descripción de efectos:** Condensa parte de su propio cuerpo nuboso. Golpea a todos los enemigos y cura 12,5% de la Vitalidad máxima del aliado con menos Vitalidad.
 
 ### 110. Tempestral — Tormenta encarnada
 **Tipo:** Rayo · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 30 × 1–5 | 100% | 62,5 | +1 | Multiobjetivo |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 30 × 1–5 | 100% | 62,5 | +1 | Multiobjetivo | T3 |
 
 **Descripción de efectos:** Los fragmentos atmosféricos y las nubes que constituyen su cuerpo producen entre 1 y 5 descargas independientes. Si al menos tres impactos alcanzan al mismo objetivo, tiene 30% de quedar Paralizado.
 
 ### 111. Fulgocerno — Embestida de chispa
 **Tipo:** Rayo · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 65 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Carga con electricidad acumulada en los cuernos. Con 75% o más de Vitalidad causa +25% de daño.
 
 ### 112. Voltacerno — Cuerno al rojo
 **Tipo:** Fuego · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 100 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 100 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Sobrecalienta el cuerno antes de embestir. 30% de Quemado.
 
 ### 113. Brontocerno — Carga de tormenta
 **Tipo:** Rayo · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 140 | 100% | 62,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 140 | 100% | 62,5 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Embiste con toda su masa mientras descarga electricidad desde los cuernos. Después de usarla baja su Velocidad una etapa.
 
 ### 114. Anjí — Electroestimulación
 **Tipo:** Rayo · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Usuario |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Usuario | T1 |
 
 **Estado de integración:** ficha de diseño; parámetros de equilibrio pendientes de validación (ISS-016). Aprendizaje propuesto: 10.
 
@@ -2788,9 +2960,9 @@ Cada entrada corresponde a la técnica característica de esa especie o forma. E
 ### 115. Raján — Placaje eléctrico
 **Tipo:** Rayo · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 95 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 95 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Estado de integración:** ficha de diseño; parámetros de equilibrio pendientes de validación (ISS-016). Aprendizaje propuesto: 30.
 
@@ -2799,9 +2971,9 @@ Cada entrada corresponde a la técnica característica de esa especie o forma. E
 ### 116. Bajrang — Martillazo en picado
 **Tipo:** Rayo · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 120 | 100% | 62,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 120 | 100% | 62,5 | +0 | Objetivo único | T3 |
 
 **Estado de integración:** ficha de diseño; parámetros de equilibrio pendientes de validación (ISS-016). Aprendizaje propuesto: 45.
 
@@ -2814,342 +2986,342 @@ Los nombres Placaje eléctrico y Martillazo en picado, el alcance de la última 
 ### 117. Cornelín — Cuerno sereno
 **Tipo:** Luz · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Cura 33% de la Vitalidad máxima de una criatura aliada. Si sufre Espíritu Cercenado, lo elimina.
 
 ### 118. Unisylva — Savia luminosa
 **Tipo:** Planta · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Cura 33% de la Vitalidad máxima de una criatura aliada y elimina todos sus problemas de estado.
 
 ### 119. Silvakeros — Lanza vital
 **Tipo:** Luz · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 140 | 100% | 62,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 140 | 100% | 62,5 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Después de causar daño, reparte entre los aliados una curación total equivalente al 25% del daño infligido.
 
 ### 120. Néspira — Seda umbría
 **Tipo:** Oscuro · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 40 | 100% | 12,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 40 | 100% | 12,5 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Proyecta una masa de seda oscura y adherente que envuelve parcialmente al objetivo y le causa daño. Sin efecto adicional.
 
 ### 121. Deinarach — Trama quebradiza
 **Tipo:** Tierra · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 50 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 50 | 100% | 25 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Proyecta una telaraña impregnada de partículas minerales que se adhieren al cuerpo del objetivo. Al tensarse, los filamentos endurecidos provocan pequeñas fracturas en su estructura física y mágica. Causa daño y aplica Agrietado.
 
 ### 122. Aracnoir — Telaraña de ruina
 **Tipo:** Tierra · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 35 | 100% | 75 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 35 | 100% | 75 | +0 | A todos | T3 |
 
 **Descripción de efectos:** Extiende una inmensa telaraña de filamentos oscuros y mineralizados por todo el campo de combate. Los hilos se adhieren a todos los enemigos presentes y se tensan violentamente, provocando fracturas en sus cuerpos y dificultando sus movimientos. Causa daño, aplica Agrietado y baja mucho la Velocidad de todos los enemigos alcanzados. No crea un Campo persistente.
 
 ### 123. Prunel — Brasa desprendida
 **Tipo:** Fuego · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 50 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 50 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Separa una parte de su propio cuerpo ígneo, la estabiliza y la lanza.
 
 ### 124. Ignar — Fuego guiado
 **Tipo:** Fuego · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 30 × 3 | 100% | 37,5 | +0 | Multiobjetivo |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 30 × 3 | 100% | 37,5 | +0 | Multiobjetivo | T2 |
 
 **Descripción de efectos:** Mantiene tres proyectiles de fuego simultáneos y puede dirigir cada uno contra un objetivo diferente.
 
 ### 125. Riftari — Punto blanco
 **Tipo:** Fuego · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 190 | 100% | 62,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 190 | 100% | 62,5 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Primer turno: comprime fuego hasta formar un núcleo blanco diminuto. Segundo turno: libera toda la energía contra el objetivo.
 
 ### 126. Gútula — Ceder
 **Tipo:** Agua · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Deforma el cuerpo alrededor del siguiente impacto. El próximo daño Físico que reciba se reduce 50%.
 
 ### 127. Náyara — Licuar
 **Tipo:** Agua · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +1 | Objetivo único | T2 |
 
 **Descripción de efectos:** Durante la ronda licua casi por completo su cuerpo: el daño Físico recibido se reduce 75% y sube la Velocidad.
 
 ### 128. Undaria — Forma de ola
 **Tipo:** Agua · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 125 | 100% | 50 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 125 | 100% | 50 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Deshace todo el cuerpo en una masa de agua, la comprime y sale disparada contra el objetivo antes de recomponerse.
 
 ### 129. Talíade — Arraigo
 **Tipo:** Planta · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Hunde las raíces que forman parte de su cuerpo. Durante 3 rondas recupera 12,5% de Vitalidad máxima al final de cada ronda y no puede ser forzada a retirarse ni retirarse.
 
 ### 130. Dariad — Aguardar
 **Tipo:** Planta · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** No causa daño. Si recibe una técnica antes de su siguiente acción, sube la Defensa y la siguiente técnica de daño que use causa +50%.
 
 ### 131. Mairahda — Momento justo
 **Tipo:** Planta · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 120 | 100% | 50 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 120 | 100% | 50 | +0 | A todos | T3 |
 
 **Descripción de efectos:** Solo puede utilizarse si Mairahda no causó daño durante la ronda anterior. Entonces libera una expansión masiva de raíces propias que golpea a todos los enemigos.
 
 ### 132. Artelar — Aletazo de pala
 **Tipo:** Tierra · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 65 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpea con una de sus grandes aletas excavadoras. 20% de Agrietado.
 
 ### 133. Litharra — Cuchillas cruzadas
 **Tipo:** Tierra · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 50 × 2 | 100% | 37,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 50 × 2 | 100% | 37,5 | +1 | Multiobjetivo | T2 |
 
-**Descripción de efectos:** Golpea dos veces con las aletas minerales. Si ambos impactos alcanzan, tiene 30% de aplicar Agrietado.
+**Descripción de efectos:** Golpea dos veces con las aletas minerales, contra una o dos presas. Si ambos impactos alcanzan a la misma presa, tiene 30% de aplicar Agrietado a esa presa.
 
 ### 134. Tamegona — Marea mineral
 **Tipo:** Tierra · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 120 | 100% | 62,5 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 120 | 100% | 62,5 | +0 | A todos | T3 |
 
 **Descripción de efectos:** Convierte su cuerpo entero en una masa mineral fluida que atraviesa la formación enemiga. Golpea a todos los enemigos e ignora barreras.
 
 ### 135. Filsin — Sin inercia
 **Tipo:** Aire · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 65 | 100% | 25 | +2 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 25 | +2 | Objetivo único | T1 |
 
 **Descripción de efectos:** Cambia de dirección sin perder velocidad y golpea antes de que el objetivo pueda reajustarse.
 
 ### 136. Foceri — Retorno
 **Tipo:** Aire · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 45 × 2 | 100% | 37,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 45 × 2 | 100% | 37,5 | +1 | Multiobjetivo | T2 |
 
-**Descripción de efectos:** Lanza una corriente cortante que golpea, cambia de dirección y vuelve a atravesar al objetivo desde atrás.
+**Descripción de efectos:** Lanza una corriente cortante que golpea, cambia de dirección y regresa; el segundo impacto puede alcanzar al mismo objetivo desde atrás o dirigirse a otro objetivo según la secuencia declarada.
 
 ### 137. Anemarca — Cizalla
 **Tipo:** Aire · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 120 | 100% | 50 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 120 | 100% | 50 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Comprime dos corrientes opuestas sobre el objetivo. Para calcular el daño utiliza la Velocidad del usuario en lugar de su Ataque mágico.
 
 ### 138. Cistra — Salto estático
 **Tipo:** Rayo · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpea durante un salto acelerado por electricidad. 20% de Paralizado.
 
 ### 139. Raigral — Púas cargadas
 **Tipo:** Rayo · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +2 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +2 | Objetivo único | T2 |
 
 **Descripción de efectos:** Hasta su siguiente acción, cada técnica de contacto que lo alcance hace perder al atacante 12,5% de Vitalidad máxima y tiene 25% de Paralizarlo.
 
 ### 140. Vajrakar — Asalto del rayo
 **Tipo:** Rayo · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 120 | 100% | 50 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 120 | 100% | 50 | +1 | Objetivo único | T3 |
 
 **Descripción de efectos:** Salta sobre el objetivo con la potencia de sus extremidades delanteras. Si actúa antes que él, causa +50% de daño.
 
 ### 141. Aelio — Corona de motas
 **Tipo:** Luz · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 20 × 1–5 | 100% | 12,5 | +0 | Multiobjetivo |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 20 × 1–5 | 100% | 12,5 | +0 | Multiobjetivo | T1 |
 
 **Descripción de efectos:** Las partículas luminosas que orbitan su cabeza atacan entre 1 y 5 veces.
 
 ### 142. Lefaries — Velo luminoso
 **Tipo:** Luz · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | A todos | T2 |
 
 **Descripción de efectos:** Extiende un velo sobre el lado aliado. El siguiente daño Mágico que reciba cada aliado se reduce 50%.
 
 ### 143. Parohim — Revelar
 **Tipo:** Luz · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Elimina todas las subidas de características, aumentos de evasión y efectos de ocultación del objetivo y le aplica Espíritu Cercenado.
 
 ### 144. Sargot — Aprovechar hueco
 **Tipo:** Oscuro · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 65 | 100% | 12,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 12,5 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Si el objetivo ha declarado una técnica de Estado para esta ronda, causa el doble de daño.
 
 ### 145. Sedopan — Tu miedo
 **Tipo:** Oscuro · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Compara Ataque y Ataque mágico del objetivo y baja 2 etapas la característica que tenga el valor actual más alto.
 
 ### 146. Amra — Forma del miedo
 **Tipo:** Oscuro · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 120 | 100% | 50 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 120 | 100% | 50 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Para calcular el daño utiliza como valor ofensivo la característica actual más alta entre el Ataque y el Ataque mágico del propio objetivo.
 
 ### 147. Pirarín — Pluma ígnea
 **Tipo:** Fuego · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 50 | 100% | 12,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 50 | 100% | 12,5 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Arranca una pluma de llama y la lanza como proyectil.
 
 ### 148. Faresban — Lágrimas de fénix
 **Tipo:** Fuego · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Las lágrimas del Faresban restauran 33% de la Vitalidad máxima de una criatura aliada y eliminan uno de sus problemas de estado.
 
 ### 149. Fényrax — Canto final
 **Tipo:** Ninguno · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 50 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 50 | +0 | A todos | T3 |
 
 **Descripción de efectos:** Todas las criaturas presentes que oyen el canto quedan Marcadas por la Muerte, incluido Fényrax y sus aliados. Al final de la tercera ronda, cada marcada que siga en campo muere. Retirarse elimina la marca.
 
 ### 150. Murlín — Pulso abisal
 **Tipo:** Agua · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 60 | 100% | 25 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 60 | 100% | 25 | +1 | Objetivo único | T1 |
 
 **Descripción de efectos:** Comprime agua alrededor del cuerpo y la libera de forma explosiva. Causa +50% de daño por debajo de 50% de Vitalidad y +100% por debajo de 25%.
 
 ### 151. Abisalia — Acecho
 **Tipo:** Oscuro · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Marca a la presa. Al final de la primera ronda pierde 6,25% de su Vitalidad máxima; en cada ronda posterior la pérdida aumenta otros 6,25 puntos porcentuales. Retirarse elimina Acecho.
 
 ### 152. Naugrima — Pavor abisal
 **Tipo:** Oscuro · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 62,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 62,5 | +1 | Objetivo único | T3 |
 
 **Descripción de efectos:** Genera un terror reverencial inmediato. El objetivo pierde 12,5% de su Vitalidad máxima y queda Desvinculado.
 
 ### 153. Gelarín — Salva cristalina
 **Tipo:** Hielo · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 20 × 3 | 100% | 25 | +0 | Multiobjetivo |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 20 × 3 | 100% | 25 | +0 | Multiobjetivo | T1 |
 
 **Descripción de efectos:** Genera tres proyectiles de hielo compacto y los dispara sucesivamente contra los enemigos. Los impactos pueden repartirse entre distintos objetivos conforme a las reglas de las técnicas Multiobjetivo. Se considera una técnica glacial y utiliza el tipo Hielo con independencia del tipo del usuario y de sus Manifestaciones.
 
 ### 154. Gelarion — Bóveda cristalina
 **Tipo:** Hielo · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +5 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +5 | Objetivo único | T2 |
 
 **Descripción de efectos:** Levanta alrededor del usuario una cúpula de placas de hielo entrelazadas y recorridas por su luminiscencia. Las superficies cristalinas distribuyen la fuerza de los impactos y devuelven parte de la energía recibida hacia su origen.
 
@@ -3173,9 +3345,9 @@ La cúpula constituye una defensa personal y finaliza al terminar la ronda de ac
 ### 155. Gelápagos — Cataclismo glacial
 **Tipo:** Hielo · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 75 | 100% | 50 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 75 | 100% | 50 | +0 | A todos | T3 |
 
 **Descripción de efectos:** Concentra su poder elemental en las grandes formaciones cristalinas del caparazón y libera una expansión violenta de agua superenfriada, fragmentos de hielo y frío intenso que alcanza toda la formación enemiga.
 
@@ -3192,9 +3364,9 @@ Se considera una técnica glacial y utiliza el tipo Hielo con independencia del 
 ### 156. Vhal — Tentáculos umbríos
 **Tipo:** Oscuro · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 55 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 55 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Estado de integración:** ficha de diseño; parámetros de equilibrio pendientes de validación (ISS-016). Aprendizaje propuesto: 10.
 
@@ -3203,9 +3375,9 @@ Se considera una técnica glacial y utiliza el tipo Hielo con independencia del 
 ### 157. Vhalok — Látigo de hielo
 **Tipo:** Hielo · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 95 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 95 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Estado de integración:** ficha de diseño; parámetros de equilibrio pendientes de validación (ISS-016). Aprendizaje propuesto: 30.
 
@@ -3214,9 +3386,9 @@ Se considera una técnica glacial y utiliza el tipo Hielo con independencia del 
 ### 158. Vhalgrim — Prisión de hielo
 **Tipo:** Hielo · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 110 | 100% | 62,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 110 | 100% | 62,5 | +0 | Objetivo único | T3 |
 
 **Estado de integración:** ficha de diseño; parámetros de equilibrio pendientes de validación (ISS-016). Aprendizaje propuesto: Apoteosis.
 
@@ -3227,9 +3399,9 @@ Tras resolver el daño establece **Campo Helado** durante cuatro rondas, incluid
 ### 159. Karún — Remolino de plumas
 **Tipo:** Aire · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 55 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 55 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Estado de integración:** ficha de diseño; parámetros de equilibrio pendientes de validación (ISS-016). Aprendizaje propuesto: 10.
 
@@ -3238,9 +3410,9 @@ Tras resolver el daño establece **Campo Helado** durante cuatro rondas, incluid
 ### 160. Karasén — Salva de plumas
 **Tipo:** Oscuro · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 95 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 95 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Estado de integración:** ficha de diseño; parámetros de equilibrio pendientes de validación (ISS-016). Aprendizaje propuesto: 30.
 
@@ -3249,9 +3421,9 @@ Tras resolver el daño establece **Campo Helado** durante cuatro rondas, incluid
 ### 161. Tenguro — Ciclón envolvente
 **Tipo:** Aire · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 90 | 100% | 62,5 | +0 | A todos los enemigos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 90 | 100% | 62,5 | +0 | A todos los enemigos | T3 |
 
 **Estado de integración:** ficha de diseño; parámetros de equilibrio pendientes de validación (ISS-016). Aprendizaje propuesto: Apoteosis.
 
@@ -3260,33 +3432,33 @@ Tras resolver el daño establece **Campo Helado** durante cuatro rondas, incluid
 ### 162. Mukiri — Atracción magnética
 **Tipo:** Rayo · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 55 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 55 | 100% | 25 | +0 | Objetivo único | T1 |
 
-**Estado de integración:** ficha de diseño; parámetros de equilibrio pendientes de validación (ISS-016). Aprendizaje propuesto: 10.
+**Estado de integración:** Parámetros de integración conservados por criterio editorial al cerrar la línea (DEC-047); aprendizaje NV10.
 
 **Descripción de efectos:** Mukiri genera un impulso electromagnético que perturba el movimiento del objetivo. Si el objetivo posee una Velocidad superior a la del usuario al resolverse el efecto, baja su Velocidad una etapa. No aplica Paralizado; conserva la reducción ordinaria de características.
 
 ### 163. Mukarón — Cañón de inducción
 **Tipo:** Rayo · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 95 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 95 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
-**Estado de integración:** ficha de diseño; parámetros de equilibrio pendientes de validación (ISS-016). Aprendizaje propuesto: 30.
+**Estado de integración:** parámetros aprobados por DEC-047; aprendizaje NV30.
 
-**Descripción de efectos:** Mukarón concentra un campo electromagnético entre sus antenas, reúne fragmentos de materia ferromagnética y los acelera para proyectarlos contra el objetivo. Si el objetivo posee etapas negativas de Velocidad, causa un 50% de daño adicional. Sigue siendo una técnica Mágica de Rayo: la propulsión y el daño se calculan con Ataque mágico y Defensa mágica. No constituye por defecto una técnica multigolpe. Conviene precisar en la ficha definitiva si los fragmentos se obtienen del entorno o de reservas propias de la criatura para que la ejecución no dependa de un recurso accidental.
+**Descripción de efectos:** Mukarón concentra un campo electromagnético entre sus antenas, reúne fragmentos de materia ferromagnética y los acelera para proyectarlos contra el objetivo. Si el objetivo posee etapas negativas de Velocidad, causa un 50% de daño adicional. Sigue siendo una técnica Mágica de Rayo: la propulsión y el daño se calculan con Ataque mágico y Defensa mágica. No constituye por defecto una técnica multigolpe. La criatura canaliza y proyecta material ferromagnético disponible, incluidas sus reservas propias; no requiere que haya metal suelto en el campo.
 
 ### 164. Omukade — Pulso magnético
 **Tipo:** Rayo · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 90 | 100% | 62,5 | +0 | A todos los enemigos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 100 | 100% | 62,5 | +0 | A todos los enemigos | T3 |
 
-**Estado de integración:** ficha de diseño; parámetros de equilibrio pendientes de validación (ISS-016). Aprendizaje propuesto: Apoteosis.
+**Estado de integración:** parámetros aprobados por DEC-047; aprendizaje al transfigurarse.
 
 **Descripción de efectos:** Omukade acumula energía eléctrica a lo largo de los segmentos de su cuerpo y libera un pulso electromagnético que golpea a todos los enemigos. Tras resolver el daño establece **Campo Magnético** durante cuatro rondas, contando la de activación. Como precedente se utiliza Cataclismo glacial: el campo se establece aunque los enemigos eviten los impactos directos, siempre que Omukade haya conseguido ejecutar la técnica. El campo no altera el daño del pulso que lo establece; ese daño se resuelve con el efecto ambiental que estaba vigente en ese momento.
 
@@ -3295,81 +3467,81 @@ No aplica Paralizado, no elimina etapas, no reduce Velocidad, no altera gravedad
 ### 165. Grotín — Mano larga
 **Tipo:** Oscuro · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Roba una etapa positiva de una característica del objetivo y aplica esa misma etapa al usuario.
 
 ### 166. Corvexan — Blindaje de despojos
 **Tipo:** Tierra · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Elimina todas sus etapas positivas de Ataque y Ataque mágico. Por cada etapa eliminada sube una etapa de Defensa y una de Defensa mágica, hasta un máximo de +3 etapas por característica.
 
 ### 167. Gremorak — Saqueo
 **Tipo:** Oscuro · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 120 | 100% | 62,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 120 | 100% | 62,5 | +0 | Objetivo único | T3 |
 
 **Descripción de efectos:** Por cada etapa positiva de características que posea el usuario, causa +25% de daño. Después de golpear roba una etapa positiva del objetivo si la tiene.
 
-### 168. Mícora — Infección
+### 168. Mícora — Regeneración micelial
 **Tipo:** Planta · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 12,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 12,5 | +0 | Usuario | T1 |
 
-**Descripción de efectos:** Infecta al objetivo. Mientras permanezca en campo pierde 6,25% de Vitalidad máxima al final de cada ronda y no puede retirarse voluntariamente durante las primeras 2 rondas. Retirarse después elimina la infección.
+**Descripción de efectos:** El micelio recompone el tejido de los cadáveres ocupados por la colonia y recupera 50% de la Vitalidad máxima de la colonia, no un 50% por cada cuerpo. La recuperación recompone los cuerpos heridos y puede volver a levantar los inutilizados, en proporción a la Vitalidad recuperada. Los cadáveres totalmente destruidos no se reconstruyen; el simulador calcula el estado de cada cuerpo. No resucita al huésped.
 
-### 169. Somícor — Regeneración micelial
-**Tipo:** Planta · **Clase:** Estado
-
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 37,5 | +0 | Objetivo único |
-
-**Descripción de efectos:** El micelio recompone el cadáver huésped y recupera 50% de la Vitalidad máxima.
-
-### 170. Holómicor — Horda
+### 169. Somícor — Horda
 **Tipo:** Ninguno · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| Variable × 3 | Según técnica | 50 | +0 | Multiobjetivo |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| Variable × 3 | Según técnica | 25 | +0 | Multiobjetivo | T2 |
 
-**Descripción de efectos:** Realiza exactamente 3 golpes con tres cadáveres distintos manifestados por la colonia. Cada golpe se resuelve por separado usando el Ataque físico y las capacidades anatómicas de la especie a la que pertenecía ese cadáver, escaladas al Nivel de Vínculo actual de Holómicor; puede usar una técnica anatómica compatible con ese cuerpo. Los cadáveres no recuperan magia elemental, Manifestaciones ni propiedades de su antiguo Vínculo.
+**Descripción de efectos:** Requiere tres cadáveres utilizables y realiza exactamente 3 golpes con tres cadáveres distintos manifestados por la colonia. Cada golpe se resuelve por separado usando el Ataque físico y las capacidades anatómicas de la especie a la que pertenecía ese cadáver, escaladas al Nivel de Vínculo actual de la colonia que ejecuta la técnica; puede usar una técnica anatómica compatible con ese cuerpo. Los cadáveres no recuperan magia elemental, Manifestaciones ni propiedades de su antiguo Vínculo. Para el encuentro de criaturas libres, utilizar el desarrollo equivalente elegido para el simulador, no un NV diegético. Conservar una acción y una Vitalidad compartida por colonia.
+
+### 170. Holómicor — Infección
+**Tipo:** Planta · **Clase:** Estado
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 37,5 | +0 | A todos los enemigos | T3 |
+
+**Descripción de efectos:** Infecta a todos los enemigos válidos presentes al resolverse. Cada afectado pierde 12,5 % de su Vitalidad máxima al final de cada ronda mientras permanezca materializado. Durante las primeras dos rondas no puede retirarse voluntariamente; después expira sólo esa restricción, no el daño periódico. Cualquier salida efectiva elimina su infección individual, incluso durante esas dos rondas si una técnica permite ignorar la restricción de retirada (por ejemplo, Descarga de presión). Un objetivo ya infectado no puede volver a ser infectado: no se acumula daño, ni se reinicia o prolonga el bloqueo de retirada voluntaria. No confundir con Esporas de Devoción.
 
 ### 171. Nilloh — Salto de hollín
 **Tipo:** Oscuro · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 65 | 100% | 25 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 65 | 100% | 25 | +0 | Objetivo único | T1 |
 
 **Descripción de efectos:** Golpea desde una silueta casi invisible. Después, el próximo ataque dirigido contra el usuario pierde 25% de Precisión.
 
 ### 172. Cinthera — Asalto ahumado
 **Tipo:** Fuego · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 105 | 100% | 37,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 105 | 100% | 37,5 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Si actúa antes que el objetivo, tiene 30% de Quemarlo.
 
 ### 173. Manticorax — Aguijón drenante
 **Tipo:** Oscuro · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 120 | 100% | 62,5 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 120 | 100% | 62,5 | +0 | Objetivo único | T3 |
 
 **Estado de integración:** ficha de diseño; parámetros de equilibrio pendientes de validación (ISS-016). Aprendizaje propuesto: Apoteosis.
 
@@ -3378,118 +3550,186 @@ No aplica Paralizado, no elimina etapas, no reduce Velocidad, no altera gravedad
 ### 174. Telnice — Chispa fugaz
 **Tipo:** Rayo · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 50 | 100% | 12,5 | +2 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 50 | 100% | 12,5 | +2 | Objetivo único | T1 |
 
 **Descripción de efectos:** Pasa junto al objetivo como una descarga diminuta y extremadamente rápida.
 
 ### 175. Astrapí — Cruce relámpago
 **Tipo:** Rayo · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 95 | 100% | 37,5 | +1 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 95 | 100% | 37,5 | +1 | Objetivo único | T2 |
 
 **Descripción de efectos:** Astrapí atraviesa al objetivo convertido en una descarga. Después de causar daño, puede ser sustituido inmediatamente por otra criatura preparada; el intercambio forma parte de la resolución de la técnica.
 
 ### 176. Keraulí — Línea de relámpago
 **Tipo:** Rayo · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 180 | 100% | 62,5 | +2 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 180 | 100% | 62,5 | +2 | Objetivo único | T3 |
 
 **Descripción de efectos:** Acelera hasta desaparecer de la vista y atraviesa al objetivo dejando una línea eléctrica. Ignora barreras.
 
 ### 177. Nirdih — Tres mordiscos
 **Tipo:** Mítico · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 20 × 3 | 100% | 12,5 | +0 | Multiobjetivo |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 20 × 3 | 100% | 12,5 | +0 | Multiobjetivo | T1 |
 
 **Descripción de efectos:** Las tres cabezas muerden de forma independiente. Realiza exactamente tres impactos que pueden repartirse entre objetivos distintos.
 
 ### 178. Karydha — Regenerar cabezas
 **Tipo:** Mítico · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 50 | +0 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 50 | +0 | Objetivo único | T2 |
 
 **Descripción de efectos:** Regenera cuellos, escamas y tejidos compartidos. Recupera 33% de Vitalidad máxima; si está por debajo de 50%, recupera 50% en su lugar.
 
 ### 179. Lernyra — Cerco de nueve
 **Tipo:** Mítico · **Clase:** Física
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 18 × 9 | 90% | 62,5 | +0 | Multiobjetivo |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 18 × 9 | 90% | 62,5 | +0 | Multiobjetivo | T3 |
 
 **Descripción de efectos:** Las nueve cabezas atacan desde ángulos independientes. Realiza nueve impactos que pueden repartirse entre los enemigos presentes.
 
-### 180. Photerion
+### 180. Typherion
+
+#### Lluvia de piroclastos
+**Tipo:** Fuego · **Clase:** Estado
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 0 | +1 | A todos | T3 |
+
+**Descripción de efectos:** Typherion expulsa piroclastos desde el volcán de su caparazón y genera una enorme nube de ceniza volcánica. Establece el fenómeno ambiental especial **Lluvia de piroclastos** durante tres rondas, contando la de activación. La activación no causa daño directo. Al final de cada una de esas rondas, todas las criaturas presentes de ambos bandos, salvo Typherion, pierden un 15% de su Vitalidad máxima. La pérdida de Vitalidad es fija, sin tirada de Precisión ni de probabilidad. El fenómeno coexiste con Campos, Climas y Anomalías y su imposición o sustitución no extingue la Lluvia de piroclastos. Véase CANON-MECHANICS > 25.6. Su alcance narrativo puede cubrir ciudades enteras e incluso un continente cuando Typherion lo desencadena a máxima potencia; constituye una amenaza potencialmente mortal para toda la humanidad.
+
+### 181. Thaumarion
+
+#### Ola primordial
+**Tipo:** Agua · **Clase:** Mágica
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 150 | 100% | 0 | +0 | A todos | T3 |
+
+**Descripción de efectos:** Thaumarion provoca un tsunami que golpea a todos los enemigos presentes.
+
+### 182. Genethor
+
+#### A la vida, lo que es de la vida
+**Tipo:** Planta · **Clase:** Mágica
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 110 | 100% | 0 | +0 | A todos | T3 |
+
+**Descripción de efectos:** Genethor reclama la fuerza vital de todos los enemigos presentes. Recupera Vitalidad equivalente al 50% del daño total efectivamente infligido.
+
+### 183. Ouregon
+
+#### Mazazo primordial
+**Tipo:** Tierra · **Clase:** Física
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 150 | 100% | 0 | +0 | A todos | T3 |
+
+**Descripción de efectos:** Ouregon descarga un puñetazo capaz de levantar montañas y golpea a todos los enemigos presentes. Para calcular el daño sustituye su Ataque físico por el mayor valor entre su Defensa y su Defensa mágica. Conserva la clase Física y utiliza la Defensa del objetivo para resolver el daño.
+
+### 184. Delphyreon
+
+#### Hipercán
+**Tipo:** Aire · **Clase:** Mágica
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 150 | 100% | 0 | +0 | A todos | T3 |
+
+**Descripción de efectos:** Delphyreon altera las corrientes atmosféricas y desencadena una tormenta de viento de violencia extraordinaria que golpea a todos los enemigos presentes. Su naturaleza permite modificar las condiciones atmosféricas a escala planetaria; el área de daño en combate abarca los enemigos presentes.
+
+### 185. Keraunippos
+
+#### Carga de las Valquirias
+**Tipo:** Rayo · **Clase:** Mágica
+
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 140 | 100% | 0 | +1 | A todos | T3 |
+
+**Descripción de efectos:** Keraunippos se impulsa mediante un salto y descarga una carga eléctrica extraordinaria que golpea a todos los enemigos presentes.
+
+### 186. Photerion
 
 #### Revelación absoluta
 **Tipo:** Luz · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 100 | +3 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 0 | +3 | A todos | T3 |
 
 **Descripción de efectos:** Durante 3 rondas no pueden mantenerse ni obtenerse aumentos de evasión, efectos de ocultación ni efectos que impidan distinguir la posición de una criatura. Al activarse elimina todos esos efectos y todas las subidas de características de los enemigos.
 
 #### Mediodía
 **Tipo:** Luz · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 300 | 100% | 100 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 300 | 100% | 0 | +0 | A todos | T3 |
 
 **Descripción de efectos:** Primer turno: Photerion concentra una cantidad descomunal de radiancia. Segundo turno: todo el campo queda inundado por una descarga de Luz que golpea a todos los enemigos. Después de usarla, baja mucho su Ataque mágico y no puede volver a utilizar Mediodía hasta retirarse y entrar de nuevo.
 
-### 181. Skoterion
+### 187. Skoterion
 
 #### Negación
 **Tipo:** Oscuro · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 100 | +3 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 0 | +3 | A todos | T3 |
 
 **Descripción de efectos:** Destruye Barrera de fuerza, Zona antimagia y cualquier barrera creada por una técnica en el lado enemigo, elimina los Campos de Luz activos y aplica Desvinculado a todos los enemigos presentes.
 
 #### Colapso
 **Tipo:** Oscuro · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 260 | 100% | 100 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 260 | 100% | 0 | +0 | A todos | T3 |
 
 **Descripción de efectos:** Concentra oscuridad en un punto que atrae violentamente cuerpos, proyectiles y magia hacia él. Golpea a todos los enemigos, destruye sus barreras antes de calcular el daño e impide toda retirada voluntaria durante la ronda en que se resuelve.
 
-### 182. Chronoboros
+### 188. Chronoboros
 
 #### Cristal del Tiempo
 **Tipo:** Mítico · **Clase:** Estado
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| — | 100% | 50 | +6 | Objetivo único |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| — | 100% | 0 | +6 | Objetivo único | T3 |
 
 **Descripción de efectos:** Durante la ronda de activación, el usuario evita todo daño y efectos de la primera técnica enemiga que fuera a afectarlo. Si evita una técnica de este modo, aumenta una etapa su Defensa, una etapa su Defensa mágica y una etapa su Ataque mágico. Funciona igual que la esquiva pero sólo para una técnica por turno.
 
 #### Devorar el tiempo
 **Tipo:** Mítico · **Clase:** Mágica
 
-| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
-|---:|---:|---:|---:|---|
-| 180 | 100% | 100 | +0 | A todos |
+| Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos | Grado |
+|---:|---:|---:|---:|---|---|
+| 180 | 100% | 0 | +0 | A todos | T3 |
 
 **Descripción de efectos:** Golpea a todos los enemigos. El usuario recupera Vitalidad equivalente al 50% del daño total efectivamente infligido. Los objetivos alcanzados que aún tengan pendiente su acción de la ronda la pierden. La técnica consume una fracción de la continuidad temporal de los enemigos; no elimina acciones ya resueltas ni revierte consecuencias materiales.
 
 ---
+
+**Primordiales:** todas sus técnicas tienen Coste de Vínculo 0, incluidas las compartidas cuando el usuario es Primordial. Las técnicas compartidas conservan sus costes generales para otros usuarios. Los poderes de NV90 son facultades narrativas, no técnicas equipables; catálogo en CANON-MECHANICS > 38.12–38.14.
 
 ## Técnicas de Capacidad del Vínculo
 
@@ -3523,7 +3763,7 @@ Los golpes corporales requieren contacto; las técnicas proyectadas, de área y 
 
 ### 0. Magia elemental básica (NV50)
 
-Al despertar NV50, cada una de las 71 líneas vinculables concede, además de su único poder menor propio, las técnicas elementales básicas de todos los tipos naturales de su forma final. Gelápagos y Vhalgrim conceden también Toque helador por su despertar especial de Corazón Glacial; ninguna otra criatura lo concede por equipar esa Manifestación. Los tres Primordiales quedan excluidos. Las básicas son técnicas compartidas de magia personal, no poderes menores propios adicionales; no se acumulan duplicados por disponer de varias fuentes del mismo tipo. Requieren al menos una fuente disponible de ese elemento, forma final, NV50 y Amplitud ≥250. Ocupan uno de los cuatro espacios humanos si se equipan, tienen Coste de Vínculo 0 y no amplían los repertorios cerrados de transformación. No modifican el tipo corporal ni el repertorio ordinario de las criaturas. Véase CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo > Magia elemental básica (NV50).
+Al despertar NV50, cada una de las 71 líneas vinculables concede, además de su único poder menor propio, las técnicas elementales básicas de todos los tipos naturales de su forma final. Gelápagos y Vhalgrim conceden también Toque helador por su despertar especial de Corazón Glacial; ninguna otra criatura lo concede por equipar esa Manifestación. Los nueve Primordiales quedan excluidos. Las básicas son técnicas compartidas de magia personal, no poderes menores propios adicionales; no se acumulan duplicados por disponer de varias fuentes del mismo tipo. Requieren al menos una fuente disponible de ese elemento, forma final, NV50 y Amplitud ≥250. Ocupan uno de los cuatro espacios humanos si se equipan, tienen Coste de Vínculo 0 y no amplían los repertorios cerrados de transformación. No modifican el tipo corporal ni el repertorio ordinario de las criaturas. Véase CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo > Magia elemental básica (NV50).
 
 Identidad de estas técnicas: familia magia elemental básica + elemento + nombre. No confundir con técnicas ordinarias homónimas. Todas tienen Precisión 100%, Prioridad +0, Coste de Vínculo 0, objetivo único y carecen de efectos secundarios adicionales. El PB de daño es 25 en todas las ofensivas. Toque sanador es la excepción curativa: potencia curativa 25 y PB de daño 0, de clase Estado como las demás técnicas de curación directa del compendio. El simulador resuelve la Vitalidad recuperada; la conversión exacta de potencia curativa 25 permanece pendiente (ISS-019). Zarza espinosa causa únicamente daño directo, sin Enraizado ni restricción de movimiento.
 
@@ -3541,7 +3781,7 @@ Identidad de estas técnicas: familia magia elemental básica + elemento + nombr
 
 **Poder Base:** 0. **Potencia curativa:** 25. **Precisión:** 100%. **Prioridad:** +0. **Objetivos:** Objetivo único (usuario o aliado). **Coste de Vínculo:** 0.
 
-**Descripción de efectos:** Aplica agua sanadora por contacto a sí mismo o a un aliado viable curando un 10% de su vida máxima.
+**Descripción de efectos:** Aplica agua sanadora por contacto a sí mismo o a un aliado viable. No causa daño ni aplica Saturado. El simulador resuelve la curación a partir de su potencia curativa 25; la conversión exacta no está fijada (ISS-019).
 
 #### Zarza espinosa
 
@@ -3919,14 +4159,6 @@ Identidad de estas técnicas: familia magia elemental básica + elemento + nombr
 
 **Descripción de efectos:** Se traslada instantáneamente entre dos sombras visibles, con espacio libre en el destino. Conserva su posición de combate. Durante la ronda de activación, desde que se resuelve la técnica, el usuario realiza una Esquiva con 100% de probabilidad de éxito.
 
-#### Vigor dracónico
-
-**Fuente:** Valdrakar. **Tipo:** Fuego. **Clase:** Estado. **Despertar:** NV50.
-
-**Poder Base:** 0. **Precisión:** 100%. **Prioridad:** +0. **Objetivos:** Objetivo único (usuario). **Coste de Vínculo:** 0.
-
-**Descripción de efectos:** Sube el Ataque físico y la Defensa del usuario mediante calor interno.
-
 #### Rayo dirigido
 
 **Fuente:** Nerakous. **Tipo:** Rayo. **Clase:** Mágica. **Despertar:** NV50.
@@ -3986,6 +4218,14 @@ Identidad de estas técnicas: familia magia elemental básica + elemento + nombr
 **Descripción de efectos:** Acumula energía en la musculatura mediante su afinidad con el Fuego y la libera de forma explosiva al moverse. Sube mucho la Velocidad del usuario (+2 etapas).
 
 ### 2. Técnicas de NV60
+
+#### Sangre de la forja
+
+**Fuente:** Valdrakar. **Tipo:** Fuego. **Clase:** Estado. **Despertar:** NV60.
+
+**Poder Base:** 0. **Precisión:** 100%. **Prioridad:** +0. **Objetivos:** Objetivo único (usuario). **Coste de Vínculo:** 0.
+
+**Descripción de efectos:** Recupera el 50% de la Vitalidad máxima del usuario consciente con Vitalidad positiva y sube su Defensa mágica (+1 etapa). Se aplican los límites y modificadores ordinarios de curación y etapas. La fuerza y resistencia dracónicas y la tolerancia al calor constituyen las aplicaciones narrativas de la facultad descrita en CANON-CREATURES > Valdrakar > Capacidades del Vínculo.
 
 #### Manto de borrasca
 
@@ -5085,7 +5325,7 @@ Son técnicas equipables de cambio de forma del Invocador (Estado, subtipo Trans
 
 **Activación:** gratuita; antes de resolver acciones. **Tipo corporal:** Fuego / Mítico. **Objetivo:** usuario.
 
-**Descripción de efectos:** Adopta la forma de un dracónido: cara y torso humanos, garras, piernas reptilianas de dragón, cola poderosa, dos alas membranosas y escamas negras extraordinariamente resistentes con acentos dorados. Vuela, genera y domina llamas y escupe fuego. Sus escamas resisten armas ordinarias; la resistencia frente a técnicas depende del perfil y Escamas de dragón.
+**Descripción de efectos:** Adopta la forma de un hombre dragón de postura bípeda, con cabeza y rostro reptilianos, torso humanoide, manos dracónicas con garras y pulgares oponibles, piernas de dragón, cola poderosa, dos alas membranosas y escamas negras extraordinariamente resistentes con acentos dorados. Vuela, genera y domina llamas y escupe fuego. Sus escamas resisten armas ordinarias; la resistencia frente a técnicas depende del perfil y Escamas de dragón.
 
 **Perfil de estadísticas:** Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +700%; Ataque mágico +300%; Defensa +700%; Defensa mágica +300%; Velocidad +300%; Vitalidad +700%.
 
@@ -5183,7 +5423,7 @@ Son técnicas equipables de cambio de forma del Invocador (Estado, subtipo Trans
 
 **Activación:** gratuita; antes de resolver acciones. **Tipo corporal:** Oscuridad / Mítico. **Objetivo:** usuario.
 
-**Descripción de efectos:** Adopta forma de licántropo humanoide, cabeza y garras de lobo y pelaje hecho de oscuridad. Domina sombras y puede ejercer fuerza sobre los dos planos correspondientes, como una pinza entre la realidad física y su reflejo. Esta doble presencia permite sujetar una presa durante el inicio de su Retirada hacia el Intermedio mediante Fauces de la noche. Puede extender un umbral sobre la sombra de un conjunto material continuo, incluidos edificios completos, su mobiliario y sus ocupantes, y trasladarlo íntegramente a la posición correspondiente del Mundo de las Sombras. Requiere abarcar su perímetro con una sombra continua y concentrarse durante un intervalo proporcional al tamaño; el autor determina la duración del traslado. El traslado conserva la estructura y a sus ocupantes. Puede devolverla al punto material correspondiente cuando éste esté libre; el acceso físico al perímetro reflejado permite iniciar el retorno. Mantener el traslado requiere la disponibilidad de Umbrafen; ante su pérdida se aplica el retorno forzoso al lugar material correspondiente, priorizando la integridad de la estructura y sus ocupantes.
+**Descripción de efectos:** Adopta forma de licántropo humanoide, cabeza y garras de lobo y pelaje hecho de oscuridad. Domina sombras y puede ejercer fuerza sobre los dos planos correspondientes, como una pinza entre la realidad física y su reflejo. Esta doble presencia permite sujetar una presa durante el inicio de su Retirada hacia el Intermedio mediante Fauces de la noche. El traslado de estructuras pertenece al Poder de Dominio de NV90 (CANON-MECHANICS > 38.13, D9). Puede devolverla al punto material correspondiente cuando éste esté libre; el acceso físico al perímetro reflejado permite iniciar el retorno. Mantener el traslado requiere la disponibilidad de Umbrafen; ante su pérdida se aplica el retorno forzoso al lugar material correspondiente, priorizando la integridad de la estructura y sus ocupantes.
 
 **Perfil de estadísticas:** Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +700%; Ataque mágico +300%; Defensa +300%; Defensa mágica +300%; Velocidad +700%; Vitalidad +700%.
 
@@ -5218,3 +5458,4 @@ Son técnicas equipables de cambio de forma del Invocador (Estado, subtipo Trans
 **Repertorio cerrado:** Embestida relámpago; Lluvia de centellas; Vuelo relámpago.
 
 **Facultades y condiciones particulares:** CANON-CREATURES > Keraulí > Capacidades del Vínculo; CANON-MECHANICS > 38.
+ulares:** CANON-CREATURES > Keraulí > Capacidades del Vínculo; CANON-MECHANICS > 38.

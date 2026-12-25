@@ -1,8 +1,8 @@
 # Dirección editorial de Somundar
 
 SOURCE_ID: EDITORIAL-HANDBOOK
-REVISION: 21
-FECHA_ACTUALIZACION: 2026-12-16
+REVISION: 33
+FECHA_ACTUALIZACION: 2026-12-25
 TIPO: contenedor de normativa editorial y protocolos
 
 ## Acceso por responsabilidad
@@ -26,7 +26,7 @@ INICIO_BLOQUE: EDITORIAL-PROCEDURES
 # Procedimientos editoriales
 
 SOURCE_ID: EDITORIAL-PROCEDURES
-REVISION: 2
+REVISION: 3
 AUTORIDAD: coordinación editorial; no crea canon
 
 ## Contrato de operaciones
@@ -50,6 +50,9 @@ AUTORIDAD: coordinación editorial; no crea canon
 **DEC-020 — combate personal y registro aprobado:** para Capacidades del Vínculo cruzar forma final, NV, Amplitud, Preparación, disponibilidad, equipamiento y forma activa al corte. El simulador resuelve las acciones y el registro aprobado por el autor fija sus acontecimientos; la narración desarrolla esos hechos sin recalcularlos ni sustituirlos. Las discrepancias entre registro y norma se presentan al autor. CANON-MECHANICS > 38, CANON-CREATURES > ficha y CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
 ## Recuperación proporcional
+
+Distinguir disponibilidad pública, difusión cultural, conocimientos profesionales, experiencia personal, conocimiento reservado y verdad de autor. La pertenencia a una cultura, oficio, especie, rango, familia o institución no acredita por sí sola el conocimiento individual; conocer una leyenda no equivale a creerla o saber su origen real. Registrar la vía de adquisición y el corte.
+
 
 La unidad mínima útil es el pasaje con el contexto que determina su significado. Para cambiar una frase no se recupera toda la historia de Solmer. Para evaluar una acusación se puede necesitar la escena donde el hablante adquirió la información, además del pasaje actual. Para revisar la relación Adriano–Aster a lo largo de una novela se consultan sus escenas conjuntas y las relevantes por referencia, ausencia, recuerdo o consecuencia.
 
@@ -1971,7 +1974,7 @@ INICIO_BLOQUE: SOURCE-ISSUES
 # Incidencias y criterios de autoridad
 
 SOURCE_ID: SOURCE-ISSUES
-REVISION: 16
+REVISION: 25
 ESTADO: registro inicial; no auditoría exhaustiva de canon
 
 ## ISS-001 · Manuscritos íntegros ausentes
@@ -2075,7 +2078,9 @@ CANON-NOVELS r10 > Facultad oculta de Gremorak y CANON-WORLD r3 > Castillo de Me
 
 ## ISS-016 · Parámetros de integración pendientes de nuevas criaturas (DEC-018)
 
-**Fuente:** `nuevas_criaturas.md`, §§2–7, 9–12. Identidades, contrapartes, anatomías y Apoteosis expresamente aprobadas se incorporan. No se inventan cifras para Manticorax, Karún, Karasén, Tenguro, Mukiri, Mukarón, Omukade, Anjí, Raján y Bajrang (sin tablas NV50 en la especificación); las cifras de Estapel, Raflegor, Vhal, Vhalok y Vhalgrim se conservan como propuestas, al igual que los Factores de Profundización pendientes (Normal ×1,00 para Estapel/Raflegor; Difícil ×1,50 para Vhalgrim y su línea como propuesta de integración). Se preserva la tabla vigente de Vetamur, con el nuevo perfil y sus cifras propuestas aparte hasta validación; no se recalculan individuos. Los parámetros de las quince exclusivas, nombres provisionales Pulso magnético, Placaje eléctrico y Martillazo en picado, origen material de Cañón de inducción, duración propuesta de cuatro rondas del Campo Magnético, niveles y repertorios pendientes de confirmación se conservan como diseño, no como resolución definitiva. Campo Magnético tiene efecto aprobado Rayo +50% / Tierra −50% sin gravedad ni vuelo; Prisión de hielo establece Campo Helado por decisión expresa. Propiedades de la prisión de Apoteosis Conservar para siempre, destino físico del cautivo y origen/conocedores de la condición preprimordial no definidos. No se añaden facultades mecánicas. El compendio y las mecánicas vigentes sí contienen Campo Helado (25.4), Corazón Glacial e Hielo; la advertencia del adjunto sobre su ausencia pertenece a una rama anterior y no requiere recuperar datos de otra fuente.
+**Fuente:** `nuevas_criaturas.md`, §§2–7, 9–12. Identidades, contrapartes, anatomías y Apoteosis expresamente aprobadas se incorporan. No se inventan cifras para Manticorax, Karún, Karasén, Tenguro, Anjí, Raján y Bajrang (sin tablas NV50 en la especificación); las cifras de Estapel, Raflegor, Vhal, Vhalok y Vhalgrim se conservan como propuestas, al igual que los Factores de Profundización pendientes (Normal ×1,00 para Estapel/Raflegor; Difícil ×1,50 para Vhalgrim y su línea como propuesta de integración). Se preserva la tabla vigente de Vetamur, con el nuevo perfil y sus cifras propuestas aparte hasta validación; no se recalculan individuos. Los parámetros de las quince exclusivas, nombres provisionales Placaje eléctrico y Martillazo en picado, niveles y repertorios pendientes de confirmación se conservan como diseño, no como resolución definitiva. Campo Magnético tiene efecto aprobado Rayo +50% / Tierra −50% sin gravedad ni vuelo; Prisión de hielo establece Campo Helado por decisión expresa. Propiedades de la prisión de Apoteosis Conservar para siempre, destino físico del cautivo y origen/conocedores de la condición preprimordial no definidos. No se añaden facultades mecánicas. El compendio y las mecánicas vigentes sí contienen Campo Helado (25.4), Corazón Glacial e Hielo; la advertencia del adjunto sobre su ausencia pertenece a una rama anterior y no requiere recuperar datos de otra fuente.
+
+**Cierre parcial DEC-047:** Mukiri, Mukarón y Omukade ya disponen de estadísticas NV50, FP, aprendizaje y exclusivas definitivas en las fuentes especializadas; Pulso magnético PB100, Cañón de inducción PB95 y Campo Magnético de cuatro rondas. Se conserva Atracción magnética PB55 como criterio editorial. No se cierran las restantes líneas por analogía.
 
 ## ISS-017 · Capacidades del Vínculo (RESUELTA — DEC-022)
 
@@ -2108,6 +2113,74 @@ DEC-027 resuelve la propuesta de Planta: Zarza espinosa, Mágica, PB25, daño di
 
 Composición y sobrenombre resueltos por el autor: Umbrafen, Gelápagos, Tenguro y Gremorak; Arconte de las Sombras. NV100 y marco de Amplitud 400 conservados de la ficha anterior. Las antiguas fichas de Archelia/Vercosalvi ya no rigen su Preparación; no se infiere su presencia en otros cortes ni ruptura de Vínculo. El equipamiento y Fortaleza de las dos nuevas criaturas se presentan como propuestas en CANON-NOVELS r16; su coste objetivo es 100 por criatura. Tenguro carece de cifras NV50 definitivas y sus exclusivas tienen parámetros pendientes (ISS-016). No se fijan estadísticas reales ni certificación del conjunto. Pendientes: episodio concreto de La jaula invisible, fecha y circunstancias de Refugio cristalino, anterior propietario y circunstancias de apropiación de Mentón, y equipamientos de Gelápagos/Tenguro. El equipamiento humano y la semilla quedan resueltos por DEC-029. La simultaneidad de licántropo, caparazón y Esquirlas es incompatible con CANON-MECHANICS > 38.4/38.7; se conserva como idea no aplicable, sin excepción. No se inventan escenas ni se suavizan condiciones de Apoteosis. Estado: composición y antecedentes generales resueltos; concreciones abiertas.
 
+## Actualización DEC-030 — alcance de las comprobaciones
+
+Se incorporan las decisiones aprobadas de r22. El nuevo catálogo NV90 sustituye las formulaciones de disponibilidad incompatibles con la persistencia del Dominio y el traslado de estructuras a NV70; la regla de Desvinculado permanece vigente. Las propuestas históricas de ISS-016/020 no se aprueban automáticamente por DEC-030. Los manuscritos íntegros siguen ausentes: no es posible verificar contradicciones de escenas con las nuevas fichas de Orsen, Aster, el Consejo, Nerion o la cosmología. Los parámetros narrativos que el autor ha reservado a la escritura no son carencias mecánicas que deban rellenarse. No se afirma que se hayan leído escenas.
+
+## ISS-021 · Néspira de Maelle: alcance de las mediciones posteriores (DEC-032)
+
+La ficha anterior de CANON-NOVELS r19 y el anexo presentaban a Noctargo como única criatura al ingreso y trataban la carga registrada como configuración exhaustiva. DEC-032 resuelve la omisión de Néspira: vinculada y preparada a NV12 con Noche Protectora, coste local 25; Maelle no la materializa en la prueba de ingreso por vergüenza. Se distingue carga habitual 62,5 de carga registrada 37,5. Las cifras mensuales de DEC-012 se conservan; no puede inferirse de ellas el techo real ni la ausencia de otros Vínculos. Queda abierta la fecha de primera materialización posterior, su inclusión en mediciones, la configuración habitual de cierre y la causa concreta de la vergüenza. El diseño de junio de 137,5 con Noctargo y Curmin sigue siendo el de la medición, no un inventario exhaustivo. No hay manuscrito íntegro para comprobar la escena (ISS-001). La omisión de la criatura queda corregida; la trayectoria posterior requiere evidencia o una decisión ulterior del autor.
+
+## ISS-022 · DEC-033: cadena de moneda y versiones narrativas
+
+**Estado:** fuentes derivadas actualizadas conforme al autor (Haruen → Marco → Adriano, savia áurea y fragmento). Falta recuperar Valerio caps. 12–13 para contrastar la antigua mención de otra moneda. El origen anterior del cristal y de las veinte monedas queda sustituido. Revisar Quinto Arconte caps. 8–15 con los localizadores del arco final; no confundir tradición popular y conocimiento operativo. Fusión resuelta por DEC-050: apertura del sello multipartito único mediante T8, NV90, con las veinte monedas reunidas en el tesoro compartido; sin regla general nueva.
+
+## ISS-023 · Puñetazo en primero y reescritura ausente (CP-10)
+
+**Estado:** anexo histórico corrige Eosmis/Gútula a Puñetazo de coste 0, sin cambiar sumas; acceso explícito por entrenamiento incorporado a las fichas 108 y 126 como resolución especializada de la instrucción CP-10. El capítulo 39 no está montado en esta entrega; evidencia aportada por el registro del autor, pendiente de cotejo directo. Puño preciso permanece aprendible pero no aprendido hasta la investigación prevista de segundo.
+
+## ISS-024 · Colonias múltiples (RESUELTA — DEC-047)
+
+Una colonia ocupa una posición y posee una Vitalidad. El simulador distribuye el deterioro entre cadáveres y su recuperación por Regeneración micelial. Cinco Somícor de tres cuerpos en Verdalrin. Los combates se resuelven al redactar cada capítulo, fuera de esta actualización.
+
+## ISS-025 · Hagen: Preparación (RESUELTA — DEC-046/047)
+
+Impulso mágico por entrenamiento y Golpe soberano confirmados para la Preparación de Valdrakar. Cuatro criaturas NV100, 100 por criatura; CANON-NOVELS > Hagen. Omukade cerrado en DEC-047.
+
+## ISS-026 · Manuscritos reescritos y cobertura
+
+**Estado:** ZIP del primer curso, manuscrito anterior de Universidad, Quinto Arconte, mapa y simulador no montados en esta entrega. Las referencias de capítulos del registro CP son procedencia documental, no verificación directa. Conservar cifras de primero y no indexar escenas; distinguir NOVEL-UNIVERSIDAD original de parte 1 reescrita. Revisar referencias históricas que contradigan la planificación sin alterar manuscritos. CP-33 no ejecutado en simulador. Acceso a biblioteca cerrado por DEC-049. La comprobación de configuraciones de prueba queda resuelta documentalmente por DEC-051/052; el cotejo narrativo sigue en ISS-026. Los logs se excluyen del mantenimiento canónico por decisión del autor.
+
+## ISS-027 · Geografía, calendario y orientación sustituidos
+
+**Estado:** topónimos Lurena/Cardújar/Servilio, calendario de cierre, rango/edad de Hagen y orientación de Dracendra de Brenn corregidos en cuerpos derivados. Las denominaciones antiguas conservan valor sólo histórico; no se han modificado mapas o manuscritos ausentes. Las tablas de mediciones de primero preservan sus cifras y cortes históricos.
+
+## ISS-028 · Progresión mensual de segundo (RESUELTA — DEC-051)
+
+DEC-049 ratificó la tabla mensual. El autor aprueba por DEC-051 reducir las 35 mediciones intermedias incompatibles exactamente en 6,25. CANON-NOVELS CP-04 y CP-04A incorporan la tabla corregida y 160 configuraciones de coste verificadas. Se conservan todos los cierres. Registro histórico de los cambios aplicados:
+
+| Alumno | Mes: objetivo → alternativa inferior |
+|---|---|
+| Silvia Vardana | Oct 193,75 → 187,5; Nov 193,75 → 187,5; Feb 206,25 → 200; Mar 206,25 → 200; May 218,75 → 212,5 |
+| Maelle Vaurin | Nov 156,25 → 150; Dic 168,75 → 162,5; Feb 181,25 → 175; Mar 193,75 → 187,5; May 206,25 → 200 |
+| Marcia Bravia | Ene 181,25 → 175; Feb 181,25 → 175; May 193,75 → 187,5 |
+| Octavia Quintela | Nov 168,75 → 162,5; Feb 181,25 → 175; May 193,75 → 187,5; Jun 193,75 → 187,5 |
+| Fausto Merro | Dic 168,75 → 162,5 |
+| Leandro Quirino | Oct 156,25 → 150; Nov 156,25 → 150; Dic 168,75 → 162,5; Mar 181,25 → 175; May 193,75 → 187,5 |
+| Aulo Bragano | Nov 156,25 → 150; Dic 156,25 → 150; Feb 168,75 → 162,5 |
+| Celia Lousada | Oct 143,75 → 137,5; Nov 143,75 → 137,5; Ene 156,25 → 150; Feb 156,25 → 150; May 168,75 → 162,5 |
+| Neria Tosca | Oct 131,25 → 125; Dic 143,75 → 137,5; Feb 156,25 → 150; May 168,75 → 162,5 |
+
+## ISS-029 · Elvia: técnicas de ingreso del primer curso (RESUELTA EN DISEÑO — DEC-052)
+
+La configuración anterior asignaba a Eosmis Rayo purificador y Oleada sagrada, incompatibles con su repertorio. DEC-052 conserva Eosmis y sustituye Nimbaro por Litharra; corrige la Preparación íntegra del ingreso y los anexos de ambos cursos. Cargas 150, 225 y 225 verificadas. Manuscritos ausentes: cualquier escena incompatible permanece pendiente de cotejo en ISS-026, sin modificarla automáticamente.
+
+## ISS-030 · Rebalanceo elemental y configuraciones históricas de primero
+
+DEC-053 reduce los costes de nueve ataques elementales ordinarios y convierte Llama en básica de coste cero, junto a ocho nuevas técnicas. El anexo histórico de 349–350 EI se diseñó con CANON-TECHNIQUES r21. Se conservan los resultados aprobados (DEC-012), no se presentan sus sumas antiguas como cálculos vigentes ni se altera el manuscrito ausente. La configuración de Elvia, concretada en DEC-052, se ha reajustado; su pareja de criaturas, NV y resultados se mantienen. En Maelle, el equipo anterior de ingreso suma 50 con los nuevos costes (31,25 mostrado si conserva Noctargo sin cambios), frente a las cifras de diseño anterior 62,5/37,5; esta diferencia requiere reconciliar las técnicas efectivamente narradas, no modificar automáticamente su medición. El cierre de Silvia y Mara, con los NV rotulados como iniciales en el anexo antiguo, no reproduce la cifra con el catálogo nuevo; no se toman esos NV por NV efectivos de junio. Revalidar equipamiento de primero y otras referencias de diseño previas a DEC-053 contra manuscritos y niveles efectivos; conservar resultados y separar aprendizaje, equipamiento y acreditación. No se exige log de combate. Segundo curso: 160/160 cargas verificadas con el catálogo nuevo, sin alterar sus cifras. No hay acceso al simulador en esta entrega.
+
+## ISS-031 · Delta v2.1 — grados anatómicos y concretos de equipo
+
+Se instala la revisión anatómica (43 técnicas: 19 T1, 17 T2, 7 T3), las nueve entradas nuevas y las asignaciones de la auditoría de las 188 fichas (116 adiciones en 59 formas). En la instalación v2.1 se conservaron los T3 existentes de segunda forma: Varemar, Targor, Vetamur, Cervolasto, Darnalo, Batrioma, Rizabal, Raflegor, Musgarma, Palmatagma, Litófis, Fulgurom, Talifano, Leucauro, Barramel, Voltacerno, Gelarion, Mukarón y Corvexan. DEC-059 resuelve este punto: T3 es habitual en tercera forma y excepcional por anatomía/identidad en segunda, con asignación expresa por ficha. Targor pierde Impacto acorazado; Gelarion, Mukarón y Corvexan lo sustituyen por Choque acorazado; se conservan los demás T3 previos y se añaden los expresamente aprobados. Catálogo vigente: 44 anatómicas (19 T1, 18 T2, 7 T3). Selector dinámico y Garra hendiente de Risco permanecen pendientes. Puño cruzado se instala como nombre de trabajo. El selector usa declaración previa de destinos/orden; si se desea elección después de observar cada impacto, requiere decisión adicional. Cuchillas cruzadas aplica su efecto conjunto a una misma presa. Las exclusivas primordiales se rotulan T3 sólo como clasificación editorial, sin atribuirles etapa evolutiva. Garra hendiente de Risco queda como variante pendiente de ratificación expresa de DEC-054; los demás equipos de CP-23A/B y los ajustes de CP-04A son concreciones de diseño, no aceptación de manuscritos. Simulador y manuscritos ausentes; no se generan logs ni se declara verificación de su ejecución. ISS-030 sigue abierta respecto de primero.
+
+## ISS-032 · Cauzarzas y exclusivas miceliales (RESUELTA EN DOCUMENTACIÓN)
+
+Cauzarzas y Zarpiroza son Planta/Fuego desde primera forma; Raíces Invasoras compatible desde la primera Preparación de Silvia posterior a Verdalrin. Reordenadas exclusivas de Mícora, Somícor y Holómicor (12,5 / 25 / 37,5), Corte de vínculo NV21 en segunda y heredado en tercera; Infección no acumulable, no se renueva, se elimina al salir efectivamente. Cassaro conserva sus cuatro técnicas y carga 100. Nimbaro NV27 de Lucio en 82.3 confirmado. Sin cambio de estadísticas, Apoteosis, Esporas de Devoción ni reglas de Vitalidad compartida.
+
+## ISS-033 · Formato de importación (RESUELTA)
+
+Normalizadas tres celdas de Objetivos y seis entradas de aprendizaje. Sin cambios de canon. build_data.py original ejecutado correctamente.
+
 FIN_BLOQUE: SOURCE-ISSUES
 
 INICIO_BLOQUE: CANON-DECISIONS
@@ -2115,8 +2188,8 @@ INICIO_BLOQUE: CANON-DECISIONS
 # Decisiones explícitas del autor
 
 SOURCE_ID: CANON-DECISIONS
-REVISION: 21
-FECHA_APLICACION: 2026-12-16
+REVISION: 32
+FECHA_APLICACION: 2026-12-24
 RESPONSABILIDAD: conservar cambios inequívocos y su alcance; no sustituir las fuentes
 
 ## Procedencia y estado de aplicación
@@ -2178,6 +2251,9 @@ Las correcciones de autor ya documentadas en la importación r1, como las edades
 **Aplicada en:** CANON-NOVELS @ r5 > cronología biográfica; GLOBAL-INDEX @ r3 > ruta de calendario. Documento auxiliar de referencia: `calendarioSolmeriano.md` (no se presenta como fuente autónoma ya instalada en los ocho contenedores).
 
 ## DEC-008 · Cumpleaños, fallecimientos y ciclo universitario
+
+**Vigencia parcial:** el cierre 28/06 se sustituye por finales de julio y vacaciones agosto/septiembre por DEC-034. Se conservan las fechas de cumpleaños, el comienzo 28/09 y los datos biográficos no afectados.
+
 
 **Decisión:** cumpleaños de Adriano 28/10, Alex 16/02, Silvia 11/06, Aster 22/08 y Cassaro 24/12, en calendario solmeriano. Caelio muere con 17 años al inicio de *Despertar* (347 EI), por lo que su año de nacimiento de referencia es 330 EI. Vermina muere dando a luz a Caelio a los 31 años: año de nacimiento de referencia 299 EI y fallecimiento 330 EI. Terenio muere con 19 años tres años antes que Caelio: fallece en 344 EI y su nacimiento de referencia es 325 EI. Naim tiene 46 años, Haruen 38 y Beltrán 27 en *Valerio* (348 EI): años de referencia 302, 310 y 321 EI. La Universidad inicia cada curso el **28/09** y lo concluye el **28/06** del año siguiente; las vacaciones de verano comienzan al cierre. El primer curso de la promoción descrita comienza el 28/09/349 EI.
 
@@ -2547,6 +2623,286 @@ El autor confirma las básicas de ambos tipos naturales, el Hielo adicional excl
 
 **Aplicación:** CANON-NOVELS r17, GLOBAL-INDEX r22, CONTINUITY-INDEX r19, SOURCE-ISSUES r16 (ISS-020), SOURCE-MANIFEST r22. Se preserva DEC-028 y sus propuestas de equipamiento de Gelápagos/Tenguro, no ratificadas expresamente en esta decisión. No se modifican reglas de especie, técnicas, Manifestaciones, mecánicas, mundo ni manuscritos. Resumen de consulta externo: Preparación Etienne.md, derivado del dossier, no autoridad independiente.
 
+## DEC-030 · Poderes de Dominio y Trascendencia; nueve Primordiales
+
+**Origen y autoridad:** decisiones expresas del autor de 19–21/12/2026, recopiladas en `Poderes de dominio y trascendencia - r22.md` (SHA-256: 04eb696f2b378d2058c53150dca5026bd807c80e9ed31a6d1fc6dea5b891958c). Integración de la revisión 22 completa en el ámbito de las fuentes disponibles. No se convierte una propuesta previa ni un detalle situacional no aprobado en regla.
+
+**Decisión:** cuarto grado NV90 (diez Dominios y diecisiete Trascendencias), despertar con forma final por Apoteosis y Amplitud ≥250; protección apoteósica y liberación activa por contrapartes, esferas glaciales según régimen propio, desactivación voluntaria, derrota conjunta o ruptura absoluta como extinción del Dominio establecido. Desvinculado mantiene todas las Capacidades del Vínculo. Umbrafen traslada estructuras a NV90 y conserva Ascensión de las sombras a NV70. Mairahda y su Invocador se fusionan en Raíces del Legado; Fényrax amplía Renacimiento a dos retornos acumulados a NV90, conservando sólo su propio Vínculo; Keraulí recibe Brújula Primordial. Las facultades completas, límites y resistencia se encuentran en CANON-MECHANICS §§38.12–38.14. Los parámetros narrativos se resuelven cuando corresponda, sin cuantificaciones universales nuevas.
+
+**Continuidad:** seis Arcontes con capacidades por fuente; Aster conserva cuatro NV100 y Talassar NV18, Unisylva NV32, Aureon NV38, Náyara NV40, Keraul NV64 y Karydha NV76; las hidras de Aster y Cassaro fueron vinculadas en la misma época. Orsen: Maraviel, Tempestral, Vajrakar y Mairahda NV100, con configuración individual aprobada y equipamiento humano de tres transformaciones y Descarga de tormenta. Se trata de corrección de autor, no de acontecimiento narrado. Decar añade Parohim NV77, Elian Mairahda NV76, Cassia Vajrakar NV60, Darcio Undaria NV64; Nerio conserva Ignar NV82 y Savio Raigral NV86. Once integrantes del Pacto infectados; Meralda en sometimiento absoluto; Decar inmune por Apoteosis. Los once ajenos al Pacto permanecen libres, seis inmunes y cinco susceptibles; Marena mantiene distancia por sensibilidad de Varemar. No se fijan otros grados de devoción ni conocedores.
+
+**Cosmología y bestiario:** fuego y agua generan tierra, vida, aire/espíritu, rayo/energía; los contrastes de luz y oscuridad dan origen a inteligencia y consciencia humanas, leyendas y Cristal del Tiempo; Chronoboros nace de él y cierra el círculo temporal. Typherion (Nerion), Thaumarion (cueva abisal meridional), Genethor (selva de Verdantis), Ouregon (Montaña del Mono, Kelanor), Delphyreon (atmósfera), Keraunippos (islas septentrionales de Aurelia) se incorporan en fichas 180–185; Photerion, Skoterion y Chronoboros pasan a 186–188. Photerion y Chronoboros: localización desconocida; Skoterion: Continente Baldío. Chronoboros ha sido avistada una vez en la Aguja del Mediodía; no es su hábitat fijo. Typherion es el Islote de Nerion, dragón quelonio sin alas con volcán en caparazón. Los seis perfiles nuevos a NV50 tienen referencia ponderada 1500 (Vitalidad/10 + AF + DF + AM + DM + Velocidad); los tres anteriores conservan sus valores. Se mantienen los repertorios ordinarios aprobados y se incorporan una exclusiva por cada nuevo Primordial. Lluvia de piroclastos coexiste con los demás fenómenos ambientales, tres rondas y 15% de Vitalidad máxima al final de cada una, ambos bandos salvo Typherion. Las otras cinco exclusivas sólo afectan a enemigos. Coste de Vínculo 0 para todas las técnicas utilizadas por los nueve Primordiales, incluidas las seis exclusivas originales; no se alteran los costes para criaturas no primordiales.
+
+**Aplicación:** CANON-WORLD r13; CANON-SOLMER r3; CANON-NOVELS r18; CANON-CREATURES r18; CANON-MECHANICS r14; CANON-TECHNIQUES r18; GLOBAL-INDEX r23, SOURCE-MANIFEST r23, CONTINUITY-INDEX r20. CANON-MANIFESTATIONS r6 no cambia (se emplean patrones existentes), STYLE-GUIDE y NARRATIVE-CORPUS intactos. Las correcciones de autor no acreditan acontecimientos en manuscritos ausentes, fechas, conocimiento de lector ni uso efectivo. Los nombres físicos de los contenedores se conservan.
+
+## DEC-031 · Valdrakar — Tesoro compartido y capacidades personales
+
+**Origen y autoridad:** decisiones expresas del autor de 21/12/2026 posteriores a DEC-030.
+
+**Decisión:** NV50 Tesoro compartido sustituye al poder menor anterior: almacenamiento privado en el Intermedio integrado en el Vínculo, compartido por ambos, de capacidad creciente con la Profundidad, incluso para objetos colosales. NV60 Sangre de la forja reúne el vigor físico y resistencia dracónica con la tolerancia al calor; su técnica de Estado personal recupera 50% de la Vitalidad máxima del usuario y sube su Defensa mágica una etapa. NV70 Ascensión dracónica confiere una forma bípeda de hombre dragón con rostro reptiliano, manos dracónicas con pulgares, alas, piernas y cola de dragón; estadísticas, tipo y repertorio fijo se conservan. NV90 Tesoro del Vínculo confiere indestructibilidad al tesoro compartido y permite despertar y canalizar propiedades sobrenaturales inherentes a cualquiera de sus objetos. El almacenamiento corresponde a NV50; se mantiene la integración metafísica ordinaria de objetos de Dracendra. La liberación por contraparte se conserva.
+
+**Continuidad:** Adriano podrá custodiar una montura colosal en el tesoro compartido con Risco y materializarla. Planificación futura sin fecha, escena ni equipamiento personal fijados.
+
+**Aplicación:** CANON-WORLD r14, CANON-NOVELS r19, CANON-CREATURES r19, CANON-MECHANICS r15, CANON-TECHNIQUES r19; GLOBAL-INDEX r24, SOURCE-MANIFEST r24, CONTINUITY-INDEX r21. Copias de criaturas y técnicas sincronizadas. CANON-SOLMER r3, CANON-MANIFESTATIONS r6 y STYLE-GUIDE intactos.
+
+## DEC-032 · Maelle — Néspira al ingreso en la Universidad
+
+**Origen y autoridad:** decisiones expresas del autor de 22/12/2026: Maelle ya tiene una Néspira al entrar en la Universidad; no la materializa durante la prueba porque le da vergüenza. Entra a NV12 con su exclusiva y todo lo que aprende antes por nivel; su Manifestación es Noche Protectora. El autor solicita crear la ficha y actualizar las fuentes completas.
+
+**Decisión y concreción mecánica:** incorporar a la Preparación habitual de ingreso de Maelle (28/09/349 EI) Néspira NV12, Oscuro, Típica, con Noche Protectora y Arañazo (NV1, coste 0), Mordisco (NV1, coste 0), Saeta umbría (NV4, coste 12,5) y Seda umbría (NV10, exclusiva, coste 12,5). Los cuatro espacios y el coste local 25 se derivan de CANON-CREATURES r19 > 120 y CANON-TECHNIQUES r19. Noche Protectora (CANON-MANIFESTATIONS r6 > Oscuridad > Comunes) reduce 25% el daño de técnicas Mágicas recibido por los aliados mientras la portadora permanezca presente, sin coste de Amplitud. Se conserva Noctargo NV19, Velo Nocturno y su configuración de 37,5. La suma de la Preparación habitual es 62,5; no fija su techo real. La prueba de ingreso muestra sólo a Noctargo, con 37,5 registrados y 16.ª posición. No se afirma que Néspira conste o no en los registros administrativos ni que los compañeros o examinadores sepan o ignoren su existencia.
+
+**Alcance y vigencia:** corrección de autor del estado inicial de Maelle; sustituye la omisión de Néspira en su ficha y la interpretación exhaustiva de la medición de ingreso, no las cifras de DEC-012 ni la cronología de incorporación de Curmin en Valdir (junio 350 EI). Como criterio editorial de conservación se mantienen los diez resultados mensuales previos sin decidir la fecha en que Maelle muestra a Néspira después del ingreso ni su evolución, equipamiento o inclusión posteriores en las mediciones. La cifra de junio 137,5 continúa como diseño de medición, no como configuración habitual exhaustiva (ISS-021). No se atribuye una causa concreta a su vergüenza ni se inventan escenas. No se cambian mecánicas generales ni fichas de especie.
+
+**Aplicación:** CANON-NOVELS r20, GLOBAL-INDEX r25, CANON-DECISIONS r24, SOURCE-ISSUES r18, SOURCE-MANIFEST r25 y CONTINUITY-INDEX r22. EDITORIAL-HANDBOOK r24 y CHARACTER-CORPUS r20. CANON-CREATURES r19, CANON-TECHNIQUES r19, CANON-MECHANICS r15 y CANON-MANIFESTATIONS r6 conservados. Manuscritos ausentes, sin reescritura ni indexación narrativa; los documentos modificados se entregan completos para sustituir las copias del Proyecto.
+
+## DEC-033 · Cosmología circular, veinte monedas y profecía
+
+**Fecha y procedencia:** 22/12/2026; Cambios_pendientes_en_las_fuentes_v1.3.md, Anexo A; sustituye parcialmente DEC-030.
+
+**Decisión y alcance:** Genethor es el Árbol de la Vida; la vida engendra el Cristal del Tiempo. Los Vercosalvi lo dividen en veinte fragmentos sellados en savia áurea. La lucha origina la oscuridad antigua de Skoterion; Photerion nace al reconstituirse el cristal. Adriano reúne las monedas en el tesoro compartido de Risco, restaura el equilibrio en el Continente Baldío y Chronoboros devora el cristal: nacimiento y muerte simultáneos. Typherion/Nerion contiene las nieblas y contribuye al clima; no vence por sí solo. Aster y Darian conocen la amenaza, no por ello la cosmología. Bosque de Arcontes enraizados voluntariamente con Mairahda, finito, otros Vínculos conservados; profecía literal en CANON-WORLD §7.6.1. Cadena Haruen → Marco → Adriano; Apoteosis de Risco por proteger la moneda durante intento de asesinato. No se conoce dragón como categoría diegética. Conserva DEC-014/028/031 y T4/T8/T10; fusión pendiente.
+
+**Aplicación y localizadores:** CANON-WORLD §7.6, §29.3; CANON-CREATURES 3, 9, 131, 180, 182, 186–188; CANON-NOVELS arco final; CONTINUITY-INDEX. Los capítulos futuros siguen como planificación; no acreditan narración aceptada.
+
+## DEC-034 · Calendario, acreditación y progresión universitaria
+
+**Fecha y procedencia:** 23/12/2026; Cambios_pendientes_en_las_fuentes_v1.3.md, CP-01–04, 24, 26; sustituye cierre de DEC-008 y hito de DEC-011 donde corresponda.
+
+**Decisión y alcance:** Inicio académico 28/09, inicio narrativo 01/10/350 EI; cierre finales de julio, vacaciones agosto/septiembre. Segundo a cuarto: mediciones mensuales y clasificaciones colectivas invierno, primavera y cierre. Amplitud real distinta de acreditada; rendimientos decrecientes, Profundidad también por convivencia. Solicitud de Estamento independiente y demostración de capacidades. Umbral biblioteca estrictamente >200 de media de los 16. Cierre segundo Adriano 250 único, Silvia y Elvia 225, Prisca/Crispo empatados por debajo de Silvia, mínimo 175, Maelle fuera de últimos puestos y grupo cerca de 200; tabla mensual restante es propuesta. Adriano cerca de 300 al final de cuarto, no Magíster.
+
+**Aplicación y localizadores:** CANON-SOLMER Universidad; CANON-MECHANICS §§4.3,8.5,12.3; CANON-NOVELS anexo 350–351 EI. Los capítulos futuros siguen como planificación; no acreditan narración aceptada.
+
+## DEC-035 · Preparaciones, vínculos y progreso de protagonistas
+
+**Fecha y procedencia:** 23/12/2026; Cambios_pendientes_en_las_fuentes_v1.3.md, CP-05–10, 14, 25–27; sustituye proyecciones incompatibles, mantiene DEC-032.
+
+**Decisión y alcance:** Silvia: Nilloh y Cauzarzas; Lucio: Kairil Brinco y Talíade; Maelle: Cornelín como cuarto tras Néspira/Noctargo/Curmin; Brenn: Filsin como cuarto; Dracendra orientada Ataque mágico/Defensa. Adriano: Risco 35, Mota 32, Brumarina 30, Gútula 18 al cierre; Eosmis transfigura NV22, Corrientes cambiantes NV26, cambia patrones con Mota; Puño preciso se investiga tras Verdalrin. Gútula no transfigura hasta tercero. Valdrakar se oye por primera vez en la profecía. Puñetazo de Eosmis/Gútula en primero, coste 0; acceso por entrenamiento incorporado como resolución editorial específica de CP-10 (la vía de entrenamiento es una decisión de implementación, no una cita literal del autor). No se universaliza. Nilloh/Risco anticipación individual. Configuración de 250 candidata.
+
+**Aplicación y localizadores:** CANON-NOVELS fichas y anexos; CANON-CREATURES 108,126,1,171; CONTINUITY-INDEX. Los capítulos futuros siguen como planificación; no acreditan narración aceptada.
+
+## DEC-036 · Verdalrin: gestión, excursión y guardián
+
+**Fecha y procedencia:** 23/12/2026; Cambios_pendientes_en_las_fuentes_v1.3.md, CP-11,13,14; concreta DEC-033.
+
+**Decisión y alcance:** Guardabosques Adeptos/Invocadores con criaturas Planta y trabajadores ordinarios; periferia explotada, interior peligroso, núcleo con círculo secreto. Excursión abril 351 por desaparecidos; guardianes matan a intrusos en núcleo, no hongos. Moneda atrae a Risco y Adriano; guardián pronuncia profecía y usa Parohim para regreso al lago. No se fija mecanismo de atracción. Cauzarzas carroñero y atraído por olor a quemado. Escenas planificadas, no narradas.
+
+**Aplicación y localizadores:** CANON-WORLD §7.6.2; CANON-SOLMER §2.2; CANON-CREATURES 29; CANON-NOVELS anexo. Los capítulos futuros siguen como planificación; no acreditan narración aceptada.
+
+## DEC-037 · Anatomía colonial y Regeneración micelial
+
+**Fecha y procedencia:** 23/12/2026; Cambios_pendientes_en_las_fuentes_v1.3.md, CP-12; sustituye anatomía previa fichas 168–170.
+
+**Decisión y alcance:** Mícora un cadáver, Somícor 3–5, Holómicor cantidad indeterminada. Personas, animales o criaturas; una entidad, sin resucitar ni recuperar poderes. Regeneración micelial recupera 50% de Vitalidad de la colonia; Horda tres golpes. Sin acciones gratuitas. Resolución de cuerpos inutilizados y posiciones pendiente.
+
+**Aplicación y localizadores:** CANON-CREATURES 168–170; CANON-TECHNIQUES Regeneración micelial; CANON-MECHANICS §26.4. Los capítulos futuros siguen como planificación; no acreditan narración aceptada.
+
+## DEC-038 · Sendero de los Reflejos
+
+**Fecha y procedencia:** 23/12/2026; Cambios_pendientes_en_las_fuentes_v1.3.md, CP-13; sustituye limitación a espejos fabricados y tránsito personal.
+
+**Decisión y alcance:** Cualquier superficie reflectante elegida por contacto y consciencia, incluidas superficies de agua. El portador puede trasladarse o trasladar otros seres vivos. No transporte independiente de objetos inertes; capacidad limitada y demás reglas vigentes, NV90.
+
+**Aplicación y localizadores:** CANON-MECHANICS §38.14 T6; CANON-CREATURES 143. Los capítulos futuros siguen como planificación; no acreditan narración aceptada.
+
+## DEC-039 · Mundo de las Sombras y visita reservada
+
+**Fecha y procedencia:** 23/12/2026; Cambios_pendientes_en_las_fuentes_v1.3.md, CP-20; aplicación D9, no excepción de tránsito personal.
+
+**Decisión y alcance:** Etienne traslada discretamente a Aveline y primer ministro mediante Umbrafen y vuelo sobre Tenguro en geografía reflejada; aplicación de D9.2 NV90, conserva D9.1 personal NV50 y retorno. Relación epistolar cordial con Sarah; secreto de Estado. No se revela el traslado al lector ni Adriano conoce identidades o detalles por el diálogo azurés.
+
+**Aplicación y localizadores:** CANON-MECHANICS §38.13 D9; CANON-WORLD §24.3; CANON-NOVELS anexo. Los capítulos futuros siguen como planificación; no acreditan narración aceptada.
+
+## DEC-040 · Vida sexual, relaciones y conocimiento
+
+**Fecha y procedencia:** 23/12/2026; Cambios_pendientes_en_las_fuentes_v1.3.md, CP-15–22, 26–27.
+
+**Decisión y alcance:** Libertad sexual y personal, ETS poco frecuentes, sin norma general de virginidad prematrimonial; no elimina intereses familiares. Tulia y Gaio pareja de hecho reservada, tutores; Galo asistencia excepcional a Brenn, prueba fuera de escena y no supera 237,5. Lucio/Elvia relación casual y ruptura; Maelle/Brenn afecto desigual, ruptura y amistad; Adriano elige a Silvia, que escucha parcialmente y divulga; Neria origina acusación degradante, Leandro no se acredita difusor. Ruptura Adriano/Silvia tras torneo. No desarrollar drama paralelo Octavia/Fausto. Escenas y conocimiento futuros en anexo.
+
+**Aplicación y localizadores:** CANON-WORLD y CANON-SOLMER vida social; CANON-NOVELS anexo segundo. Los capítulos futuros siguen como planificación; no acreditan narración aceptada.
+
+## DEC-041 · Permisos de vuelo, geografía y biblioteca
+
+**Fecha y procedencia:** 23/12/2026; Cambios_pendientes_en_las_fuentes_v1.3.md, CP-28–30; sustituye topónimos anteriores.
+
+**Decisión y alcance:** Permiso registrado para volar sobre Tarsia, control en puertas y revocación por imprudencia; Lurena autorización propia. Lurena sustituye Lucerna, Cardújar sustituye Lurrak, paso Maraviel distinto de Arvensa; Villa Estora antes del paso, Arvensa oeste fronterizo, Salenor sur, puertos del Estrecho oriente, río Luricón navegable desde Lurena. Crispo Servilio, hijo tercero de Trajano gobernador, Casa Servilia. Biblioteca de Invocadores de Lurena y Tratado de los Arcontes: cuatro registrados de Solmer, Etienne y Hagen documentados; no catálogo mundial.
+
+**Aplicación y localizadores:** CANON-SOLMER §§2–3; CANON-NOVELS fichas/anexo; GLOBAL-INDEX. Los capítulos futuros siguen como planificación; no acreditan narración aceptada.
+
+## DEC-042 · Torneo y recuperación
+
+**Fecha y procedencia:** 23/12/2026; Cambios_pendientes_en_las_fuentes_v1.3.md, CP-23.
+
+**Decisión y alcance:** Adriano vence a Crispo y pierde por poco ante Darío, Silvia pierde ante Lerio, Elvia vence a Lucio y pierde siguiente ronda; Brenn y Maelle no participan. Derrota total puede requerir varias horas de recuperación. Logs obligatorios de tres duelos y Verdalrin pendientes; no inventar repertorios.
+
+**Aplicación y localizadores:** CANON-NOVELS anexo; CANON-MECHANICS §26.2. Los capítulos futuros siguen como planificación; no acreditan narración aceptada.
+
+## DEC-043 · Viaje de verano y continuidad con tercero
+
+**Fecha y procedencia:** 23/12/2026; Cambios_pendientes_en_las_fuentes_v1.3.md, CP-31; sustituye regreso temprano previsto a Villa Ámbrela.
+
+**Decisión y alcance:** Mil lucerios de custodia de Aster en Banco de Tarsia mediante llave; viaja con Lucio a Villa Estora, visita biblioteca de Lurena unas veinte jornadas y regresan juntos a Tarsia. Villa Ámbrela se reserva para vacaciones entre tercero y cuarto, antes de Valdrakar. Sin saldo, fechas exactas o gastos inventados.
+
+**Aplicación y localizadores:** CANON-NOVELS anexo; CANON-SOLMER biblioteca; CONTINUITY-INDEX. Los capítulos futuros siguen como planificación; no acreditan narración aceptada.
+
+## DEC-044 · Hagen Veyr, Arconte y Preparación
+
+**Fecha y procedencia:** 23/12/2026; Cambios_pendientes_en_las_fuentes_v1.3.md, CP-32; sustituye Magíster/130 y proyección anterior.
+
+**Decisión y alcance:** Arconte de 178 años al corte de ficha, nacimiento 18/01/171 EI propuesto. Jefe Jinetes de Dragón. Cuatro NV100: Valdrakar, Riftari, Undaria y Omukade. Valdrakar especialización mágica/Defensa; Aliento de fuego principal; Horno Blanco y Concentración absoluta. Marionetas Vivientes despertada pero no empleada. Repertorio humano: Ascensión dracónica, Encarnación del fuego, Toque eléctrico, Agua sanadora. Configuración exacta de Valdrakar inicialmente propuesta y acceso a Impulso mágico pendiente en esta decisión histórica; ambos confirmados por DEC-046, Omukade por DEC-047.
+
+**Aplicación y localizadores:** CANON-NOVELS Hagen; CANON-CREATURES sin acceso nuevo a Impulso mágico. Los capítulos futuros siguen como planificación; no acreditan narración aceptada.
+
+## DEC-045 · Unificación universal de Aliento de fuego
+
+**Fecha y procedencia:** 23/12/2026; Cambios_pendientes_en_las_fuentes_v1.3.md, CP-33; sustituye Aliento de dragón y propuesta 180/62,5.
+
+**Decisión y alcance:** Aliento de fuego Fuego/Mágica, poder 140, precisión 100%, coste 37,5, prioridad +0, todos los enemigos, 20% Quemado. Carga y ataque al siguiente turno; §19.5 incluida Materialización parcial. Sin excepción de Calima. Se elimina Aliento de dragón independiente; Dracendra conserva NV55, Valdrakar y Typherion NV58, se eliminan duplicados NV100. Aliento ígneo intacto. No Cauterizar.
+
+**Aplicación y localizadores:** CANON-TECHNIQUES Fuego; CANON-CREATURES 2,3,180; CANON-NOVELS Risco y Hagen; espejos sincronizados. Los capítulos futuros siguen como planificación; no acreditan narración aceptada.
+
+## DEC-046 · Hagen: Preparación definitiva
+
+**Fecha y procedencia:** 23/12/2026, respuesta explícita del autor, punto 1. Completa DEC-044. Valdrakar NV100: Aliento de fuego 37,5, Golpe soberano 37,5, Sangre de la forja 0, Impulso mágico 25. Añadir Impulso mágico por entrenamiento a la especie. Horno Blanco y Concentración absoluta; Ataque mágico y Defensa. Los otros tres repertorios de 100 y el humano quedan confirmados. Amplitud 400. CANON-NOVELS > Hagen; CANON-CREATURES > Valdrakar.
+
+## DEC-047 · Línea de Omukade y colonias
+
+**Fecha y procedencia:** 23/12/2026, respuesta explícita, puntos 2–3. Cañón de inducción PB95, coste37,5, precisión100%, prioridad0, objetivo único, +50% de daño contra etapas negativas de Velocidad. Pulso magnético PB100 (sustituye 90), coste62,5, precisión100%, prioridad0, todos los enemigos; Campo Magnético cuatro rondas. Perfil mágico resistente, Defensa física alta, Velocidad baja. Concreción editorial de bases NV50 AF/AM/D/DM/V/HP: Mukiri 45/85/80/55/45/345; Mukarón 85/145/140/95/65/515; Omukade 120/220/200/140/80/800; FP Difícil ×1,50. Se conservan Atracción magnética PB55 y su efecto previo; se precisa que Cañón puede usar reservas ferromagnéticas propias. Estas cifras y detalles de integración no son citas literales del autor. CANON-CREATURES 162–164; CANON-TECHNIQUES exclusivas; CANON-MECHANICS 25.5; CANON-MANIFESTATIONS Campo Magnético.
+
+Cada colonia una posición, una Vitalidad y una acción; los cadáveres representan su estado de Vitalidad. Ejemplo del autor: tres cuerpos al 50%, uno inutilizado, uno herido, uno sano. Regeneración micelial restaura Vitalidad y vuelve a levantar cuerpos caídos, salvo destrucción material completa. Horda tres golpes con tres cuerpos utilizables. El simulador determina la distribución, no el dossier. Cinco Somícor de tres cuerpos para Verdalrin. CANON-CREATURES 168–170; CANON-MECHANICS 26.4; CANON-TECHNIQUES Horda/Regeneración micelial. Sustituye los pendientes de ISS-024.
+
+## DEC-048 · Barrido de cola y Preparación final de Adriano
+
+**Fecha y procedencia:** 23/12/2026, respuesta explícita, punto 4. Barrido de cola: Física, anatómica T2, PB75, coste0, todos los rivales presentes; precisión 100%, prioridad0 como concreción editorial. Aprende Dracendra y las otras formas segunda/tercera con Coletazo, 31 fichas en total, desde NV1 por su anatomía. No se extiende a primeras formas ni Primordiales. Risco reemplaza Proyectil ígneo, coste87,5; Mota reemplaza Ráfaga por Hoja de viento (nombre del catálogo para el ataque de coste25 que completa 250; el autor lo llama cuchillas de viento), coste75; Brumarina50 y Gútula37,5. NV35/32/30/18, Manifestaciones ya fijadas. CANON-NOVELS > CP-08 y CP-04A; CANON-TECHNIQUES y CANON-CREATURES.
+
+## DEC-049 · Evaluaciones y biblioteca
+
+**Fecha y procedencia:** 23/12/2026, respuesta explícita, puntos 5–6 y cierre. Tabla de segundo ratificada; configuraciones y niveles de diseño delegados a la edición, sin presumir aprendizaje narrado. Dracendra de Brenn especializada en Ataque mágico, Silvia prefiere estados alterados. CP-04A verifica costes; ISS-028 y 029 registran incompatibilidades, no modificaciones de cifras. La biblioteca restringida habilita acceso sólo al publicarse la clasificación colectiva oficial con media estrictamente superior a 200: julio de 351 EI. No se exigen logs en las fuentes; los combates se resuelven en cada capítulo. CANON-SOLMER > Universidad; CANON-NOVELS > anexo 350–351 EI.
+
+## DEC-050 · Reconstitución del Cristal del Tiempo
+
+**Fecha y procedencia:** 23/12/2026, respuesta explícita, punto 7. Completa DEC-033. Las veinte monedas forman un sello multipartito único de savia áurea; reunirlas todas en el tesoro compartido de Adriano y Risco permite que Tesoro del Vínculo (T8, NV90) canalice la propiedad inherente del conjunto y abra ese sello concreto, reuniendo los fragmentos. No concede capacidad genérica para abrir sellos o reconstruir objetos. T10 conserva su regla. No adelantar el saber a personajes ni convertir el evento futuro en narración aceptada. CANON-WORLD §7.6/29.3; CANON-MECHANICS §38.14 T8/T10; CANON-NOVELS arco final.
+
+## DEC-051 · Ajuste de mediciones de segundo
+
+**Fecha y procedencia:** 23/12/2026, respuesta explícita del autor, apartado A. Autoriza reducir en 6,25 las 35 mediciones intermedias incompatibles de ISS-028, sin cambiar cierres de julio ni cifras históricas de primero. CANON-NOVELS CP-04/04A: 160 de 160 configuraciones comprobadas por coste, cuatro técnicas, nivel y compatibilidad de Manifestación. La ampliación de técnicas elementales de coste 6,25 es una línea de diseño solicitada, no un repertorio aprobado; no se incorpora al canon activo ni se utiliza para cuadrar las mediciones.
+
+## DEC-052 · Elvia: Eosmis y criatura de Tierra
+
+**Fecha y procedencia:** 23/12/2026, respuesta explícita del autor, apartado B. Conservar Eosmis y sustituir Nimbaro por una criatura de Tierra (Litharra u Ofelito según las alternativas del autor, este último nombre normalizado por CANON-CREATURES 57). Se elige Litharra por concreción editorial dentro de las alternativas autorizadas, NV21 al ingreso, orientación Ataque físico/Defensa y Piel de Piedra. Eosmis NV17 conserva Fluidez Aérea, Ataque mágico/Defensa mágica; Compresión, Onda sónica, Ráfaga, Resguardo. Litharra: Aletazo de pala, Granalla mineral, Esquirla de cuarzo, Resguardo. Ambas 75; 150 al ingreso. En enero Fractura (NV26) y en marzo Maza de basalto (NV28) en Litharra; Eosmis conserva NV21 durante segundo; tercer Vínculo Dalgoni y 50 de entrenamiento en mayo, 225 al cierre de primero y durante todo segundo. NV y técnicas precisos son concreciones editoriales verificadas. Copolusa alcanza su forma en junio de segundo (NV19) en el diseño de medición; no se anticipa la Transfiguración de Eosmis ni se acredita un cuarto Vínculo. Sustituye la preparación anterior de Elvia y resuelve ISS-029 en el dossier, sin declarar comprobado el manuscrito. CANON-NOVELS ficha y anexos 349–350/350–351 EI; CANON-CREATURES 108, 133.
+
+## DEC-053 · Dos escalones de magia elemental ordinaria
+
+**Fecha y autoridad:** 23/12/2026, decisión expresa del autor. Sustituye el coste y PB previos de Llama, Proyectil ígneo y los ataques elementales ordinarios de la familia de coste 12,5 enumerados a continuación; no sustituye las cifras de Amplitud históricas ni el catálogo personal de NV50 por inferencia. Las técnicas menores constituyen una excepción expresa a la necesidad habitual de integrar magia en el Vínculo: coste 0, siguen ocupando un espacio. Todas son Mágicas, precisión 100%, prioridad +0, objetivo único, sin efectos secundarios. Proyectil ígneo, Chorro, Semilla acerada, Esquirla de cuarzo, Ráfaga, Chispa, Haz de luz y Saeta umbría pasan a coste 6,25 y PB30; Proyectil arcano ordinario, coste 6,25 y PB40. Se conservan sus efectos propios (incluidos los de Haz de luz y Saeta umbría). Las básicas menores: Llama, Empapar, Púa, Pedrada, Corte Viento, Estática, Resplandor, Tinieblas, PB20; Bala arcana PB30. La técnica de Luz Resplandor y la Manifestación homónima son entidades distintas. No se crea un décimo ataque de Hielo sin decisión específica.
+
+**Concreción editorial de acceso:** cada forma con afinidad natural recibe la básica correspondiente a NV1, salvo Llama cuyo nivel anterior se conserva; otras afinidades reciben el acceso de su equivalente de coste 6,25 por nivel o entrenamiento. No se convierte el tipo en acceso automático al resto del repertorio. Se conservan los requisitos y el catálogo de magia personal de NV50 (DEC-026/027); si el autor extiende el cambio de PB a esa familia, se registrará expresamente.
+
+**Aplicación de cargas:** 160 cortes del segundo curso verificados por coste y aprendizaje, 140 configuraciones modificadas, todas las cifras de DEC-051 conservadas. Gútula de Adriano sustituye Chorro por Debilitar al cierre II, mantiene 250 con el resto del equipo; Undaria de Hagen sustituye Chorro por Resguardo, mantiene 400. En Elvia, Salva de esquirlas y Cortes de viento sustituyen Esquirla de cuarzo y Ráfaga en la configuración de ingreso de DEC-052; se mantienen 150/225 y su progresión. La selección de estas sustituciones es concreción editorial, no escenas narradas. El equipo de cierre IV de DEC-004 mantiene sus técnicas y Amplitud 290, con carga 268,75. Los antiguos diseños de primero y su cotejo narrativo se delimitan en ISS-030; no se reescriben hechos sin manuscrito.
+
+**Destinos:** CANON-TECHNIQUES r22, CANON-CREATURES r22, CANON-MECHANICS r18, CANON-NOVELS r24, espejos, índices y registros. No se cambian Manifestaciones.
+
+## DEC-054 · Preparación de Adriano al cierre del segundo curso
+
+**Fecha y autoridad:** 24/12/2026, decisiones expresas del autor en la conversación sobre la Preparación de Adriano, ratificadas al solicitar su incorporación a las fuentes. Alcance: cierre de segundo, julio 351 EI, y desarrollo de la Preparación durante ese curso. Sustituye el equipamiento de cierre de DEC-048 y su reajuste DEC-053, sin alterar sus reglas de técnicas, NV aprobados, Amplitud 250, Estamento previsto ni los demás acuerdos. No modifica las Preparaciones de otros periodos o individuos.
+
+| Criatura y NV | Manifestación | Cuatro técnicas (costes) | Carga |
+|---|---|---|---:|
+| Risco, Dracendra NV35 | Mundano | Ariete dracónico 37,5; Llamarada 25; Barrido de cola 0; Zarpazo 0 | 62,5 |
+| Mota, Nimbaro NV32 | Fluidez Aérea | Rebufo 25; Cortes de viento 12,5; Desorientar 25; Corte Viento 0 | 62,5 |
+| Brumarina NV30 | Formación de Caza | Corrientes cambiantes 25; Lluvia propia 37,5; Puño preciso 0; Corte Viento 0 | 62,5 |
+| Gútula NV18 | Marea Reparadora | Descarga de presión 25; Depurar 37,5; Puño preciso 0; Empapar 0 | 62,5 |
+| Total | | | 250 |
+
+Mota, Eosmis/Brumarina y Gútula adoptan sus ataques básicos mágicos en lugar de golpes físicos básicos; se conserva Puño preciso por su utilidad táctica y se aprende después de la investigación de Valdrakar. Mota controla las rotaciones y aplica Desorientado, Brumarina pivota y presiona, Gútula ya es pivote defensivo y apoyo en segundo, que perfeccionará con Náyara en tercero. Risco mantiene Llamarada como opción mágica y sus golpes físicos sin efectos adicionales aprovechan Mundano. Se conservan las reglas de resolución y la forma inicial de Gútula hasta NV19 en tercero. No se anticipa el equipo de julio al torneo.
+
+**Aplicación:** CANON-NOVELS r25, fichas individuales y anexo CP-04A/08/09. Los cortes de medición de Adriano se ajustan como concreción editorial compatible con las decisiones, sin modificar ninguna Amplitud ni NV: mayo/junio incluyen la transición hacia la Preparación de julio, con el entrenamiento de las técnicas necesarias después de Verdalrin y antes de la prueba. Se mantiene la fecha exacta de cada aprendizaje abierta a la redacción. Los equipos históricos de primero siguen sujetos a ISS-030; no se reemplazan escenas. No se modifica la preparación de novela IV (DEC-004), ni se requieren logs. Verificación de coste y acceso en CANON-CREATURES r22 (2, 14, 108, 109, 126), CANON-TECHNIQUES r22 y CANON-MANIFESTATIONS r7. GLOBAL-INDEX r30, EDITORIAL-HANDBOOK r29, CANON-DECISIONS r29, SOURCE-MANIFEST r30 y CONTINUITY-INDEX r27. Sin cambios en reglas, especies, técnicas, Manifestaciones, mundo, manuscritos ni espejos.
+
+## DEC-055 · Cauzarzas, Zarpiroza y especialización de Silvia
+
+**Fecha y autoridad:** 24/12/2026, decisiones expresas del autor recogidas en delta v2.1 §§1 y 4. Sustituye el tipo anterior de las fichas 29–30 y la previsión de CP-11. Ambas formas Planta/Fuego desde el comienzo, sin cambios de anatomía, estadísticas, Transfiguración, repertorio o inmunidades generales. Raíces Invasoras en Cauzarzas desde su primera Preparación posterior a Verdalrin y conservada en Zarpiroza; no patrón natural previo al Vínculo. Perfil de Silvia especializado en problemas de estado: Raigral/Descarga Paralizante, Nilloh-Cinthera/Ruptura del Vínculo, Cauzarzas/Raíces Invasoras, Lefaries/Resplandor y Puño preciso tras Verdalrin. Las fechas concretas de adquisición y equipos son diseño de CP-04A/23A/B, no hechos narrados.
+
+## DEC-056 · Exclusivas y resolución de la línea micelial
+
+**Fecha y autoridad:** 24/12/2026, rectificaciones del autor en delta v2.1 §2 y §7. Sustitución parcial de DEC-037/047 en acceso y coste, no en anatomía ni Vitalidad: Mícora aprende Regeneración micelial (12,5, cura 50% de Vitalidad colonial, recompone cuerpos inutilizados, no totalmente destruidos); NV10 es concreción editorial que conserva el antiguo umbral temprano. Somícor aprende Horda al transfigurarse a NV19 (25, exactamente tres golpes con tres cuerpos utilizables, escalado al NV de la colonia o desarrollo equivalente en libertad) y Corte de vínculo a NV21. Holómicor hereda ambos accesos y aprende Infección al transfigurarse por Apoteosis (NV mínimo 35), coste 37,5, todos los enemigos válidos: pierde 12,5% al final de cada ronda mientras materializado, sólo las dos primeras impiden Intercambio voluntario, no la salida por técnicas que ignoran la restricción. Toda salida efectiva elimina su infección. No reaplicación, acumulación, prolongación ni reinicio del contador; puede infectarse otra vez tras salir. Esporas de Devoción intacta. Cassaro conserva Horda 25, Consumir el Vínculo 0, Infección 37,5, Drenar vida 37,5, total 100. Cinco Somícor en Verdalrin, mínimo quince cuerpos; dieciséis como concreción de trabajo. Sin Infección. Aplicado a fichas, compendio, mecánica y dossier.
+
+## DEC-057 · Torneo, rotación y evaluación del segundo curso
+
+**Fecha y autoridad:** 24/12/2026, delta v2.1 §§3–5 y 7. Sustituye parcialmente DEC-042 (resultados) y el calendario de equipamiento de DEC-054, sin alterar sus cuatro criaturas, NV ni Amplitud. Adriano gana a Crispo y Darío, pierde en tercera frente a Lerio; Silvia pierde ante Lerio en segunda, Lucio ante Elvia, quien pierde su siguiente combate. Brenn y Maelle no participan. Darío y Lerio son de cuarto, Amplitud 250; sus especies, niveles y orientaciones explícitas se registran en CP-23A. Adriano acredita los 250 antes del torneo (82.3), prueba específica y clasificación pública en 87. No se fija el ganador. Secuencias 65.2/69.1/78.2/82.3 y clase 63.1 según CP-09; Nimbaro de Lucio NV27, no Nimburai. Defensa de Maelle 85.3 tras recuperación ante Lerio. Equipos de trabajo del delta, sin obligación de simular ni crear logs en las fuentes. Variante Garra hendiente de Risco no sustituye DEC-054 sin ratificación expresa.
+
+## DEC-058 · Grados anatómicos, exclusivas y reparto de multigolpes
+
+**Fecha y autoridad:** 24/12/2026, delta v2.1 §8 y solicitud del autor de instalación preservando el formato de tablas, extendiendo T1/T2/T3 a especiales. T1 cualquier forma compatible; Puño preciso T1 con todos sus parámetros. Desgarrar T2; T2 accesible sólo tras primera Transfiguración. Se preservan T3 preexistentes y Primordiales. Aleta cortante PB70 a todos los enemigos; Patadón PB75 a todos; Descenso aéreo PB75 objetivo único sin cambio. No se crea Barrido de aleta. Nuevas: Garra hendiente, Mordisco profundo, Puño cruzado (nombre de trabajo), Golpe circular, Barrido de ala, Arrollar, Barrido de cornamenta, Doble impacto, Azote tentacular, según fichas CANON-TECHNIQUES. Instaladas asignaciones de la auditoría anatómica por forma a NV1; no acreditan aprendizaje/equipamiento individual. Los multigolpes pueden distribuirse o concentrarse, también anatómicos; se actualizan Picoteo frenético, Ráfaga de zarpazos, Abrazo voltaico, Cuchillas cruzadas y Retorno. Como concreción conservadora, elección de destinos/orden antes de resolver y prefijo del número obtenido para 1–5; tiradas independientes y sin Reemplazos entre impactos. Cuchillas cruzadas conserva probabilidad conjunta cuando ambos impactos alcanzan la misma presa. Arrollar y Barrido de cornamenta alcanzan hasta dos posiciones distintas. No se cambian costes, acciones, Manifestaciones ni estadísticas ajenas al alcance. Grado de las especiales identifica su forma de origen (T1/2/3); las primordiales se rotulan T3 editorialmente, sin etapa ni acceso nuevo. Las etiquetas T1/T2/T3 de capacidades del Vínculo no se redefinen. ISS-031 delimita las decisiones aún abiertas.
+
+## DEC-059 · Choque acorazado y acceso anatómico T3 por identidad de especie
+
+**Fecha y autoridad:** 24/12/2026, aprobación expresa del autor de la propuesta posterior a la entrega v2.1. Sustituye parcialmente DEC-058 únicamente en el criterio T3 y las asignaciones siguientes. T1 cualquier forma compatible; T2 desde primera Transfiguración; T3 habitual en terceras formas y posible en segundas formas cuando su desarrollo anatómico y su identidad lo justifiquen expresamente en la ficha. No se concede automáticamente por ser forma final, nivel ni potencia. Se preservan los repertorios primordiales y los T3 existentes no sustituidos.
+
+**Técnica nueva:** Choque acorazado, Ninguno, Física, PB65, precisión 100%, coste 0, prioridad +0, objetivo único, T2. Emplea Defensa en lugar de Ataque físico; requiere estructuras protectoras compatibles. Impacto de caparazón (T1, PB60, Ataque físico) e Impacto acorazado (T3, PB80, Defensa) permanecen intactos. Catálogo: 44 anatómicas, 19 T1 / 18 T2 / 7 T3.
+
+**Asignaciones:** conservar Impacto acorazado de Cervolasto, Musgarma, Litófis y Talifano, y los T3 de Vetamur, Darnalo, Batrioma, Rizabal, Raflegor, Palmatagma, Fulgurom y Leucauro; conservar también Cornada poderosa de Varemar, Garra perforante de Barramel y ambos T3 de Voltacerno. Añadir a NV1 de forma: Zarpiroza — Embestida pesada; Fulguilla — Mordida brutal; Torvalán — Garra brutal; Rizabal — Impacto acorazado; Leucauro — Pisotón aplastante. Retirar Impacto acorazado de Targor, que ya dispone de Puño de piedra; Numegor lo conserva. Sustituir Impacto acorazado por Choque acorazado en Gelarion, Mukarón y Corvexan. Añadir Choque acorazado a Litharra y Deinarach (placas minerales y quitina comprobadas en ficha 121). Tamegona y las demás terceras formas conservan su repertorio. No se deduce aprendizaje individual del acceso de especie.
+
+**Concreción editorial:** los diseños de Targor cambian la plaza de coste cero retirada por Puñetazo en los cortes iniciales y Golpe circular en las proyecciones; la combinación Cuerpo monolítico + Puño de piedra conserva su identidad defensiva. El equipo de Corvexan usa Choque acorazado en la plaza anterior, sin cambiar coste. No se modifica la Amplitud histórica ni se reescriben manuscritos. Ningún cambio de estadísticas, Manifestaciones, técnicas especiales o equipamiento de Adriano. Se mantiene la reconciliación histórica de ISS-030 y los otros pendientes de ISS-031. Aplicado en CANON-CREATURES r24, CANON-TECHNIQUES r24, CANON-NOVELS r27 y espejos.
+
+## DEC-060 · Reajuste de estadísticas base por identidad defensiva
+
+**Fecha y autoridad:** 24/12/2026, aprobación expresa del autor de la propuesta consolidada posterior a v2.2. Se instalan las cifras de la tabla siguiente a NV50. Las identidades de muro, resistente, pivote y versátil son únicamente descripciones editoriales, no categorías, requisitos ni reglas de juego. La diferencia relativa entre defensas no determina el aguante absoluto ni el rol. No hay un porcentaje obligatorio ni un presupuesto fijo de estadísticas. No se modifican las categorías de poder, técnicas, aprendizaje, Manifestaciones, Fortaleza ni Orientaciones de individuos.
+
+**Rectificación final de Zanolah:** se mantienen 100 en Ataque físico, Ataque mágico, Defensa, Defensa mágica y Velocidad; Vitalidad 415, intacta. Cirrín, Solandra, Flarosol, Brelatadire, Talíade, Mairahda, Artelar, Cistra y Raigral mantienen sus tablas.
+
+| Ficha | Especie | Defensa anterior → vigente | Defensa mágica anterior → vigente | Ataque mágico anterior → vigente | Vitalidad anterior → vigente |
+|---:|---|---:|---:|---:|---:|
+| 7 | Velarc | 60 → 55 | 70 → 75 | — | — |
+| 8 | Varemar | 100 → 85 | 120 → 135 | — | — |
+| 10 | Gorim | 95 → 85 | 60 → 70 | — | — |
+| 11 | Targor | 165 → 150 | 105 → 120 | — | — |
+| 12 | Numegor | 280 → 260 | 190 → 210 | — | — |
+| 27 | Bráscajo | 45 → 55 | 45 → 35 | — | — |
+| 28 | Cervolasto | 80 → 105 | 80 → 55 | — | — |
+| 45 | Camalín | 70 → 45 | 65 → 90 | — | — |
+| 46 | Camabara | 125 → 85 | 115 → 155 | — | — |
+| 57 | Ofelito | 70 → 90 | 70 → 50 | — | — |
+| 58 | Litófis | 120 → 160 | 110 → 70 | — | — |
+| 59 | Zercual | 60 → 45 | 90 → 105 | — | — |
+| 60 | Luminax | 100 → 70 | 150 → 180 | — | — |
+| 83 | Vitrel | 80 → 55 | 80 → 105 | — | — |
+| 84 | Talifano | 130 → 95 | 130 → 165 | — | — |
+| 91 | Calánima | 55 → 45 | 80 → 90 | — | — |
+| 92 | Calignis | 90 → 70 | 130 → 150 | — | — |
+| 99 | Dalgoni | 55 → 45 | 85 → 95 | — | — |
+| 100 | Copolusa | 80 → 65 | 140 → 155 | — | — |
+| 101 | Velaflora | 110 → 90 | 200 → 220 | — | — |
+| 108 | Eosmis | 60 → 80 | 90 → 65 | 75 → 80 | — |
+| 109 | Brumarina | 100 → 130 | 150 → 105 | 140 → 155 | — |
+| 110 | Tempestral | 110 → 145 | 170 → 115 | 220 → 225 | 360 → 420 |
+| 123 | Prunel | 55 → 65 | 65 → 50 | 105 → 110 | — |
+| 124 | Ignar | 60 → 75 | 75 → 60 | — | — |
+| 125 | Riftari | 135 → 145 | 145 → 115 | 250 → 265 | — |
+| 126 | Gútula | 65 → 85 | 100 → 70 | 90 → 100 | — |
+| 127 | Náyara | 75 → 95 | 110 → 80 | 110 → 120 | — |
+| 128 | Undaria | 150 → 190 | 220 → 150 | 220 → 250 | — |
+| 130 | Dariad | 90 → 85 | 105 → 110 | — | — |
+| 133 | Litharra | 100 → 95 | — | 65 → 70 | — |
+| 134 | Tamegona | 190 → 175 | 130 → 140 | 130 → 135 | — |
+| 135 | Filsin | 40 → 60 | 70 → 50 | — | — |
+| 136 | Foceri | 45 → 70 | 80 → 55 | — | — |
+| 137 | Anemarca | 85 → 120 | 150 → 95 | 190 → 210 | — |
+| 140 | Vajrakar | 95 → 105 | 100 → 90 | — | — |
+| 141 | Aelio | 55 → 70 | 105 → 90 | — | — |
+| 142 | Lefaries | 60 → 75 | 120 → 100 | 115 → 120 | — |
+| 143 | Parohim | 120 → 155 | 240 → 195 | 230 → 240 | — |
+| 144 | Sargot | 50 → 60 | 60 → 50 | — | — |
+| 145 | Sedopan | 60 → 70 | 70 → 60 | — | — |
+| 146 | Amra | 105 → 140 | 155 → 110 | 220 → 230 | — |
+| 153 | Gelarín | 95 → 105 | 90 → 80 | — | — |
+| 154 | Gelarion | 155 → 165 | 145 → 135 | — | — |
+| 155 | Gelápagos | 235 → 250 | 210 → 195 | — | — |
+| 167 | Gremorak | 190 → 220 | 150 → 120 | — | — |
+| 169 | Somícor | 110 → 145 | 105 → 70 | — | — |
+| 170 | Holómicor | 170 → 205 | 150 → 115 | — | — |
+| 177 | Nirdih | 80 → 70 | 75 → 85 | — | — |
+| 178 | Karydha | 95 → 85 | 90 → 100 | — | — |
+| 179 | Lernyra | 190 → 160 | 170 → 200 | — | — |
+
+**Aplicación:** CANON-CREATURES r25 y espejo, 51 fichas. CANON-NOVELS r28: 17 tablas individuales NV100 recalculadas con los mismos NV y Fortaleza mediante CANON-MECHANICS (redondeo único); CP-23C, parámetros base de Somícor para Verdalrin. Los equipos, resultados previstos y narración no se cambian. Las simulaciones de combate quedan por ejecutar con los nuevos valores; no se generan logs ni se modifican manuscritos. Permanecen los pendientes ISS-030/031.
+
 FIN_BLOQUE: CANON-DECISIONS
 
 INICIO_BLOQUE: SOURCE-MANIFEST
@@ -2554,8 +2910,8 @@ INICIO_BLOQUE: SOURCE-MANIFEST
 # Manifiesto de fuentes de Somundar
 
 SOURCE_ID: SOURCE-MANIFEST
-REVISION: 22
-FECHA: 2026-12-16
+REVISION: 34
+FECHA: 2026-12-24
 RESPONSABILIDAD: identidad, procedencia, autoridad, versión y destino
 UBICACION_OPERATIVA: bloque SOURCE-MANIFEST de EDITORIAL-HANDBOOK
 
@@ -2588,15 +2944,15 @@ Los nombres siguientes identifican los documentos de origen. Las copias operativ
 | SOURCE_ID | Versión / relación comprobable | Rango o responsabilidad |
 |---|---|---|
 | CORE-LEGACY | Sin revisión interna declarada; el nuevo encargo sustituye su alcance de una única novela. Conservado íntegro. | Coordinación y pautas previas |
-| CANON-TECHNIQUES | Activa r17 (DEC-027); 182 posiciones; interna 16; técnicas de Capacidad del Vínculo y transformaciones. | Repertorio completo del documento |
-| CANON-MANIFESTATIONS | Activa r6 (DEC-020); Distinción de capacidades y Manifestaciones; Corazón Glacial intacto. | Existencia de autor; conocimiento distribuido |
-| CANON-CREATURES | Activa r17 (DEC-027); 182 fichas; grados de las 71 líneas y exclusión primordial. | 182 fichas de especie y criterios generales |
+| CANON-TECHNIQUES | Activa r25 (DEC-059; normalización de formato); 188 posiciones, doce exclusivas primordiales y Coste de Vínculo 0 para usuarios Primordiales. | Repertorio completo del documento |
+| CANON-MANIFESTATIONS | Activa r7 (vigente tras DEC-046–050); Distinción de capacidades y Manifestaciones; Corazón Glacial intacto. | Existencia de autor; conocimiento distribuido |
+| CANON-CREATURES | Activa r26 (DEC-060; normalización de formato); 188 fichas, 27 grados NV90, 179 vinculables y nueve Primordiales. | 188 fichas de especie y criterios generales |
 | STYLE-GUIDE | Sin revisión interna numerada. Contenido íntegro; el encargo amplía tareas/escala sin reescribir la guía. Ver ISS-006. | Criterios locales y estructurales |
-| CANON-SOLMER | Activa r2 por corrección del encabezado de Ciro (DEC-009). Propósito y estado temporal: segunda novela. No se extiende automáticamente a III o posteriores. | Presente narrativo de novela II y antecedentes indicados |
-| CANON-MECHANICS | Activa r13 (DEC-026); Capacidades del Vínculo, combate personal y autoridad del log. | Reglas generales; aplicación según estado narrativo |
+| CANON-SOLMER | Activa r5 (vigente tras DEC-046–050); geografía de Nerion y estados de autor del Consejo, periodo original preservado. | Presente narrativo de novela II y antecedentes indicados |
+| CANON-MECHANICS | Activa r19 (vigente tras DEC-055–058); §§25.6, 38.12–38.15, Coste 0 y Desvinculado preservado. | Reglas generales; aplicación según estado narrativo |
 | CANON-TEACHERS-LEGACY | Sustituido expresamente por CANON-NOVELS > PROFESORES; comparación de los ocho bloques confirma la relación. Ver ISS-003. | Antecedente íntegro; propuestas no canónicas |
-| CANON-WORLD | Activa r12 (DEC-028); sobrenombre y apropiación de Mentón; canon previo preservado. | Marco de mundo y regiones; periodos señalados en el contenido |
-| CANON-NOVELS | Activa r17 (DEC-029); composición y antecedentes de DEC-028, semilla y equipamiento personal confirmados; equipamientos de Gelápagos/Tenguro propuestos. | Partes PERSONAJES / PROFESORES / PROGRESIÓN; estados I–III y planes IV–VIII; anexo 349–350 EI |
+| CANON-WORLD | Activa r16 (vigente tras DEC-046–050); cosmología circular y localizaciones; decisiones anteriores independientes preservadas. | Marco de mundo y regiones; periodos señalados en el contenido |
+| CANON-NOVELS | Activa r28 (vigente tras DEC-060); Néspira de Maelle al ingreso, Preparación y medición diferenciadas; cambios previos conservados; conocimiento de autor separado. | Partes PERSONAJES / PROFESORES / PROGRESIÓN; estados I–III y planes IV–VIII; anexos 349–350 EI (histórico) y 350–351 EI (planificación) |
 | BRIEF-ARCHITECTURE | Aportado como prompt base de la petición actual. No se ejecuta de nuevo al consultarlo. | Arquitectura editorial general y presupuesto de archivos |
 
 La sustitución de profesores se acredita por el propio texto y por sus diferencias, no por similitud de nombres. La identidad del dossier unificado no convierte en hechos narrados sus planes. Los originales históricos se preservan fuera del conjunto permanente para evitar competencia de instrucciones y versiones.
@@ -2606,20 +2962,20 @@ La sustitución de profesores se acredita por el propio texto y por sus diferenc
 | SOURCE_ID | Tipo / autoridad | Versión | Destino operativo |
 |---|---|---|---|
 | CORE-PROJECT | Coordinador editorial, derivado del encargo y garantías de fuentes | 1 | Campo de Instrucciones; copia en INSTRUCCIONES_PROYECTO.md |
-| GLOBAL-INDEX | Índice único; localización, no canon | 22 | 00_INDICE_GLOBAL.md |
-| EDITORIAL-HANDBOOK | Contenedor; autoridad de cada bloque | 21 | 01_DIRECCION_EDITORIAL.md |
-| EDITORIAL-PROCEDURES | Coordinación por tarea/escala y mantenimiento | 2 | Bloque en EDITORIAL-HANDBOOK |
-| SOURCE-MANIFEST | Registro de procedencia y versiones | 22 | Bloque en EDITORIAL-HANDBOOK; copia externa de instalación |
-| SOURCE-ISSUES | Incidencias y límites de verificación | 16 | Bloque en EDITORIAL-HANDBOOK |
-| CANON-DECISIONS | DEC-001 a DEC-029 documentadas; alcance y trazabilidad | 21 | Bloque en EDITORIAL-HANDBOOK |
-| CONTINUITY-STANDARD | Protocolo estable de evidencia y referencias | 1 | Bloque en EDITORIAL-HANDBOOK; copia externa de instalación |
+| GLOBAL-INDEX | Índice único; localización, no canon | 33 | 00_INDICE_GLOBAL.md |
+| EDITORIAL-HANDBOOK | Contenedor; autoridad de cada bloque | 32 | 01_DIRECCION_EDITORIAL.md |
+| EDITORIAL-PROCEDURES | Coordinación por tarea/escala y mantenimiento | 3 | Bloque en EDITORIAL-HANDBOOK |
+| SOURCE-MANIFEST | Registro de procedencia y versiones | 33 | Bloque en EDITORIAL-HANDBOOK; copia externa de instalación |
+| SOURCE-ISSUES | Incidencias y límites de verificación | 24 | Bloque en EDITORIAL-HANDBOOK |
+| CANON-DECISIONS | DEC-001 a DEC-060 documentadas; alcance y trazabilidad | 32 | Bloque en EDITORIAL-HANDBOOK |
+| CONTINUITY-STANDARD | Protocolo estable de evidencia y referencias | 2 | Bloque en EDITORIAL-HANDBOOK; copia externa de instalación |
 | INDEXING-PROMPT | Encargo reutilizable; no se ejecuta por mera lectura | 1 | Bloque en EDITORIAL-HANDBOOK; copia externa |
-| WORLD-CORPUS | Contenedor, no una nueva síntesis del mundo | 13 | 02_MUNDO_Y_SOLMER.md |
-| CHARACTER-CORPUS | Contenedor del dossier íntegro, incluido anexo de Preparaciones 349–350 | 17 | 03_PERSONAJES_Y_TRAYECTORIAS.md |
-| CREATURE-CORPUS | Contenedor de fichas de especie | 17 | 04_CRIATURAS.md |
-| SYSTEM-CORPUS | Contenedor de los tres especialistas mecánicos | 17 | 05_SISTEMA_DE_INVOCACION.md |
-| NARRATIVE-CORPUS | Contenedor preparado; sin cuerpos narrativos iniciales | 1 | 06_MANUSCRITOS_ACEPTADOS.md |
-| CONTINUITY-INDEX | Índice especializado; cobertura SIN_INDEXAR | 19 | 07_CONTINUIDAD_NARRATIVA.md |
+| WORLD-CORPUS | Contenedor, no una nueva síntesis del mundo | 17 | 02_MUNDO_Y_SOLMER.md |
+| CHARACTER-CORPUS | Contenedor del dossier íntegro, incluido anexo de Preparaciones 349–350 | 28 | 03_PERSONAJES_Y_TRAYECTORIAS.md |
+| CREATURE-CORPUS | Contenedor de fichas de especie | 25 | 04_CRIATURAS.md |
+| SYSTEM-CORPUS | Contenedor de los tres especialistas mecánicos | 24 | 05_SISTEMA_DE_INVOCACION.md |
+| NARRATIVE-CORPUS | Contenedor preparado; sin cuerpos narrativos iniciales | 2 | 06_MANUSCRITOS_ACEPTADOS.md |
+| CONTINUITY-INDEX | Índice especializado; cobertura SIN_INDEXAR | 30 | 07_CONTINUIDAD_NARRATIVA.md |
 | PROJECT-ARCHITECTURE | Documentación de instalación; no ocupa plaza permanente | 1 | ARQUITECTURA_PROYECTO.md, fuera de la carga habitual |
 
 ## Archivos operativos modificados — revisiones vigentes
@@ -2628,16 +2984,16 @@ Los sufijos físicos entre paréntesis no determinan la revisión. Cada archivo 
 
 | Archivo operativo observado | SOURCE_ID | Revisión | Contenido actualizado |
 |---|---|---:|---|
-| 00_INDICE_GLOBAL.md | GLOBAL-INDEX | 22 | DEC-029; véase registro de decisión y fuentes vigentes. |
-| 01_DIRECCION_EDITORIAL.md | EDITORIAL-HANDBOOK | 21 | DEC-029; véase registro de decisión y fuentes vigentes. |
-| 02_MUNDO_Y_SOLMER.md | WORLD-CORPUS | 13 | DEC-028; véase registro de decisión y fuentes vigentes. |
-| 03_PERSONAJES_Y_TRAYECTORIAS.md | CHARACTER-CORPUS | 17 | DEC-029; véase registro de decisión y fuentes vigentes. |
-| 04_CRIATURAS.md | CREATURE-CORPUS | 17 | DEC-027; véase registro de decisión y fuentes vigentes. |
-| 05_SISTEMA_DE_INVOCACION.md | SYSTEM-CORPUS | 17 | DEC-027; véase registro de decisión y fuentes vigentes. |
-| 06_MANUSCRITOS_ACEPTADOS.md | NARRATIVE-CORPUS | 1 | Sin cambios; manuscritos ausentes. |
-| 07_CONTINUIDAD_NARRATIVA.md | CONTINUITY-INDEX | 19 | DEC-029; véase registro de decisión y fuentes vigentes. |
+| 00_INDICE_GLOBAL.md | GLOBAL-INDEX | 33 | Actualización DEC-060, según alcance. |
+| 01_DIRECCION_EDITORIAL.md | EDITORIAL-HANDBOOK | 32 | Actualización DEC-060, según alcance. |
+| 02_MUNDO_Y_SOLMER.md | WORLD-CORPUS | 17 | Actualización DEC-046–050, según alcance. |
+| 03_PERSONAJES_Y_TRAYECTORIAS.md | CHARACTER-CORPUS | 28 | Actualización DEC-060, según alcance. |
+| 04_CRIATURAS.md | CREATURE-CORPUS | 25 | Actualización DEC-060, según alcance. |
+| 05_SISTEMA_DE_INVOCACION.md | SYSTEM-CORPUS | 24 | Actualización DEC-059, según alcance. |
+| 06_MANUSCRITOS_ACEPTADOS.md | NARRATIVE-CORPUS | 2 | Sin cambios desde v1.3; manuscritos ausentes. |
+| 07_CONTINUIDAD_NARRATIVA.md | CONTINUITY-INDEX | 30 | Actualización DEC-060, según alcance. |
 
-La tabla recoge las revisiones vigentes tras DEC-029; las decisiones previas conservan su historial y alcance. Las Instrucciones del Proyecto no se alteran. Las copias externas de instalación conservan su condición de instantáneas r1; la autoridad de mantenimiento reside en estos archivos operativos.
+La tabla recoge las revisiones vigentes tras DEC-060; las decisiones previas conservan su historial y alcance. Las Instrucciones del Proyecto no se alteran. Las copias externas de instalación conservan su condición de instantáneas r1; la autoridad de mantenimiento reside en estos archivos operativos.
 
 ## Actualizaciones recibidas el 10/12/2026
 
@@ -2809,6 +3165,55 @@ Antes de sustituir una fuente compara contenido, estado y decisión de reemplazo
 
 Una nueva revisión no implica aceptación narrativa. Si falta la decisión, mantén la versión aceptada como activa y trata la candidata como borrador. Las copias externas de este manifiesto y de los protocolos son documentos de instalación: la ubicación operativa dentro del manual es la única autoridad de mantenimiento.
 
+
+## Actualización DEC-030 — 21/12/2026
+
+Adjunto de decisiones `Poderes de dominio y trascendencia - r22.md`, integrado en los especialistas operativos conforme a DEC-030. El adjunto es registro de procedencia, no autoridad paralela. Las copias independientes `ficha_completa_de_criaturas.md` y `compendio_de_tecnicas_somundar.md` se sincronizan con los cuerpos CANON-CREATURES r18 y CANON-TECHNIQUES r18 respectivamente; son espejos de consulta de los contenedores 04 y 05, no fuentes con autoridad adicional. La guía de expresión, la guía de estilo y el contenedor narrativo no se modifican.
+
+## Actualización DEC-031 — 21/12/2026
+
+CANON-WORLD r14, CANON-SOLMER r3, CANON-NOVELS r19, CANON-CREATURES r19, CANON-MECHANICS r15 y CANON-TECHNIQUES r19; CANON-MANIFESTATIONS r6 se conserva. Las copias independientes de CANON-CREATURES y CANON-TECHNIQUES pasan a r19. Las referencias de DEC-030 conservan su valor histórico. Las nueve fuentes de entrega mantienen sus nombres; CANON-SOLMER, CANON-MANIFESTATIONS y STYLE-GUIDE no cambian.
+
+## Actualización DEC-032 — 22/12/2026
+
+Decisiones expresas del autor en conversación sobre la Preparación inicial de Maelle. CANON-NOVELS r20, CHARACTER-CORPUS r20, GLOBAL-INDEX r25, EDITORIAL-HANDBOOK r24, CANON-DECISIONS r24, SOURCE-ISSUES r18, SOURCE-MANIFEST r25 y CONTINUITY-INDEX r22. Se preservan las fuentes de mundo y las especializadas de especies, técnicas, Manifestaciones y mecánicas, incluidas sus copias independientes. Sólo se entregan los cuatro contenedores modificados; no se sustituye el manuscrito ausente ni se altera la guía de estilo.
+
+## Actualización 23/12/2026 — DEC-033 a DEC-045
+
+Origen: Cambios_pendientes_en_las_fuentes_v1.3.md (incluye especificación DEC-033). CANON-WORLD r15, CANON-SOLMER r4, CANON-NOVELS r21, CANON-CREATURES r20, CANON-MECHANICS r16 y CANON-TECHNIQUES r20. CANON-MANIFESTATIONS r6 y STYLE-GUIDE sin cambios. EDITORIAL-HANDBOOK r25, CANON-DECISIONS r25, SOURCE-ISSUES r19, SOURCE-MANIFEST r26, EDITORIAL-PROCEDURES r3, CONTINUITY-STANDARD r2, GLOBAL-INDEX r26 y CONTINUITY-INDEX r23. NARRATIVE-CORPUS r2 sólo registra disponibilidad de versiones, sin incorporar texto. Los espejos de criaturas y técnicas sincronizados con los cuerpos especializados r20, sin autoridad paralela. Las revisiones anteriores conservan valor histórico. No se han instalado automáticamente los archivos del Proyecto.
+
+## Actualización 23/12/2026 — DEC-046 a DEC-050
+
+GLOBAL-INDEX r27; EDITORIAL-HANDBOOK r26; SOURCE-ISSUES r20; CANON-DECISIONS r26; SOURCE-MANIFEST r27; WORLD-CORPUS r17; CANON-WORLD r16; CANON-SOLMER r5; CHARACTER-CORPUS r22; CANON-NOVELS r22; CREATURE-CORPUS r21; CANON-CREATURES r21; SYSTEM-CORPUS r21; CANON-MECHANICS r17; CANON-TECHNIQUES r21; CANON-MANIFESTATIONS r7; CONTINUITY-INDEX r24; NARRATIVE-CORPUS r2; EDITORIAL-PROCEDURES r3; CONTINUITY-STANDARD r2. Se sincronizan los espejos r21; se conserva NARRATIVE-CORPUS r2. ISS-028/029 registran las incompatibilidades de mediciones y Elvia. Los combates se resuelven en sus capítulos; no se exige log en el canon.
+
+## Actualización DEC-051–052
+
+GLOBAL-INDEX r28; EDITORIAL-HANDBOOK r27; SOURCE-ISSUES r21; CANON-DECISIONS r27; SOURCE-MANIFEST r28; CHARACTER-CORPUS/CANON-NOVELS r23; CONTINUITY-INDEX r25. Restantes fuentes y espejos sin cambios respecto a v1.4. ISS-028 y 029 resueltas en el diseño; no se cambia cobertura narrativa.
+
+## Actualización DEC-053
+
+GLOBAL-INDEX r29; EDITORIAL-HANDBOOK r28; SOURCE-ISSUES r22; CANON-DECISIONS r28; SOURCE-MANIFEST r29; CHARACTER-CORPUS/CANON-NOVELS r24; CREATURE-CORPUS/CANON-CREATURES r22; SYSTEM-CORPUS r22; CANON-MECHANICS r18; CANON-TECHNIQUES r22; CONTINUITY-INDEX r26. Espejos sincronizados r22. Sin cambio en mundo, Solmer, Manifestaciones, estilo o manuscritos. ISS-030 delimita reconciliación histórica.
+
+## Actualización DEC-054
+
+GLOBAL-INDEX r30; EDITORIAL-HANDBOOK r29; CANON-DECISIONS r29; SOURCE-MANIFEST r30; CHARACTER-CORPUS/CANON-NOVELS r25; CONTINUITY-INDEX r27. Se mantienen SOURCE-ISSUES r22 y las restantes fuentes y espejos de v1.6. Equipo de cierre de Adriano y mediciones correspondientes actualizados; no se modifica cobertura narrativa.
+
+## Actualización DEC-055–058
+
+GLOBAL-INDEX r31; EDITORIAL-HANDBOOK r30; SOURCE-ISSUES r23; CANON-DECISIONS r30; SOURCE-MANIFEST r31; CHARACTER-CORPUS/CANON-NOVELS r26; CREATURE-CORPUS/CANON-CREATURES r23; SYSTEM-CORPUS r23; CANON-MECHANICS r19; CANON-TECHNIQUES r23; CONTINUITY-INDEX r28. Espejos sincronizados r23. CANON-MANIFESTATIONS r7, CANON-WORLD r16, CANON-SOLMER r5, STYLE-GUIDE y NARRATIVE-CORPUS sin cambios. Delta v2.1 posterior a DEC-054, sin reinstalar anteriores. Revisiones de trabajo de las Preparaciones no acreditan texto narrado.
+
+## Actualización DEC-059
+
+GLOBAL-INDEX r32; EDITORIAL-HANDBOOK r31; SOURCE-ISSUES r24; CANON-DECISIONS r31; SOURCE-MANIFEST r32; CHARACTER-CORPUS/CANON-NOVELS r27; CREATURE-CORPUS/CANON-CREATURES r24; SYSTEM-CORPUS/CANON-TECHNIQUES r24; CANON-MECHANICS r19 y CANON-MANIFESTATIONS r7 intactos; CONTINUITY-INDEX r29. Espejos sincronizados r24. Mundo, Solmer, estilo y manuscritos sin cambios.
+
+## Actualización DEC-060
+
+GLOBAL-INDEX r33; EDITORIAL-HANDBOOK r32; SOURCE-ISSUES r24; CANON-DECISIONS r32; SOURCE-MANIFEST r33; CHARACTER-CORPUS/CANON-NOVELS r28; CREATURE-CORPUS/CANON-CREATURES r25; SYSTEM-CORPUS/CANON-TECHNIQUES r24; CANON-MECHANICS r19; CANON-MANIFESTATIONS r7; CONTINUITY-INDEX r30. Espejo de criaturas r25, espejo de técnicas r24. Mundo, Solmer, estilo y manuscritos sin cambios.
+
+## Normalización de formato v2.3.1 (25/12/2026)
+
+GLOBAL-INDEX r34; EDITORIAL-HANDBOOK r33; SOURCE-ISSUES r25; SOURCE-MANIFEST r34; CREATURE-CORPUS/CANON-CREATURES r26; SYSTEM-CORPUS/CANON-TECHNIQUES r25. Espejos sincronizados. DEC-060 y restantes fuentes intactas.
+
 FIN_BLOQUE: SOURCE-MANIFEST
 
 INICIO_BLOQUE: CONTINUITY-STANDARD
@@ -2816,7 +3221,7 @@ INICIO_BLOQUE: CONTINUITY-STANDARD
 # Estándar de continuidad de manuscritos
 
 SOURCE_ID: CONTINUITY-STANDARD
-REVISION: 1
+REVISION: 2
 TIPO: protocolo editorial; no contiene hechos narrativos
 UBICACION_OPERATIVA: bloque CONTINUITY-STANDARD de EDITORIAL-HANDBOOK
 
@@ -2986,6 +3391,10 @@ Si una revisión cambia únicamente ortografía y las anclas siguen siendo váli
 Toda indexación termina con revisión utilizada, capítulos leídos, escenas localizadas, lagunas, conflictos y pendientes. Una revisión global sólo se declara completa después de cubrir el manuscrito solicitado y realizar la síntesis transversal. Si hay límites de contexto, divide el trabajo en tramos contiguos, guarda cobertura y una lista explícita de dependencias pendientes y continúa desde ahí.
 
 Antes de dar por válida una entrada, comprueba que existe su referencia, coincide la revisión, las anclas son literales, la evidencia no ha sido promovida, los cambios tienen un corte temporal y las vistas conducen al registro correcto. No es una certificación automática de todo el canon: es un control de trazabilidad y coherencia de esa indexación.
+
+## Control de adquisición y difusión — DEC-033
+
+Distinguir disponibilidad pública, difusión cultural, conocimientos profesionales, experiencia personal, conocimiento reservado y verdad de autor. La pertenencia a una cultura, oficio, especie, rango, familia o institución no acredita por sí sola el conocimiento individual; conocer una leyenda no equivale a creerla o saber su origen real. Registrar la vía de adquisición y el corte.
 
 FIN_BLOQUE: CONTINUITY-STANDARD
 

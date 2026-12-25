@@ -1,957 +1,1013 @@
 # Criaturas de Somundar
 
 SOURCE_ID: CREATURE-CORPUS
-REVISION: 17
-FECHA_ACTUALIZACION: 2026-12-16
+REVISION: 26
+FECHA_ACTUALIZACION: 2026-12-25
 TIPO: contenedor de fuentes completas con revisiones aceptadas del autor
 FUENTES: CANON-CREATURES
 
-Referencia completa de especie. Para un individuo comprobar forma y aprendizaje al momento narrativo. El directorio de las 182 fichas sólo localiza: abrir la descripción y tablas relevantes. Las fórmulas abreviadas no sustituyen CANON-MECHANICS. Ver SOURCE-ISSUES ISS-005 e ISS-010.
+Referencia completa de especie. Para un individuo comprobar forma y aprendizaje al momento narrativo. El directorio de las 188 fichas sólo localiza: abrir la descripción y tablas relevantes. Las fórmulas abreviadas no sustituyen CANON-MECHANICS. Ver SOURCE-ISSUES ISS-005 e ISS-010.
 
 Los bloques entre INICIO_FUENTE y FIN_FUENTE contienen las fuentes completas. La importación r1 identifica su procedencia; REVISION_ACTIVA r17 incorpora los cambios explícitos registrados en CANON-DECISIONS. La metadata y la navegación permanecen fuera del cuerpo de cada fuente. El contenido ajeno a esos cambios se conserva; la autoridad pertenece a cada especialista y a sus secciones.
+
+Actualización DEC-030 (21/12/2026): CANON-CREATURES r18. Las referencias de actualizaciones anteriores corresponden a su estado histórico.
+
+Actualización DEC-031 (21/12/2026): CANON-CREATURES r19. Los registros previos conservan su valor histórico.
 
 ## Fuente CANON-CREATURES
 
 SOURCE_ID: CANON-CREATURES
 REVISION_IMPORTACION: r1
-REVISION_ACTIVA: r17
-CAMBIOS_APLICADOS: DEC-001, DEC-003, DEC-005, DEC-010, DEC-013, DEC-014, DEC-015, DEC-016, DEC-017, DEC-018, DEC-019, DEC-020, DEC-021, DEC-022, DEC-023, DEC-024, DEC-025, DEC-026, DEC-027
+REVISION_ACTIVA: r26
+CAMBIOS_APLICADOS: DEC-001, DEC-003, DEC-005, DEC-010, DEC-013, DEC-014, DEC-015, DEC-016, DEC-017, DEC-018, DEC-019, DEC-020, DEC-021, DEC-022, DEC-023, DEC-024, DEC-025, DEC-026, DEC-027, DEC-030, DEC-031; DEC-046–050 según alcance
 NOMBRE_FISICO_OBSERVADO: ficha_completa_de_criaturas(6).md
 TIPO: Fuente normativa especializada
 AUTORIDAD: Especies, anatomía, formas, desarrollo y aprendizaje; no estado individual narrado
-ALCANCE: 182 fichas de especie y criterios generales
+ALCANCE: 188 fichas de especie y criterios generales
 RELACION_DE_VERSION: Ficha 164 Chronoboros añadida íntegra desde ficha_completa_de_criaturas.md; referencia reservada de Gremorak derivada de personajes.md y Somundar.md. Fichas 1–163 y numeración conservadas. Actualización 14/12/2026 (DEC-015): fichas 123–125 Gelarín, Gelarion y Gelápagos; tipo derivado Hielo y despertar especial. DEC-016: Inmunidad de Hielo a Saturado y rareza de Corazón Glacial. DEC-017: nuevas fichas 98–100 Kairil, Kairomar y Kairathor; renumeración de las antiguas 98–164 a 101–167; vuelo de Pelnir y Zularem; precisión de la facultad de Gremorak. Actualización DEC-018: nuevas criaturas, contrapartes y dependencias según nuevas_criaturas.md; propuestas pendientes en ISS-016. DEC-019: renumeración y localizadores actualizados; sin cambios de parámetros. DEC-020: integración de Capacidades del Vínculo (revisión 18). DEC-021: cuatro espacios humanos, ausencia de tipo en las formas menores y referencia de Amplitud según dominio. DEC-022: progresión lineal, perfiles explícitos y repertorio de Amra. DEC-023: tres especializaciones completas obligatorias, cuatro perfiles confirmados y ocho pendientes (ISS-018). DEC-024: cierre de ISS-018; 18 perfiles NV70 definitivos. DEC-025: revisión de los poderes menores de Bramentor y Litófis. DEC-026: Magia elemental básica por tipo; Bramentor, Fulguilla y Mairahda. DEC-027: magia básica de Planta definitiva y clasificación curativa confirmada.
 NOMBRE_ACTUALIZACION_OBSERVADO: nuevas_criaturas.md
 
+CAMBIO_R18: DEC-030; integración de decisiones aprobadas de Poderes de dominio y trascendencia, r22 (21/12/2026). Los antecedentes históricos conservan su revisión original.
+
+CAMBIO_R19: DEC-031; actualización de las capacidades de Valdrakar y sus referencias (21/12/2026).
+
+CAMBIO_R20: DEC-033, DEC-037, DEC-038 y DEC-045: cosmología, anatomía, aprendizaje y Aliento de fuego.
+
+CAMBIO_R21: DEC-046–050 según alcance, localizadores regenerados.
+
+CAMBIO_R22: DEC-053, rebalanceo elemental y referencias de Preparación según alcance.
+
+CAMBIO_R23: DEC-055–058 según alcance, delta v2.1. Localizadores regenerados.
+
+CAMBIO_R24: DEC-059, excepciones T3 por anatomía, Choque acorazado y aprendizaje en 11 fichas. Localizadores regenerados.
+
+CAMBIO_R25: DEC-060, reajuste aprobado de estadísticas base NV50 en 51 fichas. Sin cambio de aprendizaje ni clasificación mecánica. Localizadores conservados.
+
 ### Navegación local de CANON-CREATURES
 
-Índice de encabezados del cuerpo íntegro en **revisión activa r17**. Línea 1 = primera línea de contenido del cuerpo tras INICIO_FUENTE (sin las líneas en blanco iniciales). No son líneas del contenedor. Los encabezados sólo localizan; consultar el pasaje original.
+Índice de encabezados del cuerpo íntegro en **revisión activa r26**. Línea 1 = primera línea de contenido del cuerpo tras INICIO_FUENTE (sin las líneas en blanco iniciales). No son líneas del contenedor. Los encabezados sólo localizan; consultar el pasaje original.
 
-| Línea de la fuente r17 | Ruta / encabezado literal |
+| Línea de la fuente r26 | Ruta / encabezado literal |
 |---:|---|
 | 1 | Guía completa de criaturas de Somundar |
 | 17 | Guía completa de criaturas de Somundar > Formas, transfiguración y vida en libertad |
 | 25 | Guía completa de criaturas de Somundar > Objetos integrados y relación metafísica |
-| 31 | Guía completa de criaturas de Somundar > Tipos, problemas de estado e inmunidades |
-| 62 | Guía completa de criaturas de Somundar > Criterio de descripción morfológica |
-| 68 | Guía completa de criaturas de Somundar > Estadísticas y Nivel de Vínculo |
-| 94 | Guía completa de criaturas de Somundar > Daño y Vitalidad |
-| 106 | Guía completa de criaturas de Somundar > Criterios de distribución de técnicas |
-| 130 | Guía completa de criaturas de Somundar > Contrapartes naturales y condición preprimordial (DEC-018) |
-| 149 | Guía completa de criaturas de Somundar > Orden del bestiario |
-| 163 | Guía completa de criaturas de Somundar > Capacidades del Vínculo |
-| 169 | Guía completa de criaturas de Somundar > 1. Brasal |
-| 187 | Guía completa de criaturas de Somundar > 1. Brasal > Capacidades del Vínculo |
-| 191 | Guía completa de criaturas de Somundar > 1. Brasal > Técnicas |
-| 193 | Guía completa de criaturas de Somundar > 1. Brasal > Técnicas > Aprende por nivel |
-| 211 | Guía completa de criaturas de Somundar > 1. Brasal > Técnicas > Aprende por entrenamiento |
-| 217 | Guía completa de criaturas de Somundar > 2. Dracendra |
-| 237 | Guía completa de criaturas de Somundar > 2. Dracendra > Capacidades del Vínculo |
-| 241 | Guía completa de criaturas de Somundar > 2. Dracendra > Técnicas |
-| 243 | Guía completa de criaturas de Somundar > 2. Dracendra > Técnicas > Aprende por nivel |
-| 266 | Guía completa de criaturas de Somundar > 2. Dracendra > Técnicas > Aprende por entrenamiento |
-| 276 | Guía completa de criaturas de Somundar > 3. Valdrakar |
-| 300 | Guía completa de criaturas de Somundar > 3. Valdrakar > Capacidades del Vínculo |
-| 316 | Guía completa de criaturas de Somundar > 3. Valdrakar > Técnicas |
-| 318 | Guía completa de criaturas de Somundar > 3. Valdrakar > Técnicas > Aprende por nivel |
-| 355 | Guía completa de criaturas de Somundar > 3. Valdrakar > Técnicas > Aprende por entrenamiento |
-| 380 | Guía completa de criaturas de Somundar > 4. Neril |
-| 398 | Guía completa de criaturas de Somundar > 4. Neril > Capacidades del Vínculo |
-| 402 | Guía completa de criaturas de Somundar > 4. Neril > Técnicas |
-| 404 | Guía completa de criaturas de Somundar > 4. Neril > Técnicas > Aprende por nivel |
-| 419 | Guía completa de criaturas de Somundar > 4. Neril > Técnicas > Aprende por entrenamiento |
-| 431 | Guía completa de criaturas de Somundar > 5. Talassar |
-| 449 | Guía completa de criaturas de Somundar > 5. Talassar > Capacidades del Vínculo |
-| 453 | Guía completa de criaturas de Somundar > 5. Talassar > Técnicas |
-| 455 | Guía completa de criaturas de Somundar > 5. Talassar > Técnicas > Aprende por nivel |
-| 474 | Guía completa de criaturas de Somundar > 5. Talassar > Técnicas > Aprende por entrenamiento |
-| 487 | Guía completa de criaturas de Somundar > 6. Maraviel |
-| 507 | Guía completa de criaturas de Somundar > 6. Maraviel > Capacidades del Vínculo |
-| 523 | Guía completa de criaturas de Somundar > 6. Maraviel > Técnicas |
-| 525 | Guía completa de criaturas de Somundar > 6. Maraviel > Técnicas > Aprende por nivel |
-| 551 | Guía completa de criaturas de Somundar > 6. Maraviel > Técnicas > Aprende por entrenamiento |
-| 577 | Guía completa de criaturas de Somundar > 7. Velarc |
-| 595 | Guía completa de criaturas de Somundar > 7. Velarc > Capacidades del Vínculo |
-| 599 | Guía completa de criaturas de Somundar > 7. Velarc > Técnicas |
-| 601 | Guía completa de criaturas de Somundar > 7. Velarc > Técnicas > Aprende por nivel |
-| 617 | Guía completa de criaturas de Somundar > 7. Velarc > Técnicas > Aprende por entrenamiento |
-| 628 | Guía completa de criaturas de Somundar > 8. Varemar |
-| 646 | Guía completa de criaturas de Somundar > 8. Varemar > Capacidades del Vínculo |
-| 650 | Guía completa de criaturas de Somundar > 8. Varemar > Técnicas |
-| 652 | Guía completa de criaturas de Somundar > 8. Varemar > Técnicas > Aprende por nivel |
-| 670 | Guía completa de criaturas de Somundar > 8. Varemar > Técnicas > Aprende por entrenamiento |
-| 685 | Guía completa de criaturas de Somundar > 9. Vercosalvi |
-| 705 | Guía completa de criaturas de Somundar > 9. Vercosalvi > Capacidades del Vínculo |
-| 721 | Guía completa de criaturas de Somundar > 9. Vercosalvi > Técnicas |
-| 723 | Guía completa de criaturas de Somundar > 9. Vercosalvi > Técnicas > Aprende por nivel |
-| 749 | Guía completa de criaturas de Somundar > 9. Vercosalvi > Técnicas > Aprende por entrenamiento |
-| 781 | Guía completa de criaturas de Somundar > 10. Gorim |
-| 799 | Guía completa de criaturas de Somundar > 10. Gorim > Capacidades del Vínculo |
-| 803 | Guía completa de criaturas de Somundar > 10. Gorim > Técnicas |
-| 805 | Guía completa de criaturas de Somundar > 10. Gorim > Técnicas > Aprende por nivel |
-| 818 | Guía completa de criaturas de Somundar > 10. Gorim > Técnicas > Aprende por entrenamiento |
-| 830 | Guía completa de criaturas de Somundar > 11. Targor |
-| 850 | Guía completa de criaturas de Somundar > 11. Targor > Capacidades del Vínculo |
-| 854 | Guía completa de criaturas de Somundar > 11. Targor > Técnicas |
-| 856 | Guía completa de criaturas de Somundar > 11. Targor > Técnicas > Aprende por nivel |
-| 876 | Guía completa de criaturas de Somundar > 11. Targor > Técnicas > Aprende por entrenamiento |
-| 891 | Guía completa de criaturas de Somundar > 12. Numegor |
-| 911 | Guía completa de criaturas de Somundar > 12. Numegor > Capacidades del Vínculo |
-| 927 | Guía completa de criaturas de Somundar > 12. Numegor > Técnicas |
-| 929 | Guía completa de criaturas de Somundar > 12. Numegor > Técnicas > Aprende por nivel |
-| 957 | Guía completa de criaturas de Somundar > 12. Numegor > Técnicas > Aprende por entrenamiento |
-| 987 | Guía completa de criaturas de Somundar > 13. Nimburu |
-| 1005 | Guía completa de criaturas de Somundar > 13. Nimburu > Capacidades del Vínculo |
-| 1009 | Guía completa de criaturas de Somundar > 13. Nimburu > Técnicas |
-| 1011 | Guía completa de criaturas de Somundar > 13. Nimburu > Técnicas > Aprende por nivel |
-| 1026 | Guía completa de criaturas de Somundar > 13. Nimburu > Técnicas > Aprende por entrenamiento |
-| 1035 | Guía completa de criaturas de Somundar > 14. Nimbaro |
-| 1053 | Guía completa de criaturas de Somundar > 14. Nimbaro > Capacidades del Vínculo |
-| 1057 | Guía completa de criaturas de Somundar > 14. Nimbaro > Técnicas |
-| 1059 | Guía completa de criaturas de Somundar > 14. Nimbaro > Técnicas > Aprende por nivel |
-| 1078 | Guía completa de criaturas de Somundar > 14. Nimbaro > Técnicas > Aprende por entrenamiento |
-| 1093 | Guía completa de criaturas de Somundar > 15. Nimburai |
-| 1113 | Guía completa de criaturas de Somundar > 15. Nimburai > Capacidades del Vínculo |
-| 1129 | Guía completa de criaturas de Somundar > 15. Nimburai > Técnicas |
-| 1131 | Guía completa de criaturas de Somundar > 15. Nimburai > Técnicas > Aprende por nivel |
-| 1157 | Guía completa de criaturas de Somundar > 15. Nimburai > Técnicas > Aprende por entrenamiento |
-| 1185 | Guía completa de criaturas de Somundar > 16. Zairu |
-| 1203 | Guía completa de criaturas de Somundar > 16. Zairu > Capacidades del Vínculo |
-| 1207 | Guía completa de criaturas de Somundar > 16. Zairu > Técnicas |
-| 1209 | Guía completa de criaturas de Somundar > 16. Zairu > Técnicas > Aprende por nivel |
-| 1224 | Guía completa de criaturas de Somundar > 16. Zairu > Técnicas > Aprende por entrenamiento |
-| 1232 | Guía completa de criaturas de Somundar > 17. Keraul |
-| 1250 | Guía completa de criaturas de Somundar > 17. Keraul > Capacidades del Vínculo |
-| 1254 | Guía completa de criaturas de Somundar > 17. Keraul > Técnicas |
-| 1256 | Guía completa de criaturas de Somundar > 17. Keraul > Técnicas > Aprende por nivel |
-| 1275 | Guía completa de criaturas de Somundar > 17. Keraul > Técnicas > Aprende por entrenamiento |
-| 1291 | Guía completa de criaturas de Somundar > 18. Nerakous |
-| 1311 | Guía completa de criaturas de Somundar > 18. Nerakous > Capacidades del Vínculo |
-| 1327 | Guía completa de criaturas de Somundar > 18. Nerakous > Técnicas |
-| 1329 | Guía completa de criaturas de Somundar > 18. Nerakous > Técnicas > Aprende por nivel |
-| 1356 | Guía completa de criaturas de Somundar > 18. Nerakous > Técnicas > Aprende por entrenamiento |
-| 1380 | Guía completa de criaturas de Somundar > 19. Nulem |
-| 1398 | Guía completa de criaturas de Somundar > 19. Nulem > Capacidades del Vínculo |
-| 1402 | Guía completa de criaturas de Somundar > 19. Nulem > Técnicas |
-| 1404 | Guía completa de criaturas de Somundar > 19. Nulem > Técnicas > Aprende por nivel |
-| 1419 | Guía completa de criaturas de Somundar > 19. Nulem > Técnicas > Aprende por entrenamiento |
-| 1432 | Guía completa de criaturas de Somundar > 20. Aureon |
-| 1450 | Guía completa de criaturas de Somundar > 20. Aureon > Capacidades del Vínculo |
-| 1454 | Guía completa de criaturas de Somundar > 20. Aureon > Técnicas |
-| 1456 | Guía completa de criaturas de Somundar > 20. Aureon > Técnicas > Aprende por nivel |
-| 1480 | Guía completa de criaturas de Somundar > 20. Aureon > Técnicas > Aprende por entrenamiento |
-| 1493 | Guía completa de criaturas de Somundar > 21. Archelia |
-| 1513 | Guía completa de criaturas de Somundar > 21. Archelia > Capacidades del Vínculo |
-| 1529 | Guía completa de criaturas de Somundar > 21. Archelia > Técnicas |
-| 1531 | Guía completa de criaturas de Somundar > 21. Archelia > Técnicas > Aprende por nivel |
-| 1564 | Guía completa de criaturas de Somundar > 21. Archelia > Técnicas > Aprende por entrenamiento |
-| 1595 | Guía completa de criaturas de Somundar > 22. Umbrín |
-| 1613 | Guía completa de criaturas de Somundar > 22. Umbrín > Capacidades del Vínculo |
-| 1617 | Guía completa de criaturas de Somundar > 22. Umbrín > Técnicas |
-| 1619 | Guía completa de criaturas de Somundar > 22. Umbrín > Técnicas > Aprende por nivel |
-| 1633 | Guía completa de criaturas de Somundar > 22. Umbrín > Técnicas > Aprende por entrenamiento |
-| 1644 | Guía completa de criaturas de Somundar > 23. Noctargo |
-| 1662 | Guía completa de criaturas de Somundar > 23. Noctargo > Capacidades del Vínculo |
-| 1666 | Guía completa de criaturas de Somundar > 23. Noctargo > Técnicas |
-| 1668 | Guía completa de criaturas de Somundar > 23. Noctargo > Técnicas > Aprende por nivel |
-| 1688 | Guía completa de criaturas de Somundar > 23. Noctargo > Técnicas > Aprende por entrenamiento |
-| 1704 | Guía completa de criaturas de Somundar > 24. Umbrafen |
-| 1724 | Guía completa de criaturas de Somundar > 24. Umbrafen > Capacidades del Vínculo |
-| 1740 | Guía completa de criaturas de Somundar > 24. Umbrafen > Técnicas |
-| 1742 | Guía completa de criaturas de Somundar > 24. Umbrafen > Técnicas > Aprende por nivel |
-| 1774 | Guía completa de criaturas de Somundar > 24. Umbrafen > Técnicas > Aprende por entrenamiento |
-| 1794 | Guía completa de criaturas de Somundar > 25. Broncian |
-| 1812 | Guía completa de criaturas de Somundar > 25. Broncian > Capacidades del Vínculo |
-| 1816 | Guía completa de criaturas de Somundar > 25. Broncian > Técnicas |
-| 1818 | Guía completa de criaturas de Somundar > 25. Broncian > Técnicas > Aprende por nivel |
-| 1831 | Guía completa de criaturas de Somundar > 25. Broncian > Técnicas > Aprende por entrenamiento |
-| 1841 | Guía completa de criaturas de Somundar > 26. Vetamur |
-| 1860 | Guía completa de criaturas de Somundar > 26. Vetamur > Capacidades del Vínculo |
-| 1868 | Guía completa de criaturas de Somundar > 26. Vetamur > Técnicas |
-| 1870 | Guía completa de criaturas de Somundar > 26. Vetamur > Técnicas > Aprende por nivel |
-| 1893 | Guía completa de criaturas de Somundar > 26. Vetamur > Técnicas > Aprende por entrenamiento |
-| 1911 | Guía completa de criaturas de Somundar > 27. Bráscajo |
-| 1929 | Guía completa de criaturas de Somundar > 27. Bráscajo > Capacidades del Vínculo |
-| 1933 | Guía completa de criaturas de Somundar > 27. Bráscajo > Técnicas |
-| 1935 | Guía completa de criaturas de Somundar > 27. Bráscajo > Técnicas > Aprende por nivel |
-| 1945 | Guía completa de criaturas de Somundar > 27. Bráscajo > Técnicas > Aprende por entrenamiento |
-| 1953 | Guía completa de criaturas de Somundar > 28. Cervolasto |
-| 1970 | Guía completa de criaturas de Somundar > 28. Cervolasto > Capacidades del Vínculo |
-| 1980 | Guía completa de criaturas de Somundar > 28. Cervolasto > Técnicas |
-| 1982 | Guía completa de criaturas de Somundar > 28. Cervolasto > Técnicas > Aprende por nivel |
-| 2001 | Guía completa de criaturas de Somundar > 28. Cervolasto > Técnicas > Aprende por entrenamiento |
-| 2020 | Guía completa de criaturas de Somundar > 29. Cauzarzas |
-| 2038 | Guía completa de criaturas de Somundar > 29. Cauzarzas > Capacidades del Vínculo |
-| 2042 | Guía completa de criaturas de Somundar > 29. Cauzarzas > Técnicas |
-| 2044 | Guía completa de criaturas de Somundar > 29. Cauzarzas > Técnicas > Aprende por nivel |
-| 2058 | Guía completa de criaturas de Somundar > 29. Cauzarzas > Técnicas > Aprende por entrenamiento |
-| 2065 | Guía completa de criaturas de Somundar > 30. Zarpiroza |
-| 2082 | Guía completa de criaturas de Somundar > 30. Zarpiroza > Capacidades del Vínculo |
-| 2090 | Guía completa de criaturas de Somundar > 30. Zarpiroza > Técnicas |
-| 2092 | Guía completa de criaturas de Somundar > 30. Zarpiroza > Técnicas > Aprende por nivel |
-| 2113 | Guía completa de criaturas de Somundar > 30. Zarpiroza > Técnicas > Aprende por entrenamiento |
-| 2127 | Guía completa de criaturas de Somundar > 31. Florain |
-| 2145 | Guía completa de criaturas de Somundar > 31. Florain > Capacidades del Vínculo |
-| 2149 | Guía completa de criaturas de Somundar > 31. Florain > Técnicas |
-| 2151 | Guía completa de criaturas de Somundar > 31. Florain > Técnicas > Aprende por nivel |
-| 2166 | Guía completa de criaturas de Somundar > 31. Florain > Técnicas > Aprende por entrenamiento |
-| 2176 | Guía completa de criaturas de Somundar > 32. Solandra |
-| 2193 | Guía completa de criaturas de Somundar > 32. Solandra > Capacidades del Vínculo |
-| 2203 | Guía completa de criaturas de Somundar > 32. Solandra > Técnicas |
-| 2205 | Guía completa de criaturas de Somundar > 32. Solandra > Técnicas > Aprende por nivel |
-| 2232 | Guía completa de criaturas de Somundar > 32. Solandra > Técnicas > Aprende por entrenamiento |
-| 2255 | Guía completa de criaturas de Somundar > 33. Ascuil |
-| 2273 | Guía completa de criaturas de Somundar > 33. Ascuil > Capacidades del Vínculo |
-| 2277 | Guía completa de criaturas de Somundar > 33. Ascuil > Técnicas |
-| 2279 | Guía completa de criaturas de Somundar > 33. Ascuil > Técnicas > Aprende por nivel |
-| 2292 | Guía completa de criaturas de Somundar > 33. Ascuil > Técnicas > Aprende por entrenamiento |
-| 2302 | Guía completa de criaturas de Somundar > 34. Aurascuil |
-| 2319 | Guía completa de criaturas de Somundar > 34. Aurascuil > Capacidades del Vínculo |
-| 2329 | Guía completa de criaturas de Somundar > 34. Aurascuil > Técnicas |
-| 2331 | Guía completa de criaturas de Somundar > 34. Aurascuil > Técnicas > Aprende por nivel |
-| 2354 | Guía completa de criaturas de Somundar > 34. Aurascuil > Técnicas > Aprende por entrenamiento |
-| 2372 | Guía completa de criaturas de Somundar > 35. Pantarin |
-| 2390 | Guía completa de criaturas de Somundar > 35. Pantarin > Capacidades del Vínculo |
-| 2394 | Guía completa de criaturas de Somundar > 35. Pantarin > Técnicas |
-| 2396 | Guía completa de criaturas de Somundar > 35. Pantarin > Técnicas > Aprende por nivel |
-| 2404 | Guía completa de criaturas de Somundar > 35. Pantarin > Técnicas > Aprende por entrenamiento |
-| 2416 | Guía completa de criaturas de Somundar > 36. Darnalo |
-| 2433 | Guía completa de criaturas de Somundar > 36. Darnalo > Capacidades del Vínculo |
-| 2441 | Guía completa de criaturas de Somundar > 36. Darnalo > Técnicas |
-| 2443 | Guía completa de criaturas de Somundar > 36. Darnalo > Técnicas > Aprende por nivel |
-| 2460 | Guía completa de criaturas de Somundar > 36. Darnalo > Técnicas > Aprende por entrenamiento |
-| 2480 | Guía completa de criaturas de Somundar > 37. Juncel |
-| 2498 | Guía completa de criaturas de Somundar > 37. Juncel > Capacidades del Vínculo |
-| 2502 | Guía completa de criaturas de Somundar > 37. Juncel > Técnicas |
-| 2504 | Guía completa de criaturas de Somundar > 37. Juncel > Técnicas > Aprende por nivel |
-| 2516 | Guía completa de criaturas de Somundar > 37. Juncel > Técnicas > Aprende por entrenamiento |
-| 2529 | Guía completa de criaturas de Somundar > 38. Batrioma |
-| 2546 | Guía completa de criaturas de Somundar > 38. Batrioma > Capacidades del Vínculo |
-| 2554 | Guía completa de criaturas de Somundar > 38. Batrioma > Técnicas |
-| 2556 | Guía completa de criaturas de Somundar > 38. Batrioma > Técnicas > Aprende por nivel |
-| 2579 | Guía completa de criaturas de Somundar > 38. Batrioma > Técnicas > Aprende por entrenamiento |
-| 2597 | Guía completa de criaturas de Somundar > 39. Brumel |
-| 2615 | Guía completa de criaturas de Somundar > 39. Brumel > Capacidades del Vínculo |
-| 2619 | Guía completa de criaturas de Somundar > 39. Brumel > Técnicas |
-| 2621 | Guía completa de criaturas de Somundar > 39. Brumel > Técnicas > Aprende por nivel |
-| 2631 | Guía completa de criaturas de Somundar > 39. Brumel > Técnicas > Aprende por entrenamiento |
-| 2641 | Guía completa de criaturas de Somundar > 40. Belusamunda |
-| 2658 | Guía completa de criaturas de Somundar > 40. Belusamunda > Capacidades del Vínculo |
-| 2668 | Guía completa de criaturas de Somundar > 40. Belusamunda > Técnicas |
-| 2670 | Guía completa de criaturas de Somundar > 40. Belusamunda > Técnicas > Aprende por nivel |
-| 2687 | Guía completa de criaturas de Somundar > 40. Belusamunda > Técnicas > Aprende por entrenamiento |
-| 2708 | Guía completa de criaturas de Somundar > 41. Linganui |
-| 2726 | Guía completa de criaturas de Somundar > 41. Linganui > Capacidades del Vínculo |
-| 2730 | Guía completa de criaturas de Somundar > 41. Linganui > Técnicas |
-| 2732 | Guía completa de criaturas de Somundar > 41. Linganui > Técnicas > Aprende por nivel |
-| 2743 | Guía completa de criaturas de Somundar > 41. Linganui > Técnicas > Aprende por entrenamiento |
-| 2752 | Guía completa de criaturas de Somundar > 42. Fulguilla |
-| 2769 | Guía completa de criaturas de Somundar > 42. Fulguilla > Capacidades del Vínculo |
-| 2779 | Guía completa de criaturas de Somundar > 42. Fulguilla > Técnicas |
-| 2781 | Guía completa de criaturas de Somundar > 42. Fulguilla > Técnicas > Aprende por nivel |
-| 2797 | Guía completa de criaturas de Somundar > 42. Fulguilla > Técnicas > Aprende por entrenamiento |
-| 2811 | Guía completa de criaturas de Somundar > 43. Brotalí |
-| 2829 | Guía completa de criaturas de Somundar > 43. Brotalí > Capacidades del Vínculo |
-| 2833 | Guía completa de criaturas de Somundar > 43. Brotalí > Técnicas |
-| 2835 | Guía completa de criaturas de Somundar > 43. Brotalí > Técnicas > Aprende por nivel |
-| 2844 | Guía completa de criaturas de Somundar > 43. Brotalí > Técnicas > Aprende por entrenamiento |
-| 2852 | Guía completa de criaturas de Somundar > 44. Rizabal |
-| 2869 | Guía completa de criaturas de Somundar > 44. Rizabal > Capacidades del Vínculo |
-| 2879 | Guía completa de criaturas de Somundar > 44. Rizabal > Técnicas |
-| 2881 | Guía completa de criaturas de Somundar > 44. Rizabal > Técnicas > Aprende por nivel |
-| 2899 | Guía completa de criaturas de Somundar > 44. Rizabal > Técnicas > Aprende por entrenamiento |
-| 2919 | Guía completa de criaturas de Somundar > 45. Camalín |
-| 2937 | Guía completa de criaturas de Somundar > 45. Camalín > Capacidades del Vínculo |
-| 2941 | Guía completa de criaturas de Somundar > 45. Camalín > Técnicas |
-| 2943 | Guía completa de criaturas de Somundar > 45. Camalín > Técnicas > Aprende por nivel |
-| 2955 | Guía completa de criaturas de Somundar > 45. Camalín > Técnicas > Aprende por entrenamiento |
-| 2965 | Guía completa de criaturas de Somundar > 46. Camabara |
-| 2982 | Guía completa de criaturas de Somundar > 46. Camabara > Capacidades del Vínculo |
-| 2990 | Guía completa de criaturas de Somundar > 46. Camabara > Técnicas |
-| 2992 | Guía completa de criaturas de Somundar > 46. Camabara > Técnicas > Aprende por nivel |
-| 3012 | Guía completa de criaturas de Somundar > 46. Camabara > Técnicas > Aprende por entrenamiento |
-| 3036 | Guía completa de criaturas de Somundar > 47. Sonderir |
-| 3054 | Guía completa de criaturas de Somundar > 47. Sonderir > Capacidades del Vínculo |
-| 3058 | Guía completa de criaturas de Somundar > 47. Sonderir > Técnicas |
-| 3060 | Guía completa de criaturas de Somundar > 47. Sonderir > Técnicas > Aprende por nivel |
-| 3070 | Guía completa de criaturas de Somundar > 47. Sonderir > Técnicas > Aprende por entrenamiento |
-| 3080 | Guía completa de criaturas de Somundar > 48. Nerponterre |
-| 3097 | Guía completa de criaturas de Somundar > 48. Nerponterre > Capacidades del Vínculo |
-| 3111 | Guía completa de criaturas de Somundar > 48. Nerponterre > Técnicas |
-| 3113 | Guía completa de criaturas de Somundar > 48. Nerponterre > Técnicas > Aprende por nivel |
-| 3129 | Guía completa de criaturas de Somundar > 48. Nerponterre > Técnicas > Aprende por entrenamiento |
-| 3154 | Guía completa de criaturas de Somundar > 49. Rolfel |
-| 3172 | Guía completa de criaturas de Somundar > 49. Rolfel > Capacidades del Vínculo |
-| 3176 | Guía completa de criaturas de Somundar > 49. Rolfel > Técnicas |
-| 3178 | Guía completa de criaturas de Somundar > 49. Rolfel > Técnicas > Aprende por nivel |
-| 3192 | Guía completa de criaturas de Somundar > 49. Rolfel > Técnicas > Aprende por entrenamiento |
-| 3203 | Guía completa de criaturas de Somundar > 50. Flarosol |
-| 3220 | Guía completa de criaturas de Somundar > 50. Flarosol > Capacidades del Vínculo |
-| 3236 | Guía completa de criaturas de Somundar > 50. Flarosol > Técnicas |
-| 3238 | Guía completa de criaturas de Somundar > 50. Flarosol > Técnicas > Aprende por nivel |
-| 3261 | Guía completa de criaturas de Somundar > 50. Flarosol > Técnicas > Aprende por entrenamiento |
-| 3283 | Guía completa de criaturas de Somundar > 51. Estapel |
-| 3304 | Guía completa de criaturas de Somundar > 51. Estapel > Capacidades del Vínculo |
-| 3308 | Guía completa de criaturas de Somundar > 51. Estapel > Técnicas |
-| 3310 | Guía completa de criaturas de Somundar > 51. Estapel > Técnicas > Aprende por nivel |
-| 3327 | Guía completa de criaturas de Somundar > 51. Estapel > Técnicas > Aprende por entrenamiento |
-| 3338 | Guía completa de criaturas de Somundar > 52. Raflegor |
-| 3358 | Guía completa de criaturas de Somundar > 52. Raflegor > Capacidades del Vínculo |
-| 3370 | Guía completa de criaturas de Somundar > 52. Raflegor > Técnicas |
-| 3372 | Guía completa de criaturas de Somundar > 52. Raflegor > Técnicas > Aprende por nivel |
-| 3399 | Guía completa de criaturas de Somundar > 52. Raflegor > Técnicas > Aprende por entrenamiento |
-| 3419 | Guía completa de criaturas de Somundar > 53. Zeropid |
-| 3437 | Guía completa de criaturas de Somundar > 53. Zeropid > Capacidades del Vínculo |
-| 3441 | Guía completa de criaturas de Somundar > 53. Zeropid > Técnicas |
-| 3443 | Guía completa de criaturas de Somundar > 53. Zeropid > Técnicas > Aprende por nivel |
-| 3456 | Guía completa de criaturas de Somundar > 53. Zeropid > Técnicas > Aprende por entrenamiento |
-| 3463 | Guía completa de criaturas de Somundar > 54. Musgarma |
-| 3480 | Guía completa de criaturas de Somundar > 54. Musgarma > Capacidades del Vínculo |
-| 3490 | Guía completa de criaturas de Somundar > 54. Musgarma > Técnicas |
-| 3492 | Guía completa de criaturas de Somundar > 54. Musgarma > Técnicas > Aprende por nivel |
-| 3514 | Guía completa de criaturas de Somundar > 54. Musgarma > Técnicas > Aprende por entrenamiento |
-| 3530 | Guía completa de criaturas de Somundar > 55. Nipto |
-| 3548 | Guía completa de criaturas de Somundar > 55. Nipto > Capacidades del Vínculo |
-| 3552 | Guía completa de criaturas de Somundar > 55. Nipto > Técnicas |
-| 3554 | Guía completa de criaturas de Somundar > 55. Nipto > Técnicas > Aprende por nivel |
-| 3567 | Guía completa de criaturas de Somundar > 55. Nipto > Técnicas > Aprende por entrenamiento |
-| 3577 | Guía completa de criaturas de Somundar > 56. Palmatagma |
-| 3594 | Guía completa de criaturas de Somundar > 56. Palmatagma > Capacidades del Vínculo |
-| 3610 | Guía completa de criaturas de Somundar > 56. Palmatagma > Técnicas |
-| 3612 | Guía completa de criaturas de Somundar > 56. Palmatagma > Técnicas > Aprende por nivel |
-| 3634 | Guía completa de criaturas de Somundar > 56. Palmatagma > Técnicas > Aprende por entrenamiento |
-| 3649 | Guía completa de criaturas de Somundar > 57. Ofelito |
-| 3667 | Guía completa de criaturas de Somundar > 57. Ofelito > Capacidades del Vínculo |
-| 3671 | Guía completa de criaturas de Somundar > 57. Ofelito > Técnicas |
-| 3673 | Guía completa de criaturas de Somundar > 57. Ofelito > Técnicas > Aprende por nivel |
-| 3686 | Guía completa de criaturas de Somundar > 57. Ofelito > Técnicas > Aprende por entrenamiento |
-| 3696 | Guía completa de criaturas de Somundar > 58. Litófis |
-| 3713 | Guía completa de criaturas de Somundar > 58. Litófis > Capacidades del Vínculo |
-| 3721 | Guía completa de criaturas de Somundar > 58. Litófis > Técnicas |
-| 3723 | Guía completa de criaturas de Somundar > 58. Litófis > Técnicas > Aprende por nivel |
-| 3744 | Guía completa de criaturas de Somundar > 58. Litófis > Técnicas > Aprende por entrenamiento |
-| 3760 | Guía completa de criaturas de Somundar > 59. Zercual |
-| 3778 | Guía completa de criaturas de Somundar > 59. Zercual > Capacidades del Vínculo |
-| 3782 | Guía completa de criaturas de Somundar > 59. Zercual > Técnicas |
-| 3784 | Guía completa de criaturas de Somundar > 59. Zercual > Técnicas > Aprende por nivel |
-| 3793 | Guía completa de criaturas de Somundar > 59. Zercual > Técnicas > Aprende por entrenamiento |
-| 3803 | Guía completa de criaturas de Somundar > 60. Luminax |
-| 3820 | Guía completa de criaturas de Somundar > 60. Luminax > Capacidades del Vínculo |
-| 3828 | Guía completa de criaturas de Somundar > 60. Luminax > Técnicas |
-| 3830 | Guía completa de criaturas de Somundar > 60. Luminax > Técnicas > Aprende por nivel |
-| 3847 | Guía completa de criaturas de Somundar > 60. Luminax > Técnicas > Aprende por entrenamiento |
-| 3867 | Guía completa de criaturas de Somundar > 61. Álverin |
-| 3885 | Guía completa de criaturas de Somundar > 61. Álverin > Capacidades del Vínculo |
-| 3889 | Guía completa de criaturas de Somundar > 61. Álverin > Técnicas |
-| 3891 | Guía completa de criaturas de Somundar > 61. Álverin > Técnicas > Aprende por nivel |
-| 3900 | Guía completa de criaturas de Somundar > 61. Álverin > Técnicas > Aprende por entrenamiento |
-| 3907 | Guía completa de criaturas de Somundar > 62. Torvalán |
-| 3924 | Guía completa de criaturas de Somundar > 62. Torvalán > Capacidades del Vínculo |
-| 3934 | Guía completa de criaturas de Somundar > 62. Torvalán > Técnicas |
-| 3936 | Guía completa de criaturas de Somundar > 62. Torvalán > Técnicas > Aprende por nivel |
-| 3954 | Guía completa de criaturas de Somundar > 62. Torvalán > Técnicas > Aprende por entrenamiento |
-| 3967 | Guía completa de criaturas de Somundar > 63. Lenipon |
-| 3985 | Guía completa de criaturas de Somundar > 63. Lenipon > Capacidades del Vínculo |
-| 3989 | Guía completa de criaturas de Somundar > 63. Lenipon > Técnicas |
-| 3991 | Guía completa de criaturas de Somundar > 63. Lenipon > Técnicas > Aprende por nivel |
-| 4000 | Guía completa de criaturas de Somundar > 63. Lenipon > Técnicas > Aprende por entrenamiento |
-| 4008 | Guía completa de criaturas de Somundar > 64. Verdálula |
-| 4025 | Guía completa de criaturas de Somundar > 64. Verdálula > Capacidades del Vínculo |
-| 4035 | Guía completa de criaturas de Somundar > 64. Verdálula > Técnicas |
-| 4037 | Guía completa de criaturas de Somundar > 64. Verdálula > Técnicas > Aprende por nivel |
-| 4053 | Guía completa de criaturas de Somundar > 64. Verdálula > Técnicas > Aprende por entrenamiento |
-| 4071 | Guía completa de criaturas de Somundar > 65. Cirrín |
-| 4089 | Guía completa de criaturas de Somundar > 65. Cirrín > Capacidades del Vínculo |
-| 4093 | Guía completa de criaturas de Somundar > 65. Cirrín > Técnicas |
-| 4095 | Guía completa de criaturas de Somundar > 65. Cirrín > Técnicas > Aprende por nivel |
-| 4106 | Guía completa de criaturas de Somundar > 65. Cirrín > Técnicas > Aprende por entrenamiento |
-| 4117 | Guía completa de criaturas de Somundar > 66. Zanolah |
-| 4134 | Guía completa de criaturas de Somundar > 66. Zanolah > Capacidades del Vínculo |
-| 4142 | Guía completa de criaturas de Somundar > 66. Zanolah > Técnicas |
-| 4144 | Guía completa de criaturas de Somundar > 66. Zanolah > Técnicas > Aprende por nivel |
-| 4162 | Guía completa de criaturas de Somundar > 66. Zanolah > Técnicas > Aprende por entrenamiento |
-| 4182 | Guía completa de criaturas de Somundar > 67. Curmin |
-| 4200 | Guía completa de criaturas de Somundar > 67. Curmin > Capacidades del Vínculo |
-| 4204 | Guía completa de criaturas de Somundar > 67. Curmin > Técnicas |
-| 4206 | Guía completa de criaturas de Somundar > 67. Curmin > Técnicas > Aprende por nivel |
-| 4217 | Guía completa de criaturas de Somundar > 67. Curmin > Técnicas > Aprende por entrenamiento |
-| 4228 | Guía completa de criaturas de Somundar > 68. Noctivelo |
-| 4245 | Guía completa de criaturas de Somundar > 68. Noctivelo > Capacidades del Vínculo |
-| 4255 | Guía completa de criaturas de Somundar > 68. Noctivelo > Técnicas |
-| 4257 | Guía completa de criaturas de Somundar > 68. Noctivelo > Técnicas > Aprende por nivel |
-| 4275 | Guía completa de criaturas de Somundar > 68. Noctivelo > Técnicas > Aprende por entrenamiento |
-| 4298 | Guía completa de criaturas de Somundar > 69. Fulmus |
-| 4316 | Guía completa de criaturas de Somundar > 69. Fulmus > Capacidades del Vínculo |
-| 4320 | Guía completa de criaturas de Somundar > 69. Fulmus > Técnicas |
-| 4322 | Guía completa de criaturas de Somundar > 69. Fulmus > Técnicas > Aprende por nivel |
-| 4334 | Guía completa de criaturas de Somundar > 69. Fulmus > Técnicas > Aprende por entrenamiento |
-| 4341 | Guía completa de criaturas de Somundar > 70. Centelox |
-| 4358 | Guía completa de criaturas de Somundar > 70. Centelox > Capacidades del Vínculo |
-| 4368 | Guía completa de criaturas de Somundar > 70. Centelox > Técnicas |
-| 4370 | Guía completa de criaturas de Somundar > 70. Centelox > Técnicas > Aprende por nivel |
-| 4389 | Guía completa de criaturas de Somundar > 70. Centelox > Técnicas > Aprende por entrenamiento |
-| 4402 | Guía completa de criaturas de Somundar > 71. Pardochis |
-| 4420 | Guía completa de criaturas de Somundar > 71. Pardochis > Capacidades del Vínculo |
-| 4424 | Guía completa de criaturas de Somundar > 71. Pardochis > Técnicas |
-| 4426 | Guía completa de criaturas de Somundar > 71. Pardochis > Técnicas > Aprende por nivel |
-| 4437 | Guía completa de criaturas de Somundar > 71. Pardochis > Técnicas > Aprende por entrenamiento |
-| 4444 | Guía completa de criaturas de Somundar > 72. Fulgurom |
-| 4461 | Guía completa de criaturas de Somundar > 72. Fulgurom > Capacidades del Vínculo |
-| 4471 | Guía completa de criaturas de Somundar > 72. Fulgurom > Técnicas |
-| 4473 | Guía completa de criaturas de Somundar > 72. Fulgurom > Técnicas > Aprende por nivel |
-| 4493 | Guía completa de criaturas de Somundar > 72. Fulgurom > Técnicas > Aprende por entrenamiento |
-| 4512 | Guía completa de criaturas de Somundar > 73. Zulpin |
-| 4530 | Guía completa de criaturas de Somundar > 73. Zulpin > Capacidades del Vínculo |
-| 4534 | Guía completa de criaturas de Somundar > 73. Zulpin > Técnicas |
-| 4536 | Guía completa de criaturas de Somundar > 73. Zulpin > Técnicas > Aprende por nivel |
-| 4545 | Guía completa de criaturas de Somundar > 73. Zulpin > Técnicas > Aprende por entrenamiento |
-| 4553 | Guía completa de criaturas de Somundar > 74. Valdoroi |
-| 4570 | Guía completa de criaturas de Somundar > 74. Valdoroi > Capacidades del Vínculo |
-| 4578 | Guía completa de criaturas de Somundar > 74. Valdoroi > Técnicas |
-| 4580 | Guía completa de criaturas de Somundar > 74. Valdoroi > Técnicas > Aprende por nivel |
-| 4597 | Guía completa de criaturas de Somundar > 74. Valdoroi > Técnicas > Aprende por entrenamiento |
-| 4616 | Guía completa de criaturas de Somundar > 75. Noxilo |
-| 4634 | Guía completa de criaturas de Somundar > 75. Noxilo > Capacidades del Vínculo |
-| 4638 | Guía completa de criaturas de Somundar > 75. Noxilo > Técnicas |
-| 4640 | Guía completa de criaturas de Somundar > 75. Noxilo > Técnicas > Aprende por nivel |
-| 4655 | Guía completa de criaturas de Somundar > 75. Noxilo > Técnicas > Aprende por entrenamiento |
-| 4667 | Guía completa de criaturas de Somundar > 76. Bramentor |
-| 4684 | Guía completa de criaturas de Somundar > 76. Bramentor > Capacidades del Vínculo |
-| 4692 | Guía completa de criaturas de Somundar > 76. Bramentor > Técnicas |
-| 4694 | Guía completa de criaturas de Somundar > 76. Bramentor > Técnicas > Aprende por nivel |
-| 4718 | Guía completa de criaturas de Somundar > 76. Bramentor > Técnicas > Aprende por entrenamiento |
-| 4743 | Guía completa de criaturas de Somundar > 77. Lucilo |
-| 4761 | Guía completa de criaturas de Somundar > 77. Lucilo > Capacidades del Vínculo |
-| 4765 | Guía completa de criaturas de Somundar > 77. Lucilo > Técnicas |
-| 4767 | Guía completa de criaturas de Somundar > 77. Lucilo > Técnicas > Aprende por nivel |
-| 4776 | Guía completa de criaturas de Somundar > 77. Lucilo > Técnicas > Aprende por entrenamiento |
-| 4789 | Guía completa de criaturas de Somundar > 78. Heliacris |
-| 4806 | Guía completa de criaturas de Somundar > 78. Heliacris > Capacidades del Vínculo |
-| 4816 | Guía completa de criaturas de Somundar > 78. Heliacris > Técnicas |
-| 4818 | Guía completa de criaturas de Somundar > 78. Heliacris > Técnicas > Aprende por nivel |
-| 4837 | Guía completa de criaturas de Somundar > 78. Heliacris > Técnicas > Aprende por entrenamiento |
-| 4857 | Guía completa de criaturas de Somundar > 79. Irisela |
-| 4875 | Guía completa de criaturas de Somundar > 79. Irisela > Capacidades del Vínculo |
-| 4879 | Guía completa de criaturas de Somundar > 79. Irisela > Técnicas |
-| 4881 | Guía completa de criaturas de Somundar > 79. Irisela > Técnicas > Aprende por nivel |
-| 4890 | Guía completa de criaturas de Somundar > 79. Irisela > Técnicas > Aprende por entrenamiento |
-| 4900 | Guía completa de criaturas de Somundar > 80. Halaria |
-| 4917 | Guía completa de criaturas de Somundar > 80. Halaria > Capacidades del Vínculo |
-| 4925 | Guía completa de criaturas de Somundar > 80. Halaria > Técnicas |
-| 4927 | Guía completa de criaturas de Somundar > 80. Halaria > Técnicas > Aprende por nivel |
-| 4943 | Guía completa de criaturas de Somundar > 80. Halaria > Técnicas > Aprende por entrenamiento |
-| 4963 | Guía completa de criaturas de Somundar > 81. Pelnir |
-| 4981 | Guía completa de criaturas de Somundar > 81. Pelnir > Capacidades del Vínculo |
-| 4985 | Guía completa de criaturas de Somundar > 81. Pelnir > Técnicas |
-| 4987 | Guía completa de criaturas de Somundar > 81. Pelnir > Técnicas > Aprende por nivel |
-| 4998 | Guía completa de criaturas de Somundar > 81. Pelnir > Técnicas > Aprende por entrenamiento |
-| 5011 | Guía completa de criaturas de Somundar > 82. Zularem |
-| 5028 | Guía completa de criaturas de Somundar > 82. Zularem > Capacidades del Vínculo |
-| 5036 | Guía completa de criaturas de Somundar > 82. Zularem > Técnicas |
-| 5038 | Guía completa de criaturas de Somundar > 82. Zularem > Técnicas > Aprende por nivel |
-| 5059 | Guía completa de criaturas de Somundar > 82. Zularem > Técnicas > Aprende por entrenamiento |
-| 5081 | Guía completa de criaturas de Somundar > 83. Vitrel |
-| 5099 | Guía completa de criaturas de Somundar > 83. Vitrel > Capacidades del Vínculo |
-| 5103 | Guía completa de criaturas de Somundar > 83. Vitrel > Técnicas |
-| 5105 | Guía completa de criaturas de Somundar > 83. Vitrel > Técnicas > Aprende por nivel |
-| 5120 | Guía completa de criaturas de Somundar > 83. Vitrel > Técnicas > Aprende por entrenamiento |
-| 5136 | Guía completa de criaturas de Somundar > 84. Talifano |
-| 5153 | Guía completa de criaturas de Somundar > 84. Talifano > Capacidades del Vínculo |
-| 5163 | Guía completa de criaturas de Somundar > 84. Talifano > Técnicas |
-| 5165 | Guía completa de criaturas de Somundar > 84. Talifano > Técnicas > Aprende por nivel |
-| 5193 | Guía completa de criaturas de Somundar > 84. Talifano > Técnicas > Aprende por entrenamiento |
-| 5221 | Guía completa de criaturas de Somundar > 85. Bural |
-| 5239 | Guía completa de criaturas de Somundar > 85. Bural > Capacidades del Vínculo |
-| 5243 | Guía completa de criaturas de Somundar > 85. Bural > Técnicas |
-| 5245 | Guía completa de criaturas de Somundar > 85. Bural > Técnicas > Aprende por nivel |
-| 5259 | Guía completa de criaturas de Somundar > 85. Bural > Técnicas > Aprende por entrenamiento |
-| 5271 | Guía completa de criaturas de Somundar > 86. Leucauro |
-| 5288 | Guía completa de criaturas de Somundar > 86. Leucauro > Capacidades del Vínculo |
-| 5298 | Guía completa de criaturas de Somundar > 86. Leucauro > Técnicas |
-| 5300 | Guía completa de criaturas de Somundar > 86. Leucauro > Técnicas > Aprende por nivel |
-| 5319 | Guía completa de criaturas de Somundar > 86. Leucauro > Técnicas > Aprende por entrenamiento |
-| 5337 | Guía completa de criaturas de Somundar > 87. Murrín |
-| 5355 | Guía completa de criaturas de Somundar > 87. Murrín > Capacidades del Vínculo |
-| 5359 | Guía completa de criaturas de Somundar > 87. Murrín > Técnicas |
-| 5361 | Guía completa de criaturas de Somundar > 87. Murrín > Técnicas > Aprende por nivel |
-| 5374 | Guía completa de criaturas de Somundar > 87. Murrín > Técnicas > Aprende por entrenamiento |
-| 5381 | Guía completa de criaturas de Somundar > 88. Palutra |
-| 5398 | Guía completa de criaturas de Somundar > 88. Palutra > Capacidades del Vínculo |
-| 5406 | Guía completa de criaturas de Somundar > 88. Palutra > Técnicas |
-| 5408 | Guía completa de criaturas de Somundar > 88. Palutra > Técnicas > Aprende por nivel |
-| 5431 | Guía completa de criaturas de Somundar > 88. Palutra > Técnicas > Aprende por entrenamiento |
-| 5447 | Guía completa de criaturas de Somundar > 89. Velín |
-| 5465 | Guía completa de criaturas de Somundar > 89. Velín > Capacidades del Vínculo |
-| 5469 | Guía completa de criaturas de Somundar > 89. Velín > Técnicas |
-| 5471 | Guía completa de criaturas de Somundar > 89. Velín > Técnicas > Aprende por nivel |
-| 5481 | Guía completa de criaturas de Somundar > 89. Velín > Técnicas > Aprende por entrenamiento |
-| 5492 | Guía completa de criaturas de Somundar > 90. Lacumbra |
-| 5509 | Guía completa de criaturas de Somundar > 90. Lacumbra > Capacidades del Vínculo |
-| 5519 | Guía completa de criaturas de Somundar > 90. Lacumbra > Técnicas |
-| 5521 | Guía completa de criaturas de Somundar > 90. Lacumbra > Técnicas > Aprende por nivel |
-| 5536 | Guía completa de criaturas de Somundar > 90. Lacumbra > Técnicas > Aprende por entrenamiento |
-| 5557 | Guía completa de criaturas de Somundar > 91. Calánima |
-| 5575 | Guía completa de criaturas de Somundar > 91. Calánima > Capacidades del Vínculo |
-| 5579 | Guía completa de criaturas de Somundar > 91. Calánima > Técnicas |
-| 5581 | Guía completa de criaturas de Somundar > 91. Calánima > Técnicas > Aprende por nivel |
-| 5591 | Guía completa de criaturas de Somundar > 91. Calánima > Técnicas > Aprende por entrenamiento |
-| 5601 | Guía completa de criaturas de Somundar > 92. Calignis |
-| 5618 | Guía completa de criaturas de Somundar > 92. Calignis > Capacidades del Vínculo |
-| 5626 | Guía completa de criaturas de Somundar > 92. Calignis > Técnicas |
-| 5628 | Guía completa de criaturas de Somundar > 92. Calignis > Técnicas > Aprende por nivel |
-| 5643 | Guía completa de criaturas de Somundar > 92. Calignis > Técnicas > Aprende por entrenamiento |
-| 5664 | Guía completa de criaturas de Somundar > 93. Kairil |
-| 5684 | Guía completa de criaturas de Somundar > 93. Kairil > Capacidades del Vínculo |
-| 5688 | Guía completa de criaturas de Somundar > 93. Kairil > Técnicas |
-| 5690 | Guía completa de criaturas de Somundar > 93. Kairil > Técnicas > Aprende por nivel |
-| 5704 | Guía completa de criaturas de Somundar > 93. Kairil > Técnicas > Aprende por entrenamiento |
-| 5713 | Guía completa de criaturas de Somundar > 94. Kairomar |
-| 5733 | Guía completa de criaturas de Somundar > 94. Kairomar > Capacidades del Vínculo |
-| 5737 | Guía completa de criaturas de Somundar > 94. Kairomar > Técnicas |
-| 5739 | Guía completa de criaturas de Somundar > 94. Kairomar > Técnicas > Aprende por nivel |
-| 5762 | Guía completa de criaturas de Somundar > 94. Kairomar > Técnicas > Aprende por entrenamiento |
-| 5775 | Guía completa de criaturas de Somundar > 95. Kairathor |
-| 5797 | Guía completa de criaturas de Somundar > 95. Kairathor > Capacidades del Vínculo |
-| 5815 | Guía completa de criaturas de Somundar > 95. Kairathor > Técnicas |
-| 5817 | Guía completa de criaturas de Somundar > 95. Kairathor > Técnicas > Aprende por nivel |
-| 5845 | Guía completa de criaturas de Somundar > 95. Kairathor > Técnicas > Aprende por entrenamiento |
-| 5860 | Guía completa de criaturas de Somundar > 96. Lurigan |
-| 5878 | Guía completa de criaturas de Somundar > 96. Lurigan > Capacidades del Vínculo |
-| 5882 | Guía completa de criaturas de Somundar > 96. Lurigan > Técnicas |
-| 5884 | Guía completa de criaturas de Somundar > 96. Lurigan > Técnicas > Aprende por nivel |
-| 5896 | Guía completa de criaturas de Somundar > 96. Lurigan > Técnicas > Aprende por entrenamiento |
-| 5909 | Guía completa de criaturas de Somundar > 97. Pelaskos |
-| 5927 | Guía completa de criaturas de Somundar > 97. Pelaskos > Capacidades del Vínculo |
-| 5931 | Guía completa de criaturas de Somundar > 97. Pelaskos > Técnicas |
-| 5933 | Guía completa de criaturas de Somundar > 97. Pelaskos > Técnicas > Aprende por nivel |
-| 5950 | Guía completa de criaturas de Somundar > 97. Pelaskos > Técnicas > Aprende por entrenamiento |
-| 5962 | Guía completa de criaturas de Somundar > 98. Pelagón |
-| 5979 | Guía completa de criaturas de Somundar > 98. Pelagón > Capacidades del Vínculo |
-| 5991 | Guía completa de criaturas de Somundar > 98. Pelagón > Técnicas |
-| 5993 | Guía completa de criaturas de Somundar > 98. Pelagón > Técnicas > Aprende por nivel |
-| 6012 | Guía completa de criaturas de Somundar > 98. Pelagón > Técnicas > Aprende por entrenamiento |
-| 6035 | Guía completa de criaturas de Somundar > 99. Dalgoni |
-| 6053 | Guía completa de criaturas de Somundar > 99. Dalgoni > Capacidades del Vínculo |
-| 6057 | Guía completa de criaturas de Somundar > 99. Dalgoni > Técnicas |
-| 6059 | Guía completa de criaturas de Somundar > 99. Dalgoni > Técnicas > Aprende por nivel |
-| 6069 | Guía completa de criaturas de Somundar > 99. Dalgoni > Técnicas > Aprende por entrenamiento |
-| 6083 | Guía completa de criaturas de Somundar > 100. Copolusa |
-| 6101 | Guía completa de criaturas de Somundar > 100. Copolusa > Capacidades del Vínculo |
-| 6105 | Guía completa de criaturas de Somundar > 100. Copolusa > Técnicas |
-| 6107 | Guía completa de criaturas de Somundar > 100. Copolusa > Técnicas > Aprende por nivel |
-| 6123 | Guía completa de criaturas de Somundar > 100. Copolusa > Técnicas > Aprende por entrenamiento |
-| 6146 | Guía completa de criaturas de Somundar > 101. Velaflora |
-| 6163 | Guía completa de criaturas de Somundar > 101. Velaflora > Capacidades del Vínculo |
-| 6175 | Guía completa de criaturas de Somundar > 101. Velaflora > Técnicas |
-| 6177 | Guía completa de criaturas de Somundar > 101. Velaflora > Técnicas > Aprende por nivel |
-| 6195 | Guía completa de criaturas de Somundar > 101. Velaflora > Técnicas > Aprende por entrenamiento |
-| 6224 | Guía completa de criaturas de Somundar > 102. Nairen |
-| 6242 | Guía completa de criaturas de Somundar > 102. Nairen > Capacidades del Vínculo |
-| 6246 | Guía completa de criaturas de Somundar > 102. Nairen > Técnicas |
-| 6248 | Guía completa de criaturas de Somundar > 102. Nairen > Técnicas > Aprende por nivel |
-| 6260 | Guía completa de criaturas de Somundar > 102. Nairen > Técnicas > Aprende por entrenamiento |
-| 6272 | Guía completa de criaturas de Somundar > 103. Valeduno |
-| 6290 | Guía completa de criaturas de Somundar > 103. Valeduno > Capacidades del Vínculo |
-| 6294 | Guía completa de criaturas de Somundar > 103. Valeduno > Técnicas |
-| 6296 | Guía completa de criaturas de Somundar > 103. Valeduno > Técnicas > Aprende por nivel |
-| 6314 | Guía completa de criaturas de Somundar > 103. Valeduno > Técnicas > Aprende por entrenamiento |
-| 6332 | Guía completa de criaturas de Somundar > 104. Brelatadire |
-| 6349 | Guía completa de criaturas de Somundar > 104. Brelatadire > Capacidades del Vínculo |
-| 6361 | Guía completa de criaturas de Somundar > 104. Brelatadire > Técnicas |
-| 6363 | Guía completa de criaturas de Somundar > 104. Brelatadire > Técnicas > Aprende por nivel |
-| 6388 | Guía completa de criaturas de Somundar > 104. Brelatadire > Técnicas > Aprende por entrenamiento |
-| 6411 | Guía completa de criaturas de Somundar > 105. Melín |
-| 6429 | Guía completa de criaturas de Somundar > 105. Melín > Capacidades del Vínculo |
-| 6433 | Guía completa de criaturas de Somundar > 105. Melín > Técnicas |
-| 6435 | Guía completa de criaturas de Somundar > 105. Melín > Técnicas > Aprende por nivel |
-| 6448 | Guía completa de criaturas de Somundar > 105. Melín > Técnicas > Aprende por entrenamiento |
-| 6458 | Guía completa de criaturas de Somundar > 106. Barramel |
-| 6476 | Guía completa de criaturas de Somundar > 106. Barramel > Capacidades del Vínculo |
-| 6480 | Guía completa de criaturas de Somundar > 106. Barramel > Técnicas |
-| 6482 | Guía completa de criaturas de Somundar > 106. Barramel > Técnicas > Aprende por nivel |
-| 6500 | Guía completa de criaturas de Somundar > 106. Barramel > Técnicas > Aprende por entrenamiento |
-| 6512 | Guía completa de criaturas de Somundar > 107. Megalés |
-| 6529 | Guía completa de criaturas de Somundar > 107. Megalés > Capacidades del Vínculo |
-| 6541 | Guía completa de criaturas de Somundar > 107. Megalés > Técnicas |
-| 6543 | Guía completa de criaturas de Somundar > 107. Megalés > Técnicas > Aprende por nivel |
-| 6571 | Guía completa de criaturas de Somundar > 107. Megalés > Técnicas > Aprende por entrenamiento |
-| 6589 | Guía completa de criaturas de Somundar > 108. Eosmis |
-| 6607 | Guía completa de criaturas de Somundar > 108. Eosmis > Capacidades del Vínculo |
-| 6611 | Guía completa de criaturas de Somundar > 108. Eosmis > Técnicas |
-| 6613 | Guía completa de criaturas de Somundar > 108. Eosmis > Técnicas > Aprende por nivel |
-| 6623 | Guía completa de criaturas de Somundar > 108. Eosmis > Técnicas > Aprende por entrenamiento |
-| 6635 | Guía completa de criaturas de Somundar > 109. Brumarina |
-| 6653 | Guía completa de criaturas de Somundar > 109. Brumarina > Capacidades del Vínculo |
-| 6657 | Guía completa de criaturas de Somundar > 109. Brumarina > Técnicas |
-| 6659 | Guía completa de criaturas de Somundar > 109. Brumarina > Técnicas > Aprende por nivel |
-| 6675 | Guía completa de criaturas de Somundar > 109. Brumarina > Técnicas > Aprende por entrenamiento |
-| 6694 | Guía completa de criaturas de Somundar > 110. Tempestral |
-| 6711 | Guía completa de criaturas de Somundar > 110. Tempestral > Capacidades del Vínculo |
-| 6723 | Guía completa de criaturas de Somundar > 110. Tempestral > Técnicas |
-| 6725 | Guía completa de criaturas de Somundar > 110. Tempestral > Técnicas > Aprende por nivel |
-| 6742 | Guía completa de criaturas de Somundar > 110. Tempestral > Técnicas > Aprende por entrenamiento |
-| 6766 | Guía completa de criaturas de Somundar > 111. Fulgocerno |
-| 6784 | Guía completa de criaturas de Somundar > 111. Fulgocerno > Capacidades del Vínculo |
-| 6788 | Guía completa de criaturas de Somundar > 111. Fulgocerno > Técnicas |
-| 6790 | Guía completa de criaturas de Somundar > 111. Fulgocerno > Técnicas > Aprende por nivel |
-| 6801 | Guía completa de criaturas de Somundar > 111. Fulgocerno > Técnicas > Aprende por entrenamiento |
-| 6808 | Guía completa de criaturas de Somundar > 112. Voltacerno |
-| 6826 | Guía completa de criaturas de Somundar > 112. Voltacerno > Capacidades del Vínculo |
-| 6830 | Guía completa de criaturas de Somundar > 112. Voltacerno > Técnicas |
-| 6832 | Guía completa de criaturas de Somundar > 112. Voltacerno > Técnicas > Aprende por nivel |
-| 6852 | Guía completa de criaturas de Somundar > 112. Voltacerno > Técnicas > Aprende por entrenamiento |
-| 6863 | Guía completa de criaturas de Somundar > 113. Brontocerno |
-| 6880 | Guía completa de criaturas de Somundar > 113. Brontocerno > Capacidades del Vínculo |
-| 6898 | Guía completa de criaturas de Somundar > 113. Brontocerno > Técnicas |
-| 6900 | Guía completa de criaturas de Somundar > 113. Brontocerno > Técnicas > Aprende por nivel |
-| 6927 | Guía completa de criaturas de Somundar > 113. Brontocerno > Técnicas > Aprende por entrenamiento |
-| 6947 | Guía completa de criaturas de Somundar > 114. Anjí |
-| 6968 | Guía completa de criaturas de Somundar > 114. Anjí > Capacidades del Vínculo |
-| 6972 | Guía completa de criaturas de Somundar > 114. Anjí > Técnicas |
-| 6974 | Guía completa de criaturas de Somundar > 114. Anjí > Técnicas > Aprende por nivel |
-| 6988 | Guía completa de criaturas de Somundar > 114. Anjí > Técnicas > Aprende por entrenamiento |
-| 6998 | Guía completa de criaturas de Somundar > 115. Raján |
-| 7019 | Guía completa de criaturas de Somundar > 115. Raján > Capacidades del Vínculo |
-| 7023 | Guía completa de criaturas de Somundar > 115. Raján > Técnicas |
-| 7025 | Guía completa de criaturas de Somundar > 115. Raján > Técnicas > Aprende por nivel |
-| 7043 | Guía completa de criaturas de Somundar > 115. Raján > Técnicas > Aprende por entrenamiento |
-| 7057 | Guía completa de criaturas de Somundar > 116. Bajrang |
-| 7078 | Guía completa de criaturas de Somundar > 116. Bajrang > Capacidades del Vínculo |
-| 7096 | Guía completa de criaturas de Somundar > 116. Bajrang > Técnicas |
-| 7098 | Guía completa de criaturas de Somundar > 116. Bajrang > Técnicas > Aprende por nivel |
-| 7121 | Guía completa de criaturas de Somundar > 116. Bajrang > Técnicas > Aprende por entrenamiento |
-| 7142 | Guía completa de criaturas de Somundar > 117. Cornelín |
-| 7160 | Guía completa de criaturas de Somundar > 117. Cornelín > Capacidades del Vínculo |
-| 7164 | Guía completa de criaturas de Somundar > 117. Cornelín > Técnicas |
-| 7166 | Guía completa de criaturas de Somundar > 117. Cornelín > Técnicas > Aprende por nivel |
-| 7182 | Guía completa de criaturas de Somundar > 117. Cornelín > Técnicas > Aprende por entrenamiento |
-| 7191 | Guía completa de criaturas de Somundar > 118. Unisylva |
-| 7209 | Guía completa de criaturas de Somundar > 118. Unisylva > Capacidades del Vínculo |
-| 7213 | Guía completa de criaturas de Somundar > 118. Unisylva > Técnicas |
-| 7215 | Guía completa de criaturas de Somundar > 118. Unisylva > Técnicas > Aprende por nivel |
-| 7239 | Guía completa de criaturas de Somundar > 118. Unisylva > Técnicas > Aprende por entrenamiento |
-| 7256 | Guía completa de criaturas de Somundar > 119. Silvakeros |
-| 7273 | Guía completa de criaturas de Somundar > 119. Silvakeros > Capacidades del Vínculo |
-| 7285 | Guía completa de criaturas de Somundar > 119. Silvakeros > Técnicas |
-| 7287 | Guía completa de criaturas de Somundar > 119. Silvakeros > Técnicas > Aprende por nivel |
-| 7317 | Guía completa de criaturas de Somundar > 119. Silvakeros > Técnicas > Aprende por entrenamiento |
-| 7339 | Guía completa de criaturas de Somundar > 120. Néspira |
-| 7357 | Guía completa de criaturas de Somundar > 120. Néspira > Capacidades del Vínculo |
-| 7361 | Guía completa de criaturas de Somundar > 120. Néspira > Técnicas |
-| 7363 | Guía completa de criaturas de Somundar > 120. Néspira > Técnicas > Aprende por nivel |
-| 7376 | Guía completa de criaturas de Somundar > 120. Néspira > Técnicas > Aprende por entrenamiento |
-| 7388 | Guía completa de criaturas de Somundar > 121. Deinarach |
-| 7406 | Guía completa de criaturas de Somundar > 121. Deinarach > Capacidades del Vínculo |
-| 7410 | Guía completa de criaturas de Somundar > 121. Deinarach > Técnicas |
-| 7412 | Guía completa de criaturas de Somundar > 121. Deinarach > Técnicas > Aprende por nivel |
-| 7436 | Guía completa de criaturas de Somundar > 121. Deinarach > Técnicas > Aprende por entrenamiento |
-| 7455 | Guía completa de criaturas de Somundar > 122. Aracnoir |
-| 7472 | Guía completa de criaturas de Somundar > 122. Aracnoir > Capacidades del Vínculo |
-| 7484 | Guía completa de criaturas de Somundar > 122. Aracnoir > Técnicas |
-| 7486 | Guía completa de criaturas de Somundar > 122. Aracnoir > Técnicas > Aprende por nivel |
-| 7515 | Guía completa de criaturas de Somundar > 122. Aracnoir > Técnicas > Aprende por entrenamiento |
-| 7544 | Guía completa de criaturas de Somundar > 123. Prunel |
-| 7562 | Guía completa de criaturas de Somundar > 123. Prunel > Capacidades del Vínculo |
-| 7566 | Guía completa de criaturas de Somundar > 123. Prunel > Técnicas |
-| 7568 | Guía completa de criaturas de Somundar > 123. Prunel > Técnicas > Aprende por nivel |
-| 7578 | Guía completa de criaturas de Somundar > 123. Prunel > Técnicas > Aprende por entrenamiento |
-| 7590 | Guía completa de criaturas de Somundar > 124. Ignar |
-| 7608 | Guía completa de criaturas de Somundar > 124. Ignar > Capacidades del Vínculo |
-| 7612 | Guía completa de criaturas de Somundar > 124. Ignar > Técnicas |
-| 7614 | Guía completa de criaturas de Somundar > 124. Ignar > Técnicas > Aprende por nivel |
-| 7627 | Guía completa de criaturas de Somundar > 124. Ignar > Técnicas > Aprende por entrenamiento |
-| 7640 | Guía completa de criaturas de Somundar > 125. Riftari |
-| 7658 | Guía completa de criaturas de Somundar > 125. Riftari > Capacidades del Vínculo |
-| 7674 | Guía completa de criaturas de Somundar > 125. Riftari > Técnicas |
-| 7676 | Guía completa de criaturas de Somundar > 125. Riftari > Técnicas > Aprende por nivel |
-| 7691 | Guía completa de criaturas de Somundar > 125. Riftari > Técnicas > Aprende por entrenamiento |
-| 7707 | Guía completa de criaturas de Somundar > 126. Gútula |
-| 7725 | Guía completa de criaturas de Somundar > 126. Gútula > Capacidades del Vínculo |
-| 7729 | Guía completa de criaturas de Somundar > 126. Gútula > Técnicas |
-| 7731 | Guía completa de criaturas de Somundar > 126. Gútula > Técnicas > Aprende por nivel |
-| 7740 | Guía completa de criaturas de Somundar > 126. Gútula > Técnicas > Aprende por entrenamiento |
-| 7755 | Guía completa de criaturas de Somundar > 127. Náyara |
-| 7773 | Guía completa de criaturas de Somundar > 127. Náyara > Capacidades del Vínculo |
-| 7777 | Guía completa de criaturas de Somundar > 127. Náyara > Técnicas |
-| 7779 | Guía completa de criaturas de Somundar > 127. Náyara > Técnicas > Aprende por nivel |
-| 7792 | Guía completa de criaturas de Somundar > 127. Náyara > Técnicas > Aprende por entrenamiento |
-| 7806 | Guía completa de criaturas de Somundar > 128. Undaria |
-| 7824 | Guía completa de criaturas de Somundar > 128. Undaria > Capacidades del Vínculo |
-| 7840 | Guía completa de criaturas de Somundar > 128. Undaria > Técnicas |
-| 7842 | Guía completa de criaturas de Somundar > 128. Undaria > Técnicas > Aprende por nivel |
-| 7856 | Guía completa de criaturas de Somundar > 128. Undaria > Técnicas > Aprende por entrenamiento |
-| 7876 | Guía completa de criaturas de Somundar > 129. Talíade |
-| 7894 | Guía completa de criaturas de Somundar > 129. Talíade > Capacidades del Vínculo |
-| 7898 | Guía completa de criaturas de Somundar > 129. Talíade > Técnicas |
-| 7900 | Guía completa de criaturas de Somundar > 129. Talíade > Técnicas > Aprende por nivel |
-| 7910 | Guía completa de criaturas de Somundar > 129. Talíade > Técnicas > Aprende por entrenamiento |
-| 7923 | Guía completa de criaturas de Somundar > 130. Dariad |
-| 7941 | Guía completa de criaturas de Somundar > 130. Dariad > Capacidades del Vínculo |
-| 7945 | Guía completa de criaturas de Somundar > 130. Dariad > Técnicas |
-| 7947 | Guía completa de criaturas de Somundar > 130. Dariad > Técnicas > Aprende por nivel |
-| 7960 | Guía completa de criaturas de Somundar > 130. Dariad > Técnicas > Aprende por entrenamiento |
-| 7976 | Guía completa de criaturas de Somundar > 131. Mairahda |
-| 7994 | Guía completa de criaturas de Somundar > 131. Mairahda > Capacidades del Vínculo |
-| 8010 | Guía completa de criaturas de Somundar > 131. Mairahda > Técnicas |
-| 8012 | Guía completa de criaturas de Somundar > 131. Mairahda > Técnicas > Aprende por nivel |
-| 8026 | Guía completa de criaturas de Somundar > 131. Mairahda > Técnicas > Aprende por entrenamiento |
-| 8046 | Guía completa de criaturas de Somundar > 132. Artelar |
-| 8064 | Guía completa de criaturas de Somundar > 132. Artelar > Capacidades del Vínculo |
-| 8068 | Guía completa de criaturas de Somundar > 132. Artelar > Técnicas |
-| 8070 | Guía completa de criaturas de Somundar > 132. Artelar > Técnicas > Aprende por nivel |
-| 8080 | Guía completa de criaturas de Somundar > 132. Artelar > Técnicas > Aprende por entrenamiento |
-| 8093 | Guía completa de criaturas de Somundar > 133. Litharra |
-| 8111 | Guía completa de criaturas de Somundar > 133. Litharra > Capacidades del Vínculo |
-| 8115 | Guía completa de criaturas de Somundar > 133. Litharra > Técnicas |
-| 8117 | Guía completa de criaturas de Somundar > 133. Litharra > Técnicas > Aprende por nivel |
-| 8130 | Guía completa de criaturas de Somundar > 133. Litharra > Técnicas > Aprende por entrenamiento |
-| 8143 | Guía completa de criaturas de Somundar > 134. Tamegona |
-| 8161 | Guía completa de criaturas de Somundar > 134. Tamegona > Capacidades del Vínculo |
-| 8177 | Guía completa de criaturas de Somundar > 134. Tamegona > Técnicas |
-| 8179 | Guía completa de criaturas de Somundar > 134. Tamegona > Técnicas > Aprende por nivel |
-| 8196 | Guía completa de criaturas de Somundar > 134. Tamegona > Técnicas > Aprende por entrenamiento |
-| 8216 | Guía completa de criaturas de Somundar > 135. Filsin |
-| 8234 | Guía completa de criaturas de Somundar > 135. Filsin > Capacidades del Vínculo |
-| 8238 | Guía completa de criaturas de Somundar > 135. Filsin > Técnicas |
-| 8240 | Guía completa de criaturas de Somundar > 135. Filsin > Técnicas > Aprende por nivel |
-| 8249 | Guía completa de criaturas de Somundar > 135. Filsin > Técnicas > Aprende por entrenamiento |
-| 8261 | Guía completa de criaturas de Somundar > 136. Foceri |
-| 8279 | Guía completa de criaturas de Somundar > 136. Foceri > Capacidades del Vínculo |
-| 8283 | Guía completa de criaturas de Somundar > 136. Foceri > Técnicas |
-| 8285 | Guía completa de criaturas de Somundar > 136. Foceri > Técnicas > Aprende por nivel |
-| 8295 | Guía completa de criaturas de Somundar > 136. Foceri > Técnicas > Aprende por entrenamiento |
-| 8311 | Guía completa de criaturas de Somundar > 137. Anemarca |
-| 8329 | Guía completa de criaturas de Somundar > 137. Anemarca > Capacidades del Vínculo |
-| 8345 | Guía completa de criaturas de Somundar > 137. Anemarca > Técnicas |
-| 8347 | Guía completa de criaturas de Somundar > 137. Anemarca > Técnicas > Aprende por nivel |
-| 8359 | Guía completa de criaturas de Somundar > 137. Anemarca > Técnicas > Aprende por entrenamiento |
-| 8384 | Guía completa de criaturas de Somundar > 138. Cistra |
-| 8402 | Guía completa de criaturas de Somundar > 138. Cistra > Capacidades del Vínculo |
-| 8406 | Guía completa de criaturas de Somundar > 138. Cistra > Técnicas |
-| 8408 | Guía completa de criaturas de Somundar > 138. Cistra > Técnicas > Aprende por nivel |
-| 8422 | Guía completa de criaturas de Somundar > 138. Cistra > Técnicas > Aprende por entrenamiento |
-| 8435 | Guía completa de criaturas de Somundar > 139. Raigral |
-| 8453 | Guía completa de criaturas de Somundar > 139. Raigral > Capacidades del Vínculo |
-| 8457 | Guía completa de criaturas de Somundar > 139. Raigral > Técnicas |
-| 8459 | Guía completa de criaturas de Somundar > 139. Raigral > Técnicas > Aprende por nivel |
-| 8479 | Guía completa de criaturas de Somundar > 139. Raigral > Técnicas > Aprende por entrenamiento |
-| 8492 | Guía completa de criaturas de Somundar > 140. Vajrakar |
-| 8510 | Guía completa de criaturas de Somundar > 140. Vajrakar > Capacidades del Vínculo |
-| 8526 | Guía completa de criaturas de Somundar > 140. Vajrakar > Técnicas |
-| 8528 | Guía completa de criaturas de Somundar > 140. Vajrakar > Técnicas > Aprende por nivel |
-| 8554 | Guía completa de criaturas de Somundar > 140. Vajrakar > Técnicas > Aprende por entrenamiento |
-| 8576 | Guía completa de criaturas de Somundar > 141. Aelio |
-| 8594 | Guía completa de criaturas de Somundar > 141. Aelio > Capacidades del Vínculo |
-| 8598 | Guía completa de criaturas de Somundar > 141. Aelio > Técnicas |
-| 8600 | Guía completa de criaturas de Somundar > 141. Aelio > Técnicas > Aprende por nivel |
-| 8609 | Guía completa de criaturas de Somundar > 141. Aelio > Técnicas > Aprende por entrenamiento |
-| 8623 | Guía completa de criaturas de Somundar > 142. Lefaries |
-| 8641 | Guía completa de criaturas de Somundar > 142. Lefaries > Capacidades del Vínculo |
-| 8645 | Guía completa de criaturas de Somundar > 142. Lefaries > Técnicas |
-| 8647 | Guía completa de criaturas de Somundar > 142. Lefaries > Técnicas > Aprende por nivel |
-| 8661 | Guía completa de criaturas de Somundar > 142. Lefaries > Técnicas > Aprende por entrenamiento |
-| 8675 | Guía completa de criaturas de Somundar > 143. Parohim |
-| 8693 | Guía completa de criaturas de Somundar > 143. Parohim > Capacidades del Vínculo |
-| 8709 | Guía completa de criaturas de Somundar > 143. Parohim > Técnicas |
-| 8711 | Guía completa de criaturas de Somundar > 143. Parohim > Técnicas > Aprende por nivel |
-| 8726 | Guía completa de criaturas de Somundar > 143. Parohim > Técnicas > Aprende por entrenamiento |
-| 8748 | Guía completa de criaturas de Somundar > 144. Sargot |
-| 8766 | Guía completa de criaturas de Somundar > 144. Sargot > Capacidades del Vínculo |
-| 8770 | Guía completa de criaturas de Somundar > 144. Sargot > Técnicas |
-| 8772 | Guía completa de criaturas de Somundar > 144. Sargot > Técnicas > Aprende por nivel |
-| 8784 | Guía completa de criaturas de Somundar > 144. Sargot > Técnicas > Aprende por entrenamiento |
-| 8800 | Guía completa de criaturas de Somundar > 145. Sedopan |
-| 8818 | Guía completa de criaturas de Somundar > 145. Sedopan > Capacidades del Vínculo |
-| 8822 | Guía completa de criaturas de Somundar > 145. Sedopan > Técnicas |
-| 8824 | Guía completa de criaturas de Somundar > 145. Sedopan > Técnicas > Aprende por nivel |
-| 8839 | Guía completa de criaturas de Somundar > 145. Sedopan > Técnicas > Aprende por entrenamiento |
-| 8857 | Guía completa de criaturas de Somundar > 146. Amra |
-| 8875 | Guía completa de criaturas de Somundar > 146. Amra > Capacidades del Vínculo |
-| 8891 | Guía completa de criaturas de Somundar > 146. Amra > Técnicas |
-| 8893 | Guía completa de criaturas de Somundar > 146. Amra > Técnicas > Aprende por nivel |
-| 8905 | Guía completa de criaturas de Somundar > 146. Amra > Técnicas > Aprende por entrenamiento |
-| 8931 | Guía completa de criaturas de Somundar > 147. Pirarín |
-| 8949 | Guía completa de criaturas de Somundar > 147. Pirarín > Capacidades del Vínculo |
-| 8953 | Guía completa de criaturas de Somundar > 147. Pirarín > Técnicas |
-| 8955 | Guía completa de criaturas de Somundar > 147. Pirarín > Técnicas > Aprende por nivel |
-| 8967 | Guía completa de criaturas de Somundar > 147. Pirarín > Técnicas > Aprende por entrenamiento |
-| 8974 | Guía completa de criaturas de Somundar > 148. Faresban |
-| 8992 | Guía completa de criaturas de Somundar > 148. Faresban > Capacidades del Vínculo |
-| 8996 | Guía completa de criaturas de Somundar > 148. Faresban > Técnicas |
-| 8998 | Guía completa de criaturas de Somundar > 148. Faresban > Técnicas > Aprende por nivel |
-| 9016 | Guía completa de criaturas de Somundar > 148. Faresban > Técnicas > Aprende por entrenamiento |
-| 9032 | Guía completa de criaturas de Somundar > 149. Fényrax |
-| 9050 | Guía completa de criaturas de Somundar > 149. Fényrax > Capacidades del Vínculo |
-| 9062 | Guía completa de criaturas de Somundar > 149. Fényrax > Técnicas |
-| 9064 | Guía completa de criaturas de Somundar > 149. Fényrax > Técnicas > Aprende por nivel |
-| 9086 | Guía completa de criaturas de Somundar > 149. Fényrax > Técnicas > Aprende por entrenamiento |
-| 9105 | Guía completa de criaturas de Somundar > 150. Murlín |
-| 9123 | Guía completa de criaturas de Somundar > 150. Murlín > Capacidades del Vínculo |
-| 9127 | Guía completa de criaturas de Somundar > 150. Murlín > Técnicas |
-| 9129 | Guía completa de criaturas de Somundar > 150. Murlín > Técnicas > Aprende por nivel |
-| 9140 | Guía completa de criaturas de Somundar > 150. Murlín > Técnicas > Aprende por entrenamiento |
-| 9152 | Guía completa de criaturas de Somundar > 151. Abisalia |
-| 9170 | Guía completa de criaturas de Somundar > 151. Abisalia > Capacidades del Vínculo |
-| 9174 | Guía completa de criaturas de Somundar > 151. Abisalia > Técnicas |
-| 9176 | Guía completa de criaturas de Somundar > 151. Abisalia > Técnicas > Aprende por nivel |
-| 9194 | Guía completa de criaturas de Somundar > 151. Abisalia > Técnicas > Aprende por entrenamiento |
-| 9218 | Guía completa de criaturas de Somundar > 152. Naugrima |
-| 9238 | Guía completa de criaturas de Somundar > 152. Naugrima > Capacidades del Vínculo |
-| 9250 | Guía completa de criaturas de Somundar > 152. Naugrima > Técnicas |
-| 9252 | Guía completa de criaturas de Somundar > 152. Naugrima > Técnicas > Aprende por nivel |
-| 9273 | Guía completa de criaturas de Somundar > 152. Naugrima > Técnicas > Aprende por entrenamiento |
-| 9303 | Guía completa de criaturas de Somundar > 153. Gelarín |
-| 9326 | Guía completa de criaturas de Somundar > 153. Gelarín > Capacidades del Vínculo |
-| 9330 | Guía completa de criaturas de Somundar > 153. Gelarín > Técnicas |
-| 9332 | Guía completa de criaturas de Somundar > 153. Gelarín > Técnicas > Aprende por nivel |
-| 9344 | Guía completa de criaturas de Somundar > 153. Gelarín > Técnicas > Aprende por entrenamiento |
-| 9354 | Guía completa de criaturas de Somundar > 154. Gelarion |
-| 9383 | Guía completa de criaturas de Somundar > 154. Gelarion > Capacidades del Vínculo |
-| 9387 | Guía completa de criaturas de Somundar > 154. Gelarion > Técnicas |
-| 9389 | Guía completa de criaturas de Somundar > 154. Gelarion > Técnicas > Aprende por nivel |
-| 9411 | Guía completa de criaturas de Somundar > 154. Gelarion > Técnicas > Aprende por entrenamiento |
-| 9427 | Guía completa de criaturas de Somundar > 155. Gelápagos |
-| 9461 | Guía completa de criaturas de Somundar > 155. Gelápagos > Capacidades del Vínculo |
-| 9477 | Guía completa de criaturas de Somundar > 155. Gelápagos > Técnicas |
-| 9479 | Guía completa de criaturas de Somundar > 155. Gelápagos > Técnicas > Aprende por nivel |
-| 9509 | Guía completa de criaturas de Somundar > 155. Gelápagos > Técnicas > Aprende por entrenamiento |
-| 9530 | Guía completa de criaturas de Somundar > 156. Vhal |
-| 9550 | Guía completa de criaturas de Somundar > 156. Vhal > Capacidades del Vínculo |
-| 9554 | Guía completa de criaturas de Somundar > 156. Vhal > Técnicas |
-| 9556 | Guía completa de criaturas de Somundar > 156. Vhal > Técnicas > Aprende por nivel |
-| 9567 | Guía completa de criaturas de Somundar > 156. Vhal > Técnicas > Aprende por entrenamiento |
-| 9578 | Guía completa de criaturas de Somundar > 157. Vhalok |
-| 9598 | Guía completa de criaturas de Somundar > 157. Vhalok > Capacidades del Vínculo |
-| 9602 | Guía completa de criaturas de Somundar > 157. Vhalok > Técnicas |
-| 9604 | Guía completa de criaturas de Somundar > 157. Vhalok > Técnicas > Aprende por nivel |
-| 9625 | Guía completa de criaturas de Somundar > 157. Vhalok > Técnicas > Aprende por entrenamiento |
-| 9644 | Guía completa de criaturas de Somundar > 158. Vhalgrim |
-| 9667 | Guía completa de criaturas de Somundar > 158. Vhalgrim > Capacidades del Vínculo |
-| 9683 | Guía completa de criaturas de Somundar > 158. Vhalgrim > Técnicas |
-| 9685 | Guía completa de criaturas de Somundar > 158. Vhalgrim > Técnicas > Aprende por nivel |
-| 9708 | Guía completa de criaturas de Somundar > 158. Vhalgrim > Técnicas > Aprende por entrenamiento |
-| 9731 | Guía completa de criaturas de Somundar > 159. Karún |
-| 9750 | Guía completa de criaturas de Somundar > 159. Karún > Capacidades del Vínculo |
-| 9754 | Guía completa de criaturas de Somundar > 159. Karún > Técnicas |
-| 9756 | Guía completa de criaturas de Somundar > 159. Karún > Técnicas > Aprende por nivel |
-| 9770 | Guía completa de criaturas de Somundar > 159. Karún > Técnicas > Aprende por entrenamiento |
-| 9779 | Guía completa de criaturas de Somundar > 160. Karasén |
-| 9799 | Guía completa de criaturas de Somundar > 160. Karasén > Capacidades del Vínculo |
-| 9803 | Guía completa de criaturas de Somundar > 160. Karasén > Técnicas |
-| 9805 | Guía completa de criaturas de Somundar > 160. Karasén > Técnicas > Aprende por nivel |
-| 9831 | Guía completa de criaturas de Somundar > 160. Karasén > Técnicas > Aprende por entrenamiento |
-| 9848 | Guía completa de criaturas de Somundar > 161. Tenguro |
-| 9869 | Guía completa de criaturas de Somundar > 161. Tenguro > Capacidades del Vínculo |
-| 9885 | Guía completa de criaturas de Somundar > 161. Tenguro > Técnicas |
-| 9887 | Guía completa de criaturas de Somundar > 161. Tenguro > Técnicas > Aprende por nivel |
-| 9915 | Guía completa de criaturas de Somundar > 161. Tenguro > Técnicas > Aprende por entrenamiento |
-| 9940 | Guía completa de criaturas de Somundar > 162. Mukiri |
-| 9959 | Guía completa de criaturas de Somundar > 162. Mukiri > Capacidades del Vínculo |
-| 9963 | Guía completa de criaturas de Somundar > 162. Mukiri > Técnicas |
-| 9965 | Guía completa de criaturas de Somundar > 162. Mukiri > Técnicas > Aprende por nivel |
-| 9979 | Guía completa de criaturas de Somundar > 162. Mukiri > Técnicas > Aprende por entrenamiento |
-| 9989 | Guía completa de criaturas de Somundar > 163. Mukarón |
-| 10009 | Guía completa de criaturas de Somundar > 163. Mukarón > Capacidades del Vínculo |
-| 10013 | Guía completa de criaturas de Somundar > 163. Mukarón > Técnicas |
-| 10015 | Guía completa de criaturas de Somundar > 163. Mukarón > Técnicas > Aprende por nivel |
-| 10039 | Guía completa de criaturas de Somundar > 163. Mukarón > Técnicas > Aprende por entrenamiento |
-| 10056 | Guía completa de criaturas de Somundar > 164. Omukade |
-| 10077 | Guía completa de criaturas de Somundar > 164. Omukade > Capacidades del Vínculo |
-| 10093 | Guía completa de criaturas de Somundar > 164. Omukade > Técnicas |
-| 10095 | Guía completa de criaturas de Somundar > 164. Omukade > Técnicas > Aprende por nivel |
-| 10122 | Guía completa de criaturas de Somundar > 164. Omukade > Técnicas > Aprende por entrenamiento |
-| 10146 | Guía completa de criaturas de Somundar > 165. Grotín |
-| 10164 | Guía completa de criaturas de Somundar > 165. Grotín > Capacidades del Vínculo |
-| 10168 | Guía completa de criaturas de Somundar > 165. Grotín > Técnicas |
-| 10170 | Guía completa de criaturas de Somundar > 165. Grotín > Técnicas > Aprende por nivel |
-| 10179 | Guía completa de criaturas de Somundar > 165. Grotín > Técnicas > Aprende por entrenamiento |
-| 10189 | Guía completa de criaturas de Somundar > 166. Corvexan |
-| 10209 | Guía completa de criaturas de Somundar > 166. Corvexan > Capacidades del Vínculo |
-| 10213 | Guía completa de criaturas de Somundar > 166. Corvexan > Técnicas |
-| 10215 | Guía completa de criaturas de Somundar > 166. Corvexan > Técnicas > Aprende por nivel |
-| 10231 | Guía completa de criaturas de Somundar > 166. Corvexan > Técnicas > Aprende por entrenamiento |
-| 10247 | Guía completa de criaturas de Somundar > 167. Gremorak |
-| 10269 | Guía completa de criaturas de Somundar > 167. Gremorak > Capacidades del Vínculo |
-| 10281 | Guía completa de criaturas de Somundar > 167. Gremorak > Técnicas |
-| 10283 | Guía completa de criaturas de Somundar > 167. Gremorak > Técnicas > Aprende por nivel |
-| 10308 | Guía completa de criaturas de Somundar > 167. Gremorak > Técnicas > Aprende por entrenamiento |
-| 10338 | Guía completa de criaturas de Somundar > 168. Mícora |
-| 10356 | Guía completa de criaturas de Somundar > 168. Mícora > Capacidades del Vínculo |
-| 10360 | Guía completa de criaturas de Somundar > 168. Mícora > Técnicas |
-| 10362 | Guía completa de criaturas de Somundar > 168. Mícora > Técnicas > Aprende por nivel |
-| 10372 | Guía completa de criaturas de Somundar > 168. Mícora > Técnicas > Aprende por entrenamiento |
-| 10382 | Guía completa de criaturas de Somundar > 169. Somícor |
-| 10400 | Guía completa de criaturas de Somundar > 169. Somícor > Capacidades del Vínculo |
-| 10404 | Guía completa de criaturas de Somundar > 169. Somícor > Técnicas |
-| 10406 | Guía completa de criaturas de Somundar > 169. Somícor > Técnicas > Aprende por nivel |
-| 10423 | Guía completa de criaturas de Somundar > 169. Somícor > Técnicas > Aprende por entrenamiento |
-| 10438 | Guía completa de criaturas de Somundar > 170. Holómicor |
-| 10458 | Guía completa de criaturas de Somundar > 170. Holómicor > Capacidades del Vínculo |
-| 10476 | Guía completa de criaturas de Somundar > 170. Holómicor > Técnicas |
-| 10478 | Guía completa de criaturas de Somundar > 170. Holómicor > Técnicas > Aprende por nivel |
-| 10497 | Guía completa de criaturas de Somundar > 170. Holómicor > Técnicas > Aprende por entrenamiento |
-| 10520 | Guía completa de criaturas de Somundar > 171. Nilloh |
-| 10538 | Guía completa de criaturas de Somundar > 171. Nilloh > Capacidades del Vínculo |
-| 10542 | Guía completa de criaturas de Somundar > 171. Nilloh > Técnicas |
-| 10544 | Guía completa de criaturas de Somundar > 171. Nilloh > Técnicas > Aprende por nivel |
-| 10557 | Guía completa de criaturas de Somundar > 171. Nilloh > Técnicas > Aprende por entrenamiento |
-| 10564 | Guía completa de criaturas de Somundar > 172. Cinthera |
-| 10582 | Guía completa de criaturas de Somundar > 172. Cinthera > Capacidades del Vínculo |
-| 10586 | Guía completa de criaturas de Somundar > 172. Cinthera > Técnicas |
-| 10588 | Guía completa de criaturas de Somundar > 172. Cinthera > Técnicas > Aprende por nivel |
-| 10610 | Guía completa de criaturas de Somundar > 172. Cinthera > Técnicas > Aprende por entrenamiento |
-| 10625 | Guía completa de criaturas de Somundar > 173. Manticorax |
-| 10648 | Guía completa de criaturas de Somundar > 173. Manticorax > Capacidades del Vínculo |
-| 10666 | Guía completa de criaturas de Somundar > 173. Manticorax > Técnicas |
-| 10668 | Guía completa de criaturas de Somundar > 173. Manticorax > Técnicas > Aprende por nivel |
-| 10699 | Guía completa de criaturas de Somundar > 173. Manticorax > Técnicas > Aprende por entrenamiento |
-| 10718 | Guía completa de criaturas de Somundar > 174. Telnice |
-| 10737 | Guía completa de criaturas de Somundar > 174. Telnice > Capacidades del Vínculo |
-| 10741 | Guía completa de criaturas de Somundar > 174. Telnice > Técnicas |
-| 10743 | Guía completa de criaturas de Somundar > 174. Telnice > Técnicas > Aprende por nivel |
-| 10756 | Guía completa de criaturas de Somundar > 174. Telnice > Técnicas > Aprende por entrenamiento |
-| 10770 | Guía completa de criaturas de Somundar > 175. Astrapí |
-| 10789 | Guía completa de criaturas de Somundar > 175. Astrapí > Capacidades del Vínculo |
-| 10793 | Guía completa de criaturas de Somundar > 175. Astrapí > Técnicas |
-| 10795 | Guía completa de criaturas de Somundar > 175. Astrapí > Técnicas > Aprende por nivel |
-| 10810 | Guía completa de criaturas de Somundar > 175. Astrapí > Técnicas > Aprende por entrenamiento |
-| 10827 | Guía completa de criaturas de Somundar > 176. Keraulí |
-| 10850 | Guía completa de criaturas de Somundar > 176. Keraulí > Capacidades del Vínculo |
-| 10866 | Guía completa de criaturas de Somundar > 176. Keraulí > Técnicas |
-| 10868 | Guía completa de criaturas de Somundar > 176. Keraulí > Técnicas > Aprende por nivel |
-| 10885 | Guía completa de criaturas de Somundar > 176. Keraulí > Técnicas > Aprende por entrenamiento |
-| 10907 | Guía completa de criaturas de Somundar > 177. Nirdih |
-| 10925 | Guía completa de criaturas de Somundar > 177. Nirdih > Capacidades del Vínculo |
-| 10929 | Guía completa de criaturas de Somundar > 177. Nirdih > Técnicas |
-| 10931 | Guía completa de criaturas de Somundar > 177. Nirdih > Técnicas > Aprende por nivel |
-| 10943 | Guía completa de criaturas de Somundar > 177. Nirdih > Técnicas > Aprende por entrenamiento |
-| 10956 | Guía completa de criaturas de Somundar > 178. Karydha |
-| 10974 | Guía completa de criaturas de Somundar > 178. Karydha > Capacidades del Vínculo |
-| 10978 | Guía completa de criaturas de Somundar > 178. Karydha > Técnicas |
-| 10980 | Guía completa de criaturas de Somundar > 178. Karydha > Técnicas > Aprende por nivel |
-| 10998 | Guía completa de criaturas de Somundar > 178. Karydha > Técnicas > Aprende por entrenamiento |
-| 11013 | Guía completa de criaturas de Somundar > 179. Lernyra |
-| 11031 | Guía completa de criaturas de Somundar > 179. Lernyra > Capacidades del Vínculo |
-| 11047 | Guía completa de criaturas de Somundar > 179. Lernyra > Técnicas |
-| 11049 | Guía completa de criaturas de Somundar > 179. Lernyra > Técnicas > Aprende por nivel |
-| 11077 | Guía completa de criaturas de Somundar > 179. Lernyra > Técnicas > Aprende por entrenamiento |
-| 11096 | Guía completa de criaturas de Somundar > 180. Photerion |
-| 11114 | Guía completa de criaturas de Somundar > 180. Photerion > Capacidades del Vínculo |
-| 11118 | Guía completa de criaturas de Somundar > 180. Photerion > Técnicas |
-| 11120 | Guía completa de criaturas de Somundar > 180. Photerion > Técnicas > Aprende por nivel |
-| 11146 | Guía completa de criaturas de Somundar > 180. Photerion > Técnicas > Aprende por entrenamiento |
-| 11173 | Guía completa de criaturas de Somundar > 181. Skoterion |
-| 11191 | Guía completa de criaturas de Somundar > 181. Skoterion > Capacidades del Vínculo |
-| 11195 | Guía completa de criaturas de Somundar > 181. Skoterion > Técnicas |
-| 11197 | Guía completa de criaturas de Somundar > 181. Skoterion > Técnicas > Aprende por nivel |
-| 11233 | Guía completa de criaturas de Somundar > 181. Skoterion > Técnicas > Aprende por entrenamiento |
-| 11257 | Guía completa de criaturas de Somundar > 182. Chronoboros |
-| 11268 | Guía completa de criaturas de Somundar > 182. Chronoboros > Cristal del Tiempo |
-| 11272 | Guía completa de criaturas de Somundar > 182. Chronoboros > Alimentación y constricción temporal |
-| 11289 | Guía completa de criaturas de Somundar > 182. Chronoboros > Capacidades del Vínculo |
-| 11293 | Guía completa de criaturas de Somundar > 182. Chronoboros > Técnicas |
-| 11295 | Guía completa de criaturas de Somundar > 182. Chronoboros > Técnicas > Aprende por nivel |
-| 11315 | Guía completa de criaturas de Somundar > 182. Chronoboros > Técnicas > Aprende por entrenamiento |
+| 33 | Guía completa de criaturas de Somundar > Tipos, problemas de estado e inmunidades |
+| 64 | Guía completa de criaturas de Somundar > Criterio de descripción morfológica |
+| 70 | Guía completa de criaturas de Somundar > Estadísticas y Nivel de Vínculo |
+| 96 | Guía completa de criaturas de Somundar > Daño y Vitalidad |
+| 108 | Guía completa de criaturas de Somundar > Criterios de distribución de técnicas |
+| 136 | Guía completa de criaturas de Somundar > Contrapartes naturales y condición preprimordial (DEC-018) |
+| 155 | Guía completa de criaturas de Somundar > Orden del bestiario |
+| 169 | Guía completa de criaturas de Somundar > Capacidades del Vínculo |
+| 179 | Guía completa de criaturas de Somundar > 1. Brasal |
+| 197 | Guía completa de criaturas de Somundar > 1. Brasal > Capacidades del Vínculo |
+| 201 | Guía completa de criaturas de Somundar > 1. Brasal > Técnicas |
+| 203 | Guía completa de criaturas de Somundar > 1. Brasal > Técnicas > Aprende por nivel |
+| 221 | Guía completa de criaturas de Somundar > 1. Brasal > Técnicas > Aprende por entrenamiento |
+| 227 | Guía completa de criaturas de Somundar > 2. Dracendra |
+| 247 | Guía completa de criaturas de Somundar > 2. Dracendra > Capacidades del Vínculo |
+| 251 | Guía completa de criaturas de Somundar > 2. Dracendra > Técnicas |
+| 253 | Guía completa de criaturas de Somundar > 2. Dracendra > Técnicas > Aprende por nivel |
+| 280 | Guía completa de criaturas de Somundar > 2. Dracendra > Técnicas > Aprende por entrenamiento |
+| 290 | Guía completa de criaturas de Somundar > 3. Valdrakar |
+| 314 | Guía completa de criaturas de Somundar > 3. Valdrakar > Capacidades del Vínculo |
+| 332 | Guía completa de criaturas de Somundar > 3. Valdrakar > Técnicas |
+| 334 | Guía completa de criaturas de Somundar > 3. Valdrakar > Técnicas > Aprende por nivel |
+| 376 | Guía completa de criaturas de Somundar > 3. Valdrakar > Técnicas > Aprende por entrenamiento |
+| 402 | Guía completa de criaturas de Somundar > 4. Neril |
+| 420 | Guía completa de criaturas de Somundar > 4. Neril > Capacidades del Vínculo |
+| 424 | Guía completa de criaturas de Somundar > 4. Neril > Técnicas |
+| 426 | Guía completa de criaturas de Somundar > 4. Neril > Técnicas > Aprende por nivel |
+| 442 | Guía completa de criaturas de Somundar > 4. Neril > Técnicas > Aprende por entrenamiento |
+| 454 | Guía completa de criaturas de Somundar > 5. Talassar |
+| 472 | Guía completa de criaturas de Somundar > 5. Talassar > Capacidades del Vínculo |
+| 476 | Guía completa de criaturas de Somundar > 5. Talassar > Técnicas |
+| 478 | Guía completa de criaturas de Somundar > 5. Talassar > Técnicas > Aprende por nivel |
+| 500 | Guía completa de criaturas de Somundar > 5. Talassar > Técnicas > Aprende por entrenamiento |
+| 513 | Guía completa de criaturas de Somundar > 6. Maraviel |
+| 533 | Guía completa de criaturas de Somundar > 6. Maraviel > Capacidades del Vínculo |
+| 551 | Guía completa de criaturas de Somundar > 6. Maraviel > Técnicas |
+| 553 | Guía completa de criaturas de Somundar > 6. Maraviel > Técnicas > Aprende por nivel |
+| 583 | Guía completa de criaturas de Somundar > 6. Maraviel > Técnicas > Aprende por entrenamiento |
+| 609 | Guía completa de criaturas de Somundar > 7. Velarc |
+| 627 | Guía completa de criaturas de Somundar > 7. Velarc > Capacidades del Vínculo |
+| 631 | Guía completa de criaturas de Somundar > 7. Velarc > Técnicas |
+| 633 | Guía completa de criaturas de Somundar > 7. Velarc > Técnicas > Aprende por nivel |
+| 650 | Guía completa de criaturas de Somundar > 7. Velarc > Técnicas > Aprende por entrenamiento |
+| 661 | Guía completa de criaturas de Somundar > 8. Varemar |
+| 679 | Guía completa de criaturas de Somundar > 8. Varemar > Capacidades del Vínculo |
+| 683 | Guía completa de criaturas de Somundar > 8. Varemar > Técnicas |
+| 685 | Guía completa de criaturas de Somundar > 8. Varemar > Técnicas > Aprende por nivel |
+| 705 | Guía completa de criaturas de Somundar > 8. Varemar > Técnicas > Aprende por entrenamiento |
+| 720 | Guía completa de criaturas de Somundar > 9. Vercosalvi |
+| 740 | Guía completa de criaturas de Somundar > 9. Vercosalvi > Capacidades del Vínculo |
+| 758 | Guía completa de criaturas de Somundar > 9. Vercosalvi > Técnicas |
+| 760 | Guía completa de criaturas de Somundar > 9. Vercosalvi > Técnicas > Aprende por nivel |
+| 789 | Guía completa de criaturas de Somundar > 9. Vercosalvi > Técnicas > Aprende por entrenamiento |
+| 821 | Guía completa de criaturas de Somundar > 10. Gorim |
+| 839 | Guía completa de criaturas de Somundar > 10. Gorim > Capacidades del Vínculo |
+| 843 | Guía completa de criaturas de Somundar > 10. Gorim > Técnicas |
+| 845 | Guía completa de criaturas de Somundar > 10. Gorim > Técnicas > Aprende por nivel |
+| 859 | Guía completa de criaturas de Somundar > 10. Gorim > Técnicas > Aprende por entrenamiento |
+| 871 | Guía completa de criaturas de Somundar > 11. Targor |
+| 891 | Guía completa de criaturas de Somundar > 11. Targor > Capacidades del Vínculo |
+| 895 | Guía completa de criaturas de Somundar > 11. Targor > Técnicas |
+| 897 | Guía completa de criaturas de Somundar > 11. Targor > Técnicas > Aprende por nivel |
+| 921 | Guía completa de criaturas de Somundar > 11. Targor > Técnicas > Aprende por entrenamiento |
+| 936 | Guía completa de criaturas de Somundar > 12. Numegor |
+| 956 | Guía completa de criaturas de Somundar > 12. Numegor > Capacidades del Vínculo |
+| 974 | Guía completa de criaturas de Somundar > 12. Numegor > Técnicas |
+| 976 | Guía completa de criaturas de Somundar > 12. Numegor > Técnicas > Aprende por nivel |
+| 1010 | Guía completa de criaturas de Somundar > 12. Numegor > Técnicas > Aprende por entrenamiento |
+| 1040 | Guía completa de criaturas de Somundar > 13. Nimburu |
+| 1058 | Guía completa de criaturas de Somundar > 13. Nimburu > Capacidades del Vínculo |
+| 1062 | Guía completa de criaturas de Somundar > 13. Nimburu > Técnicas |
+| 1064 | Guía completa de criaturas de Somundar > 13. Nimburu > Técnicas > Aprende por nivel |
+| 1080 | Guía completa de criaturas de Somundar > 13. Nimburu > Técnicas > Aprende por entrenamiento |
+| 1089 | Guía completa de criaturas de Somundar > 14. Nimbaro |
+| 1107 | Guía completa de criaturas de Somundar > 14. Nimbaro > Capacidades del Vínculo |
+| 1111 | Guía completa de criaturas de Somundar > 14. Nimbaro > Técnicas |
+| 1113 | Guía completa de criaturas de Somundar > 14. Nimbaro > Técnicas > Aprende por nivel |
+| 1133 | Guía completa de criaturas de Somundar > 14. Nimbaro > Técnicas > Aprende por entrenamiento |
+| 1148 | Guía completa de criaturas de Somundar > 15. Nimburai |
+| 1168 | Guía completa de criaturas de Somundar > 15. Nimburai > Capacidades del Vínculo |
+| 1186 | Guía completa de criaturas de Somundar > 15. Nimburai > Técnicas |
+| 1188 | Guía completa de criaturas de Somundar > 15. Nimburai > Técnicas > Aprende por nivel |
+| 1216 | Guía completa de criaturas de Somundar > 15. Nimburai > Técnicas > Aprende por entrenamiento |
+| 1244 | Guía completa de criaturas de Somundar > 16. Zairu |
+| 1262 | Guía completa de criaturas de Somundar > 16. Zairu > Capacidades del Vínculo |
+| 1266 | Guía completa de criaturas de Somundar > 16. Zairu > Técnicas |
+| 1268 | Guía completa de criaturas de Somundar > 16. Zairu > Técnicas > Aprende por nivel |
+| 1284 | Guía completa de criaturas de Somundar > 16. Zairu > Técnicas > Aprende por entrenamiento |
+| 1292 | Guía completa de criaturas de Somundar > 17. Keraul |
+| 1310 | Guía completa de criaturas de Somundar > 17. Keraul > Capacidades del Vínculo |
+| 1314 | Guía completa de criaturas de Somundar > 17. Keraul > Técnicas |
+| 1316 | Guía completa de criaturas de Somundar > 17. Keraul > Técnicas > Aprende por nivel |
+| 1338 | Guía completa de criaturas de Somundar > 17. Keraul > Técnicas > Aprende por entrenamiento |
+| 1354 | Guía completa de criaturas de Somundar > 18. Nerakous |
+| 1374 | Guía completa de criaturas de Somundar > 18. Nerakous > Capacidades del Vínculo |
+| 1392 | Guía completa de criaturas de Somundar > 18. Nerakous > Técnicas |
+| 1394 | Guía completa de criaturas de Somundar > 18. Nerakous > Técnicas > Aprende por nivel |
+| 1425 | Guía completa de criaturas de Somundar > 18. Nerakous > Técnicas > Aprende por entrenamiento |
+| 1449 | Guía completa de criaturas de Somundar > 19. Nulem |
+| 1467 | Guía completa de criaturas de Somundar > 19. Nulem > Capacidades del Vínculo |
+| 1471 | Guía completa de criaturas de Somundar > 19. Nulem > Técnicas |
+| 1473 | Guía completa de criaturas de Somundar > 19. Nulem > Técnicas > Aprende por nivel |
+| 1489 | Guía completa de criaturas de Somundar > 19. Nulem > Técnicas > Aprende por entrenamiento |
+| 1502 | Guía completa de criaturas de Somundar > 20. Aureon |
+| 1520 | Guía completa de criaturas de Somundar > 20. Aureon > Capacidades del Vínculo |
+| 1524 | Guía completa de criaturas de Somundar > 20. Aureon > Técnicas |
+| 1526 | Guía completa de criaturas de Somundar > 20. Aureon > Técnicas > Aprende por nivel |
+| 1554 | Guía completa de criaturas de Somundar > 20. Aureon > Técnicas > Aprende por entrenamiento |
+| 1567 | Guía completa de criaturas de Somundar > 21. Archelia |
+| 1587 | Guía completa de criaturas de Somundar > 21. Archelia > Capacidades del Vínculo |
+| 1605 | Guía completa de criaturas de Somundar > 21. Archelia > Técnicas |
+| 1607 | Guía completa de criaturas de Somundar > 21. Archelia > Técnicas > Aprende por nivel |
+| 1645 | Guía completa de criaturas de Somundar > 21. Archelia > Técnicas > Aprende por entrenamiento |
+| 1676 | Guía completa de criaturas de Somundar > 22. Umbrín |
+| 1694 | Guía completa de criaturas de Somundar > 22. Umbrín > Capacidades del Vínculo |
+| 1698 | Guía completa de criaturas de Somundar > 22. Umbrín > Técnicas |
+| 1700 | Guía completa de criaturas de Somundar > 22. Umbrín > Técnicas > Aprende por nivel |
+| 1715 | Guía completa de criaturas de Somundar > 22. Umbrín > Técnicas > Aprende por entrenamiento |
+| 1726 | Guía completa de criaturas de Somundar > 23. Noctargo |
+| 1744 | Guía completa de criaturas de Somundar > 23. Noctargo > Capacidades del Vínculo |
+| 1748 | Guía completa de criaturas de Somundar > 23. Noctargo > Técnicas |
+| 1750 | Guía completa de criaturas de Somundar > 23. Noctargo > Técnicas > Aprende por nivel |
+| 1774 | Guía completa de criaturas de Somundar > 23. Noctargo > Técnicas > Aprende por entrenamiento |
+| 1790 | Guía completa de criaturas de Somundar > 24. Umbrafen |
+| 1810 | Guía completa de criaturas de Somundar > 24. Umbrafen > Capacidades del Vínculo |
+| 1828 | Guía completa de criaturas de Somundar > 24. Umbrafen > Técnicas |
+| 1830 | Guía completa de criaturas de Somundar > 24. Umbrafen > Técnicas > Aprende por nivel |
+| 1867 | Guía completa de criaturas de Somundar > 24. Umbrafen > Técnicas > Aprende por entrenamiento |
+| 1887 | Guía completa de criaturas de Somundar > 25. Broncian |
+| 1905 | Guía completa de criaturas de Somundar > 25. Broncian > Capacidades del Vínculo |
+| 1909 | Guía completa de criaturas de Somundar > 25. Broncian > Técnicas |
+| 1911 | Guía completa de criaturas de Somundar > 25. Broncian > Técnicas > Aprende por nivel |
+| 1924 | Guía completa de criaturas de Somundar > 25. Broncian > Técnicas > Aprende por entrenamiento |
+| 1934 | Guía completa de criaturas de Somundar > 26. Vetamur |
+| 1953 | Guía completa de criaturas de Somundar > 26. Vetamur > Capacidades del Vínculo |
+| 1961 | Guía completa de criaturas de Somundar > 26. Vetamur > Técnicas |
+| 1963 | Guía completa de criaturas de Somundar > 26. Vetamur > Técnicas > Aprende por nivel |
+| 1991 | Guía completa de criaturas de Somundar > 26. Vetamur > Técnicas > Aprende por entrenamiento |
+| 2009 | Guía completa de criaturas de Somundar > 27. Bráscajo |
+| 2027 | Guía completa de criaturas de Somundar > 27. Bráscajo > Capacidades del Vínculo |
+| 2031 | Guía completa de criaturas de Somundar > 27. Bráscajo > Técnicas |
+| 2033 | Guía completa de criaturas de Somundar > 27. Bráscajo > Técnicas > Aprende por nivel |
+| 2043 | Guía completa de criaturas de Somundar > 27. Bráscajo > Técnicas > Aprende por entrenamiento |
+| 2051 | Guía completa de criaturas de Somundar > 28. Cervolasto |
+| 2068 | Guía completa de criaturas de Somundar > 28. Cervolasto > Capacidades del Vínculo |
+| 2078 | Guía completa de criaturas de Somundar > 28. Cervolasto > Técnicas |
+| 2080 | Guía completa de criaturas de Somundar > 28. Cervolasto > Técnicas > Aprende por nivel |
+| 2101 | Guía completa de criaturas de Somundar > 28. Cervolasto > Técnicas > Aprende por entrenamiento |
+| 2120 | Guía completa de criaturas de Somundar > 29. Cauzarzas |
+| 2138 | Guía completa de criaturas de Somundar > 29. Cauzarzas > Capacidades del Vínculo |
+| 2142 | Guía completa de criaturas de Somundar > 29. Cauzarzas > Técnicas |
+| 2144 | Guía completa de criaturas de Somundar > 29. Cauzarzas > Técnicas > Aprende por nivel |
+| 2158 | Guía completa de criaturas de Somundar > 29. Cauzarzas > Técnicas > Aprende por entrenamiento |
+| 2165 | Guía completa de criaturas de Somundar > 30. Zarpiroza |
+| 2182 | Guía completa de criaturas de Somundar > 30. Zarpiroza > Capacidades del Vínculo |
+| 2190 | Guía completa de criaturas de Somundar > 30. Zarpiroza > Técnicas |
+| 2192 | Guía completa de criaturas de Somundar > 30. Zarpiroza > Técnicas > Aprende por nivel |
+| 2217 | Guía completa de criaturas de Somundar > 30. Zarpiroza > Técnicas > Aprende por entrenamiento |
+| 2231 | Guía completa de criaturas de Somundar > 31. Florain |
+| 2249 | Guía completa de criaturas de Somundar > 31. Florain > Capacidades del Vínculo |
+| 2253 | Guía completa de criaturas de Somundar > 31. Florain > Técnicas |
+| 2255 | Guía completa de criaturas de Somundar > 31. Florain > Técnicas > Aprende por nivel |
+| 2270 | Guía completa de criaturas de Somundar > 31. Florain > Técnicas > Aprende por entrenamiento |
+| 2280 | Guía completa de criaturas de Somundar > 32. Solandra |
+| 2297 | Guía completa de criaturas de Somundar > 32. Solandra > Capacidades del Vínculo |
+| 2307 | Guía completa de criaturas de Somundar > 32. Solandra > Técnicas |
+| 2309 | Guía completa de criaturas de Somundar > 32. Solandra > Técnicas > Aprende por nivel |
+| 2339 | Guía completa de criaturas de Somundar > 32. Solandra > Técnicas > Aprende por entrenamiento |
+| 2362 | Guía completa de criaturas de Somundar > 33. Ascuil |
+| 2380 | Guía completa de criaturas de Somundar > 33. Ascuil > Capacidades del Vínculo |
+| 2384 | Guía completa de criaturas de Somundar > 33. Ascuil > Técnicas |
+| 2386 | Guía completa de criaturas de Somundar > 33. Ascuil > Técnicas > Aprende por nivel |
+| 2399 | Guía completa de criaturas de Somundar > 33. Ascuil > Técnicas > Aprende por entrenamiento |
+| 2409 | Guía completa de criaturas de Somundar > 34. Aurascuil |
+| 2426 | Guía completa de criaturas de Somundar > 34. Aurascuil > Capacidades del Vínculo |
+| 2436 | Guía completa de criaturas de Somundar > 34. Aurascuil > Técnicas |
+| 2438 | Guía completa de criaturas de Somundar > 34. Aurascuil > Técnicas > Aprende por nivel |
+| 2463 | Guía completa de criaturas de Somundar > 34. Aurascuil > Técnicas > Aprende por entrenamiento |
+| 2481 | Guía completa de criaturas de Somundar > 35. Pantarin |
+| 2499 | Guía completa de criaturas de Somundar > 35. Pantarin > Capacidades del Vínculo |
+| 2503 | Guía completa de criaturas de Somundar > 35. Pantarin > Técnicas |
+| 2505 | Guía completa de criaturas de Somundar > 35. Pantarin > Técnicas > Aprende por nivel |
+| 2514 | Guía completa de criaturas de Somundar > 35. Pantarin > Técnicas > Aprende por entrenamiento |
+| 2526 | Guía completa de criaturas de Somundar > 36. Darnalo |
+| 2543 | Guía completa de criaturas de Somundar > 36. Darnalo > Capacidades del Vínculo |
+| 2551 | Guía completa de criaturas de Somundar > 36. Darnalo > Técnicas |
+| 2553 | Guía completa de criaturas de Somundar > 36. Darnalo > Técnicas > Aprende por nivel |
+| 2572 | Guía completa de criaturas de Somundar > 36. Darnalo > Técnicas > Aprende por entrenamiento |
+| 2592 | Guía completa de criaturas de Somundar > 37. Juncel |
+| 2610 | Guía completa de criaturas de Somundar > 37. Juncel > Capacidades del Vínculo |
+| 2614 | Guía completa de criaturas de Somundar > 37. Juncel > Técnicas |
+| 2616 | Guía completa de criaturas de Somundar > 37. Juncel > Técnicas > Aprende por nivel |
+| 2629 | Guía completa de criaturas de Somundar > 37. Juncel > Técnicas > Aprende por entrenamiento |
+| 2642 | Guía completa de criaturas de Somundar > 38. Batrioma |
+| 2659 | Guía completa de criaturas de Somundar > 38. Batrioma > Capacidades del Vínculo |
+| 2667 | Guía completa de criaturas de Somundar > 38. Batrioma > Técnicas |
+| 2669 | Guía completa de criaturas de Somundar > 38. Batrioma > Técnicas > Aprende por nivel |
+| 2694 | Guía completa de criaturas de Somundar > 38. Batrioma > Técnicas > Aprende por entrenamiento |
+| 2712 | Guía completa de criaturas de Somundar > 39. Brumel |
+| 2730 | Guía completa de criaturas de Somundar > 39. Brumel > Capacidades del Vínculo |
+| 2734 | Guía completa de criaturas de Somundar > 39. Brumel > Técnicas |
+| 2736 | Guía completa de criaturas de Somundar > 39. Brumel > Técnicas > Aprende por nivel |
+| 2747 | Guía completa de criaturas de Somundar > 39. Brumel > Técnicas > Aprende por entrenamiento |
+| 2757 | Guía completa de criaturas de Somundar > 40. Belusamunda |
+| 2774 | Guía completa de criaturas de Somundar > 40. Belusamunda > Capacidades del Vínculo |
+| 2784 | Guía completa de criaturas de Somundar > 40. Belusamunda > Técnicas |
+| 2786 | Guía completa de criaturas de Somundar > 40. Belusamunda > Técnicas > Aprende por nivel |
+| 2806 | Guía completa de criaturas de Somundar > 40. Belusamunda > Técnicas > Aprende por entrenamiento |
+| 2827 | Guía completa de criaturas de Somundar > 41. Linganui |
+| 2845 | Guía completa de criaturas de Somundar > 41. Linganui > Capacidades del Vínculo |
+| 2849 | Guía completa de criaturas de Somundar > 41. Linganui > Técnicas |
+| 2851 | Guía completa de criaturas de Somundar > 41. Linganui > Técnicas > Aprende por nivel |
+| 2863 | Guía completa de criaturas de Somundar > 41. Linganui > Técnicas > Aprende por entrenamiento |
+| 2872 | Guía completa de criaturas de Somundar > 42. Fulguilla |
+| 2889 | Guía completa de criaturas de Somundar > 42. Fulguilla > Capacidades del Vínculo |
+| 2899 | Guía completa de criaturas de Somundar > 42. Fulguilla > Técnicas |
+| 2901 | Guía completa de criaturas de Somundar > 42. Fulguilla > Técnicas > Aprende por nivel |
+| 2922 | Guía completa de criaturas de Somundar > 42. Fulguilla > Técnicas > Aprende por entrenamiento |
+| 2936 | Guía completa de criaturas de Somundar > 43. Brotalí |
+| 2954 | Guía completa de criaturas de Somundar > 43. Brotalí > Capacidades del Vínculo |
+| 2958 | Guía completa de criaturas de Somundar > 43. Brotalí > Técnicas |
+| 2960 | Guía completa de criaturas de Somundar > 43. Brotalí > Técnicas > Aprende por nivel |
+| 2970 | Guía completa de criaturas de Somundar > 43. Brotalí > Técnicas > Aprende por entrenamiento |
+| 2978 | Guía completa de criaturas de Somundar > 44. Rizabal |
+| 2995 | Guía completa de criaturas de Somundar > 44. Rizabal > Capacidades del Vínculo |
+| 3005 | Guía completa de criaturas de Somundar > 44. Rizabal > Técnicas |
+| 3007 | Guía completa de criaturas de Somundar > 44. Rizabal > Técnicas > Aprende por nivel |
+| 3030 | Guía completa de criaturas de Somundar > 44. Rizabal > Técnicas > Aprende por entrenamiento |
+| 3050 | Guía completa de criaturas de Somundar > 45. Camalín |
+| 3068 | Guía completa de criaturas de Somundar > 45. Camalín > Capacidades del Vínculo |
+| 3072 | Guía completa de criaturas de Somundar > 45. Camalín > Técnicas |
+| 3074 | Guía completa de criaturas de Somundar > 45. Camalín > Técnicas > Aprende por nivel |
+| 3087 | Guía completa de criaturas de Somundar > 45. Camalín > Técnicas > Aprende por entrenamiento |
+| 3097 | Guía completa de criaturas de Somundar > 46. Camabara |
+| 3114 | Guía completa de criaturas de Somundar > 46. Camabara > Capacidades del Vínculo |
+| 3122 | Guía completa de criaturas de Somundar > 46. Camabara > Técnicas |
+| 3124 | Guía completa de criaturas de Somundar > 46. Camabara > Técnicas > Aprende por nivel |
+| 3146 | Guía completa de criaturas de Somundar > 46. Camabara > Técnicas > Aprende por entrenamiento |
+| 3170 | Guía completa de criaturas de Somundar > 47. Sonderir |
+| 3188 | Guía completa de criaturas de Somundar > 47. Sonderir > Capacidades del Vínculo |
+| 3192 | Guía completa de criaturas de Somundar > 47. Sonderir > Técnicas |
+| 3194 | Guía completa de criaturas de Somundar > 47. Sonderir > Técnicas > Aprende por nivel |
+| 3205 | Guía completa de criaturas de Somundar > 47. Sonderir > Técnicas > Aprende por entrenamiento |
+| 3215 | Guía completa de criaturas de Somundar > 48. Nerponterre |
+| 3232 | Guía completa de criaturas de Somundar > 48. Nerponterre > Capacidades del Vínculo |
+| 3246 | Guía completa de criaturas de Somundar > 48. Nerponterre > Técnicas |
+| 3248 | Guía completa de criaturas de Somundar > 48. Nerponterre > Técnicas > Aprende por nivel |
+| 3266 | Guía completa de criaturas de Somundar > 48. Nerponterre > Técnicas > Aprende por entrenamiento |
+| 3291 | Guía completa de criaturas de Somundar > 49. Rolfel |
+| 3309 | Guía completa de criaturas de Somundar > 49. Rolfel > Capacidades del Vínculo |
+| 3313 | Guía completa de criaturas de Somundar > 49. Rolfel > Técnicas |
+| 3315 | Guía completa de criaturas de Somundar > 49. Rolfel > Técnicas > Aprende por nivel |
+| 3330 | Guía completa de criaturas de Somundar > 49. Rolfel > Técnicas > Aprende por entrenamiento |
+| 3341 | Guía completa de criaturas de Somundar > 50. Flarosol |
+| 3358 | Guía completa de criaturas de Somundar > 50. Flarosol > Capacidades del Vínculo |
+| 3374 | Guía completa de criaturas de Somundar > 50. Flarosol > Técnicas |
+| 3376 | Guía completa de criaturas de Somundar > 50. Flarosol > Técnicas > Aprende por nivel |
+| 3401 | Guía completa de criaturas de Somundar > 50. Flarosol > Técnicas > Aprende por entrenamiento |
+| 3423 | Guía completa de criaturas de Somundar > 51. Estapel |
+| 3444 | Guía completa de criaturas de Somundar > 51. Estapel > Capacidades del Vínculo |
+| 3448 | Guía completa de criaturas de Somundar > 51. Estapel > Técnicas |
+| 3450 | Guía completa de criaturas de Somundar > 51. Estapel > Técnicas > Aprende por nivel |
+| 3468 | Guía completa de criaturas de Somundar > 51. Estapel > Técnicas > Aprende por entrenamiento |
+| 3479 | Guía completa de criaturas de Somundar > 52. Raflegor |
+| 3499 | Guía completa de criaturas de Somundar > 52. Raflegor > Capacidades del Vínculo |
+| 3511 | Guía completa de criaturas de Somundar > 52. Raflegor > Técnicas |
+| 3513 | Guía completa de criaturas de Somundar > 52. Raflegor > Técnicas > Aprende por nivel |
+| 3546 | Guía completa de criaturas de Somundar > 52. Raflegor > Técnicas > Aprende por entrenamiento |
+| 3566 | Guía completa de criaturas de Somundar > 53. Zeropid |
+| 3584 | Guía completa de criaturas de Somundar > 53. Zeropid > Capacidades del Vínculo |
+| 3588 | Guía completa de criaturas de Somundar > 53. Zeropid > Técnicas |
+| 3590 | Guía completa de criaturas de Somundar > 53. Zeropid > Técnicas > Aprende por nivel |
+| 3604 | Guía completa de criaturas de Somundar > 53. Zeropid > Técnicas > Aprende por entrenamiento |
+| 3611 | Guía completa de criaturas de Somundar > 54. Musgarma |
+| 3628 | Guía completa de criaturas de Somundar > 54. Musgarma > Capacidades del Vínculo |
+| 3638 | Guía completa de criaturas de Somundar > 54. Musgarma > Técnicas |
+| 3640 | Guía completa de criaturas de Somundar > 54. Musgarma > Técnicas > Aprende por nivel |
+| 3666 | Guía completa de criaturas de Somundar > 54. Musgarma > Técnicas > Aprende por entrenamiento |
+| 3682 | Guía completa de criaturas de Somundar > 55. Nipto |
+| 3700 | Guía completa de criaturas de Somundar > 55. Nipto > Capacidades del Vínculo |
+| 3704 | Guía completa de criaturas de Somundar > 55. Nipto > Técnicas |
+| 3706 | Guía completa de criaturas de Somundar > 55. Nipto > Técnicas > Aprende por nivel |
+| 3720 | Guía completa de criaturas de Somundar > 55. Nipto > Técnicas > Aprende por entrenamiento |
+| 3730 | Guía completa de criaturas de Somundar > 56. Palmatagma |
+| 3747 | Guía completa de criaturas de Somundar > 56. Palmatagma > Capacidades del Vínculo |
+| 3763 | Guía completa de criaturas de Somundar > 56. Palmatagma > Técnicas |
+| 3765 | Guía completa de criaturas de Somundar > 56. Palmatagma > Técnicas > Aprende por nivel |
+| 3789 | Guía completa de criaturas de Somundar > 56. Palmatagma > Técnicas > Aprende por entrenamiento |
+| 3804 | Guía completa de criaturas de Somundar > 57. Ofelito |
+| 3822 | Guía completa de criaturas de Somundar > 57. Ofelito > Capacidades del Vínculo |
+| 3826 | Guía completa de criaturas de Somundar > 57. Ofelito > Técnicas |
+| 3828 | Guía completa de criaturas de Somundar > 57. Ofelito > Técnicas > Aprende por nivel |
+| 3842 | Guía completa de criaturas de Somundar > 57. Ofelito > Técnicas > Aprende por entrenamiento |
+| 3852 | Guía completa de criaturas de Somundar > 58. Litófis |
+| 3869 | Guía completa de criaturas de Somundar > 58. Litófis > Capacidades del Vínculo |
+| 3877 | Guía completa de criaturas de Somundar > 58. Litófis > Técnicas |
+| 3879 | Guía completa de criaturas de Somundar > 58. Litófis > Técnicas > Aprende por nivel |
+| 3904 | Guía completa de criaturas de Somundar > 58. Litófis > Técnicas > Aprende por entrenamiento |
+| 3920 | Guía completa de criaturas de Somundar > 59. Zercual |
+| 3938 | Guía completa de criaturas de Somundar > 59. Zercual > Capacidades del Vínculo |
+| 3942 | Guía completa de criaturas de Somundar > 59. Zercual > Técnicas |
+| 3944 | Guía completa de criaturas de Somundar > 59. Zercual > Técnicas > Aprende por nivel |
+| 3954 | Guía completa de criaturas de Somundar > 59. Zercual > Técnicas > Aprende por entrenamiento |
+| 3964 | Guía completa de criaturas de Somundar > 60. Luminax |
+| 3981 | Guía completa de criaturas de Somundar > 60. Luminax > Capacidades del Vínculo |
+| 3989 | Guía completa de criaturas de Somundar > 60. Luminax > Técnicas |
+| 3991 | Guía completa de criaturas de Somundar > 60. Luminax > Técnicas > Aprende por nivel |
+| 4010 | Guía completa de criaturas de Somundar > 60. Luminax > Técnicas > Aprende por entrenamiento |
+| 4030 | Guía completa de criaturas de Somundar > 61. Álverin |
+| 4048 | Guía completa de criaturas de Somundar > 61. Álverin > Capacidades del Vínculo |
+| 4052 | Guía completa de criaturas de Somundar > 61. Álverin > Técnicas |
+| 4054 | Guía completa de criaturas de Somundar > 61. Álverin > Técnicas > Aprende por nivel |
+| 4064 | Guía completa de criaturas de Somundar > 61. Álverin > Técnicas > Aprende por entrenamiento |
+| 4071 | Guía completa de criaturas de Somundar > 62. Torvalán |
+| 4088 | Guía completa de criaturas de Somundar > 62. Torvalán > Capacidades del Vínculo |
+| 4098 | Guía completa de criaturas de Somundar > 62. Torvalán > Técnicas |
+| 4100 | Guía completa de criaturas de Somundar > 62. Torvalán > Técnicas > Aprende por nivel |
+| 4121 | Guía completa de criaturas de Somundar > 62. Torvalán > Técnicas > Aprende por entrenamiento |
+| 4134 | Guía completa de criaturas de Somundar > 63. Lenipon |
+| 4152 | Guía completa de criaturas de Somundar > 63. Lenipon > Capacidades del Vínculo |
+| 4156 | Guía completa de criaturas de Somundar > 63. Lenipon > Técnicas |
+| 4158 | Guía completa de criaturas de Somundar > 63. Lenipon > Técnicas > Aprende por nivel |
+| 4168 | Guía completa de criaturas de Somundar > 63. Lenipon > Técnicas > Aprende por entrenamiento |
+| 4176 | Guía completa de criaturas de Somundar > 64. Verdálula |
+| 4193 | Guía completa de criaturas de Somundar > 64. Verdálula > Capacidades del Vínculo |
+| 4203 | Guía completa de criaturas de Somundar > 64. Verdálula > Técnicas |
+| 4205 | Guía completa de criaturas de Somundar > 64. Verdálula > Técnicas > Aprende por nivel |
+| 4223 | Guía completa de criaturas de Somundar > 64. Verdálula > Técnicas > Aprende por entrenamiento |
+| 4241 | Guía completa de criaturas de Somundar > 65. Cirrín |
+| 4259 | Guía completa de criaturas de Somundar > 65. Cirrín > Capacidades del Vínculo |
+| 4263 | Guía completa de criaturas de Somundar > 65. Cirrín > Técnicas |
+| 4265 | Guía completa de criaturas de Somundar > 65. Cirrín > Técnicas > Aprende por nivel |
+| 4277 | Guía completa de criaturas de Somundar > 65. Cirrín > Técnicas > Aprende por entrenamiento |
+| 4288 | Guía completa de criaturas de Somundar > 66. Zanolah |
+| 4305 | Guía completa de criaturas de Somundar > 66. Zanolah > Capacidades del Vínculo |
+| 4313 | Guía completa de criaturas de Somundar > 66. Zanolah > Técnicas |
+| 4315 | Guía completa de criaturas de Somundar > 66. Zanolah > Técnicas > Aprende por nivel |
+| 4335 | Guía completa de criaturas de Somundar > 66. Zanolah > Técnicas > Aprende por entrenamiento |
+| 4355 | Guía completa de criaturas de Somundar > 67. Curmin |
+| 4373 | Guía completa de criaturas de Somundar > 67. Curmin > Capacidades del Vínculo |
+| 4377 | Guía completa de criaturas de Somundar > 67. Curmin > Técnicas |
+| 4379 | Guía completa de criaturas de Somundar > 67. Curmin > Técnicas > Aprende por nivel |
+| 4391 | Guía completa de criaturas de Somundar > 67. Curmin > Técnicas > Aprende por entrenamiento |
+| 4402 | Guía completa de criaturas de Somundar > 68. Noctivelo |
+| 4419 | Guía completa de criaturas de Somundar > 68. Noctivelo > Capacidades del Vínculo |
+| 4429 | Guía completa de criaturas de Somundar > 68. Noctivelo > Técnicas |
+| 4431 | Guía completa de criaturas de Somundar > 68. Noctivelo > Técnicas > Aprende por nivel |
+| 4451 | Guía completa de criaturas de Somundar > 68. Noctivelo > Técnicas > Aprende por entrenamiento |
+| 4474 | Guía completa de criaturas de Somundar > 69. Fulmus |
+| 4492 | Guía completa de criaturas de Somundar > 69. Fulmus > Capacidades del Vínculo |
+| 4496 | Guía completa de criaturas de Somundar > 69. Fulmus > Técnicas |
+| 4498 | Guía completa de criaturas de Somundar > 69. Fulmus > Técnicas > Aprende por nivel |
+| 4511 | Guía completa de criaturas de Somundar > 69. Fulmus > Técnicas > Aprende por entrenamiento |
+| 4518 | Guía completa de criaturas de Somundar > 70. Centelox |
+| 4535 | Guía completa de criaturas de Somundar > 70. Centelox > Capacidades del Vínculo |
+| 4545 | Guía completa de criaturas de Somundar > 70. Centelox > Técnicas |
+| 4547 | Guía completa de criaturas de Somundar > 70. Centelox > Técnicas > Aprende por nivel |
+| 4569 | Guía completa de criaturas de Somundar > 70. Centelox > Técnicas > Aprende por entrenamiento |
+| 4582 | Guía completa de criaturas de Somundar > 71. Pardochis |
+| 4600 | Guía completa de criaturas de Somundar > 71. Pardochis > Capacidades del Vínculo |
+| 4604 | Guía completa de criaturas de Somundar > 71. Pardochis > Técnicas |
+| 4606 | Guía completa de criaturas de Somundar > 71. Pardochis > Técnicas > Aprende por nivel |
+| 4618 | Guía completa de criaturas de Somundar > 71. Pardochis > Técnicas > Aprende por entrenamiento |
+| 4625 | Guía completa de criaturas de Somundar > 72. Fulgurom |
+| 4642 | Guía completa de criaturas de Somundar > 72. Fulgurom > Capacidades del Vínculo |
+| 4652 | Guía completa de criaturas de Somundar > 72. Fulgurom > Técnicas |
+| 4654 | Guía completa de criaturas de Somundar > 72. Fulgurom > Técnicas > Aprende por nivel |
+| 4678 | Guía completa de criaturas de Somundar > 72. Fulgurom > Técnicas > Aprende por entrenamiento |
+| 4697 | Guía completa de criaturas de Somundar > 73. Zulpin |
+| 4715 | Guía completa de criaturas de Somundar > 73. Zulpin > Capacidades del Vínculo |
+| 4719 | Guía completa de criaturas de Somundar > 73. Zulpin > Técnicas |
+| 4721 | Guía completa de criaturas de Somundar > 73. Zulpin > Técnicas > Aprende por nivel |
+| 4731 | Guía completa de criaturas de Somundar > 73. Zulpin > Técnicas > Aprende por entrenamiento |
+| 4739 | Guía completa de criaturas de Somundar > 74. Valdoroi |
+| 4756 | Guía completa de criaturas de Somundar > 74. Valdoroi > Capacidades del Vínculo |
+| 4764 | Guía completa de criaturas de Somundar > 74. Valdoroi > Técnicas |
+| 4766 | Guía completa de criaturas de Somundar > 74. Valdoroi > Técnicas > Aprende por nivel |
+| 4785 | Guía completa de criaturas de Somundar > 74. Valdoroi > Técnicas > Aprende por entrenamiento |
+| 4804 | Guía completa de criaturas de Somundar > 75. Noxilo |
+| 4822 | Guía completa de criaturas de Somundar > 75. Noxilo > Capacidades del Vínculo |
+| 4826 | Guía completa de criaturas de Somundar > 75. Noxilo > Técnicas |
+| 4828 | Guía completa de criaturas de Somundar > 75. Noxilo > Técnicas > Aprende por nivel |
+| 4844 | Guía completa de criaturas de Somundar > 75. Noxilo > Técnicas > Aprende por entrenamiento |
+| 4856 | Guía completa de criaturas de Somundar > 76. Bramentor |
+| 4873 | Guía completa de criaturas de Somundar > 76. Bramentor > Capacidades del Vínculo |
+| 4881 | Guía completa de criaturas de Somundar > 76. Bramentor > Técnicas |
+| 4883 | Guía completa de criaturas de Somundar > 76. Bramentor > Técnicas > Aprende por nivel |
+| 4911 | Guía completa de criaturas de Somundar > 76. Bramentor > Técnicas > Aprende por entrenamiento |
+| 4936 | Guía completa de criaturas de Somundar > 77. Lucilo |
+| 4954 | Guía completa de criaturas de Somundar > 77. Lucilo > Capacidades del Vínculo |
+| 4958 | Guía completa de criaturas de Somundar > 77. Lucilo > Técnicas |
+| 4960 | Guía completa de criaturas de Somundar > 77. Lucilo > Técnicas > Aprende por nivel |
+| 4970 | Guía completa de criaturas de Somundar > 77. Lucilo > Técnicas > Aprende por entrenamiento |
+| 4983 | Guía completa de criaturas de Somundar > 78. Heliacris |
+| 5000 | Guía completa de criaturas de Somundar > 78. Heliacris > Capacidades del Vínculo |
+| 5010 | Guía completa de criaturas de Somundar > 78. Heliacris > Técnicas |
+| 5012 | Guía completa de criaturas de Somundar > 78. Heliacris > Técnicas > Aprende por nivel |
+| 5032 | Guía completa de criaturas de Somundar > 78. Heliacris > Técnicas > Aprende por entrenamiento |
+| 5052 | Guía completa de criaturas de Somundar > 79. Irisela |
+| 5070 | Guía completa de criaturas de Somundar > 79. Irisela > Capacidades del Vínculo |
+| 5074 | Guía completa de criaturas de Somundar > 79. Irisela > Técnicas |
+| 5076 | Guía completa de criaturas de Somundar > 79. Irisela > Técnicas > Aprende por nivel |
+| 5086 | Guía completa de criaturas de Somundar > 79. Irisela > Técnicas > Aprende por entrenamiento |
+| 5096 | Guía completa de criaturas de Somundar > 80. Halaria |
+| 5113 | Guía completa de criaturas de Somundar > 80. Halaria > Capacidades del Vínculo |
+| 5121 | Guía completa de criaturas de Somundar > 80. Halaria > Técnicas |
+| 5123 | Guía completa de criaturas de Somundar > 80. Halaria > Técnicas > Aprende por nivel |
+| 5141 | Guía completa de criaturas de Somundar > 80. Halaria > Técnicas > Aprende por entrenamiento |
+| 5161 | Guía completa de criaturas de Somundar > 81. Pelnir |
+| 5179 | Guía completa de criaturas de Somundar > 81. Pelnir > Capacidades del Vínculo |
+| 5183 | Guía completa de criaturas de Somundar > 81. Pelnir > Técnicas |
+| 5185 | Guía completa de criaturas de Somundar > 81. Pelnir > Técnicas > Aprende por nivel |
+| 5197 | Guía completa de criaturas de Somundar > 81. Pelnir > Técnicas > Aprende por entrenamiento |
+| 5210 | Guía completa de criaturas de Somundar > 82. Zularem |
+| 5227 | Guía completa de criaturas de Somundar > 82. Zularem > Capacidades del Vínculo |
+| 5235 | Guía completa de criaturas de Somundar > 82. Zularem > Técnicas |
+| 5237 | Guía completa de criaturas de Somundar > 82. Zularem > Técnicas > Aprende por nivel |
+| 5261 | Guía completa de criaturas de Somundar > 82. Zularem > Técnicas > Aprende por entrenamiento |
+| 5283 | Guía completa de criaturas de Somundar > 83. Vitrel |
+| 5301 | Guía completa de criaturas de Somundar > 83. Vitrel > Capacidades del Vínculo |
+| 5305 | Guía completa de criaturas de Somundar > 83. Vitrel > Técnicas |
+| 5307 | Guía completa de criaturas de Somundar > 83. Vitrel > Técnicas > Aprende por nivel |
+| 5323 | Guía completa de criaturas de Somundar > 83. Vitrel > Técnicas > Aprende por entrenamiento |
+| 5339 | Guía completa de criaturas de Somundar > 84. Talifano |
+| 5356 | Guía completa de criaturas de Somundar > 84. Talifano > Capacidades del Vínculo |
+| 5366 | Guía completa de criaturas de Somundar > 84. Talifano > Técnicas |
+| 5368 | Guía completa de criaturas de Somundar > 84. Talifano > Técnicas > Aprende por nivel |
+| 5401 | Guía completa de criaturas de Somundar > 84. Talifano > Técnicas > Aprende por entrenamiento |
+| 5429 | Guía completa de criaturas de Somundar > 85. Bural |
+| 5447 | Guía completa de criaturas de Somundar > 85. Bural > Capacidades del Vínculo |
+| 5451 | Guía completa de criaturas de Somundar > 85. Bural > Técnicas |
+| 5453 | Guía completa de criaturas de Somundar > 85. Bural > Técnicas > Aprende por nivel |
+| 5468 | Guía completa de criaturas de Somundar > 85. Bural > Técnicas > Aprende por entrenamiento |
+| 5480 | Guía completa de criaturas de Somundar > 86. Leucauro |
+| 5497 | Guía completa de criaturas de Somundar > 86. Leucauro > Capacidades del Vínculo |
+| 5507 | Guía completa de criaturas de Somundar > 86. Leucauro > Técnicas |
+| 5509 | Guía completa de criaturas de Somundar > 86. Leucauro > Técnicas > Aprende por nivel |
+| 5532 | Guía completa de criaturas de Somundar > 86. Leucauro > Técnicas > Aprende por entrenamiento |
+| 5550 | Guía completa de criaturas de Somundar > 87. Murrín |
+| 5568 | Guía completa de criaturas de Somundar > 87. Murrín > Capacidades del Vínculo |
+| 5572 | Guía completa de criaturas de Somundar > 87. Murrín > Técnicas |
+| 5574 | Guía completa de criaturas de Somundar > 87. Murrín > Técnicas > Aprende por nivel |
+| 5588 | Guía completa de criaturas de Somundar > 87. Murrín > Técnicas > Aprende por entrenamiento |
+| 5595 | Guía completa de criaturas de Somundar > 88. Palutra |
+| 5612 | Guía completa de criaturas de Somundar > 88. Palutra > Capacidades del Vínculo |
+| 5620 | Guía completa de criaturas de Somundar > 88. Palutra > Técnicas |
+| 5622 | Guía completa de criaturas de Somundar > 88. Palutra > Técnicas > Aprende por nivel |
+| 5650 | Guía completa de criaturas de Somundar > 88. Palutra > Técnicas > Aprende por entrenamiento |
+| 5666 | Guía completa de criaturas de Somundar > 89. Velín |
+| 5684 | Guía completa de criaturas de Somundar > 89. Velín > Capacidades del Vínculo |
+| 5688 | Guía completa de criaturas de Somundar > 89. Velín > Técnicas |
+| 5690 | Guía completa de criaturas de Somundar > 89. Velín > Técnicas > Aprende por nivel |
+| 5701 | Guía completa de criaturas de Somundar > 89. Velín > Técnicas > Aprende por entrenamiento |
+| 5712 | Guía completa de criaturas de Somundar > 90. Lacumbra |
+| 5729 | Guía completa de criaturas de Somundar > 90. Lacumbra > Capacidades del Vínculo |
+| 5739 | Guía completa de criaturas de Somundar > 90. Lacumbra > Técnicas |
+| 5741 | Guía completa de criaturas de Somundar > 90. Lacumbra > Técnicas > Aprende por nivel |
+| 5758 | Guía completa de criaturas de Somundar > 90. Lacumbra > Técnicas > Aprende por entrenamiento |
+| 5779 | Guía completa de criaturas de Somundar > 91. Calánima |
+| 5797 | Guía completa de criaturas de Somundar > 91. Calánima > Capacidades del Vínculo |
+| 5801 | Guía completa de criaturas de Somundar > 91. Calánima > Técnicas |
+| 5803 | Guía completa de criaturas de Somundar > 91. Calánima > Técnicas > Aprende por nivel |
+| 5814 | Guía completa de criaturas de Somundar > 91. Calánima > Técnicas > Aprende por entrenamiento |
+| 5824 | Guía completa de criaturas de Somundar > 92. Calignis |
+| 5841 | Guía completa de criaturas de Somundar > 92. Calignis > Capacidades del Vínculo |
+| 5849 | Guía completa de criaturas de Somundar > 92. Calignis > Técnicas |
+| 5851 | Guía completa de criaturas de Somundar > 92. Calignis > Técnicas > Aprende por nivel |
+| 5867 | Guía completa de criaturas de Somundar > 92. Calignis > Técnicas > Aprende por entrenamiento |
+| 5888 | Guía completa de criaturas de Somundar > 93. Kairil |
+| 5908 | Guía completa de criaturas de Somundar > 93. Kairil > Capacidades del Vínculo |
+| 5912 | Guía completa de criaturas de Somundar > 93. Kairil > Técnicas |
+| 5914 | Guía completa de criaturas de Somundar > 93. Kairil > Técnicas > Aprende por nivel |
+| 5929 | Guía completa de criaturas de Somundar > 93. Kairil > Técnicas > Aprende por entrenamiento |
+| 5938 | Guía completa de criaturas de Somundar > 94. Kairomar |
+| 5958 | Guía completa de criaturas de Somundar > 94. Kairomar > Capacidades del Vínculo |
+| 5962 | Guía completa de criaturas de Somundar > 94. Kairomar > Técnicas |
+| 5964 | Guía completa de criaturas de Somundar > 94. Kairomar > Técnicas > Aprende por nivel |
+| 5992 | Guía completa de criaturas de Somundar > 94. Kairomar > Técnicas > Aprende por entrenamiento |
+| 6005 | Guía completa de criaturas de Somundar > 95. Kairathor |
+| 6027 | Guía completa de criaturas de Somundar > 95. Kairathor > Capacidades del Vínculo |
+| 6045 | Guía completa de criaturas de Somundar > 95. Kairathor > Técnicas |
+| 6047 | Guía completa de criaturas de Somundar > 95. Kairathor > Técnicas > Aprende por nivel |
+| 6081 | Guía completa de criaturas de Somundar > 95. Kairathor > Técnicas > Aprende por entrenamiento |
+| 6096 | Guía completa de criaturas de Somundar > 96. Lurigan |
+| 6114 | Guía completa de criaturas de Somundar > 96. Lurigan > Capacidades del Vínculo |
+| 6118 | Guía completa de criaturas de Somundar > 96. Lurigan > Técnicas |
+| 6120 | Guía completa de criaturas de Somundar > 96. Lurigan > Técnicas > Aprende por nivel |
+| 6133 | Guía completa de criaturas de Somundar > 96. Lurigan > Técnicas > Aprende por entrenamiento |
+| 6146 | Guía completa de criaturas de Somundar > 97. Pelaskos |
+| 6164 | Guía completa de criaturas de Somundar > 97. Pelaskos > Capacidades del Vínculo |
+| 6168 | Guía completa de criaturas de Somundar > 97. Pelaskos > Técnicas |
+| 6170 | Guía completa de criaturas de Somundar > 97. Pelaskos > Técnicas > Aprende por nivel |
+| 6189 | Guía completa de criaturas de Somundar > 97. Pelaskos > Técnicas > Aprende por entrenamiento |
+| 6201 | Guía completa de criaturas de Somundar > 98. Pelagón |
+| 6218 | Guía completa de criaturas de Somundar > 98. Pelagón > Capacidades del Vínculo |
+| 6230 | Guía completa de criaturas de Somundar > 98. Pelagón > Técnicas |
+| 6232 | Guía completa de criaturas de Somundar > 98. Pelagón > Técnicas > Aprende por nivel |
+| 6253 | Guía completa de criaturas de Somundar > 98. Pelagón > Técnicas > Aprende por entrenamiento |
+| 6276 | Guía completa de criaturas de Somundar > 99. Dalgoni |
+| 6294 | Guía completa de criaturas de Somundar > 99. Dalgoni > Capacidades del Vínculo |
+| 6298 | Guía completa de criaturas de Somundar > 99. Dalgoni > Técnicas |
+| 6300 | Guía completa de criaturas de Somundar > 99. Dalgoni > Técnicas > Aprende por nivel |
+| 6311 | Guía completa de criaturas de Somundar > 99. Dalgoni > Técnicas > Aprende por entrenamiento |
+| 6325 | Guía completa de criaturas de Somundar > 100. Copolusa |
+| 6343 | Guía completa de criaturas de Somundar > 100. Copolusa > Capacidades del Vínculo |
+| 6347 | Guía completa de criaturas de Somundar > 100. Copolusa > Técnicas |
+| 6349 | Guía completa de criaturas de Somundar > 100. Copolusa > Técnicas > Aprende por nivel |
+| 6367 | Guía completa de criaturas de Somundar > 100. Copolusa > Técnicas > Aprende por entrenamiento |
+| 6390 | Guía completa de criaturas de Somundar > 101. Velaflora |
+| 6407 | Guía completa de criaturas de Somundar > 101. Velaflora > Capacidades del Vínculo |
+| 6419 | Guía completa de criaturas de Somundar > 101. Velaflora > Técnicas |
+| 6421 | Guía completa de criaturas de Somundar > 101. Velaflora > Técnicas > Aprende por nivel |
+| 6441 | Guía completa de criaturas de Somundar > 101. Velaflora > Técnicas > Aprende por entrenamiento |
+| 6470 | Guía completa de criaturas de Somundar > 102. Nairen |
+| 6488 | Guía completa de criaturas de Somundar > 102. Nairen > Capacidades del Vínculo |
+| 6492 | Guía completa de criaturas de Somundar > 102. Nairen > Técnicas |
+| 6494 | Guía completa de criaturas de Somundar > 102. Nairen > Técnicas > Aprende por nivel |
+| 6507 | Guía completa de criaturas de Somundar > 102. Nairen > Técnicas > Aprende por entrenamiento |
+| 6519 | Guía completa de criaturas de Somundar > 103. Valeduno |
+| 6537 | Guía completa de criaturas de Somundar > 103. Valeduno > Capacidades del Vínculo |
+| 6541 | Guía completa de criaturas de Somundar > 103. Valeduno > Técnicas |
+| 6543 | Guía completa de criaturas de Somundar > 103. Valeduno > Técnicas > Aprende por nivel |
+| 6563 | Guía completa de criaturas de Somundar > 103. Valeduno > Técnicas > Aprende por entrenamiento |
+| 6581 | Guía completa de criaturas de Somundar > 104. Brelatadire |
+| 6598 | Guía completa de criaturas de Somundar > 104. Brelatadire > Capacidades del Vínculo |
+| 6610 | Guía completa de criaturas de Somundar > 104. Brelatadire > Técnicas |
+| 6612 | Guía completa de criaturas de Somundar > 104. Brelatadire > Técnicas > Aprende por nivel |
+| 6640 | Guía completa de criaturas de Somundar > 104. Brelatadire > Técnicas > Aprende por entrenamiento |
+| 6663 | Guía completa de criaturas de Somundar > 105. Melín |
+| 6681 | Guía completa de criaturas de Somundar > 105. Melín > Capacidades del Vínculo |
+| 6685 | Guía completa de criaturas de Somundar > 105. Melín > Técnicas |
+| 6687 | Guía completa de criaturas de Somundar > 105. Melín > Técnicas > Aprende por nivel |
+| 6701 | Guía completa de criaturas de Somundar > 105. Melín > Técnicas > Aprende por entrenamiento |
+| 6711 | Guía completa de criaturas de Somundar > 106. Barramel |
+| 6729 | Guía completa de criaturas de Somundar > 106. Barramel > Capacidades del Vínculo |
+| 6733 | Guía completa de criaturas de Somundar > 106. Barramel > Técnicas |
+| 6735 | Guía completa de criaturas de Somundar > 106. Barramel > Técnicas > Aprende por nivel |
+| 6757 | Guía completa de criaturas de Somundar > 106. Barramel > Técnicas > Aprende por entrenamiento |
+| 6769 | Guía completa de criaturas de Somundar > 107. Megalés |
+| 6786 | Guía completa de criaturas de Somundar > 107. Megalés > Capacidades del Vínculo |
+| 6798 | Guía completa de criaturas de Somundar > 107. Megalés > Técnicas |
+| 6800 | Guía completa de criaturas de Somundar > 107. Megalés > Técnicas > Aprende por nivel |
+| 6832 | Guía completa de criaturas de Somundar > 107. Megalés > Técnicas > Aprende por entrenamiento |
+| 6850 | Guía completa de criaturas de Somundar > 108. Eosmis |
+| 6868 | Guía completa de criaturas de Somundar > 108. Eosmis > Capacidades del Vínculo |
+| 6872 | Guía completa de criaturas de Somundar > 108. Eosmis > Técnicas |
+| 6874 | Guía completa de criaturas de Somundar > 108. Eosmis > Técnicas > Aprende por nivel |
+| 6885 | Guía completa de criaturas de Somundar > 108. Eosmis > Técnicas > Aprende por entrenamiento |
+| 6898 | Guía completa de criaturas de Somundar > 109. Brumarina |
+| 6916 | Guía completa de criaturas de Somundar > 109. Brumarina > Capacidades del Vínculo |
+| 6920 | Guía completa de criaturas de Somundar > 109. Brumarina > Técnicas |
+| 6922 | Guía completa de criaturas de Somundar > 109. Brumarina > Técnicas > Aprende por nivel |
+| 6940 | Guía completa de criaturas de Somundar > 109. Brumarina > Técnicas > Aprende por entrenamiento |
+| 6959 | Guía completa de criaturas de Somundar > 110. Tempestral |
+| 6976 | Guía completa de criaturas de Somundar > 110. Tempestral > Capacidades del Vínculo |
+| 6988 | Guía completa de criaturas de Somundar > 110. Tempestral > Técnicas |
+| 6990 | Guía completa de criaturas de Somundar > 110. Tempestral > Técnicas > Aprende por nivel |
+| 7009 | Guía completa de criaturas de Somundar > 110. Tempestral > Técnicas > Aprende por entrenamiento |
+| 7033 | Guía completa de criaturas de Somundar > 111. Fulgocerno |
+| 7051 | Guía completa de criaturas de Somundar > 111. Fulgocerno > Capacidades del Vínculo |
+| 7055 | Guía completa de criaturas de Somundar > 111. Fulgocerno > Técnicas |
+| 7057 | Guía completa de criaturas de Somundar > 111. Fulgocerno > Técnicas > Aprende por nivel |
+| 7069 | Guía completa de criaturas de Somundar > 111. Fulgocerno > Técnicas > Aprende por entrenamiento |
+| 7076 | Guía completa de criaturas de Somundar > 112. Voltacerno |
+| 7094 | Guía completa de criaturas de Somundar > 112. Voltacerno > Capacidades del Vínculo |
+| 7098 | Guía completa de criaturas de Somundar > 112. Voltacerno > Técnicas |
+| 7100 | Guía completa de criaturas de Somundar > 112. Voltacerno > Técnicas > Aprende por nivel |
+| 7122 | Guía completa de criaturas de Somundar > 112. Voltacerno > Técnicas > Aprende por entrenamiento |
+| 7133 | Guía completa de criaturas de Somundar > 113. Brontocerno |
+| 7150 | Guía completa de criaturas de Somundar > 113. Brontocerno > Capacidades del Vínculo |
+| 7168 | Guía completa de criaturas de Somundar > 113. Brontocerno > Técnicas |
+| 7170 | Guía completa de criaturas de Somundar > 113. Brontocerno > Técnicas > Aprende por nivel |
+| 7199 | Guía completa de criaturas de Somundar > 113. Brontocerno > Técnicas > Aprende por entrenamiento |
+| 7219 | Guía completa de criaturas de Somundar > 114. Anjí |
+| 7240 | Guía completa de criaturas de Somundar > 114. Anjí > Capacidades del Vínculo |
+| 7244 | Guía completa de criaturas de Somundar > 114. Anjí > Técnicas |
+| 7246 | Guía completa de criaturas de Somundar > 114. Anjí > Técnicas > Aprende por nivel |
+| 7261 | Guía completa de criaturas de Somundar > 114. Anjí > Técnicas > Aprende por entrenamiento |
+| 7271 | Guía completa de criaturas de Somundar > 115. Raján |
+| 7292 | Guía completa de criaturas de Somundar > 115. Raján > Capacidades del Vínculo |
+| 7296 | Guía completa de criaturas de Somundar > 115. Raján > Técnicas |
+| 7298 | Guía completa de criaturas de Somundar > 115. Raján > Técnicas > Aprende por nivel |
+| 7320 | Guía completa de criaturas de Somundar > 115. Raján > Técnicas > Aprende por entrenamiento |
+| 7334 | Guía completa de criaturas de Somundar > 116. Bajrang |
+| 7355 | Guía completa de criaturas de Somundar > 116. Bajrang > Capacidades del Vínculo |
+| 7373 | Guía completa de criaturas de Somundar > 116. Bajrang > Técnicas |
+| 7375 | Guía completa de criaturas de Somundar > 116. Bajrang > Técnicas > Aprende por nivel |
+| 7403 | Guía completa de criaturas de Somundar > 116. Bajrang > Técnicas > Aprende por entrenamiento |
+| 7424 | Guía completa de criaturas de Somundar > 117. Cornelín |
+| 7442 | Guía completa de criaturas de Somundar > 117. Cornelín > Capacidades del Vínculo |
+| 7446 | Guía completa de criaturas de Somundar > 117. Cornelín > Técnicas |
+| 7448 | Guía completa de criaturas de Somundar > 117. Cornelín > Técnicas > Aprende por nivel |
+| 7465 | Guía completa de criaturas de Somundar > 117. Cornelín > Técnicas > Aprende por entrenamiento |
+| 7474 | Guía completa de criaturas de Somundar > 118. Unisylva |
+| 7492 | Guía completa de criaturas de Somundar > 118. Unisylva > Capacidades del Vínculo |
+| 7496 | Guía completa de criaturas de Somundar > 118. Unisylva > Técnicas |
+| 7498 | Guía completa de criaturas de Somundar > 118. Unisylva > Técnicas > Aprende por nivel |
+| 7524 | Guía completa de criaturas de Somundar > 118. Unisylva > Técnicas > Aprende por entrenamiento |
+| 7541 | Guía completa de criaturas de Somundar > 119. Silvakeros |
+| 7558 | Guía completa de criaturas de Somundar > 119. Silvakeros > Capacidades del Vínculo |
+| 7570 | Guía completa de criaturas de Somundar > 119. Silvakeros > Técnicas |
+| 7572 | Guía completa de criaturas de Somundar > 119. Silvakeros > Técnicas > Aprende por nivel |
+| 7604 | Guía completa de criaturas de Somundar > 119. Silvakeros > Técnicas > Aprende por entrenamiento |
+| 7626 | Guía completa de criaturas de Somundar > 120. Néspira |
+| 7644 | Guía completa de criaturas de Somundar > 120. Néspira > Capacidades del Vínculo |
+| 7648 | Guía completa de criaturas de Somundar > 120. Néspira > Técnicas |
+| 7650 | Guía completa de criaturas de Somundar > 120. Néspira > Técnicas > Aprende por nivel |
+| 7664 | Guía completa de criaturas de Somundar > 120. Néspira > Técnicas > Aprende por entrenamiento |
+| 7676 | Guía completa de criaturas de Somundar > 121. Deinarach |
+| 7694 | Guía completa de criaturas de Somundar > 121. Deinarach > Capacidades del Vínculo |
+| 7698 | Guía completa de criaturas de Somundar > 121. Deinarach > Técnicas |
+| 7700 | Guía completa de criaturas de Somundar > 121. Deinarach > Técnicas > Aprende por nivel |
+| 7727 | Guía completa de criaturas de Somundar > 121. Deinarach > Técnicas > Aprende por entrenamiento |
+| 7746 | Guía completa de criaturas de Somundar > 122. Aracnoir |
+| 7763 | Guía completa de criaturas de Somundar > 122. Aracnoir > Capacidades del Vínculo |
+| 7775 | Guía completa de criaturas de Somundar > 122. Aracnoir > Técnicas |
+| 7777 | Guía completa de criaturas de Somundar > 122. Aracnoir > Técnicas > Aprende por nivel |
+| 7811 | Guía completa de criaturas de Somundar > 122. Aracnoir > Técnicas > Aprende por entrenamiento |
+| 7840 | Guía completa de criaturas de Somundar > 123. Prunel |
+| 7858 | Guía completa de criaturas de Somundar > 123. Prunel > Capacidades del Vínculo |
+| 7862 | Guía completa de criaturas de Somundar > 123. Prunel > Técnicas |
+| 7864 | Guía completa de criaturas de Somundar > 123. Prunel > Técnicas > Aprende por nivel |
+| 7874 | Guía completa de criaturas de Somundar > 123. Prunel > Técnicas > Aprende por entrenamiento |
+| 7886 | Guía completa de criaturas de Somundar > 124. Ignar |
+| 7904 | Guía completa de criaturas de Somundar > 124. Ignar > Capacidades del Vínculo |
+| 7908 | Guía completa de criaturas de Somundar > 124. Ignar > Técnicas |
+| 7910 | Guía completa de criaturas de Somundar > 124. Ignar > Técnicas > Aprende por nivel |
+| 7923 | Guía completa de criaturas de Somundar > 124. Ignar > Técnicas > Aprende por entrenamiento |
+| 7936 | Guía completa de criaturas de Somundar > 125. Riftari |
+| 7954 | Guía completa de criaturas de Somundar > 125. Riftari > Capacidades del Vínculo |
+| 7972 | Guía completa de criaturas de Somundar > 125. Riftari > Técnicas |
+| 7974 | Guía completa de criaturas de Somundar > 125. Riftari > Técnicas > Aprende por nivel |
+| 7989 | Guía completa de criaturas de Somundar > 125. Riftari > Técnicas > Aprende por entrenamiento |
+| 8005 | Guía completa de criaturas de Somundar > 126. Gútula |
+| 8023 | Guía completa de criaturas de Somundar > 126. Gútula > Capacidades del Vínculo |
+| 8027 | Guía completa de criaturas de Somundar > 126. Gútula > Técnicas |
+| 8029 | Guía completa de criaturas de Somundar > 126. Gútula > Técnicas > Aprende por nivel |
+| 8039 | Guía completa de criaturas de Somundar > 126. Gútula > Técnicas > Aprende por entrenamiento |
+| 8055 | Guía completa de criaturas de Somundar > 127. Náyara |
+| 8073 | Guía completa de criaturas de Somundar > 127. Náyara > Capacidades del Vínculo |
+| 8077 | Guía completa de criaturas de Somundar > 127. Náyara > Técnicas |
+| 8079 | Guía completa de criaturas de Somundar > 127. Náyara > Técnicas > Aprende por nivel |
+| 8093 | Guía completa de criaturas de Somundar > 127. Náyara > Técnicas > Aprende por entrenamiento |
+| 8107 | Guía completa de criaturas de Somundar > 128. Undaria |
+| 8125 | Guía completa de criaturas de Somundar > 128. Undaria > Capacidades del Vínculo |
+| 8143 | Guía completa de criaturas de Somundar > 128. Undaria > Técnicas |
+| 8145 | Guía completa de criaturas de Somundar > 128. Undaria > Técnicas > Aprende por nivel |
+| 8160 | Guía completa de criaturas de Somundar > 128. Undaria > Técnicas > Aprende por entrenamiento |
+| 8180 | Guía completa de criaturas de Somundar > 129. Talíade |
+| 8198 | Guía completa de criaturas de Somundar > 129. Talíade > Capacidades del Vínculo |
+| 8202 | Guía completa de criaturas de Somundar > 129. Talíade > Técnicas |
+| 8204 | Guía completa de criaturas de Somundar > 129. Talíade > Técnicas > Aprende por nivel |
+| 8215 | Guía completa de criaturas de Somundar > 129. Talíade > Técnicas > Aprende por entrenamiento |
+| 8228 | Guía completa de criaturas de Somundar > 130. Dariad |
+| 8246 | Guía completa de criaturas de Somundar > 130. Dariad > Capacidades del Vínculo |
+| 8250 | Guía completa de criaturas de Somundar > 130. Dariad > Técnicas |
+| 8252 | Guía completa de criaturas de Somundar > 130. Dariad > Técnicas > Aprende por nivel |
+| 8266 | Guía completa de criaturas de Somundar > 130. Dariad > Técnicas > Aprende por entrenamiento |
+| 8282 | Guía completa de criaturas de Somundar > 131. Mairahda |
+| 8300 | Guía completa de criaturas de Somundar > 131. Mairahda > Capacidades del Vínculo |
+| 8318 | Guía completa de criaturas de Somundar > 131. Mairahda > Técnicas |
+| 8320 | Guía completa de criaturas de Somundar > 131. Mairahda > Técnicas > Aprende por nivel |
+| 8336 | Guía completa de criaturas de Somundar > 131. Mairahda > Técnicas > Aprende por entrenamiento |
+| 8356 | Guía completa de criaturas de Somundar > 132. Artelar |
+| 8374 | Guía completa de criaturas de Somundar > 132. Artelar > Capacidades del Vínculo |
+| 8378 | Guía completa de criaturas de Somundar > 132. Artelar > Técnicas |
+| 8380 | Guía completa de criaturas de Somundar > 132. Artelar > Técnicas > Aprende por nivel |
+| 8391 | Guía completa de criaturas de Somundar > 132. Artelar > Técnicas > Aprende por entrenamiento |
+| 8404 | Guía completa de criaturas de Somundar > 133. Litharra |
+| 8422 | Guía completa de criaturas de Somundar > 133. Litharra > Capacidades del Vínculo |
+| 8426 | Guía completa de criaturas de Somundar > 133. Litharra > Técnicas |
+| 8428 | Guía completa de criaturas de Somundar > 133. Litharra > Técnicas > Aprende por nivel |
+| 8443 | Guía completa de criaturas de Somundar > 133. Litharra > Técnicas > Aprende por entrenamiento |
+| 8456 | Guía completa de criaturas de Somundar > 134. Tamegona |
+| 8474 | Guía completa de criaturas de Somundar > 134. Tamegona > Capacidades del Vínculo |
+| 8492 | Guía completa de criaturas de Somundar > 134. Tamegona > Técnicas |
+| 8494 | Guía completa de criaturas de Somundar > 134. Tamegona > Técnicas > Aprende por nivel |
+| 8512 | Guía completa de criaturas de Somundar > 134. Tamegona > Técnicas > Aprende por entrenamiento |
+| 8532 | Guía completa de criaturas de Somundar > 135. Filsin |
+| 8550 | Guía completa de criaturas de Somundar > 135. Filsin > Capacidades del Vínculo |
+| 8554 | Guía completa de criaturas de Somundar > 135. Filsin > Técnicas |
+| 8556 | Guía completa de criaturas de Somundar > 135. Filsin > Técnicas > Aprende por nivel |
+| 8566 | Guía completa de criaturas de Somundar > 135. Filsin > Técnicas > Aprende por entrenamiento |
+| 8578 | Guía completa de criaturas de Somundar > 136. Foceri |
+| 8596 | Guía completa de criaturas de Somundar > 136. Foceri > Capacidades del Vínculo |
+| 8600 | Guía completa de criaturas de Somundar > 136. Foceri > Técnicas |
+| 8602 | Guía completa de criaturas de Somundar > 136. Foceri > Técnicas > Aprende por nivel |
+| 8613 | Guía completa de criaturas de Somundar > 136. Foceri > Técnicas > Aprende por entrenamiento |
+| 8629 | Guía completa de criaturas de Somundar > 137. Anemarca |
+| 8647 | Guía completa de criaturas de Somundar > 137. Anemarca > Capacidades del Vínculo |
+| 8665 | Guía completa de criaturas de Somundar > 137. Anemarca > Técnicas |
+| 8667 | Guía completa de criaturas de Somundar > 137. Anemarca > Técnicas > Aprende por nivel |
+| 8680 | Guía completa de criaturas de Somundar > 137. Anemarca > Técnicas > Aprende por entrenamiento |
+| 8705 | Guía completa de criaturas de Somundar > 138. Cistra |
+| 8723 | Guía completa de criaturas de Somundar > 138. Cistra > Capacidades del Vínculo |
+| 8727 | Guía completa de criaturas de Somundar > 138. Cistra > Técnicas |
+| 8729 | Guía completa de criaturas de Somundar > 138. Cistra > Técnicas > Aprende por nivel |
+| 8744 | Guía completa de criaturas de Somundar > 138. Cistra > Técnicas > Aprende por entrenamiento |
+| 8757 | Guía completa de criaturas de Somundar > 139. Raigral |
+| 8775 | Guía completa de criaturas de Somundar > 139. Raigral > Capacidades del Vínculo |
+| 8779 | Guía completa de criaturas de Somundar > 139. Raigral > Técnicas |
+| 8781 | Guía completa de criaturas de Somundar > 139. Raigral > Técnicas > Aprende por nivel |
+| 8805 | Guía completa de criaturas de Somundar > 139. Raigral > Técnicas > Aprende por entrenamiento |
+| 8818 | Guía completa de criaturas de Somundar > 140. Vajrakar |
+| 8836 | Guía completa de criaturas de Somundar > 140. Vajrakar > Capacidades del Vínculo |
+| 8854 | Guía completa de criaturas de Somundar > 140. Vajrakar > Técnicas |
+| 8856 | Guía completa de criaturas de Somundar > 140. Vajrakar > Técnicas > Aprende por nivel |
+| 8886 | Guía completa de criaturas de Somundar > 140. Vajrakar > Técnicas > Aprende por entrenamiento |
+| 8908 | Guía completa de criaturas de Somundar > 141. Aelio |
+| 8926 | Guía completa de criaturas de Somundar > 141. Aelio > Capacidades del Vínculo |
+| 8930 | Guía completa de criaturas de Somundar > 141. Aelio > Técnicas |
+| 8932 | Guía completa de criaturas de Somundar > 141. Aelio > Técnicas > Aprende por nivel |
+| 8942 | Guía completa de criaturas de Somundar > 141. Aelio > Técnicas > Aprende por entrenamiento |
+| 8956 | Guía completa de criaturas de Somundar > 142. Lefaries |
+| 8974 | Guía completa de criaturas de Somundar > 142. Lefaries > Capacidades del Vínculo |
+| 8978 | Guía completa de criaturas de Somundar > 142. Lefaries > Técnicas |
+| 8980 | Guía completa de criaturas de Somundar > 142. Lefaries > Técnicas > Aprende por nivel |
+| 8995 | Guía completa de criaturas de Somundar > 142. Lefaries > Técnicas > Aprende por entrenamiento |
+| 9009 | Guía completa de criaturas de Somundar > 143. Parohim |
+| 9027 | Guía completa de criaturas de Somundar > 143. Parohim > Capacidades del Vínculo |
+| 9045 | Guía completa de criaturas de Somundar > 143. Parohim > Técnicas |
+| 9047 | Guía completa de criaturas de Somundar > 143. Parohim > Técnicas > Aprende por nivel |
+| 9063 | Guía completa de criaturas de Somundar > 143. Parohim > Técnicas > Aprende por entrenamiento |
+| 9085 | Guía completa de criaturas de Somundar > 144. Sargot |
+| 9103 | Guía completa de criaturas de Somundar > 144. Sargot > Capacidades del Vínculo |
+| 9107 | Guía completa de criaturas de Somundar > 144. Sargot > Técnicas |
+| 9109 | Guía completa de criaturas de Somundar > 144. Sargot > Técnicas > Aprende por nivel |
+| 9122 | Guía completa de criaturas de Somundar > 144. Sargot > Técnicas > Aprende por entrenamiento |
+| 9138 | Guía completa de criaturas de Somundar > 145. Sedopan |
+| 9156 | Guía completa de criaturas de Somundar > 145. Sedopan > Capacidades del Vínculo |
+| 9160 | Guía completa de criaturas de Somundar > 145. Sedopan > Técnicas |
+| 9162 | Guía completa de criaturas de Somundar > 145. Sedopan > Técnicas > Aprende por nivel |
+| 9178 | Guía completa de criaturas de Somundar > 145. Sedopan > Técnicas > Aprende por entrenamiento |
+| 9196 | Guía completa de criaturas de Somundar > 146. Amra |
+| 9214 | Guía completa de criaturas de Somundar > 146. Amra > Capacidades del Vínculo |
+| 9232 | Guía completa de criaturas de Somundar > 146. Amra > Técnicas |
+| 9234 | Guía completa de criaturas de Somundar > 146. Amra > Técnicas > Aprende por nivel |
+| 9247 | Guía completa de criaturas de Somundar > 146. Amra > Técnicas > Aprende por entrenamiento |
+| 9273 | Guía completa de criaturas de Somundar > 147. Pirarín |
+| 9291 | Guía completa de criaturas de Somundar > 147. Pirarín > Capacidades del Vínculo |
+| 9295 | Guía completa de criaturas de Somundar > 147. Pirarín > Técnicas |
+| 9297 | Guía completa de criaturas de Somundar > 147. Pirarín > Técnicas > Aprende por nivel |
+| 9309 | Guía completa de criaturas de Somundar > 147. Pirarín > Técnicas > Aprende por entrenamiento |
+| 9316 | Guía completa de criaturas de Somundar > 148. Faresban |
+| 9334 | Guía completa de criaturas de Somundar > 148. Faresban > Capacidades del Vínculo |
+| 9338 | Guía completa de criaturas de Somundar > 148. Faresban > Técnicas |
+| 9340 | Guía completa de criaturas de Somundar > 148. Faresban > Técnicas > Aprende por nivel |
+| 9359 | Guía completa de criaturas de Somundar > 148. Faresban > Técnicas > Aprende por entrenamiento |
+| 9375 | Guía completa de criaturas de Somundar > 149. Fényrax |
+| 9393 | Guía completa de criaturas de Somundar > 149. Fényrax > Capacidades del Vínculo |
+| 9407 | Guía completa de criaturas de Somundar > 149. Fényrax > Técnicas |
+| 9409 | Guía completa de criaturas de Somundar > 149. Fényrax > Técnicas > Aprende por nivel |
+| 9433 | Guía completa de criaturas de Somundar > 149. Fényrax > Técnicas > Aprende por entrenamiento |
+| 9452 | Guía completa de criaturas de Somundar > 150. Murlín |
+| 9470 | Guía completa de criaturas de Somundar > 150. Murlín > Capacidades del Vínculo |
+| 9474 | Guía completa de criaturas de Somundar > 150. Murlín > Técnicas |
+| 9476 | Guía completa de criaturas de Somundar > 150. Murlín > Técnicas > Aprende por nivel |
+| 9488 | Guía completa de criaturas de Somundar > 150. Murlín > Técnicas > Aprende por entrenamiento |
+| 9500 | Guía completa de criaturas de Somundar > 151. Abisalia |
+| 9518 | Guía completa de criaturas de Somundar > 151. Abisalia > Capacidades del Vínculo |
+| 9522 | Guía completa de criaturas de Somundar > 151. Abisalia > Técnicas |
+| 9524 | Guía completa de criaturas de Somundar > 151. Abisalia > Técnicas > Aprende por nivel |
+| 9545 | Guía completa de criaturas de Somundar > 151. Abisalia > Técnicas > Aprende por entrenamiento |
+| 9569 | Guía completa de criaturas de Somundar > 152. Naugrima |
+| 9589 | Guía completa de criaturas de Somundar > 152. Naugrima > Capacidades del Vínculo |
+| 9603 | Guía completa de criaturas de Somundar > 152. Naugrima > Técnicas |
+| 9605 | Guía completa de criaturas de Somundar > 152. Naugrima > Técnicas > Aprende por nivel |
+| 9629 | Guía completa de criaturas de Somundar > 152. Naugrima > Técnicas > Aprende por entrenamiento |
+| 9659 | Guía completa de criaturas de Somundar > 153. Gelarín |
+| 9682 | Guía completa de criaturas de Somundar > 153. Gelarín > Capacidades del Vínculo |
+| 9686 | Guía completa de criaturas de Somundar > 153. Gelarín > Técnicas |
+| 9688 | Guía completa de criaturas de Somundar > 153. Gelarín > Técnicas > Aprende por nivel |
+| 9701 | Guía completa de criaturas de Somundar > 153. Gelarín > Técnicas > Aprende por entrenamiento |
+| 9711 | Guía completa de criaturas de Somundar > 154. Gelarion |
+| 9740 | Guía completa de criaturas de Somundar > 154. Gelarion > Capacidades del Vínculo |
+| 9744 | Guía completa de criaturas de Somundar > 154. Gelarion > Técnicas |
+| 9746 | Guía completa de criaturas de Somundar > 154. Gelarion > Técnicas > Aprende por nivel |
+| 9772 | Guía completa de criaturas de Somundar > 154. Gelarion > Técnicas > Aprende por entrenamiento |
+| 9788 | Guía completa de criaturas de Somundar > 155. Gelápagos |
+| 9822 | Guía completa de criaturas de Somundar > 155. Gelápagos > Capacidades del Vínculo |
+| 9840 | Guía completa de criaturas de Somundar > 155. Gelápagos > Técnicas |
+| 9842 | Guía completa de criaturas de Somundar > 155. Gelápagos > Técnicas > Aprende por nivel |
+| 9878 | Guía completa de criaturas de Somundar > 155. Gelápagos > Técnicas > Aprende por entrenamiento |
+| 9899 | Guía completa de criaturas de Somundar > 156. Vhal |
+| 9919 | Guía completa de criaturas de Somundar > 156. Vhal > Capacidades del Vínculo |
+| 9923 | Guía completa de criaturas de Somundar > 156. Vhal > Técnicas |
+| 9925 | Guía completa de criaturas de Somundar > 156. Vhal > Técnicas > Aprende por nivel |
+| 9937 | Guía completa de criaturas de Somundar > 156. Vhal > Técnicas > Aprende por entrenamiento |
+| 9948 | Guía completa de criaturas de Somundar > 157. Vhalok |
+| 9968 | Guía completa de criaturas de Somundar > 157. Vhalok > Capacidades del Vínculo |
+| 9972 | Guía completa de criaturas de Somundar > 157. Vhalok > Técnicas |
+| 9974 | Guía completa de criaturas de Somundar > 157. Vhalok > Técnicas > Aprende por nivel |
+| 9998 | Guía completa de criaturas de Somundar > 157. Vhalok > Técnicas > Aprende por entrenamiento |
+| 10017 | Guía completa de criaturas de Somundar > 158. Vhalgrim |
+| 10040 | Guía completa de criaturas de Somundar > 158. Vhalgrim > Capacidades del Vínculo |
+| 10058 | Guía completa de criaturas de Somundar > 158. Vhalgrim > Técnicas |
+| 10060 | Guía completa de criaturas de Somundar > 158. Vhalgrim > Técnicas > Aprende por nivel |
+| 10086 | Guía completa de criaturas de Somundar > 158. Vhalgrim > Técnicas > Aprende por entrenamiento |
+| 10109 | Guía completa de criaturas de Somundar > 159. Karún |
+| 10128 | Guía completa de criaturas de Somundar > 159. Karún > Capacidades del Vínculo |
+| 10132 | Guía completa de criaturas de Somundar > 159. Karún > Técnicas |
+| 10134 | Guía completa de criaturas de Somundar > 159. Karún > Técnicas > Aprende por nivel |
+| 10149 | Guía completa de criaturas de Somundar > 159. Karún > Técnicas > Aprende por entrenamiento |
+| 10158 | Guía completa de criaturas de Somundar > 160. Karasén |
+| 10178 | Guía completa de criaturas de Somundar > 160. Karasén > Capacidades del Vínculo |
+| 10182 | Guía completa de criaturas de Somundar > 160. Karasén > Técnicas |
+| 10184 | Guía completa de criaturas de Somundar > 160. Karasén > Técnicas > Aprende por nivel |
+| 10212 | Guía completa de criaturas de Somundar > 160. Karasén > Técnicas > Aprende por entrenamiento |
+| 10229 | Guía completa de criaturas de Somundar > 161. Tenguro |
+| 10250 | Guía completa de criaturas de Somundar > 161. Tenguro > Capacidades del Vínculo |
+| 10268 | Guía completa de criaturas de Somundar > 161. Tenguro > Técnicas |
+| 10270 | Guía completa de criaturas de Somundar > 161. Tenguro > Técnicas > Aprende por nivel |
+| 10301 | Guía completa de criaturas de Somundar > 161. Tenguro > Técnicas > Aprende por entrenamiento |
+| 10326 | Guía completa de criaturas de Somundar > 162. Mukiri |
+| 10345 | Guía completa de criaturas de Somundar > 162. Mukiri > Capacidades del Vínculo |
+| 10349 | Guía completa de criaturas de Somundar > 162. Mukiri > Técnicas |
+| 10351 | Guía completa de criaturas de Somundar > 162. Mukiri > Técnicas > Aprende por nivel |
+| 10366 | Guía completa de criaturas de Somundar > 162. Mukiri > Técnicas > Aprende por entrenamiento |
+| 10376 | Guía completa de criaturas de Somundar > 163. Mukarón |
+| 10396 | Guía completa de criaturas de Somundar > 163. Mukarón > Capacidades del Vínculo |
+| 10400 | Guía completa de criaturas de Somundar > 163. Mukarón > Técnicas |
+| 10402 | Guía completa de criaturas de Somundar > 163. Mukarón > Técnicas > Aprende por nivel |
+| 10429 | Guía completa de criaturas de Somundar > 163. Mukarón > Técnicas > Aprende por entrenamiento |
+| 10446 | Guía completa de criaturas de Somundar > 164. Omukade |
+| 10467 | Guía completa de criaturas de Somundar > 164. Omukade > Capacidades del Vínculo |
+| 10485 | Guía completa de criaturas de Somundar > 164. Omukade > Técnicas |
+| 10487 | Guía completa de criaturas de Somundar > 164. Omukade > Técnicas > Aprende por nivel |
+| 10517 | Guía completa de criaturas de Somundar > 164. Omukade > Técnicas > Aprende por entrenamiento |
+| 10541 | Guía completa de criaturas de Somundar > 165. Grotín |
+| 10559 | Guía completa de criaturas de Somundar > 165. Grotín > Capacidades del Vínculo |
+| 10563 | Guía completa de criaturas de Somundar > 165. Grotín > Técnicas |
+| 10565 | Guía completa de criaturas de Somundar > 165. Grotín > Técnicas > Aprende por nivel |
+| 10575 | Guía completa de criaturas de Somundar > 165. Grotín > Técnicas > Aprende por entrenamiento |
+| 10585 | Guía completa de criaturas de Somundar > 166. Corvexan |
+| 10605 | Guía completa de criaturas de Somundar > 166. Corvexan > Capacidades del Vínculo |
+| 10609 | Guía completa de criaturas de Somundar > 166. Corvexan > Técnicas |
+| 10611 | Guía completa de criaturas de Somundar > 166. Corvexan > Técnicas > Aprende por nivel |
+| 10632 | Guía completa de criaturas de Somundar > 166. Corvexan > Técnicas > Aprende por entrenamiento |
+| 10648 | Guía completa de criaturas de Somundar > 167. Gremorak |
+| 10670 | Guía completa de criaturas de Somundar > 167. Gremorak > Capacidades del Vínculo |
+| 10684 | Guía completa de criaturas de Somundar > 167. Gremorak > Técnicas |
+| 10686 | Guía completa de criaturas de Somundar > 167. Gremorak > Técnicas > Aprende por nivel |
+| 10717 | Guía completa de criaturas de Somundar > 167. Gremorak > Técnicas > Aprende por entrenamiento |
+| 10747 | Guía completa de criaturas de Somundar > 168. Mícora |
+| 10765 | Guía completa de criaturas de Somundar > 168. Mícora > Capacidades del Vínculo |
+| 10769 | Guía completa de criaturas de Somundar > 168. Mícora > Técnicas |
+| 10771 | Guía completa de criaturas de Somundar > 168. Mícora > Técnicas > Aprende por nivel |
+| 10782 | Guía completa de criaturas de Somundar > 168. Mícora > Técnicas > Aprende por entrenamiento |
+| 10792 | Guía completa de criaturas de Somundar > 169. Somícor |
+| 10810 | Guía completa de criaturas de Somundar > 169. Somícor > Capacidades del Vínculo |
+| 10814 | Guía completa de criaturas de Somundar > 169. Somícor > Técnicas |
+| 10816 | Guía completa de criaturas de Somundar > 169. Somícor > Técnicas > Aprende por nivel |
+| 10835 | Guía completa de criaturas de Somundar > 169. Somícor > Técnicas > Aprende por entrenamiento |
+| 10850 | Guía completa de criaturas de Somundar > 170. Holómicor |
+| 10870 | Guía completa de criaturas de Somundar > 170. Holómicor > Capacidades del Vínculo |
+| 10890 | Guía completa de criaturas de Somundar > 170. Holómicor > Técnicas |
+| 10892 | Guía completa de criaturas de Somundar > 170. Holómicor > Técnicas > Aprende por nivel |
+| 10913 | Guía completa de criaturas de Somundar > 170. Holómicor > Técnicas > Aprende por entrenamiento |
+| 10936 | Guía completa de criaturas de Somundar > 171. Nilloh |
+| 10954 | Guía completa de criaturas de Somundar > 171. Nilloh > Capacidades del Vínculo |
+| 10958 | Guía completa de criaturas de Somundar > 171. Nilloh > Técnicas |
+| 10960 | Guía completa de criaturas de Somundar > 171. Nilloh > Técnicas > Aprende por nivel |
+| 10974 | Guía completa de criaturas de Somundar > 171. Nilloh > Técnicas > Aprende por entrenamiento |
+| 10981 | Guía completa de criaturas de Somundar > 172. Cinthera |
+| 10999 | Guía completa de criaturas de Somundar > 172. Cinthera > Capacidades del Vínculo |
+| 11003 | Guía completa de criaturas de Somundar > 172. Cinthera > Técnicas |
+| 11005 | Guía completa de criaturas de Somundar > 172. Cinthera > Técnicas > Aprende por nivel |
+| 11031 | Guía completa de criaturas de Somundar > 172. Cinthera > Técnicas > Aprende por entrenamiento |
+| 11046 | Guía completa de criaturas de Somundar > 173. Manticorax |
+| 11069 | Guía completa de criaturas de Somundar > 173. Manticorax > Capacidades del Vínculo |
+| 11089 | Guía completa de criaturas de Somundar > 173. Manticorax > Técnicas |
+| 11091 | Guía completa de criaturas de Somundar > 173. Manticorax > Técnicas > Aprende por nivel |
+| 11126 | Guía completa de criaturas de Somundar > 173. Manticorax > Técnicas > Aprende por entrenamiento |
+| 11145 | Guía completa de criaturas de Somundar > 174. Telnice |
+| 11164 | Guía completa de criaturas de Somundar > 174. Telnice > Capacidades del Vínculo |
+| 11168 | Guía completa de criaturas de Somundar > 174. Telnice > Técnicas |
+| 11170 | Guía completa de criaturas de Somundar > 174. Telnice > Técnicas > Aprende por nivel |
+| 11185 | Guía completa de criaturas de Somundar > 174. Telnice > Técnicas > Aprende por entrenamiento |
+| 11199 | Guía completa de criaturas de Somundar > 175. Astrapí |
+| 11218 | Guía completa de criaturas de Somundar > 175. Astrapí > Capacidades del Vínculo |
+| 11222 | Guía completa de criaturas de Somundar > 175. Astrapí > Técnicas |
+| 11224 | Guía completa de criaturas de Somundar > 175. Astrapí > Técnicas > Aprende por nivel |
+| 11241 | Guía completa de criaturas de Somundar > 175. Astrapí > Técnicas > Aprende por entrenamiento |
+| 11258 | Guía completa de criaturas de Somundar > 176. Keraulí |
+| 11281 | Guía completa de criaturas de Somundar > 176. Keraulí > Capacidades del Vínculo |
+| 11299 | Guía completa de criaturas de Somundar > 176. Keraulí > Técnicas |
+| 11301 | Guía completa de criaturas de Somundar > 176. Keraulí > Técnicas > Aprende por nivel |
+| 11320 | Guía completa de criaturas de Somundar > 176. Keraulí > Técnicas > Aprende por entrenamiento |
+| 11342 | Guía completa de criaturas de Somundar > 177. Nirdih |
+| 11360 | Guía completa de criaturas de Somundar > 177. Nirdih > Capacidades del Vínculo |
+| 11364 | Guía completa de criaturas de Somundar > 177. Nirdih > Técnicas |
+| 11366 | Guía completa de criaturas de Somundar > 177. Nirdih > Técnicas > Aprende por nivel |
+| 11379 | Guía completa de criaturas de Somundar > 177. Nirdih > Técnicas > Aprende por entrenamiento |
+| 11392 | Guía completa de criaturas de Somundar > 178. Karydha |
+| 11410 | Guía completa de criaturas de Somundar > 178. Karydha > Capacidades del Vínculo |
+| 11414 | Guía completa de criaturas de Somundar > 178. Karydha > Técnicas |
+| 11416 | Guía completa de criaturas de Somundar > 178. Karydha > Técnicas > Aprende por nivel |
+| 11437 | Guía completa de criaturas de Somundar > 178. Karydha > Técnicas > Aprende por entrenamiento |
+| 11452 | Guía completa de criaturas de Somundar > 179. Lernyra |
+| 11470 | Guía completa de criaturas de Somundar > 179. Lernyra > Capacidades del Vínculo |
+| 11488 | Guía completa de criaturas de Somundar > 179. Lernyra > Técnicas |
+| 11490 | Guía completa de criaturas de Somundar > 179. Lernyra > Técnicas > Aprende por nivel |
+| 11522 | Guía completa de criaturas de Somundar > 179. Lernyra > Técnicas > Aprende por entrenamiento |
+| 11541 | Guía completa de criaturas de Somundar > 180. Typherion |
+| 11552 | Guía completa de criaturas de Somundar > 180. Typherion > Naturaleza primordial |
+| 11556 | Guía completa de criaturas de Somundar > 180. Typherion > Capacidades del Vínculo |
+| 11569 | Guía completa de criaturas de Somundar > 180. Typherion > Técnicas |
+| 11571 | Guía completa de criaturas de Somundar > 180. Typherion > Técnicas > Aprende por nivel |
+| 11602 | Guía completa de criaturas de Somundar > 180. Typherion > Técnicas > Aprende por entrenamiento |
+| 11629 | Guía completa de criaturas de Somundar > 181. Thaumarion |
+| 11640 | Guía completa de criaturas de Somundar > 181. Thaumarion > Naturaleza primordial |
+| 11644 | Guía completa de criaturas de Somundar > 181. Thaumarion > Capacidades del Vínculo |
+| 11657 | Guía completa de criaturas de Somundar > 181. Thaumarion > Técnicas |
+| 11659 | Guía completa de criaturas de Somundar > 181. Thaumarion > Técnicas > Aprende por nivel |
+| 11684 | Guía completa de criaturas de Somundar > 181. Thaumarion > Técnicas > Aprende por entrenamiento |
+| 11712 | Guía completa de criaturas de Somundar > 182. Genethor |
+| 11723 | Guía completa de criaturas de Somundar > 182. Genethor > Naturaleza primordial |
+| 11727 | Guía completa de criaturas de Somundar > 182. Genethor > Capacidades del Vínculo |
+| 11740 | Guía completa de criaturas de Somundar > 182. Genethor > Técnicas |
+| 11742 | Guía completa de criaturas de Somundar > 182. Genethor > Técnicas > Aprende por nivel |
+| 11762 | Guía completa de criaturas de Somundar > 182. Genethor > Técnicas > Aprende por entrenamiento |
+| 11796 | Guía completa de criaturas de Somundar > 183. Ouregon |
+| 11807 | Guía completa de criaturas de Somundar > 183. Ouregon > Naturaleza primordial |
+| 11811 | Guía completa de criaturas de Somundar > 183. Ouregon > Capacidades del Vínculo |
+| 11824 | Guía completa de criaturas de Somundar > 183. Ouregon > Técnicas |
+| 11826 | Guía completa de criaturas de Somundar > 183. Ouregon > Técnicas > Aprende por nivel |
+| 11854 | Guía completa de criaturas de Somundar > 183. Ouregon > Técnicas > Aprende por entrenamiento |
+| 11886 | Guía completa de criaturas de Somundar > 184. Delphyreon |
+| 11897 | Guía completa de criaturas de Somundar > 184. Delphyreon > Naturaleza primordial |
+| 11901 | Guía completa de criaturas de Somundar > 184. Delphyreon > Capacidades del Vínculo |
+| 11914 | Guía completa de criaturas de Somundar > 184. Delphyreon > Técnicas |
+| 11916 | Guía completa de criaturas de Somundar > 184. Delphyreon > Técnicas > Aprende por nivel |
+| 11940 | Guía completa de criaturas de Somundar > 184. Delphyreon > Técnicas > Aprende por entrenamiento |
+| 11970 | Guía completa de criaturas de Somundar > 185. Keraunippos |
+| 11981 | Guía completa de criaturas de Somundar > 185. Keraunippos > Naturaleza primordial |
+| 11985 | Guía completa de criaturas de Somundar > 185. Keraunippos > Capacidades del Vínculo |
+| 11998 | Guía completa de criaturas de Somundar > 185. Keraunippos > Técnicas |
+| 12000 | Guía completa de criaturas de Somundar > 185. Keraunippos > Técnicas > Aprende por nivel |
+| 12024 | Guía completa de criaturas de Somundar > 185. Keraunippos > Técnicas > Aprende por entrenamiento |
+| 12050 | Guía completa de criaturas de Somundar > 186. Photerion |
+| 12069 | Guía completa de criaturas de Somundar > 186. Photerion > Capacidades del Vínculo |
+| 12073 | Guía completa de criaturas de Somundar > 186. Photerion > Técnicas |
+| 12075 | Guía completa de criaturas de Somundar > 186. Photerion > Técnicas > Aprende por nivel |
+| 12103 | Guía completa de criaturas de Somundar > 186. Photerion > Técnicas > Aprende por entrenamiento |
+| 12130 | Guía completa de criaturas de Somundar > 187. Skoterion |
+| 12149 | Guía completa de criaturas de Somundar > 187. Skoterion > Capacidades del Vínculo |
+| 12153 | Guía completa de criaturas de Somundar > 187. Skoterion > Técnicas |
+| 12155 | Guía completa de criaturas de Somundar > 187. Skoterion > Técnicas > Aprende por nivel |
+| 12193 | Guía completa de criaturas de Somundar > 187. Skoterion > Técnicas > Aprende por entrenamiento |
+| 12217 | Guía completa de criaturas de Somundar > 188. Chronoboros |
+| 12229 | Guía completa de criaturas de Somundar > 188. Chronoboros > Cristal del Tiempo |
+| 12233 | Guía completa de criaturas de Somundar > 188. Chronoboros > Alimentación y constricción temporal |
+| 12250 | Guía completa de criaturas de Somundar > 188. Chronoboros > Capacidades del Vínculo |
+| 12254 | Guía completa de criaturas de Somundar > 188. Chronoboros > Técnicas |
+| 12256 | Guía completa de criaturas de Somundar > 188. Chronoboros > Técnicas > Aprende por nivel |
+| 12277 | Guía completa de criaturas de Somundar > 188. Chronoboros > Técnicas > Aprende por entrenamiento |
 
 INICIO_FUENTE: CANON-CREATURES
 
@@ -984,6 +1040,8 @@ Esta regla resulta especialmente importante para las especies cuya morfología p
 Los objetos que forman parte de algunas Transfiguraciones y quedan integrados en la criatura **pueden pasar con ella al Intermedio**. Targor, Dracendra y Corvexan son ejemplos de criaturas capaces de transportar de ese modo realidad material: esos objetos forman parte de la criatura y, por ello, de la relación metafísica entre invocador y criatura.
 
 El criterio es su integración en la criatura y el Vínculo. La regla no concede un inventario general para cualquier objeto que una criatura sostenga, lleve encima o encuentre.
+
+Tesoro compartido de Valdrakar (NV50) constituye una facultad específica: el Invocador y el dragón disponen de un espacio privado de almacenamiento en el Intermedio integrado en su Vínculo. Ambos pueden depositar, custodiar, recuperar y materializar sus objetos. La capacidad aumenta con la Profundidad y admite objetos colosales en grados superiores. En NV90, Tesoro del Vínculo permite conferir indestructibilidad a los objetos del tesoro y despertar y canalizar sus propiedades sobrenaturales inherentes. Se aplican las condiciones de CANON-MECHANICS > 38; no se generaliza esta facultad a otras líneas.
 
 ## Tipos, problemas de estado e inmunidades
 
@@ -1062,14 +1120,18 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ## Criterios de distribución de técnicas
 
+- DEC-053: las técnicas mágicas elementales menores de coste 0 se incorporan a NV1 en formas de afinidad natural, salvo Llama cuyo nivel previo se conserva; la cobertura de otros elementos requiere el mismo acceso por nivel o entrenamiento que su equivalente de coste 6,25. No implica acceso a otras técnicas del tipo ni aprendizaje o equipamiento individual.
+
 - Las técnicas exclusivas propias de la primera forma de una línea se aprenden entre los Niveles de Vínculo 9 y 14.
-- Las técnicas exclusivas propias de la segunda forma se aprenden entre los Niveles de Vínculo 25 y 30.
+- Las técnicas exclusivas propias de la segunda forma se aprenden entre los Niveles de Vínculo 25 y 30, salvo excepción expresa de la ficha (Horda de Somícor al transfigurarse a NV19).
 - Las técnicas exclusivas propias de una tercera forma que no requiere una transfiguración por apoteosis se aprenden entre los Niveles de Vínculo 40 y 50.
 - Cuando una tercera forma se alcanza mediante una transfiguración por apoteosis, su técnica exclusiva propia se desbloquea al transfigurarse.
 - Una forma transfigurada aprende las técnicas exclusivas de sus preformas exactamente en el mismo Nivel de Vínculo en que aquellas las aprenden. La transfiguración no retrasa ni reinicia su aprendizaje.
 - La progresión natural sigue una curva comparable a la de Pokémon: las técnicas básicas y de bajo Poder Base aparecen pronto, las técnicas medias ocupan el desarrollo intermedio y las técnicas realmente poderosas quedan para niveles altos.
 - Una forma que todavía puede transfigurarse **no necesita extender artificialmente su lista hasta nivel 100**. Si se retrasa la transfiguración obtiene técnicas compartidas antes que la forma posterior, de modo que permanecer en una preforma tiene una recompensa de aprendizaje real.
 - Las formas tempranas pueden terminar su progresión natural en torno a niveles 70–80; las formas intermedias que todavía pueden transfigurarse pueden prolongarla algo más. Las formas finales son las que normalmente exploran por completo el tramo hasta nivel 100.
+- **Grados anatómicos:** T1 admite cualquier forma compatible; T2 sólo se aprende desde la primera Transfiguración, en segunda o tercera forma, según la anatomía y la lista particular. T3 es habitual en terceras formas y puede aprenderse también en segundas formas cuando el desarrollo anatómico y la identidad de la especie lo justifiquen expresamente en su ficha (DEC-059). No se concede por ser forma final ni por alcanzar un NV determinado. Los Primordiales conservan su repertorio particular. Las nuevas asignaciones NV1 de forma indican disponibilidad, no aprendizaje o equipamiento automático.
+- Barrido de cola (T2 anatómica) se aprende a NV1 en las segundas y terceras formas que enumeran Coletazo; no se añade a primeras formas ni a especies independientes.
 - Toda técnica anatómica disponible desde nivel 1 exige una estructura que pueda ejecutar realmente el movimiento. Se valora masa, dureza, fuerza, alcance y función corporal: una cola ligera o formada por corrientes no justifica Coletazo, y unas garras pequeñas no justifican Garra brutal.
 - El perfil estadístico modifica el orden: especialistas físicos desarrollan antes su rama física, especialistas mágicos su rama mágica, tanques reciben antes herramientas defensivas y especies curativas acceden antes a recuperación o limpieza.
 - Las técnicas sin elemento se obtienen habitualmente por entrenamiento. Las mejoras de +2 etapas y las combinaciones fuertes se concentran sobre todo en formas avanzadas.
@@ -1099,7 +1161,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Luz / Oscuro | Archelia | Umbrafen | Protección asumida / lealtad mutua; luz y sombra complementarias |
 | Agua (Hielo mediante Corazón Glacial) | Gelápagos (no Mítico) | Vhalgrim | Protección / posesión |
 
-Las seis primeras parejas enfrentan una forma elemental/Mítica Legendaria a otra elemental/Oscuro Súper rara. Archelia/Umbrafen son ambas Legendarias/Míticas; Gelápagos/Vhalgrim son Súper raras no Míticas. Keraulí, la línea de Mítico puro de Lernyra y los tres Primordiales quedan fuera. Preprimordial es una condición ontológica de autor, no categoría ni tipo.
+Las seis primeras parejas enfrentan una forma elemental/Mítica Legendaria a otra elemental/Oscuro Súper rara. Archelia/Umbrafen son ambas Legendarias/Míticas; Gelápagos/Vhalgrim son Súper raras no Míticas. Keraulí, la línea de Mítico puro de Lernyra y los nueve Primordiales quedan fuera. Preprimordial es una condición ontológica de autor, no categoría ni tipo.
 
 Las fichas 168–182 incluyen propuestas expresamente identificadas; los valores sin cerrar no son reglas definitivas (ISS-016).
 
@@ -1115,19 +1177,23 @@ Las líneas completas permanecen juntas y se ordenan dentro de cada bloque por e
 | Elementales de tipo | 123–146 | 24 |
 | Dos Transfiguraciones con Apoteosis | 147–173 | 27 |
 | Míticas restantes | 174–179 | 6 |
-| Primordiales | 180–182 | 3 |
+| Primordiales | 180–188 | 9 |
 
 ## Capacidades del Vínculo
 
-Las 71 líneas vinculables otorgan poderes compartidos al alcanzar su última forma y Amplitud del Invocador ≥250: NV50 (71), NV60 (37 líneas de tres formas), NV70 (8 elementales excepcionales y 10 míticas). Las preformas no despiertan grados; una transfiguración final tardía abre los grados correspondientes al NV existente. Las fichas siguientes indican las facultades, técnicas y formas; no acreditan el despertar o equipamiento de un individuo. Las técnicas de capacidad de la criatura fuente pueden equiparse con Coste 0 en sus cuatro espacios habituales y no alteran su repertorio ordinario de aprendizaje. Las reglas completas están en CANON-MECHANICS > 38 y los parámetros en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo. Los tres Primordiales no conceden estas capacidades. El repertorio personal humano tiene cuatro espacios equipables compartidos por técnicas, pasivas y transformaciones; las técnicas fijas de una forma no ocupan espacios humanos adicionales. Las transformaciones menores no confieren tipo corporal: T=1 al recibir daño elemental.
+Las 71 líneas vinculables otorgan poderes compartidos al alcanzar su última forma y Amplitud del Invocador ≥250: NV50 (71), NV60 (37 líneas de tres formas), NV70 (8 elementales excepcionales y 10 míticas), NV90 (27 líneas de Apoteosis final). Las preformas no despiertan grados; una transfiguración final tardía abre los grados correspondientes al NV existente. Las fichas siguientes indican las facultades, técnicas y formas; no acreditan el despertar o equipamiento de un individuo. Las técnicas de capacidad de la criatura fuente pueden equiparse con Coste 0 en sus cuatro espacios habituales y no alteran su repertorio ordinario de aprendizaje. Las reglas completas están en CANON-MECHANICS > 38 y los parámetros en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo. Los nueve Primordiales no conceden estas capacidades. El repertorio personal humano tiene cuatro espacios equipables compartidos por técnicas, pasivas y transformaciones; las técnicas fijas de una forma no ocupan espacios humanos adicionales. Las transformaciones menores no confieren tipo corporal: T=1 al recibir daño elemental.
 
-Al despertar NV50, cada una de las 71 líneas vinculables concede, además de su único poder menor propio, las técnicas elementales básicas de todos los tipos naturales de su forma final. Gelápagos y Vhalgrim conceden también Toque helador por su despertar especial de Corazón Glacial; ninguna otra criatura lo concede por equipar esa Manifestación. Los tres Primordiales quedan excluidos. Las básicas son técnicas compartidas de magia personal, no poderes menores propios adicionales; no se acumulan duplicados por disponer de varias fuentes del mismo tipo. Requieren al menos una fuente disponible de ese elemento, forma final, NV50 y Amplitud ≥250. Ocupan uno de los cuatro espacios humanos si se equipan, tienen Coste de Vínculo 0 y no amplían los repertorios cerrados de transformación. No modifican el tipo corporal ni el repertorio ordinario de las criaturas. Véase CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo > Magia elemental básica (NV50).
+Al despertar NV50, cada una de las 71 líneas vinculables concede, además de su único poder menor propio, las técnicas elementales básicas de todos los tipos naturales de su forma final. Gelápagos y Vhalgrim conceden también Toque helador por su despertar especial de Corazón Glacial; ninguna otra criatura lo concede por equipar esa Manifestación. Los nueve Primordiales quedan excluidos. Las básicas son técnicas compartidas de magia personal, no poderes menores propios adicionales; no se acumulan duplicados por disponer de varias fuentes del mismo tipo. Requieren al menos una fuente disponible de ese elemento, forma final, NV50 y Amplitud ≥250. Ocupan uno de los cuatro espacios humanos si se equipan, tienen Coste de Vínculo 0 y no amplían los repertorios cerrados de transformación. No modifican el tipo corporal ni el repertorio ordinario de las criaturas. Véase CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo > Magia elemental básica (NV50).
+
+Los nueve Primordiales tienen Coste de Vínculo 0 para todas sus técnicas. Los seis perfiles nuevos se distribuyen a NV50 con referencia editorial Vitalidad/10 + AF + DF + AM + DM + Velocidad = 1500; no es una fórmula de combate ni altera los perfiles originales de Photerion, Skoterion y Chronoboros.
+
+La Transfiguración final por Apoteosis concede protección al Invocador frente a efectos personales de Dominio, desde su consumación y con independencia del NV. Las excepciones y facultades activas de las contrapartes se rigen por CANON-MECHANICS > 38.13, D2; el catálogo de los 27 poderes de NV90 figura en §§38.13–38.14.
 
 ## 1. Brasal
 
 **Tipo:** Fuego  
 **Categoría de poder:** Típica  
-**Descripción:** Pequeño dragón cuadrúpedo de cuerpo compacto, patas robustas, cuello corto y una cola larga que utiliza como contrapeso. En la parte alta de la espalda, cerca de los hombros, posee dos pequeñas alas membranosas todavía incapaces de sostener su peso. Su cuerpo está cubierto por escamas cálidas al tacto; la temperatura aumenta cuando se excita y suele dormir sobre piedra caliente. El calor que genera se concentra cerca del cuerpo y sólo se vuelve peligroso cuando decide liberarlo, evitando incendiar constantemente su propio hábitat. Su piel conserva pequeñas marcas minerales o cromáticas del entorno donde crece, de modo que dos individuos pueden resultar fáciles de distinguir.  
+**Descripción:** Pequeño dragón cuadrúpedo de cuerpo compacto, patas robustas, cuello corto y una cola larga que utiliza como contrapeso. En la parte alta de la espalda, cerca de los hombros, posee dos pequeñas alas membranosas todavía incapaces de sostener su peso. Su cuerpo está cubierto por escamas cálidas al tacto; la temperatura aumenta cuando se excita y suele dormir sobre piedra caliente. El calor que genera se concentra cerca del cuerpo y sólo se vuelve peligroso cuando decide liberarlo, evitando incendiar constantemente su propio hábitat. Su piel conserva pequeñas marcas minerales o cromáticas del entorno donde crece, de modo que dos individuos pueden resultar fáciles de distinguir. Nota de continuidad individual (no regla de especie): la reacción anticipada de Risco al Nilloh de Silvia se planifica en CANON-NOVELS durante segundo curso; no acredita antagonismo universal entre formas iniciales.  
 **Tamaño:** 0,9–1,2 m de largo, sin contar la cola.  
 **Peso:** 12–20 kg  
 **Transfiguración:** Nivel 18.  
@@ -1202,12 +1268,16 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Golpe de ala
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
 - Nivel 1: Zarpazo
 - Nivel 1: Mordisco de presa
+- Nivel 1: Barrido de ala
+- Nivel 1: Garra hendiente
+- Nivel 1: Mordisco profundo
 - Nivel 8: Llama
 - Nivel 10: Proyectil ígneo
 - Nivel 18: Fauces en llamas
@@ -1234,7 +1304,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Tipo:** Fuego / Mítico  
 **Categoría de poder:** Legendaria  
-**Descripción:** Dragón cuadrúpedo gigantesco, de cuerpo largo y musculoso, pecho profundo, cuello grueso y una cola pesada que se afina progresivamente. La cabeza es enorme y muy ancha, con hocico corto, grandes mandíbulas y ojos anaranjados. Su cuerpo está cubierto de escamas y placas casi negras, mientras una franja dorada recorre el morro, la cabeza, el lomo y la cola, integrada en el propio blindaje dorsal. Sus alas son descomunales, oscuras y de membranas rojizas. Pese a sus enormes alas, un Valdrakar pesa demasiado para sostenerse únicamente mediante el aleteo. Durante el vuelo calienta intensamente el aire bajo las membranas, generando corrientes ascendentes que aumentan su sustentación; detrás de las patas traseras y a lo largo de la cola puede dirigir ese mismo calor hacia atrás para ganar impulso y corregir su trayectoria. El aire tiembla a su paso incluso cuando no expulsa llamas. Su enorme masa sigue exigiéndole espacio: alterna aleteos poderosos con largos planeos y, para despegar, aprovecha desniveles y terreno elevado siempre que puede. Siente odio natural y recíproco hacia Manticorax, su contraparte.  
+**Descripción:** Dragón cuadrúpedo gigantesco, de cuerpo largo y musculoso, pecho profundo, cuello grueso y una cola pesada que se afina progresivamente. La cabeza es enorme y muy ancha, con hocico corto, grandes mandíbulas y ojos anaranjados. Su cuerpo está cubierto de escamas y placas casi negras, mientras una franja dorada recorre el morro, la cabeza, el lomo y la cola, integrada en el propio blindaje dorsal. Sus alas son descomunales, oscuras y de membranas rojizas. Pese a sus enormes alas, un Valdrakar pesa demasiado para sostenerse únicamente mediante el aleteo. Durante el vuelo calienta intensamente el aire bajo las membranas, generando corrientes ascendentes que aumentan su sustentación; detrás de las patas traseras y a lo largo de la cola puede dirigir ese mismo calor hacia atrás para ganar impulso y corregir su trayectoria. El aire tiembla a su paso incluso cuando no expulsa llamas. Su enorme masa sigue exigiéndole espacio: alterna aleteos poderosos con largos planeos y, para despegar, aprovecha desniveles y terreno elevado siempre que puede. Siente odio natural y recíproco hacia Manticorax, su contraparte. Conocimiento de autor: el Vínculo de Risco y su tesoro compartido participarán en la reunión de los veinte fragmentos del Cristal del Tiempo. Al reunir los veinte fragmentos del sello en el Tesoro compartido, Adriano y Risco canalizarán su propiedad inherente mediante Tesoro del Vínculo a NV90 para abrir ese sello concreto y reconstituir el cristal (DEC-050). No constituye una brújula ni un método universal de apertura.  
 **Tamaño:** 22–30 m de largo y hasta unos 35 m de envergadura; enorme, pero comparable en longitud a un gran navío de guerra.  
 **Peso:** 25–45 t  
 **Apoteósis:** **El tesoro.** El invocador debe entregar voluntariamente a Dracendra un gran tesoro. Dracendra debe aceptarlo como suyo y decidir custodiarlo y defenderlo como una posesión propia.  
@@ -1260,23 +1330,27 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **NV50 — magia elemental básica compartida:** Toque de fuego; Proyectil arcano. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
-**NV50 — poder menor. Vigor dracónico (Fuego).** Activa la fuerza física y resistencia heredadas del dragón mediante calor interno.
+**NV50 — poder menor. Tesoro compartido (Fuego, narrativa).** El Invocador y Valdrakar disponen de un espacio privado de almacenamiento en el Intermedio, integrado en su Vínculo. Ambos pueden depositar, custodiar, recuperar y materializar los objetos de su tesoro compartido. Su capacidad, inicialmente reducida, aumenta progresivamente con la Profundidad del Vínculo y permite almacenar objetos de dimensiones colosales en sus grados superiores. No ocupa un espacio de técnica.
 
-**NV60 — poder mayor. Sangre de la forja (Fuego, narrativa).** Tolera temperaturas de hornos y fuego ordinario con su cuerpo humano, incluidos los pulmones durante la exposición al calor. El aire respirable y los ataques mágicos conservan sus efectos propios. Puede atravesar incendios, trabajar en forjas extremas y manipular material incandescente mediante contacto directo.
+**NV60 — poder mayor. Sangre de la forja (Fuego).** El calor interno activa la fuerza física y la resistencia heredadas del dragón. Tolera temperaturas de hornos y fuego ordinario con su cuerpo humano, incluidos los pulmones durante la exposición al calor. El aire respirable y los ataques mágicos conservan sus efectos propios. Puede atravesar incendios, trabajar en forjas extremas y manipular material incandescente mediante contacto directo. Su técnica personal de Estado recupera el 50% de la Vitalidad máxima del usuario consciente con Vitalidad positiva y sube su Defensa mágica (+1 etapa).
 
-**NV70 — transformación. Ascensión dracónica (Fuego; tipo de la forma: Fuego/Mítico).** Adopta la forma de un dracónido: cara y torso humanos, garras, piernas reptilianas de dragón, cola poderosa, dos alas membranosas y escamas negras extraordinariamente resistentes con acentos dorados. Vuela, genera y domina llamas y escupe fuego. Sus escamas resisten armas ordinarias; la resistencia frente a técnicas depende del perfil y Escamas de dragón. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +700%; Ataque mágico +300%; Defensa +700%; Defensa mágica +300%; Velocidad +300%; Vitalidad +700%.
+**NV70 — transformación. Ascensión dracónica (Fuego; tipo de la forma: Fuego/Mítico).** Adopta la forma de un hombre dragón de postura bípeda, con cabeza y rostro reptilianos, torso humanoide, manos dracónicas con garras y pulgares oponibles, piernas de dragón, cola poderosa, dos alas membranosas y escamas negras extraordinariamente resistentes con acentos dorados. Vuela, genera y domina llamas y escupe fuego. Sus escamas resisten armas ordinarias; la resistencia frente a técnicas depende del perfil y Escamas de dragón. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +700%; Ataque mágico +300%; Defensa +700%; Defensa mágica +300%; Velocidad +300%; Vitalidad +700%.
 
 **Técnicas de transformación:** Aliento ígneo; Garra incandescente; Escamas de dragón.
 
-**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Vigor dracónico; Aliento ígneo; Garra incandescente; Escamas de dragón. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Sangre de la forja; Aliento ígneo; Garra incandescente; Escamas de dragón. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+**NV90 — Trascendencia. Tesoro del Vínculo.** Confiere indestructibilidad a los objetos del tesoro compartido y permite al Invocador y Valdrakar despertar y canalizar las propiedades sobrenaturales inherentes a cualquiera de ellos. El grado NV90 desarrolla la facultad de almacenamiento de NV50 y abarca el conjunto del tesoro, que puede contener numerosos objetos. Véase CANON-MECHANICS > 38.14 > T8. Facultad narrativa según las condiciones de despertar y disponibilidad de §38. **Liberación por contraparte:** Disuelve los pactos de Manticorax y restituye vida y libertad. Véase CANON-MECHANICS > 38.13, D2.2.
 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Bala arcana
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Golpe de ala
 - Nivel 1: Patada
@@ -1290,6 +1364,10 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Garra brutal
 - Nivel 1: Mordida brutal
 - Nivel 1: Pisotón aplastante
+- Nivel 1: Arrollar
+- Nivel 1: Barrido de ala
+- Nivel 1: Garra hendiente
+- Nivel 1: Mordisco profundo
 - Nivel 9: Llama
 - Nivel 11: Proyectil ígneo
 - Nivel 12: Golpe candente (exclusiva)
@@ -1306,7 +1384,6 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 55: Incinerar
 - Nivel 58: Aliento de fuego
 - Nivel 70: Envite ardiente
-- Nivel 100: Aliento de dragón
 - Al transfigurarse: Fauces incandescentes (exclusiva)
 
 #### Aprende por entrenamiento
@@ -1321,6 +1398,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Paso imposible
 - Bola de fuego
 - Golpe soberano
+- Impulso mágico
 - Aceleración
 - Afilar
 - Danza de combate
@@ -1359,6 +1437,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
 - Nivel 1: Golpe de aleta
@@ -1410,11 +1489,14 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Golpe de aleta
 - Nivel 1: Latigazo
 - Nivel 1: Mordisco de presa
+- Nivel 1: Mordisco profundo
 - Nivel 4: Chorro
 - Nivel 10: Sentir la corriente (exclusiva)
 - Nivel 12: Salva a presión
@@ -1477,16 +1559,22 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Corriente protectora; Marea creciente; Lanza de profundidad; Corriente reparadora. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Trascendencia. El Mar que Recuerda.** Desplaza una masa de agua cohesionada como embarcación capaz de transportar personas y objetos. Véase CANON-MECHANICS > 38.14 > T9. Facultad narrativa según las condiciones de despertar y disponibilidad de §38. **Liberación por contraparte:** Deshace las ilusiones de Naugrima. Véase CANON-MECHANICS > 38.13, D2.2.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Bala arcana
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Golpe de aleta
 - Nivel 1: Latigazo
 - Nivel 1: Mordisco de presa
 - Nivel 1: Aleta cortante
 - Nivel 1: Mordida brutal
+- Nivel 1: Mordisco profundo
 - Nivel 4: Chorro
 - Nivel 10: Sentir la corriente (exclusiva)
 - Nivel 13: Salva a presión
@@ -1544,8 +1632,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 50 |
 | Ataque mágico | 65 |
-| Defensa | 60 |
-| Defensa mágica | 70 |
+| Defensa | 55 |
+| Defensa mágica | 75 |
 | Velocidad | 55 |
 | Vitalidad | 250 |
 
@@ -1556,6 +1644,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -1595,8 +1684,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 85 |
 | Ataque mágico | 105 |
-| Defensa | 100 |
-| Defensa mágica | 120 |
+| Defensa | 85 |
+| Defensa mágica | 135 |
 | Velocidad | 90 |
 | Vitalidad | 550 |
 
@@ -1607,11 +1696,13 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Cornada
 - Nivel 1: Cornada poderosa
+- Nivel 1: Barrido de cornamenta
 - Nivel 6: Semilla acerada
 - Nivel 10: Rocío de astas (exclusiva)
 - Nivel 14: Lluvia de espinas
@@ -1643,7 +1734,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Tipo:** Planta / Mítico  
 **Categoría de poder:** Legendaria  
-**Descripción:** Gran ciervo de aspecto antiguo y solemne, con cuerpo fuerte pero todavía elegante y una cornamenta tan extensa que recuerda a la copa completa de un árbol. Ramas, hojas, musgos y pequeños crecimientos vegetales cubren las astas y parte del cuello, de modo que un ejemplar inmóvil entre árboles viejos puede confundirse durante unos instantes con el propio bosque. Allí donde permanece durante años, el ecosistema empieza a organizarse alrededor de su presencia. La condición mítica se percibe como una densidad extraña en su presencia: incluso quieto parece cargar con símbolos, relatos y expectativas que exceden su cuerpo físico. La posición de orejas, cabeza y cornamenta comunica casi tanto como sus vocalizaciones, especialmente dentro de grupos estables. Siente odio natural y recíproco hacia Holómicor, su contraparte.  
+**Descripción:** Gran ciervo de aspecto antiguo y solemne, con cuerpo fuerte pero todavía elegante y una cornamenta tan extensa que recuerda a la copa completa de un árbol. Ramas, hojas, musgos y pequeños crecimientos vegetales cubren las astas y parte del cuello, de modo que un ejemplar inmóvil entre árboles viejos puede confundirse durante unos instantes con el propio bosque. Allí donde permanece durante años, el ecosistema empieza a organizarse alrededor de su presencia. La condición mítica se percibe como una densidad extraña en su presencia: incluso quieto parece cargar con símbolos, relatos y expectativas que exceden su cuerpo físico. La posición de orejas, cabeza y cornamenta comunica casi tanto como sus vocalizaciones, especialmente dentro de grupos estables. Siente odio natural y recíproco hacia Holómicor, su contraparte. Conocimiento de autor: los Vercosalvi son hijos directos y predilectos de Genethor. Dividieron el Cristal del Tiempo en veinte fragmentos, cada uno sellado en savia áurea, para preservar el tiempo hasta el nacimiento de Chronoboros. No es saber instintivo universal ni prueba de empleo de T10 sin Invocador.  
 **Tamaño:** 2,4–2,8 m hasta el lomo; la cornamenta puede abrirse 5–6 m.  
 **Peso:** 900–1.400 kg  
 **Apoteósis:** **La semilla y el regreso.** Varemar debe entregar una semilla propia a su invocador. El invocador debe plantarla; ambos deben alejarse y regresar cuando la semilla haya arraigado.
@@ -1675,9 +1766,13 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Raíz guardiana; Corteza protectora; Abrazo del bosque; Arboleda reparadora. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Trascendencia. Sello de Ámbar.** Sella materia y propiedades sobrenaturales en su savia áurea, preservando la individualidad de lo sellado. Véase CANON-MECHANICS > 38.14 > T10. Facultad narrativa según las condiciones de despertar y disponibilidad de §38. **Liberación por contraparte:** Extingue las colonias de Holómicor. Véase CANON-MECHANICS > 38.13, D2.2.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
+- Nivel 1: Bala arcana
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -1686,6 +1781,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Patadón
 - Nivel 1: Embestida pesada
 - Nivel 1: Cornada poderosa
+- Nivel 1: Barrido de cornamenta
 - Nivel 4: Semilla acerada
 - Nivel 10: Rocío de astas (exclusiva)
 - Nivel 13: Lluvia de espinas
@@ -1748,8 +1844,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 70 |
 | Ataque mágico | 40 |
-| Defensa | 95 |
-| Defensa mágica | 60 |
+| Defensa | 85 |
+| Defensa mágica | 70 |
 | Velocidad | 35 |
 | Vitalidad | 440 |
 
@@ -1760,6 +1856,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
 - Nivel 1: Puñetazo
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -1799,8 +1896,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 110 |
 | Ataque mágico | 65 |
-| Defensa | 165 |
-| Defensa mágica | 105 |
+| Defensa | 150 |
+| Defensa mágica | 120 |
 | Velocidad | 55 |
 | Vitalidad | 715 |
 
@@ -1811,13 +1908,17 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
 - Nivel 1: Puñetazo
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Pisotón
 - Nivel 1: Puño preciso
 - Nivel 1: Gancho ascendente
-- Nivel 1: Impacto acorazado
+- Nivel 1: Arrollar
+- Nivel 1: Doble impacto
+- Nivel 1: Golpe circular
+- Nivel 1: Puño cruzado
 - Nivel 8: Esquirla de cuarzo
 - Nivel 10: Puño de piedra (exclusiva)
 - Nivel 12: Embate de roca
@@ -1860,8 +1961,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 155 |
 | Ataque mágico | 90 |
-| Defensa | 280 |
-| Defensa mágica | 190 |
+| Defensa | 260 |
+| Defensa mágica | 210 |
 | Velocidad | 80 |
 | Vitalidad | 850 |
 
@@ -1881,9 +1982,13 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Muralla mineral; Puño de obsidiana; Bastión mineral; Fractura terrestre. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Trascendencia. Memoria de la Piedra.** Percibe las huellas materiales del pasado al tocar piedras y minerales. Véase CANON-MECHANICS > 38.14 > T11. Facultad narrativa según las condiciones de despertar y disponibilidad de §38. **Liberación por contraparte:** Rompe el dominio espacial de Gremorak. Véase CANON-MECHANICS > 38.13, D2.2.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
+- Nivel 1: Bala arcana
 - Nivel 1: Puñetazo
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -1894,6 +1999,10 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Embestida pesada
 - Nivel 1: Impacto acorazado
 - Nivel 1: Pisotón aplastante
+- Nivel 1: Arrollar
+- Nivel 1: Doble impacto
+- Nivel 1: Golpe circular
+- Nivel 1: Puño cruzado
 - Nivel 9: Esquirla de cuarzo
 - Nivel 10: Puño de piedra (exclusiva)
 - Nivel 13: Embate de roca
@@ -1966,6 +2075,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
@@ -2014,6 +2124,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
@@ -2083,9 +2194,13 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Suspensión aérea; Vendaval de nueve colas; Salto de las nubes; Corte del horizonte. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Trascendencia. Espíritu Errante.** Proyecta su espíritu mientras su cuerpo permanece en meditación; puede desplazarse y regresar a él. Véase CANON-MECHANICS > 38.14 > T12. Facultad narrativa según las condiciones de despertar y disponibilidad de §38. **Liberación por contraparte:** Libera a los habitantes de la Jaula de Tenguro. Véase CANON-MECHANICS > 38.13, D2.2.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
+- Nivel 1: Bala arcana
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
@@ -2164,6 +2279,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
@@ -2211,14 +2327,17 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Patada
 - Nivel 1: Latigazo
 - Nivel 1: Zarpazo
 - Nivel 1: Mordisco de presa
+- Nivel 1: Mordisco profundo
 - Nivel 4: Chispa
 - Nivel 10: Arranque (exclusiva)
 - Nivel 12: Cadena de chispas
@@ -2281,13 +2400,18 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Rayo dirigido; Pararrayos; Rayo de tormenta; Lluvia de rayos; Nube de tormenta. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Trascendencia. Corazón de la Tormenta.** Permite almacenar y liberar energía eléctrica de manera controlada en objetos preparados. Véase CANON-MECHANICS > 38.14 > T16. Facultad narrativa según las condiciones de despertar y disponibilidad de §38. **Liberación por contraparte:** Restituye el control corporal a los sometidos por Omukade. Véase CANON-MECHANICS > 38.13, D2.2.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
+- Nivel 1: Bala arcana
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Patada
 - Nivel 1: Cornada
 - Nivel 1: Latigazo
@@ -2295,6 +2419,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Mordisco de presa
 - Nivel 1: Cornada poderosa
 - Nivel 1: Mordida brutal
+- Nivel 1: Mordisco profundo
 - Nivel 4: Chispa
 - Nivel 10: Arranque (exclusiva)
 - Nivel 13: Cadena de chispas
@@ -2359,6 +2484,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
@@ -2411,15 +2537,19 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
 - Nivel 1: Zarpazo
 - Nivel 1: Mordisco de presa
+- Nivel 1: Garra hendiente
+- Nivel 1: Mordisco profundo
 - Nivel 6: Haz de luz
 - Nivel 10: Fogonazo (exclusiva)
 - Nivel 14: Salva radiante
@@ -2483,13 +2613,18 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Rugido de valor; Barrera luminosa; Rugido del alba; Santuario luminoso; Garra luminosa. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Dominio. Purga de Dominio.** Purga los Dominios ajenos en su alcance y libera a los afectados; las esferas glaciales constituyen excepciones expresas. Véase CANON-MECHANICS > 38.13 > D10. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
+- Nivel 1: Bala arcana
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
@@ -2499,6 +2634,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Embestida pesada
 - Nivel 1: Garra brutal
 - Nivel 1: Mordida brutal
+- Nivel 1: Garra hendiente
+- Nivel 1: Mordisco profundo
 - Nivel 6: Haz de luz
 - Nivel 10: Fogonazo (exclusiva)
 - Nivel 15: Salva radiante
@@ -2574,6 +2711,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
@@ -2623,15 +2761,19 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
 - Nivel 1: Zarpazo
 - Nivel 1: Mordisco de presa
+- Nivel 1: Garra hendiente
+- Nivel 1: Mordisco profundo
 - Nivel 8: Saeta umbría
 - Nivel 10: Rastro (exclusiva)
 - Nivel 18: Desgarro maldito
@@ -2688,19 +2830,24 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **NV60 — poder mayor. Aullido de la noche (Oscuridad).** Emite un aullido sobrenatural que infunde miedo en los enemigos alcanzados, debilitando su Ataque físico.
 
-**NV70 — transformación. Ascensión de las sombras (Oscuridad; tipo de la forma: Oscuridad/Mítico).** Adopta forma de licántropo humanoide, cabeza y garras de lobo y pelaje hecho de oscuridad. Domina sombras y puede ejercer fuerza sobre los dos planos correspondientes, como una pinza entre la realidad física y su reflejo. Esta doble presencia permite sujetar una presa durante el inicio de su Retirada hacia el Intermedio mediante Fauces de la noche. Puede extender un umbral sobre la sombra de un conjunto material continuo, incluidos edificios completos, su mobiliario y sus ocupantes, y trasladarlo íntegramente a la posición correspondiente del Mundo de las Sombras. Requiere abarcar su perímetro con una sombra continua y concentrarse durante un intervalo proporcional al tamaño; el autor determina la duración del traslado. El traslado conserva la estructura y a sus ocupantes. Puede devolverla al punto material correspondiente cuando éste esté libre; el acceso físico al perímetro reflejado permite iniciar el retorno. Mantener el traslado requiere la disponibilidad de Umbrafen; ante su pérdida se aplica el retorno forzoso al lugar material correspondiente, priorizando la integridad de la estructura y sus ocupantes. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +700%; Ataque mágico +300%; Defensa +300%; Defensa mágica +300%; Velocidad +700%; Vitalidad +700%.
+**NV70 — transformación. Ascensión de las sombras (Oscuridad; tipo de la forma: Oscuridad/Mítico).** Adopta forma de licántropo humanoide, cabeza y garras de lobo y pelaje hecho de oscuridad. Domina sombras y puede ejercer fuerza sobre los dos planos correspondientes, como una pinza entre la realidad física y su reflejo. Esta doble presencia permite sujetar una presa durante el inicio de su Retirada hacia el Intermedio mediante Fauces de la noche. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +700%; Ataque mágico +300%; Defensa +300%; Defensa mágica +300%; Velocidad +700%; Vitalidad +700%.
 
 **Técnicas de transformación:** Emboscada sombría; Fauces de la noche; Manto de penumbra.
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Aullido de la noche; Emboscada sombría; Fauces de la noche; Manto de penumbra. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Dominio. Dominio de las Sombras.** Traslada conjuntos materiales, incluidos edificios y ciudades enteras con sus ocupantes, al Mundo de las Sombras; los retornos y la extinción obedecen su régimen particular. Véase CANON-MECHANICS > 38.13 > D9. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
+- Nivel 1: Bala arcana
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
@@ -2710,6 +2857,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Embestida pesada
 - Nivel 1: Garra brutal
 - Nivel 1: Mordida brutal
+- Nivel 1: Garra hendiente
+- Nivel 1: Mordisco profundo
 - Nivel 9: Saeta umbría
 - Nivel 10: Rastro (exclusiva)
 - Nivel 18: Absorber vida
@@ -2825,6 +2974,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
@@ -2834,6 +2984,10 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Mordisco de presa
 - Nivel 1: Embestida pesada
 - Nivel 1: Garra perforante
+- Nivel 1: Arrollar
+- Nivel 1: Barrido de cola
+- Nivel 1: Coletazo
+- Nivel 1: Mordisco profundo
 - Nivel 9: Esquirla de cuarzo
 - Nivel 9: Llama
 - Nivel 10: Hollín ardiente (exclusiva)
@@ -2878,8 +3032,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 70 |
 | Ataque mágico | 70 |
-| Defensa | 45 |
-| Defensa mágica | 45 |
+| Defensa | 55 |
+| Defensa mágica | 35 |
 | Velocidad | 70 |
 | Vitalidad | 285 |
 
@@ -2919,8 +3073,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 125 |
 | Ataque mágico | 125 |
-| Defensa | 80 |
-| Defensa mágica | 80 |
+| Defensa | 105 |
+| Defensa mágica | 55 |
 | Velocidad | 90 |
 | Vitalidad | 460 |
 
@@ -2937,11 +3091,13 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Impacto de caparazón
 - Nivel 1: Embestida pesada
 - Nivel 1: Impacto acorazado
+- Nivel 1: Arrollar
 - Nivel 6: Chispa
 - Nivel 6: Llama
 - Nivel 10: Proyectil ígneo
@@ -2976,9 +3132,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 ## 29. Cauzarzas
 
-**Tipo:** Fuego  
+**Tipo:** Planta / Fuego  
 **Categoría de poder:** Típica  
-**Descripción:** Lagarto de cuerpo bajo y alargado, cabeza triangular, cuatro patas cortas y una cola gruesa casi tan larga como el tronco. Una línea de pequeñas espinas oscuras recorre el lomo desde la nuca hasta la cola; sus puntas parecen carbonizadas incluso cuando la criatura está fría. El calor que genera se concentra cerca del cuerpo y sólo se vuelve peligroso cuando decide liberarlo, evitando incendiar constantemente su propio hábitat. Se orienta por calor, vibraciones y olor más que por la vista, y puede permanecer inmóvil durante horas antes de actuar con una rapidez inesperada.  
+**Descripción:** Lagarto de cuerpo bajo y alargado, cabeza triangular, cuatro patas cortas y una cola gruesa casi tan larga como el tronco. Una línea de pequeñas espinas oscuras recorre el lomo desde la nuca hasta la cola; sus puntas parecen carbonizadas incluso cuando la criatura está fría. El calor que genera se concentra cerca del cuerpo y sólo se vuelve peligroso cuando decide liberarlo, evitando incendiar constantemente su propio hábitat. Se orienta por calor, vibraciones y olor más que por la vista, y puede permanecer inmóvil durante horas antes de actuar con una rapidez inesperada. También aprovecha carroña y se siente atraído por el olor a quemado; no depende exclusivamente de esta alimentación.  
 **Tamaño:** 0,5–0,9 m de largo.  
 **Peso:** 4,6–7,7 kg  
 **Transfiguración:** Nivel 17.  
@@ -3021,7 +3177,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 ## 30. Zarpiroza
 
-**Tipo:** Fuego / Planta  
+**Tipo:** Planta / Fuego  
 **Categoría de poder:** Rara  
 **Descripción:** Lagarto robusto de cuerpo bajo y alargado, cuatro patas fuertes y cola gruesa. Una hilera de grandes espinas recorre el lomo desde la nuca hasta la base de la cola, y después de incendios o periodos de calor esas estructuras pueden germinar y cubrirse de hojas y flores resistentes a temperaturas extremas. Puede orientar lentamente raíces, hojas o brotes cercanos y aprovechar la luz como parte de su metabolismo. En libertad desarrolla rutinas territoriales marcadas y reacciona de manera distinta ante alimento, amenazas y criaturas conocidas.  
 **Tamaño:** 1,5–2,5 m en su dimensión principal.  
@@ -3047,15 +3203,19 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
 - Nivel 1: Zarpazo
 - Nivel 1: Mordisco de presa
+- Nivel 1: Mordisco profundo
+- Nivel 1: Embestida pesada
 - Nivel 9: Llama
 - Nivel 9: Semilla acerada
 - Nivel 10: Espinas candentes (exclusiva)
@@ -3160,15 +3320,18 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
 - Nivel 1: Zarpazo
 - Nivel 1: Mordisco de presa
+- Nivel 1: Mordisco profundo
 - Nivel 6: Haz de luz
 - Nivel 6: Llama
 - Nivel 10: Proyectil ígneo
@@ -3286,10 +3449,12 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Patada
 - Nivel 4: Haz de luz
 - Nivel 4: Llama
@@ -3351,6 +3516,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 8: Chorro
@@ -3398,6 +3564,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Pedrada
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -3459,6 +3627,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 4: Chorro
@@ -3511,6 +3680,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Púa
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -3576,6 +3747,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 1: Golpe tentáculo
 - Nivel 4: Chorro
 - Nivel 10: Campana de presión (exclusiva)
@@ -3625,8 +3797,11 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Corte Viento
 - Nivel 1: Golpe tentáculo
 - Nivel 1: Latigazo
+- Nivel 1: Azote tentacular
 - Nivel 4: Chorro
 - Nivel 4: Ráfaga
 - Nivel 10: Campana de presión (exclusiva)
@@ -3687,6 +3862,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
 - Nivel 1: Latigazo
@@ -3736,10 +3912,15 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Estática
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Latigazo
 - Nivel 1: Mordisco de presa
+- Nivel 1: Mordisco profundo
+- Nivel 1: Mordida brutal
 - Nivel 9: Chispa
 - Nivel 9: Chorro
 - Nivel 10: Latigazo sinuoso (exclusiva)
@@ -3790,6 +3971,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -3836,6 +4018,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
+- Nivel 1: Pedrada
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -3843,6 +4027,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Pisotón
 - Nivel 1: Patadón
 - Nivel 1: Embestida pesada
+- Nivel 1: Arrollar
+- Nivel 1: Mordisco profundo
+- Nivel 1: Impacto acorazado
 - Nivel 9: Esquirla de cuarzo
 - Nivel 9: Semilla acerada
 - Nivel 10: Hocico de brotes (exclusiva)
@@ -3886,8 +4073,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 60 |
 | Ataque mágico | 60 |
-| Defensa | 70 |
-| Defensa mágica | 65 |
+| Defensa | 45 |
+| Defensa mágica | 90 |
 | Velocidad | 45 |
 | Vitalidad | 320 |
 
@@ -3898,6 +4085,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -3931,8 +4119,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 100 |
 | Ataque mágico | 100 |
-| Defensa | 125 |
-| Defensa mágica | 115 |
+| Defensa | 85 |
+| Defensa mágica | 155 |
 | Velocidad | 60 |
 | Vitalidad | 605 |
 
@@ -3947,6 +4135,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Púa
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -4015,6 +4205,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
 - Nivel 4: Semilla acerada
 - Nivel 10: Hoja trampa (exclusiva)
 - Nivel 11: Lluvia de espinas
@@ -4068,6 +4259,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
+- Nivel 1: Tinieblas
 - Nivel 4: Saeta umbría
 - Nivel 4: Semilla acerada
 - Nivel 10: Hoja trampa (exclusiva)
@@ -4133,6 +4326,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -4193,6 +4387,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
+- Nivel 1: Resplandor
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -4265,6 +4461,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
 
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
@@ -4327,6 +4524,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
 
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
@@ -4339,6 +4537,11 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Garra brutal
 - Nivel 1: Mordida brutal
 - Nivel 1: Embestida pesada
+- Nivel 1: Doble impacto
+- Nivel 1: Garra hendiente
+- Nivel 1: Golpe circular
+- Nivel 1: Mordisco profundo
+- Nivel 1: Puño cruzado
 - Nivel 4: Semilla acerada
 - Nivel 10: Garra paralizante (exclusiva)
 - Nivel 12: Látigo de lianas
@@ -4398,6 +4601,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -4447,6 +4651,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
+- Nivel 1: Pedrada
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -4454,6 +4660,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Mordisco de presa
 - Nivel 1: Embestida pesada
 - Nivel 1: Impacto acorazado
+- Nivel 1: Arrollar
+- Nivel 1: Mordisco profundo
 - Nivel 9: Esquirla de cuarzo
 - Nivel 9: Semilla acerada
 - Nivel 10: Rodar en placas (exclusiva)
@@ -4509,6 +4717,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
@@ -4567,6 +4776,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
@@ -4575,6 +4785,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Zarpazo
 - Nivel 1: Mordisco de presa
 - Nivel 1: Garra perforante
+- Nivel 1: Mordisco profundo
 - Nivel 9: Esquirla de cuarzo
 - Nivel 9: Llama
 - Nivel 10: Socavar (exclusiva)
@@ -4616,8 +4827,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 70 |
 | Ataque mágico | 35 |
-| Defensa | 70 |
-| Defensa mágica | 70 |
+| Defensa | 90 |
+| Defensa mágica | 50 |
 | Velocidad | 55 |
 | Vitalidad | 360 |
 
@@ -4628,6 +4839,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
 - Nivel 1: Latigazo
@@ -4662,8 +4874,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 130 |
 | Ataque mágico | 55 |
-| Defensa | 120 |
-| Defensa mágica | 110 |
+| Defensa | 160 |
+| Defensa mágica | 70 |
 | Velocidad | 85 |
 | Vitalidad | 615 |
 
@@ -4678,11 +4890,15 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
+- Nivel 1: Tinieblas
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Latigazo
 - Nivel 1: Mordisco de presa
 - Nivel 1: Impacto acorazado
+- Nivel 1: Mordisco profundo
 - Nivel 9: Esquirla de cuarzo
 - Nivel 9: Saeta umbría
 - Nivel 10: Muda de pizarra (exclusiva)
@@ -4727,8 +4943,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 35 |
 | Ataque mágico | 75 |
-| Defensa | 60 |
-| Defensa mágica | 90 |
+| Defensa | 45 |
+| Defensa mágica | 105 |
 | Velocidad | 40 |
 | Vitalidad | 390 |
 
@@ -4739,6 +4955,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
 - Nivel 4: Esquirla de cuarzo
 - Nivel 10: Cristal opaco (exclusiva)
 - Nivel 11: Salva de esquirlas
@@ -4769,8 +4986,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 55 |
 | Ataque mágico | 140 |
-| Defensa | 100 |
-| Defensa mágica | 150 |
+| Defensa | 70 |
+| Defensa mágica | 180 |
 | Velocidad | 55 |
 | Vitalidad | 650 |
 
@@ -4785,6 +5002,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
+- Nivel 1: Resplandor
 - Nivel 4: Esquirla de cuarzo
 - Nivel 4: Haz de luz
 - Nivel 10: Cristal opaco (exclusiva)
@@ -4846,6 +5065,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
 - Nivel 1: Picoteo frenético
 - Nivel 1: Picotazo
 - Nivel 1: Golpe de ala
@@ -4891,6 +5111,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
+- Nivel 1: Estática
 - Nivel 1: Arañazo
 - Nivel 1: Picoteo frenético
 - Nivel 1: Picotazo
@@ -4898,6 +5120,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Zarpazo
 - Nivel 1: Taladrar
 - Nivel 1: Descenso aéreo
+- Nivel 1: Garra brutal
 - Nivel 9: Chispa
 - Nivel 9: Ráfaga
 - Nivel 10: Rasante (exclusiva)
@@ -4946,6 +5169,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
 - Nivel 4: Ráfaga
 - Nivel 10: Polvillo de alas (exclusiva)
 - Nivel 11: Cortes de viento
@@ -4992,6 +5216,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
+- Nivel 1: Corte Viento
 - Nivel 4: Ráfaga
 - Nivel 4: Semilla acerada
 - Nivel 10: Polvillo de alas (exclusiva)
@@ -5050,6 +5276,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
 - Nivel 1: Embestida
 - Nivel 6: Ráfaga
 - Nivel 10: Deshilado (exclusiva)
@@ -5099,6 +5326,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
+- Nivel 1: Resplandor
 - Nivel 6: Haz de luz
 - Nivel 6: Ráfaga
 - Nivel 10: Deshilado (exclusiva)
@@ -5161,6 +5390,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
 - Nivel 1: Mordisco
 - Nivel 6: Ráfaga
 - Nivel 10: Eco exacto (exclusiva)
@@ -5212,6 +5442,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
+- Nivel 1: Tinieblas
 - Nivel 1: Mordisco
 - Nivel 1: Golpe de ala
 - Nivel 1: Mordisco de presa
@@ -5277,6 +5509,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
@@ -5325,10 +5558,13 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
+- Nivel 1: Estática
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Zarpazo
@@ -5381,6 +5617,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -5428,6 +5665,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
+- Nivel 1: Estática
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -5436,6 +5675,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Patadón
 - Nivel 1: Embestida pesada
 - Nivel 1: Cornada poderosa
+- Nivel 1: Arrollar
+- Nivel 1: Barrido de cornamenta
 - Nivel 9: Chispa
 - Nivel 9: Esquirla de cuarzo
 - Nivel 10: Cornada estática (exclusiva)
@@ -5491,6 +5732,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 4: Chispa
 - Nivel 10: Pulso intermitente (exclusiva)
 - Nivel 11: Cadena de chispas
@@ -5535,6 +5777,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
+- Nivel 1: Resplandor
 - Nivel 4: Chispa
 - Nivel 4: Haz de luz
 - Nivel 10: Pulso intermitente (exclusiva)
@@ -5595,6 +5839,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
@@ -5649,15 +5894,19 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
+- Nivel 1: Tinieblas
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
 - Nivel 1: Zarpazo
 - Nivel 1: Mordisco de presa
+- Nivel 1: Mordisco profundo
 - Nivel 4: Chispa
 - Nivel 4: Saeta umbría
 - Nivel 10: Reflejo galvánico (exclusiva)
@@ -5722,6 +5971,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
 - Nivel 6: Haz de luz
 - Nivel 10: Salto de luz (exclusiva)
 - Nivel 12: Salva radiante
@@ -5773,6 +6023,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
 - Nivel 1: Patada
 - Nivel 1: Impacto de caparazón
 - Nivel 1: Patadón
@@ -5836,6 +6087,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
 - Nivel 4: Haz de luz
 - Nivel 10: Escamas prismáticas (exclusiva)
 - Nivel 11: Salva radiante
@@ -5882,6 +6134,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
+- Nivel 1: Resplandor
 - Nivel 4: Haz de luz
 - Nivel 4: Ráfaga
 - Nivel 10: Escamas prismáticas (exclusiva)
@@ -5942,6 +6196,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
 - Nivel 1: Coletazo
 - Nivel 1: Golpe de aleta
 - Nivel 4: Haz de luz
@@ -5993,8 +6248,11 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Resplandor
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Golpe de aleta
 - Nivel 4: Chorro
 - Nivel 4: Haz de luz
@@ -6048,8 +6306,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 50 |
 | Ataque mágico | 50 |
-| Defensa | 80 |
-| Defensa mágica | 80 |
+| Defensa | 55 |
+| Defensa mágica | 105 |
 | Velocidad | 40 |
 | Vitalidad | 380 |
 
@@ -6060,6 +6318,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
@@ -6102,8 +6361,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 80 |
 | Ataque mágico | 80 |
-| Defensa | 130 |
-| Defensa mágica | 130 |
+| Defensa | 95 |
+| Defensa mágica | 165 |
 | Velocidad | 80 |
 | Vitalidad | 640 |
 
@@ -6120,10 +6379,13 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
+- Nivel 1: Resplandor
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
@@ -6131,6 +6393,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Zarpazo
 - Nivel 1: Mordisco de presa
 - Nivel 1: Impacto acorazado
+- Nivel 1: Arrollar
+- Nivel 1: Mordisco profundo
 - Nivel 6: Esquirla de cuarzo
 - Nivel 6: Haz de luz
 - Nivel 10: Escama espejo (exclusiva)
@@ -6200,6 +6464,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -6255,6 +6520,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -6263,6 +6529,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Patadón
 - Nivel 1: Embestida pesada
 - Nivel 1: Cornada poderosa
+- Nivel 1: Arrollar
+- Nivel 1: Barrido de cornamenta
+- Nivel 1: Pisotón aplastante
 - Nivel 9: Haz de luz
 - Nivel 10: Cabeza baja (exclusiva)
 - Nivel 20: Envite radiante
@@ -6316,6 +6585,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
@@ -6363,16 +6633,21 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Tinieblas
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
 - Nivel 1: Zarpazo
 - Nivel 1: Mordisco de presa
 - Nivel 1: Patadón
+- Nivel 1: Garra hendiente
+- Nivel 1: Mordisco profundo
 - Nivel 9: Chorro
 - Nivel 9: Saeta umbría
 - Nivel 10: Mordida baja (exclusiva)
@@ -6426,6 +6701,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
 - Nivel 4: Saeta umbría
 - Nivel 10: Borrar el contorno (exclusiva)
 - Nivel 11: Salva de saetas
@@ -6476,6 +6752,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
+- Nivel 1: Tinieblas
 - Nivel 4: Ráfaga
 - Nivel 4: Saeta umbría
 - Nivel 10: Borrar el contorno (exclusiva)
@@ -6524,8 +6802,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 35 |
 | Ataque mágico | 90 |
-| Defensa | 55 |
-| Defensa mágica | 80 |
+| Defensa | 45 |
+| Defensa mágica | 90 |
 | Velocidad | 40 |
 | Vitalidad | 345 |
 
@@ -6536,6 +6814,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
 - Nivel 4: Saeta umbría
 - Nivel 10: Mueca (exclusiva)
 - Nivel 11: Salva de saetas
@@ -6567,8 +6846,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 60 |
 | Ataque mágico | 150 |
-| Defensa | 90 |
-| Defensa mágica | 130 |
+| Defensa | 70 |
+| Defensa mágica | 150 |
 | Velocidad | 70 |
 | Vitalidad | 580 |
 
@@ -6583,6 +6862,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
 - Nivel 4: Llama
 - Nivel 4: Saeta umbría
 - Nivel 10: Mueca (exclusiva)
@@ -6645,6 +6925,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 1: Puñetazo
 - Nivel 1: Golpe de aleta
 - Nivel 1: Embestida
@@ -6694,12 +6975,17 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 1: Puñetazo
 - Nivel 1: Golpe de aleta
 - Nivel 1: Embestida
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Impacto de caparazón
 - Nivel 1: Zarpazo
+- Nivel 1: Doble impacto
+- Nivel 1: Golpe circular
+- Nivel 1: Puño cruzado
 - Nivel 4: Chorro
 - Nivel 12: Puño de marea (exclusiva)
 - Nivel 14: Salva a presión
@@ -6772,16 +7058,22 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 1: Puñetazo
 - Nivel 1: Golpe de aleta
 - Nivel 1: Embestida
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Impacto de caparazón
 - Nivel 1: Zarpazo
 - Nivel 1: Golpe de ala
 - Nivel 1: Descenso aéreo
 - Nivel 1: Embestida pesada
 - Nivel 1: Garra brutal
+- Nivel 1: Doble impacto
+- Nivel 1: Garra hendiente
+- Nivel 1: Golpe circular
+- Nivel 1: Puño cruzado
 - Nivel 4: Chorro
 - Nivel 12: Puño de marea (exclusiva)
 - Nivel 15: Salva a presión
@@ -6839,6 +7131,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 1: Picoteo frenético
 - Nivel 1: Picotazo
 - Nivel 1: Golpe de ala
@@ -6888,10 +7181,12 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 1: Picoteo frenético
 - Nivel 1: Picotazo
 - Nivel 1: Golpe de ala
 - Nivel 1: Taladrar
+- Nivel 1: Barrido de ala
 - Nivel 4: Chorro
 - Nivel 10: Disparo gular (exclusiva)
 - Nivel 12: Salva a presión
@@ -6948,11 +7243,13 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 1: Picoteo frenético
 - Nivel 1: Picotazo
 - Nivel 1: Golpe de ala
 - Nivel 1: Taladrar
 - Nivel 1: Descenso aéreo
+- Nivel 1: Barrido de ala
 - Nivel 4: Chorro
 - Nivel 10: Disparo gular (exclusiva)
 - Nivel 13: Salva a presión
@@ -7002,8 +7299,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 30 |
 | Ataque mágico | 70 |
-| Defensa | 55 |
-| Defensa mágica | 85 |
+| Defensa | 45 |
+| Defensa mágica | 95 |
 | Velocidad | 60 |
 | Vitalidad | 405 |
 
@@ -7014,6 +7311,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
 - Nivel 4: Semilla acerada
 - Nivel 10: Prenderse (exclusiva)
 - Nivel 11: Lluvia de espinas
@@ -7050,8 +7348,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 45 |
 | Ataque mágico | 115 |
-| Defensa | 80 |
-| Defensa mágica | 140 |
+| Defensa | 65 |
+| Defensa mágica | 155 |
 | Velocidad | 120 |
 | Vitalidad | 615 |
 
@@ -7062,6 +7360,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
+- Nivel 1: Corte Viento
 - Nivel 4: Ráfaga
 - Nivel 4: Semilla acerada
 - Nivel 10: Prenderse (exclusiva)
@@ -7112,8 +7412,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 60 |
 | Ataque mágico | 165 |
-| Defensa | 110 |
-| Defensa mágica | 200 |
+| Defensa | 90 |
+| Defensa mágica | 220 |
 | Velocidad | 215 |
 | Vitalidad | 935 |
 
@@ -7132,6 +7432,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
+- Nivel 1: Corte Viento
 - Nivel 4: Ráfaga
 - Nivel 4: Semilla acerada
 - Nivel 10: Prenderse (exclusiva)
@@ -7203,6 +7505,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -7251,6 +7554,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
+- Nivel 1: Corte Viento
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -7318,6 +7623,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
+- Nivel 1: Corte Viento
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
@@ -7326,6 +7633,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Patadón
 - Nivel 1: Embestida pesada
 - Nivel 1: Garra perforante
+- Nivel 1: Garra hendiente
 - Nivel 6: Esquirla de cuarzo
 - Nivel 6: Ráfaga
 - Nivel 10: Patada rasante (exclusiva)
@@ -7390,6 +7698,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
@@ -7437,6 +7746,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
@@ -7445,6 +7755,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Zarpazo
 - Nivel 1: Mordisco de presa
 - Nivel 1: Garra perforante
+- Nivel 1: Arrollar
+- Nivel 1: Garra hendiente
+- Nivel 1: Mordisco profundo
 - Nivel 8: Esquirla de cuarzo
 - Nivel 10: Encajar (exclusiva)
 - Nivel 12: Embate de roca
@@ -7498,6 +7811,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
@@ -7513,6 +7827,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Garra brutal
 - Nivel 1: Mordida brutal
 - Nivel 1: Pisotón aplastante
+- Nivel 1: Arrollar
+- Nivel 1: Garra hendiente
+- Nivel 1: Mordisco profundo
 - Nivel 9: Esquirla de cuarzo
 - Nivel 10: Encajar (exclusiva)
 - Nivel 13: Embate de roca
@@ -7555,9 +7872,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 35 |
-| Ataque mágico | 75 |
-| Defensa | 60 |
-| Defensa mágica | 90 |
+| Ataque mágico | 80 |
+| Defensa | 80 |
+| Defensa mágica | 65 |
 | Velocidad | 40 |
 | Vitalidad | 390 |
 
@@ -7568,6 +7885,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
 - Nivel 4: Ráfaga
 - Nivel 10: Compresión (exclusiva)
 - Nivel 11: Cortes de viento
@@ -7578,6 +7896,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 42: Vendaval cortante
 - Nivel 78: Tornado
 #### Aprende por entrenamiento
+- Puñetazo
 - Puño preciso
 - Debilitar
 - Desconcentrar
@@ -7601,9 +7920,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 55 |
-| Ataque mágico | 140 |
-| Defensa | 100 |
-| Defensa mágica | 150 |
+| Ataque mágico | 155 |
+| Defensa | 130 |
+| Defensa mágica | 105 |
 | Velocidad | 55 |
 | Vitalidad | 650 |
 
@@ -7614,6 +7933,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Corte Viento
 - Nivel 4: Chorro
 - Nivel 4: Ráfaga
 - Nivel 10: Compresión (exclusiva)
@@ -7659,11 +7980,11 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 70 |
-| Ataque mágico | 220 |
-| Defensa | 110 |
-| Defensa mágica | 170 |
+| Ataque mágico | 225 |
+| Defensa | 145 |
+| Defensa mágica | 115 |
 | Velocidad | 180 |
-| Vitalidad | 360 |
+| Vitalidad | 420 |
 
 ### Capacidades del Vínculo
 
@@ -7680,6 +8001,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
+- Nivel 1: Estática
 - Nivel 4: Chispa
 - Nivel 4: Ráfaga
 - Nivel 10: Compresión (exclusiva)
@@ -7745,6 +8068,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -7787,6 +8111,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -7795,6 +8120,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Taladrar
 - Nivel 1: Embestida pesada
 - Nivel 1: Cornada poderosa
+- Nivel 1: Arrollar
 - Nivel 8: Chispa
 - Nivel 8: Llama
 - Nivel 10: Embestida de chispa (exclusiva)
@@ -7855,6 +8181,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -7865,6 +8192,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Embestida pesada
 - Nivel 1: Cornada poderosa
 - Nivel 1: Pisotón aplastante
+- Nivel 1: Arrollar
 - Nivel 9: Chispa
 - Nivel 9: Llama
 - Nivel 10: Embestida de chispa (exclusiva)
@@ -7929,6 +8257,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Puñetazo
 - Nivel 1: Patada
 - Nivel 1: Embestida
@@ -7980,6 +8309,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Puñetazo
 - Nivel 1: Patada
 - Nivel 1: Embestida
@@ -7987,6 +8317,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Gancho ascendente
 - Nivel 1: Puño preciso
 - Nivel 1: Mordisco de presa
+- Nivel 1: Doble impacto
+- Nivel 1: Golpe circular
+- Nivel 1: Puño cruzado
 - Nivel 4: Chispa
 - Nivel 10: Electroestimulación (exclusiva)
 - Nivel 13: Cadena de chispas
@@ -8053,6 +8386,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Puñetazo
 - Nivel 1: Patada
 - Nivel 1: Embestida
@@ -8064,6 +8398,10 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Patadón
 - Nivel 1: Pisotón
 - Nivel 1: Pisotón aplastante
+- Nivel 1: Arrollar
+- Nivel 1: Doble impacto
+- Nivel 1: Golpe circular
+- Nivel 1: Puño cruzado
 - Nivel 4: Chispa
 - Nivel 10: Electroestimulación (exclusiva)
 - Nivel 13: Cadena de chispas
@@ -8121,6 +8459,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -8170,6 +8509,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
+- Nivel 1: Resplandor
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -8242,6 +8583,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
+- Nivel 1: Resplandor
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -8318,6 +8661,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 4: Saeta umbría
@@ -8367,11 +8711,14 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
+- Nivel 1: Tinieblas
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Colmillazo
 - Nivel 1: Desgarrar
 - Nivel 1: Zarpazo
+- Nivel 1: Choque acorazado
 - Nivel 4: Saeta umbría
 - Nivel 6: Esquirla de cuarzo
 - Nivel 10: Seda umbría (exclusiva)
@@ -8441,6 +8788,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
+- Nivel 1: Tinieblas
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
@@ -8450,6 +8799,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Zarpazo
 - Nivel 1: Gancho ascendente
 - Nivel 1: Mordisco de presa
+- Nivel 1: Doble impacto
+- Nivel 1: Golpe circular
+- Nivel 1: Puño cruzado
 - Nivel 4: Saeta umbría
 - Nivel 6: Esquirla de cuarzo
 - Nivel 10: Seda umbría (exclusiva)
@@ -8510,9 +8862,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 45 |
-| Ataque mágico | 105 |
-| Defensa | 55 |
-| Defensa mágica | 65 |
+| Ataque mágico | 110 |
+| Defensa | 65 |
+| Defensa mágica | 50 |
 | Velocidad | 80 |
 | Vitalidad | 325 |
 
@@ -8557,8 +8909,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 50 |
 | Ataque mágico | 125 |
-| Defensa | 60 |
-| Defensa mágica | 75 |
+| Defensa | 75 |
+| Defensa mágica | 60 |
 | Velocidad | 90 |
 | Vitalidad | 405 |
 
@@ -8606,9 +8958,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 100 |
-| Ataque mágico | 250 |
-| Defensa | 135 |
-| Defensa mágica | 145 |
+| Ataque mágico | 265 |
+| Defensa | 145 |
+| Defensa mágica | 115 |
 | Velocidad | 170 |
 | Vitalidad | 765 |
 
@@ -8627,6 +8979,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 **Repertorio fijo equipado de la Encarnación:** Cuerpo elemental (Fuego); Impulso de fuego; Lanza de fuego; Manto de llamas.
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Propulsión ígnea; Impulso de fuego; Lanza de fuego; Manto de llamas. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+**NV90 — Trascendencia. El Juicio de la Llama.** El Invocador transformado decide con precisión qué arde por sus propias técnicas de fuego y los ataques de fuego de sus criaturas. Véase CANON-MECHANICS > 38.14 > T2. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
 
 ### Técnicas
 
@@ -8673,9 +9027,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 35 |
-| Ataque mágico | 90 |
-| Defensa | 65 |
-| Defensa mágica | 100 |
+| Ataque mágico | 100 |
+| Defensa | 85 |
+| Defensa mágica | 70 |
 | Velocidad | 60 |
 | Vitalidad | 470 |
 
@@ -8686,6 +9040,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 4: Chorro
 - Nivel 10: Ceder (exclusiva)
 - Nivel 11: Salva a presión
@@ -8695,6 +9050,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 42: Lanza de hielo
 - Nivel 78: Helar
 #### Aprende por entrenamiento
+- Puñetazo
 - Puño preciso
 - Debilitar
 - Desconcentrar
@@ -8721,9 +9077,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 40 |
-| Ataque mágico | 110 |
-| Defensa | 75 |
-| Defensa mágica | 110 |
+| Ataque mágico | 120 |
+| Defensa | 95 |
+| Defensa mágica | 80 |
 | Velocidad | 65 |
 | Vitalidad | 570 |
 
@@ -8734,6 +9090,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 4: Chorro
 - Nivel 10: Ceder (exclusiva)
 - Nivel 12: Salva a presión
@@ -8772,9 +9129,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 70 |
-| Ataque mágico | 220 |
-| Defensa | 150 |
-| Defensa mágica | 220 |
+| Ataque mágico | 250 |
+| Defensa | 190 |
+| Defensa mágica | 150 |
 | Velocidad | 140 |
 | Vitalidad | 1140 |
 
@@ -8794,9 +9151,12 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Agua sanadora; Látigo de agua; Reflujo; Corriente envolvente. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Trascendencia. Cuerpo sin Cauce.** Fusiona cuerpo y consciencia con una masa de agua conectada y permite desplazarse y reconstruir el cuerpo dentro de ella. Véase CANON-MECHANICS > 38.14 > T3. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 4: Chorro
 - Nivel 10: Ceder (exclusiva)
 - Nivel 13: Salva a presión
@@ -8855,6 +9215,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
 - Nivel 4: Semilla acerada
 - Nivel 10: Arraigo (exclusiva)
 - Nivel 11: Lluvia de espinas
@@ -8890,8 +9251,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 50 |
 | Ataque mágico | 105 |
-| Defensa | 90 |
-| Defensa mágica | 105 |
+| Defensa | 85 |
+| Defensa mágica | 110 |
 | Velocidad | 50 |
 | Vitalidad | 585 |
 
@@ -8902,6 +9263,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
 - Nivel 4: Semilla acerada
 - Nivel 10: Arraigo (exclusiva)
 - Nivel 12: Lluvia de espinas
@@ -8934,7 +9296,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Tipo:** Planta  
 **Categoría de poder:** Excepcional  
-**Descripción:** Gran entidad vegetal cuya figura parece literalmente un árbol antiguo que hubiese adquirido capacidad de caminar. Un tronco grueso forma torso y cabeza, grandes ramas funcionan como brazos y masas de raíces entrelazadas forman piernas capaces de levantarse del suelo; sobre la parte superior se extiende una verdadera copa de hojas y ramas. Su presencia acelera germinación, crecimiento y recuperación de otras formas vegetales. Las estructuras vegetales de su cuerpo responden a humedad, estación y estado emocional, ofreciendo señales visibles de salud y temperamento. No necesita respirar ni alimentarse de la misma manera que un animal, pero sí alterna periodos de actividad y reposo y muestra preferencias muy definidas por ciertos lugares.  
+**Descripción:** Gran entidad vegetal cuya figura parece literalmente un árbol antiguo que hubiese adquirido capacidad de caminar. Un tronco grueso forma torso y cabeza, grandes ramas funcionan como brazos y masas de raíces entrelazadas forman piernas capaces de levantarse del suelo; sobre la parte superior se extiende una verdadera copa de hojas y ramas. Su presencia acelera germinación, crecimiento y recuperación de otras formas vegetales. Las estructuras vegetales de su cuerpo responden a humedad, estación y estado emocional, ofreciendo señales visibles de salud y temperamento. No necesita respirar ni alimentarse de la misma manera que un animal, pero sí alterna periodos de actividad y reposo y muestra preferencias muy definidas por ciertos lugares. Aplicación reservada de Raíces del Legado: antiguos Arcontes enraizados junto a Mairahda custodian el círculo del núcleo profundo de Verdalrin. Conservan otros Vínculos y su capacidad ordinaria de convocarlos; su existencia es finita. Véase CANON-WORLD §7.6.2 y CANON-MECHANICS T4.  
 **Tamaño:** 5–6 m de altura.  
 **Peso:** 4–7 t  
 **Apoteósis:** **La paciencia.** Dariad y su invocador deben afrontar una situación en la que su ánimo, deseo o preocupación los impulse a actuar, pero en la que intervenir antes de tiempo perjudicaría aquello que buscan conseguir. Ambos deben contener deliberadamente ese impulso y esperar el momento adecuado, comprendiendo que la paciencia no consiste en no querer actuar, sino en saber cuándo todavía no se debe hacerlo.  
@@ -8964,9 +9326,13 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Prisión de espinas; Impulso de raíces; Corteza reforzada; Bosque de espinas. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Trascendencia. Raíces del Legado.** El Invocador y Mairahda se fusionan voluntariamente en una sola esencia y consciencia de existencia arbórea, conservando los demás Vínculos y la capacidad de convocarlos. La reversión por voluntad propia queda fuera de sus facultades. Véase CANON-MECHANICS > 38.14 > T4. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
+- Nivel 1: Golpe circular
 - Nivel 4: Semilla acerada
 - Nivel 10: Arraigo (exclusiva)
 - Nivel 13: Lluvia de espinas
@@ -9025,6 +9391,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
 - Nivel 1: Golpe de aleta
 - Nivel 8: Esquirla de cuarzo
 - Nivel 10: Aletazo de pala (exclusiva)
@@ -9059,8 +9426,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 80 |
-| Ataque mágico | 65 |
-| Defensa | 100 |
+| Ataque mágico | 70 |
+| Defensa | 95 |
 | Defensa mágica | 75 |
 | Velocidad | 80 |
 | Vitalidad | 365 |
@@ -9072,8 +9439,10 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
 - Nivel 1: Golpe de aleta
 - Nivel 1: Aleta cortante
+- Nivel 1: Choque acorazado
 - Nivel 6: Esquirla de cuarzo
 - Nivel 10: Aletazo de pala (exclusiva)
 - Nivel 14: Salva de esquirlas
@@ -9109,9 +9478,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 170 |
-| Ataque mágico | 130 |
-| Defensa | 190 |
-| Defensa mágica | 130 |
+| Ataque mágico | 135 |
+| Defensa | 175 |
+| Defensa mágica | 140 |
 | Velocidad | 180 |
 | Vitalidad | 780 |
 
@@ -9131,9 +9500,12 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Deslizamiento terrestre; Coraza mineral; Salva de roca. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Trascendencia. La Arcilla del Mundo.** Modela materia terrestre mediante sus manos y conserva las propiedades físicas del material al terminar. Véase CANON-MECHANICS > 38.14 > T14. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
 - Nivel 1: Golpe de aleta
 - Nivel 1: Aleta cortante
 - Nivel 1: Impacto acorazado
@@ -9183,8 +9555,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 35 |
 | Ataque mágico | 80 |
-| Defensa | 40 |
-| Defensa mágica | 70 |
+| Defensa | 60 |
+| Defensa mágica | 50 |
 | Velocidad | 125 |
 | Vitalidad | 385 |
 
@@ -9195,6 +9567,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
 - Nivel 4: Ráfaga
 - Nivel 10: Sin inercia (exclusiva)
 - Nivel 11: Cortes de viento
@@ -9228,8 +9601,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 40 |
 | Ataque mágico | 95 |
-| Defensa | 45 |
-| Defensa mágica | 80 |
+| Defensa | 70 |
+| Defensa mágica | 55 |
 | Velocidad | 140 |
 | Vitalidad | 470 |
 
@@ -9240,6 +9613,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
 - Nivel 4: Ráfaga
 - Nivel 10: Sin inercia (exclusiva)
 - Nivel 12: Cortes de viento
@@ -9277,9 +9651,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 75 |
-| Ataque mágico | 190 |
-| Defensa | 85 |
-| Defensa mágica | 150 |
+| Ataque mágico | 210 |
+| Defensa | 120 |
+| Defensa mágica | 95 |
 | Velocidad | 300 |
 | Vitalidad | 965 |
 
@@ -9299,9 +9673,12 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Paso aéreo; Cuchilla de viento; Quiebro de viento; Viento a favor. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Trascendencia. Desprendimiento Espiritual.** Permite al Invocador hacerse incorpóreo, desplazarse a través de materia y recuperar su cuerpo. Véase CANON-MECHANICS > 38.14 > T15. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
 - Nivel 4: Ráfaga
 - Nivel 10: Sin inercia (exclusiva)
 - Nivel 13: Cortes de viento
@@ -9363,6 +9740,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
@@ -9414,15 +9792,19 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
 - Nivel 1: Zarpazo
 - Nivel 1: Mordisco de presa
+- Nivel 1: Garra hendiente
+- Nivel 1: Mordisco profundo
 - Nivel 6: Chispa
 - Nivel 10: Salto estático (exclusiva)
 - Nivel 14: Cadena de chispas
@@ -9459,8 +9841,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 160 |
 | Ataque mágico | 195 |
-| Defensa | 95 |
-| Defensa mágica | 100 |
+| Defensa | 105 |
+| Defensa mágica | 90 |
 | Velocidad | 250 |
 | Vitalidad | 910 |
 
@@ -9480,13 +9862,17 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Instante dilatado; Respuesta nerviosa; Percepción acelerada; Arco conductor. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Trascendencia. Instante Infinito.** Acelera el tiempo subjetivo del Invocador para el pensamiento, sin acelerar el transcurso material del mundo. Véase CANON-MECHANICS > 38.14 > T5. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
@@ -9496,6 +9882,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Embestida pesada
 - Nivel 1: Garra brutal
 - Nivel 1: Mordida brutal
+- Nivel 1: Garra hendiente
+- Nivel 1: Mordisco profundo
 - Nivel 6: Chispa
 - Nivel 10: Salto estático (exclusiva)
 - Nivel 15: Cadena de chispas
@@ -9543,8 +9931,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 35 |
 | Ataque mágico | 95 |
-| Defensa | 55 |
-| Defensa mágica | 105 |
+| Defensa | 70 |
+| Defensa mágica | 90 |
 | Velocidad | 60 |
 | Vitalidad | 510 |
 
@@ -9555,6 +9943,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
 - Nivel 4: Haz de luz
 - Nivel 10: Corona de motas (exclusiva)
 - Nivel 11: Salva radiante
@@ -9589,9 +9978,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 40 |
-| Ataque mágico | 115 |
-| Defensa | 60 |
-| Defensa mágica | 120 |
+| Ataque mágico | 120 |
+| Defensa | 75 |
+| Defensa mágica | 100 |
 | Velocidad | 65 |
 | Vitalidad | 540 |
 
@@ -9602,6 +9991,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
 - Nivel 4: Haz de luz
 - Nivel 10: Corona de motas (exclusiva)
 - Nivel 12: Salva radiante
@@ -9641,9 +10031,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 70 |
-| Ataque mágico | 230 |
-| Defensa | 120 |
-| Defensa mágica | 240 |
+| Ataque mágico | 240 |
+| Defensa | 155 |
+| Defensa mágica | 195 |
 | Velocidad | 140 |
 | Vitalidad | 1085 |
 
@@ -9663,9 +10053,12 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Teletransporte; Pilar de luz; Luz interior. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Trascendencia. El Sendero de los Reflejos.** Permite el tránsito propio y el traslado de otros seres vivos entre superficies reflectantes previamente elegidas y tocadas por el Invocador, incluidos charcos, lagos y otras superficies de agua. No concede transporte independiente de objetos inertes. Véase CANON-MECHANICS > 38.14 > T6. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
 - Nivel 4: Haz de luz
 - Nivel 10: Corona de motas (exclusiva)
 - Nivel 13: Salva radiante
@@ -9715,8 +10108,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 65 |
 | Ataque mágico | 65 |
-| Defensa | 50 |
-| Defensa mágica | 60 |
+| Defensa | 60 |
+| Defensa mágica | 50 |
 | Velocidad | 110 |
 | Vitalidad | 340 |
 
@@ -9727,6 +10120,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
 - Nivel 1: Mordisco
 - Nivel 1: Puñetazo
 - Nivel 1: Patada
@@ -9767,8 +10161,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 75 |
 | Ataque mágico | 85 |
-| Defensa | 60 |
-| Defensa mágica | 70 |
+| Defensa | 70 |
+| Defensa mágica | 60 |
 | Velocidad | 110 |
 | Vitalidad | 405 |
 
@@ -9779,6 +10173,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
 - Nivel 1: Mordisco
 - Nivel 1: Puñetazo
 - Nivel 1: Patada
@@ -9823,9 +10218,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 130 |
-| Ataque mágico | 220 |
-| Defensa | 105 |
-| Defensa mágica | 155 |
+| Ataque mágico | 230 |
+| Defensa | 140 |
+| Defensa mágica | 110 |
 | Velocidad | 190 |
 | Vitalidad | 870 |
 
@@ -9845,9 +10240,12 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Paso Umbrío; Bala del vacío; Manto de oscuridad; Salto del vacío. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Trascendencia. El Abismo Interior.** Permite entrar en sueños y establecer experiencias oníricas recurrentes conforme a las condiciones de la facultad. Véase CANON-MECHANICS > 38.14 > T7. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
 - Nivel 4: Saeta umbría
 - Nivel 10: Aprovechar hueco (exclusiva)
 - Nivel 13: Salva de saetas
@@ -9953,6 +10351,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
 - Nivel 1: Picoteo frenético
 - Nivel 1: Picotazo
 - Nivel 1: Golpe de ala
@@ -10012,18 +10411,22 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **NV50 — poder menor. Onda ígnea (Fuego).** Proyecta una amplia corriente de aire abrasador que alcanza a todos los enemigos dentro de su alcance y puede Quemarlos.
 
-**NV60 — poder mayor. Renacimiento (Fuego, narrativa).** El Invocador retorna de su muerte real una única vez en toda su existencia, tres días después, junto a la mayor parte de sus cenizas. Fényrax debe figurar en la Preparación al morir; la facultad opera incluso si Fényrax está derrotado o muerto. El Vínculo se conserva excepcionalmente durante ese intervalo. La edad biológica se conserva; el retorno restaura el cuerpo vivo. La segunda vida constituye una oportunidad única del individuo.
+**NV60 — poder mayor. Renacimiento (Fuego, narrativa).** Concede una resurrección tres días después de la muerte real, junto a la mayor parte de las cenizas, conservando la edad biológica. Fényrax debe integrar la Preparación al morir, incluso derrotado o muerto. Sólo su Vínculo se conserva; los demás se rompen definitivamente. Véase CANON-MECHANICS > 38.14, T18.
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Onda ígnea. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+**NV90 — Trascendencia. Renacimiento (segundo retorno).** Amplía a dos el número acumulado de resurrecciones; cada retorno conserva exclusivamente su Vínculo y exige construir de nuevo los demás. Véase CANON-MECHANICS > 38.14 > T18. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
 - Nivel 1: Picoteo frenético
 - Nivel 1: Picotazo
 - Nivel 1: Golpe de ala
 - Nivel 1: Taladrar
 - Nivel 1: Descenso aéreo
+- Nivel 1: Barrido de ala
 - Nivel 4: Llama
 - Nivel 4: Ráfaga
 - Nivel 8: Proyectil ígneo
@@ -10084,6 +10487,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 1: Coletazo
 - Nivel 1: Golpe de aleta
 - Nivel 4: Chorro
@@ -10131,8 +10535,11 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Tinieblas
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Golpe de aleta
 - Nivel 4: Chorro
 - Nivel 4: Saeta umbría
@@ -10204,11 +10611,16 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Espejismo sensorial. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Dominio. Velo de la Realidad.** Proyecta ilusiones colectivas multisensoriales, capaces de alterar la percepción de territorios y poblaciones sin modificar la materia. Véase CANON-MECHANICS > 38.13 > D4. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Tinieblas
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Golpe de aleta
 - Nivel 4: Chorro
 - Nivel 4: Saeta umbría
@@ -10275,8 +10687,8 @@ Habita preferentemente en costas frías, lagos de montaña, ríos de aguas clara
 |---|---:|
 | Ataque físico | 40 |
 | Ataque mágico | 85 |
-| Defensa | 95 |
-| Defensa mágica | 90 |
+| Defensa | 105 |
+| Defensa mágica | 80 |
 | Velocidad | 30 |
 | Vitalidad | 320 |
 
@@ -10287,6 +10699,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 1: Mordisco
 - Nivel 1: Golpe de aleta
 - Nivel 1: Impacto de caparazón
@@ -10332,8 +10745,8 @@ Conserva una excelente capacidad natatoria y su anatomía le permite desenvolver
 |---|---:|
 | Ataque físico | 85 |
 | Ataque mágico | 145 |
-| Defensa | 155 |
-| Defensa mágica | 145 |
+| Defensa | 165 |
+| Defensa mágica | 135 |
 | Velocidad | 45 |
 | Vitalidad | 590 |
 
@@ -10344,12 +10757,16 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Resplandor
 - Nivel 1: Mordisco
 - Nivel 1: Golpe de aleta
 - Nivel 1: Embestida
 - Nivel 1: Impacto de caparazón
 - Nivel 1: Patada
-- Nivel 1: Impacto acorazado
+- Nivel 1: Choque acorazado
+- Nivel 1: Aleta cortante
+- Nivel 1: Mordisco profundo
 - Nivel 5: Chorro
 - Nivel 7: Haz de luz
 - Nivel 10: Salva cristalina (exclusiva)
@@ -10410,8 +10827,8 @@ Gelápagos conserva el temperamento paciente y protector de sus formas anteriore
 |---|---:|
 | Ataque físico | 150 |
 | Ataque mágico | 210 |
-| Defensa | 235 |
-| Defensa mágica | 210 |
+| Defensa | 250 |
+| Defensa mágica | 195 |
 | Velocidad | 50 |
 | Vitalidad | 1050 |
 
@@ -10431,12 +10848,17 @@ Gelápagos conserva el temperamento paciente y protector de sus formas anteriore
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Esquirlas de hielo; Cúpula de hielo. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Dominio. Refugio de Cristal.** Constituye una esfera de cristal indestructible con un espacio interior de refugio y acceso libre según sus condiciones particulares. Véase CANON-MECHANICS > 38.13 > D11.3. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Resplandor
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Impacto de caparazón
 - Nivel 1: Pisotón
@@ -10446,6 +10868,9 @@ Gelápagos conserva el temperamento paciente y protector de sus formas anteriore
 - Nivel 1: Garra brutal
 - Nivel 1: Mordida brutal
 - Nivel 1: Pisotón aplastante
+- Nivel 1: Arrollar
+- Nivel 1: Garra hendiente
+- Nivel 1: Mordisco profundo
 - Nivel 6: Chorro
 - Nivel 8: Haz de luz
 - Nivel 10: Salva cristalina (exclusiva)
@@ -10511,6 +10936,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 1: Golpe tentáculo
 - Nivel 1: Latigazo
 - Nivel 4: Chorro
@@ -10559,9 +10985,12 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Tinieblas
 - Nivel 1: Golpe tentáculo
 - Nivel 1: Latigazo
 - Nivel 1: Puño preciso
+- Nivel 1: Azote tentacular
 - Nivel 4: Chorro
 - Nivel 4: Saeta umbría
 - Nivel 10: Tentáculos umbríos (exclusiva)
@@ -10637,12 +11066,17 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Lanza glacial; Prisión glacial. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Dominio. Cárcel de Hielo.** Constituye una esfera indestructible de confinamiento; puede capturar individuos susceptibles mediante contacto y decisión deliberada, con el régimen particular de visita y liberación. Véase CANON-MECHANICS > 38.13 > D11.4. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Tinieblas
 - Nivel 1: Golpe tentáculo
 - Nivel 1: Latigazo
 - Nivel 1: Puño preciso
+- Nivel 1: Azote tentacular
 - Nivel 4: Chorro
 - Nivel 4: Saeta umbría
 - Nivel 10: Tentáculos umbríos (exclusiva)
@@ -10711,6 +11145,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
 - Nivel 1: Picotazo
 - Nivel 1: Picoteo frenético
 - Nivel 1: Golpe de ala
@@ -10760,6 +11195,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
+- Nivel 1: Tinieblas
 - Nivel 1: Arañazo
 - Nivel 1: Picotazo
 - Nivel 1: Picoteo frenético
@@ -10839,9 +11276,13 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Plumas cortantes. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Dominio. Jaula Invisible.** Confina a los habitantes de un territorio mediante una jaula invisible; puede cesarla voluntariamente. Véase CANON-MECHANICS > 38.13 > D6. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
+- Nivel 1: Tinieblas
 - Nivel 1: Arañazo
 - Nivel 1: Picotazo
 - Nivel 1: Picoteo frenético
@@ -10850,6 +11291,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Taladrar
 - Nivel 1: Descenso aéreo
 - Nivel 1: Garra brutal
+- Nivel 1: Barrido de ala
 - Nivel 4: Ráfaga
 - Nivel 4: Saeta umbría
 - Nivel 10: Remolino de plumas (exclusiva)
@@ -10902,16 +11344,16 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 **Tamaño:** 40–70 cm de longitud.  
 **Peso:** 1,5–3 kg.  
 **Transfiguración:** Nivel 20.  
-**Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
+**Factor de Profundización de la línea Mukiri → Mukarón → Omukade:** Difícil (×1,50), común a las tres formas. **Perfil:** atacante mágico resistente, con elevada Defensa física y Velocidad relativamente baja. Estadísticas NV50 fijadas en el cierre técnico DEC-047 (selección editorial del perfil aprobado).
 
-| Stat | Valor a NV 50 (pendiente) |
+| Stat | Valor a NV 50 |
 |---|---:|
-| Ataque físico | — |
-| Ataque mágico | — |
-| Defensa | — |
-| Defensa mágica | — |
-| Velocidad | — |
-| Vitalidad | — |
+| Ataque físico | 45 |
+| Ataque mágico | 85 |
+| Defensa | 80 |
+| Defensa mágica | 55 |
+| Velocidad | 45 |
+| Vitalidad | 345 |
 
 ### Capacidades del Vínculo
 
@@ -10920,6 +11362,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Impacto de caparazón
@@ -10952,16 +11395,16 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 **Peso:** 65–120 kg.  
 **Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **El cielo encadenado.** Mukarón y su invocador deben derribar y mantener sometido a un adversario poderoso que domina las alturas, privándolo deliberadamente de su capacidad de escapar por el cielo. Es un acontecimiento real y excepcional que exige un objetivo concreto; no concede una regla universal para derribar criaturas voladoras ni exige que ya exista Campo Magnético antes de transfigurarse.  
 
-**Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
+**Factor de Profundización de la línea Mukiri → Mukarón → Omukade:** Difícil (×1,50), común a las tres formas. **Perfil:** atacante mágico resistente, con elevada Defensa física y Velocidad relativamente baja. Estadísticas NV50 fijadas en el cierre técnico DEC-047 (selección editorial del perfil aprobado).
 
-| Stat | Valor a NV 50 (pendiente) |
+| Stat | Valor a NV 50 |
 |---|---:|
-| Ataque físico | — |
-| Ataque mágico | — |
-| Defensa | — |
-| Defensa mágica | — |
-| Velocidad | — |
-| Vitalidad | — |
+| Ataque físico | 85 |
+| Ataque mágico | 145 |
+| Defensa | 140 |
+| Defensa mágica | 95 |
+| Velocidad | 65 |
+| Vitalidad | 515 |
 
 ### Capacidades del Vínculo
 
@@ -10970,11 +11413,14 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
+- Nivel 1: Tinieblas
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Impacto de caparazón
 - Nivel 1: Mordisco de presa
-- Nivel 1: Impacto acorazado
+- Nivel 1: Choque acorazado
+- Nivel 1: Mordisco profundo
 - Nivel 4: Chispa
 - Nivel 4: Saeta umbría
 - Nivel 10: Atracción magnética (exclusiva)
@@ -11018,18 +11464,18 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 **Tamaño:** 18–25 m de longitud.  
 **Peso:** 4–8 t.  
 
-**Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
+**Factor de Profundización de la línea Mukiri → Mukarón → Omukade:** Difícil (×1,50), común a las tres formas. **Perfil:** atacante mágico resistente, con elevada Defensa física y Velocidad relativamente baja. Estadísticas NV50 fijadas en el cierre técnico DEC-047 (selección editorial del perfil aprobado).
 
 **Contraparte — Nerakous (18):** Gran dragón oriental eléctrico, azul y serpentiforme, sin alas, capaz de surcar el cielo. Su Apoteosis une a criatura e invocador pese a su separación física, frente al dominio desde el suelo de Omukade. Siente un odio natural hacia Nerakous por representar su antítesis; el odio es mutuo.
 
-| Stat | Valor a NV 50 (pendiente) |
+| Stat | Valor a NV 50 |
 |---|---:|
-| Ataque físico | — |
-| Ataque mágico | — |
-| Defensa | — |
-| Defensa mágica | — |
-| Velocidad | — |
-| Vitalidad | — |
+| Ataque físico | 120 |
+| Ataque mágico | 220 |
+| Defensa | 200 |
+| Defensa mágica | 140 |
+| Velocidad | 80 |
+| Vitalidad | 800 |
 
 ### Capacidades del Vínculo
 
@@ -11047,9 +11493,13 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Descarga eléctrica. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Dominio. Marionetas Vivientes.** Somete físicamente a los individuos susceptibles mediante su campo magnético, conservando la consciencia de los afectados. Véase CANON-MECHANICS > 38.13 > D8. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
+- Nivel 1: Tinieblas
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Impacto de caparazón
@@ -11057,6 +11507,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Impacto acorazado
 - Nivel 1: Embestida pesada
 - Nivel 1: Mordida brutal
+- Nivel 1: Mordisco profundo
 - Nivel 4: Chispa
 - Nivel 4: Saeta umbría
 - Nivel 10: Atracción magnética (exclusiva)
@@ -11125,6 +11576,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
 - Nivel 1: Puñetazo
 - Nivel 1: Patada
 - Nivel 8: Saeta umbría
@@ -11170,10 +11622,15 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
+- Nivel 1: Tinieblas
 - Nivel 1: Puñetazo
 - Nivel 1: Patada
 - Nivel 1: Gancho ascendente
-- Nivel 1: Impacto acorazado
+- Nivel 1: Choque acorazado
+- Nivel 1: Doble impacto
+- Nivel 1: Golpe circular
+- Nivel 1: Puño cruzado
 - Nivel 8: Esquirla de cuarzo
 - Nivel 8: Saeta umbría
 - Nivel 10: Mano larga (exclusiva)
@@ -11218,8 +11675,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 180 |
 | Ataque mágico | 100 |
-| Defensa | 190 |
-| Defensa mágica | 150 |
+| Defensa | 220 |
+| Defensa mágica | 120 |
 | Velocidad | 130 |
 | Vitalidad | 940 |
 
@@ -11235,15 +11692,23 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Trampa de barro. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Dominio. Reino Usurpado.** Domina el espacio y los accesos del territorio que reconoce la autoridad del señor de su guarida. Véase CANON-MECHANICS > 38.13 > D5. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
+- Nivel 1: Tinieblas
 - Nivel 1: Puñetazo
 - Nivel 1: Patada
 - Nivel 1: Gancho ascendente
 - Nivel 1: Puño preciso
 - Nivel 1: Embestida pesada
 - Nivel 1: Impacto acorazado
+- Nivel 1: Arrollar
+- Nivel 1: Doble impacto
+- Nivel 1: Golpe circular
+- Nivel 1: Puño cruzado
 - Nivel 9: Esquirla de cuarzo
 - Nivel 9: Saeta umbría
 - Nivel 10: Mano larga (exclusiva)
@@ -11296,9 +11761,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Tipo:** Oscuro  
 **Categoría de poder:** Típica  
-**Descripción:** Pequeño organismo fúngico compuesto por un cuerpo blando semejante a un tallo corto y grueso, coronado por un sombrero oscuro y húmedo. Bajo el borde del sombrero aparecen dos ojos brillantes, mientras pequeñas raíces móviles en la base le permiten desplazarse lentamente sobre madera, suelo o restos orgánicos. No es agresivo por naturaleza, pero su ciclo vital explica por qué las formas evolucionadas de la especie resultan tan inquietantes.  
-**Tamaño:** 0,3–0,6 m de altura.  
-**Peso:** 1,2–2,1 kg  
+**Descripción:** Pequeño organismo fúngico compuesto por un cuerpo blando semejante a un tallo corto y grueso, coronado por un sombrero oscuro y húmedo. Bajo el borde del sombrero aparecen dos ojos brillantes, mientras pequeñas raíces móviles en la base le permiten desplazarse lentamente sobre madera, suelo o restos orgánicos. No es agresivo por naturaleza, pero su ciclo vital explica por qué las formas evolucionadas de la especie resultan tan inquietantes. Puede ocupar y controlar un cadáver de persona, animal o criatura mediante su micelio. El cuerpo ocupado forma parte de una sola entidad colonial, sin revivir al huésped ni recuperar sus antiguos poderes.   Cada colonia ocupa una posición y tiene una única reserva de Vitalidad, repartida entre los cuerpos controlados a efectos de su estado. Los cuerpos inutilizados por pérdida de Vitalidad pueden volver a levantarse mediante Regeneración micelial cuando la recuperación sea suficiente; los totalmente destruidos no se reconstruyen. Véase CANON-MECHANICS §26.4; el simulador determina la distribución concreta.
+**Tamaño:** 0,3–0,6 m de altura sin huésped; con huésped, variable según el cadáver ocupado.  
+**Peso:** 1,2–2,1 kg sin huésped; con huésped, masa del cuerpo más tejido fúngico.  
 **Transfiguración:** Nivel 19.  
 
 | Stat | Valor a NV 50 |
@@ -11317,8 +11782,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
 - Nivel 4: Saeta umbría
-- Nivel 10: Infección (exclusiva)
+- Nivel 10: Regeneración micelial (exclusiva)
 - Nivel 11: Salva de saetas
 - Nivel 24: Desvanecerse
 - Nivel 26: Corte de vínculo
@@ -11340,17 +11806,17 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Tipo:** Oscuro / Planta  
 **Categoría de poder:** Rara  
-**Descripción:** Colonia de hongos oscuros que utiliza un cadáver como cuerpo móvil. El huésped puede proceder de una persona, un animal o una criatura y conserva su anatomía original, por lo que Somícor no posee una silueta única; lo constante es el entramado de micelio que sustituye o refuerza músculos, atraviesa articulaciones y emerge en forma de cuerpos fúngicos visibles. El cadáver forma parte real de la criatura mientras está ocupado y continúa deteriorándose, de modo que la colonia lo refuerza con tejido fúngico, corteza y raíces. Un invocador puede escoger deliberadamente cadáveres útiles o poderosos para proporcionar a la colonia cuerpos con capacidades físicas distintas.  
-**Tamaño:** Variable; depende por completo del cadáver huésped.  
-**Peso:** Variable; corresponde al huésped más la masa de la colonia fúngica.  
+**Descripción:** Colonia de hongos oscuros que controla entre tres y cinco cadáveres a la vez, según el individuo. Los huéspedes pueden ser personas, animales o criaturas; conservan su anatomía original y se coordinan como una sola entidad. El micelio sustituye o refuerza músculos, atraviesa articulaciones y emerge en cuerpos fúngicos visibles. Los cuerpos continúan deteriorándose y la colonia los refuerza con tejido fúngico, corteza y raíces. Un invocador puede escoger cadáveres útiles por su anatomía. No revive a los huéspedes ni recupera sus antiguos poderes. La multiplicidad corporal no concede acciones o Vínculos adicionales.   Cada colonia ocupa una posición y tiene una única reserva de Vitalidad, repartida entre los cuerpos controlados a efectos de su estado. Los cuerpos inutilizados por pérdida de Vitalidad pueden volver a levantarse mediante Regeneración micelial cuando la recuperación sea suficiente; los totalmente destruidos no se reconstruyen. Véase CANON-MECHANICS §26.4; el simulador determina la distribución concreta.
+**Tamaño:** Variable; depende del número, tamaño y disposición de los tres a cinco cuerpos.  
+**Peso:** Variable; masa conjunta de los cuerpos ocupados y el micelio.  
 **Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **El conjunto sobre el individuo.** Tras la muerte de un ser amado por el invocador, este debe permitir que Somícor lo incorpore a la colonia y aceptar la lógica del conjunto sobre el individuo.  
 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 85 |
 | Ataque mágico | 120 |
-| Defensa | 110 |
-| Defensa mágica | 105 |
+| Defensa | 145 |
+| Defensa mágica | 70 |
 | Velocidad | 80 |
 | Vitalidad | 405 |
 
@@ -11361,17 +11827,19 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
+- Nivel 1: Tinieblas
 - Nivel 4: Saeta umbría
 - Nivel 4: Semilla acerada
-- Nivel 10: Infección (exclusiva)
+- Nivel 10: Regeneración micelial (exclusiva)
 - Nivel 12: Lluvia de espinas
 - Nivel 12: Salva de saetas
+- Al transfigurarse: Horda (exclusiva)
+- Nivel 21: Corte de vínculo
 - Nivel 22: Renovar
 - Nivel 26: Presa de raíces
 - Nivel 26: Rebrotar
 - Nivel 27: Desvanecerse
-- Nivel 28: Corte de vínculo
-- Nivel 30: Regeneración micelial (exclusiva)
 - Nivel 32: Drenar vida
 - Nivel 34: Calavera maldita
 - Nivel 34: Fruto explosivo
@@ -11396,7 +11864,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Tipo:** Oscuro / Planta  
 **Categoría de poder:** Súper rara  
-**Descripción:** Colonia fúngica distribuida entre varios cadáveres que funcionan juntos como un único organismo. Los huéspedes pueden ser personas, animales o criaturas de especies y tamaños diferentes, de modo que tampoco existe una silueta corporal fija: la identidad visual reside en el micelio oscuro, los nódulos y cuerpos fúngicos que invaden cada cadáver y en la coordinación imposible entre todos ellos. Al ser invocada puede manifestar simultáneamente varios de los cuerpos que la colonia ha incorporado a lo largo del tiempo; para quien la observa desde fuera puede parecer un grupo entero de criaturas, aunque el Vínculo corresponde a una sola entidad. Los invocadores experimentados buscan cadáveres especialmente poderosos para ampliar ese repertorio. La colonia no siente apego por cada huésped y redistribuye esporas y materia cuando uno queda inutilizado. Siente odio natural y recíproco hacia Vercosalvi, su contraparte.  
+**Descripción:** Colonia fúngica distribuida entre varios cadáveres que funcionan juntos como un único organismo. Los huéspedes pueden ser personas, animales o criaturas de especies y tamaños diferentes, de modo que tampoco existe una silueta corporal fija: la identidad visual reside en el micelio oscuro, los nódulos y cuerpos fúngicos que invaden cada cadáver y en la coordinación imposible entre todos ellos. Al ser invocada puede manifestar simultáneamente varios de los cuerpos que la colonia ha incorporado a lo largo del tiempo; para quien la observa desde fuera puede parecer un grupo entero de criaturas, aunque el Vínculo corresponde a una sola entidad. Los invocadores experimentados buscan cadáveres especialmente poderosos para ampliar ese repertorio. La colonia no siente apego por cada huésped y redistribuye esporas y materia cuando uno queda inutilizado. Siente odio natural y recíproco hacia Vercosalvi, su contraparte. El número de cadáveres controlados es indeterminado y depende del desarrollo, tamaño y circunstancias de la colonia. No revive a los huéspedes ni recupera sus antiguos poderes; esta anatomía es distinta de Esporas de Devoción, que afecta a seres vivos. Horda conserva tres golpes y la colonia no obtiene acciones gratuitas.   Cada colonia ocupa una posición y tiene una única reserva de Vitalidad, repartida entre los cuerpos controlados a efectos de su estado. Los cuerpos inutilizados por pérdida de Vitalidad pueden volver a levantarse mediante Regeneración micelial cuando la recuperación sea suficiente; los totalmente destruidos no se reconstruyen. Véase CANON-MECHANICS §26.4; el simulador determina la distribución concreta.
 **Tamaño:** Variable; depende del número, tamaño y especie de los cadáveres que la colonia haya incorporado.  
 **Peso:** Variable; depende del conjunto de cuerpos controlados y de la masa fúngica que los conecta.  
 **Apoteósis:** **El conjunto sobre el individuo.** Tras la muerte de un ser amado por el invocador, este debe permitir que Somícor lo incorpore a la colonia y aceptar la lógica del conjunto sobre el individuo.
@@ -11407,8 +11875,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 120 |
 | Ataque mágico | 210 |
-| Defensa | 170 |
-| Defensa mágica | 150 |
+| Defensa | 205 |
+| Defensa mágica | 115 |
 | Velocidad | 100 |
 | Vitalidad | 800 |
 
@@ -11430,27 +11898,31 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Drenaje micelial; Polen parasitario. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Dominio. Esporas de Devoción.** Implanta colonias de esporas que alteran la lealtad hacia el Invocador hasta el sometimiento absoluto, conservando la personalidad y la inteligencia del huésped. La infección persiste hasta una causa de extinción o liberación. Véase CANON-MECHANICS > 38.13 > D3. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
+- Nivel 1: Tinieblas
 - Nivel 4: Saeta umbría
 - Nivel 4: Semilla acerada
-- Nivel 10: Infección (exclusiva)
+- Nivel 10: Regeneración micelial (exclusiva)
 - Nivel 13: Lluvia de espinas
 - Nivel 13: Salva de saetas
+- Nivel 19: Horda (exclusiva)
+- Nivel 21: Corte de vínculo
 - Nivel 24: Renovar
 - Nivel 28: Presa de raíces
 - Nivel 28: Rebrotar
 - Nivel 30: Desvanecerse
-- Nivel 30: Regeneración micelial (exclusiva)
-- Nivel 31: Corte de vínculo
 - Nivel 35: Drenar vida
 - Nivel 38: Calavera maldita
 - Nivel 38: Fruto explosivo
 - Nivel 50: Lanza de espinas
 - Nivel 50: Mal de ojo
 - Nivel 100: Hueste espectral
-- Al transfigurarse: Horda (exclusiva)
+- Al transfigurarse: Infección (exclusiva)
 #### Aprende por entrenamiento
 - Acelerar
 - Canalizar
@@ -11478,7 +11950,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Tipo:** Oscuro  
 **Categoría de poder:** Típica  
-**Descripción:** Pequeño felino de cuerpo largo y flexible, enormes orejas triangulares, hocico corto y una cola desproporcionadamente larga. El pelaje negro, corto y mate recuerda al hollín y permite que el cuerpo desaparezca visualmente entre chimeneas, hornos y edificios abandonados. Puede apagar reflejos y distorsionar contornos a corta distancia. Su musculatura favorece aceleraciones cortas y potentes seguidas de largos periodos de descanso.  
+**Descripción:** Pequeño felino de cuerpo largo y flexible, enormes orejas triangulares, hocico corto y una cola desproporcionadamente larga. El pelaje negro, corto y mate recuerda al hollín y permite que el cuerpo desaparezca visualmente entre chimeneas, hornos y edificios abandonados. Puede apagar reflejos y distorsionar contornos a corta distancia. Su musculatura favorece aceleraciones cortas y potentes seguidas de largos periodos de descanso. Nota de continuidad individual (no regla de especie): el Nilloh de Silvia y Risco reaccionarán mutuamente con desagrado antes de sus formas finales; no identifican la causa ni se atribuye una capacidad extrasensorial.  
 **Tamaño:** 0,5–0,8 m de largo.  
 **Peso:** 5–10 kg  
 **Transfiguración:** Nivel 17.  
@@ -11499,6 +11971,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
@@ -11543,15 +12016,19 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
 - Nivel 1: Zarpazo
 - Nivel 1: Mordisco de presa
+- Nivel 1: Garra hendiente
+- Nivel 1: Mordisco profundo
 - Nivel 9: Llama
 - Nivel 9: Saeta umbría
 - Nivel 10: Salto de hollín (exclusiva)
@@ -11620,13 +12097,17 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Zarpazo de fuego; Aguijón drenante. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Dominio. Tributo de Sangre.** Establece pactos recíprocos de vida y sumisión con condiciones convenidas; puede disolverlos restituyendo vida y libertad. Véase CANON-MECHANICS > 38.13 > D7. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
@@ -11636,6 +12117,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Garra brutal
 - Nivel 1: Mordida brutal
 - Nivel 1: Embestida pesada
+- Nivel 1: Garra hendiente
+- Nivel 1: Mordisco profundo
 - Nivel 9: Llama
 - Nivel 9: Saeta umbría
 - Nivel 10: Salto de hollín (exclusiva)
@@ -11698,6 +12181,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
+- Nivel 1: Bala arcana
 - Nivel 1: Picoteo frenético
 - Nivel 1: Picotazo
 - Nivel 4: Chispa
@@ -11750,6 +12235,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
+- Nivel 1: Bala arcana
 - Nivel 1: Picoteo frenético
 - Nivel 1: Picotazo
 - Nivel 1: Taladrar
@@ -11820,9 +12307,13 @@ No se ha definido causa, fecha, posibilidad de alcanzar la condición Primordial
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Impulso eléctrico; Embestida relámpago; Lluvia de centellas; Vuelo relámpago. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Trascendencia. Brújula Primordial.** Conoce la manera de encontrar a los nueve Primordiales y puede guiar a su Invocador, incluida la búsqueda espacio-temporal de Chronoboros. Véase CANON-MECHANICS > 38.14 > T19. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
+- Nivel 1: Bala arcana
 - Nivel 1: Picoteo frenético
 - Nivel 1: Picotazo
 - Nivel 1: Taladrar
@@ -11874,8 +12365,8 @@ No se ha definido causa, fecha, posibilidad de alcanzar la condición Primordial
 |---|---:|
 | Ataque físico | 75 |
 | Ataque mágico | 65 |
-| Defensa | 80 |
-| Defensa mágica | 75 |
+| Defensa | 70 |
+| Defensa mágica | 85 |
 | Velocidad | 55 |
 | Vitalidad | 280 |
 
@@ -11886,6 +12377,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Bala arcana
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
@@ -11923,8 +12415,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 90 |
 | Ataque mágico | 70 |
-| Defensa | 95 |
-| Defensa mágica | 90 |
+| Defensa | 85 |
+| Defensa mágica | 100 |
 | Velocidad | 55 |
 | Vitalidad | 520 |
 
@@ -11935,15 +12427,18 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Bala arcana
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
 - Nivel 1: Zarpazo
 - Nivel 1: Mordisco de presa
+- Nivel 1: Mordisco profundo
 - Nivel 9: Proyectil arcano
 - Nivel 11: Tres mordiscos (exclusiva)
 - Nivel 30: Regenerar cabezas (exclusiva)
@@ -11980,8 +12475,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 210 |
 | Ataque mágico | 150 |
-| Defensa | 190 |
-| Defensa mágica | 170 |
+| Defensa | 160 |
+| Defensa mágica | 200 |
 | Velocidad | 80 |
 | Vitalidad | 1070 |
 
@@ -12001,13 +12496,17 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Regeneración reptiliana; Triple mordida; Renovación de la hidra; Guardia de tres cabezas. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Trascendencia. Nueve Encarnaciones.** El Invocador puede controlar hasta nueve encarnaciones simultáneas mientras medita. Véase CANON-MECHANICS > 38.14 > T13. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Bala arcana
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
@@ -12019,6 +12518,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Garra brutal
 - Nivel 1: Mordida brutal
 - Nivel 1: Pisotón aplastante
+- Nivel 1: Arrollar
+- Nivel 1: Mordisco profundo
 - Nivel 10: Proyectil arcano
 - Nivel 11: Tres mordiscos (exclusiva)
 - Nivel 30: Regenerar cabezas (exclusiva)
@@ -12050,14 +12551,524 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 ---
 
-## 180. Photerion
+## 180. Typherion
+
+**Tipo:** Fuego / Mítico  
+**Categoría de poder:** Primordial  
+**Rareza:** Única  
+**Descripción:** Dragón colosal de magma, cuadrúpedo y sin alas, de anatomía próxima a la de una tortuga. Su cuerpo sostiene un gran caparazón volcánico del que se eleva un volcán gigantesco. El propio Typherion constituye el Islote de Nerion, y su volcán forma parte de su organismo. Encarna el fuego originario. Conocimiento de autor: su calor contribuye al clima de Solmer y las emanaciones de Nerion contienen las nieblas de Skoterion. No puede resolver por sí solo el desequilibrio ni derrotar definitivamente a Skoterion.  
+**Tamaño:** 350–450 m desde el hocico hasta el extremo de la cola.  
+**Peso:** 300.000–800.000 t, estimación de masa por escala corporal y composición mineral y magmática.  
+**Transfiguración:** Ninguna.  
+**Hábitat — conocimiento de autor:** Islote de Nerion, en Solmer. El islote es Typherion; el volcán se encuentra sobre su caparazón.
+
+### Naturaleza primordial
+
+Constituye, junto a Thaumarion, el origen de la cadena generadora de los Primordiales. De su lucha nace Ouregon.
+
+### Capacidades del Vínculo
+
+No concede Capacidades del Vínculo: Primordial de existencia independiente; sus facultades pertenecen a su naturaleza propia.
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 350 |
+| Ataque mágico | 130 |
+| Defensa | 350 |
+| Defensa mágica | 245 |
+| Velocidad | 125 |
+| Vitalidad | 3000 |
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Bala arcana
+- Nivel 1: Arañazo
+- Nivel 1: Ráfaga de zarpazos
+- Nivel 1: Mordisco
+- Nivel 1: Coletazo
+- Nivel 1: Embestida
+- Nivel 1: Patada
+- Nivel 1: Desgarrar
+- Nivel 1: Pisotón
+- Nivel 1: Zarpazo
+- Nivel 1: Mordisco de presa
+- Nivel 1: Patadón
+- Nivel 1: Embestida pesada
+- Nivel 1: Garra brutal
+- Nivel 1: Mordida brutal
+- Nivel 1: Pisotón aplastante
+- Nivel 9: Llama
+- Nivel 11: Proyectil ígneo
+- Nivel 20: Fauces en llamas
+- Nivel 28: Proyectil arcano
+- Nivel 31: Proyectiles ígneos
+- Nivel 32: Prender
+- Nivel 38: Llamarada
+- Nivel 39: Embate primordial
+- Nivel 40: Bomba de magma
+- Nivel 42: Salva arcana
+- Nivel 52: Impacto soberano
+- Nivel 55: Incinerar
+- Nivel 58: Aliento de fuego
+- Nivel 70: Envite ardiente
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Endurecer
+- Enfado
+- Romper guardia
+- Pulso primordial
+- Ruptura primordial
+- Martillo magmático
+- Paso imposible
+- Bola de fuego
+- Golpe soberano
+- Aceleración
+- Afilar
+- Danza de combate
+- Quebrar postura
+- Conflagración
+- Desborde mítico
+- Fuerza titánica
+- Fractura de esencia
+- Colisión primordial
+- Consumir el vínculo
+
+**Técnica exclusiva:** Lluvia de piroclastos (CANON-TECHNIQUES > 180. Typherion).
+
+---
+
+## 181. Thaumarion
+
+**Tipo:** Agua / Mítico  
+**Categoría de poder:** Primordial  
+**Rareza:** Única  
+**Descripción:** Cefalópodo colosal de naturaleza abisal, semejante a un calamar gigantesco. Puede descender a las mayores profundidades del océano y ascender hasta la superficie. Su presencia transmite el misterio de las profundidades.  
+**Tamaño:** 350–450 m desde el extremo del manto hasta la punta de los tentáculos extendidos; cuerpo principal de 110–150 m.  
+**Peso:** 100.000–250.000 t, estimación por volumen del manto, brazos y tentáculos y densidad cercana a la del agua.  
+**Transfiguración:** Ninguna.  
+**Hábitat — conocimiento de autor:** Cueva abisal del océano meridional, entre Verdantis y el Dominio de las Mareas.
+
+### Naturaleza primordial
+
+Junto a Typherion constituye uno de los dos primeros Primordiales. De su enfrentamiento con el fuego nace Ouregon.
+
+### Capacidades del Vínculo
+
+No concede Capacidades del Vínculo: Primordial de existencia independiente; sus facultades pertenecen a su naturaleza propia.
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 130 |
+| Ataque mágico | 350 |
+| Defensa | 245 |
+| Defensa mágica | 350 |
+| Velocidad | 125 |
+| Vitalidad | 3000 |
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Bala arcana
+- Nivel 1: Mordisco
+- Nivel 1: Coletazo
+- Nivel 1: Golpe de aleta
+- Nivel 1: Latigazo
+- Nivel 1: Mordisco de presa
+- Nivel 1: Aleta cortante
+- Nivel 1: Mordida brutal
+- Nivel 4: Chorro
+- Nivel 13: Salva a presión
+- Nivel 22: Agua curativa
+- Nivel 28: Depurar
+- Nivel 28: Proyectil arcano
+- Nivel 28: Saturar
+- Nivel 30: Descarga de presión
+- Nivel 32: Gelifracción
+- Nivel 35: Cavitación
+- Nivel 37: Ruptura primordial
+- Nivel 42: Salva arcana
+- Nivel 47: Lanza de hielo
+- Nivel 52: Golpe soberano
+- Nivel 100: Helar
+
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Desconcentrar
+- Endurecer
+- Enfado
+- Resguardo
+- Pulso primordial
+- Vapor abrasador
+- Cola de agua
+- Paso imposible
+- Aceleración
+- Concentración intensa
+- Disrupción
+- Intimidar
+- Romper concentración
+- Desborde mítico
+- Retorno arcano
+- Ruptura absoluta
+- Consumir el vínculo
+- Anular impulso
+- Zona antimagia
+- Velocidad invertida
+
+**Técnica exclusiva:** Ola primordial (CANON-TECHNIQUES > 181. Thaumarion).
+
+---
+
+## 182. Genethor
+
+**Tipo:** Planta / Mítico  
+**Categoría de poder:** Primordial  
+**Rareza:** Única  
+**Descripción:** Pequeño hongo de sombrero semejante al de una seta corriente. En el tallo presenta dos ojos grandes y redondos y una boca pequeña. Del tallo nacen dos brazos y dos piernas diminutos. Su aspecto inofensivo contrasta con su naturaleza. Vaga por la gran selva de Verdantis, que considera su jardín privado. Puede sentir a todos los seres vivos del planeta, absorber la vida de quienes se acercan y conoce verdades insondables sobre la existencia. Conocimiento de autor: Genethor es el Árbol de la Vida, no una entidad separada, y mantiene su forma de seta. La vida engendra el Cristal del Tiempo. Los Vercosalvi son sus hijos directos y predilectos.  
+**Tamaño:** 12–18 cm de altura, incluido el sombrero; inferior a 20 cm.  
+**Peso:** 100–250 g.  
+**Transfiguración:** Ninguna.  
+**Hábitat — conocimiento de autor:** Gran selva de Verdantis; recorre libremente su jardín privado.
+
+### Naturaleza primordial
+
+Engendrado por Ouregon, es el origen de la vida orgánica de Somundar. De la vida nacen el aire y el espíritu, encarnados por Delphyreon.
+
+### Capacidades del Vínculo
+
+No concede Capacidades del Vínculo: Primordial de existencia independiente; sus facultades pertenecen a su naturaleza propia.
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 20 |
+| Ataque mágico | 240 |
+| Defensa | 240 |
+| Defensa mágica | 400 |
+| Velocidad | 200 |
+| Vitalidad | 4000 |
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Púa
+- Nivel 1: Bala arcana
+- Nivel 1: Puñetazo
+- Nivel 1: Patada
+- Nivel 4: Semilla acerada
+- Nivel 13: Lluvia de espinas
+- Nivel 17: Renovar
+- Nivel 18: Rebrotar
+- Nivel 28: Presa de raíces
+- Nivel 28: Proyectil arcano
+- Nivel 30: Maraña
+- Nivel 34: Drenar
+- Nivel 35: Fruto explosivo
+- Nivel 37: Ruptura primordial
+- Nivel 42: Salva arcana
+- Nivel 47: Lanza de espinas
+- Nivel 52: Golpe soberano
+- Nivel 100: Florecer
+
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Resguardo
+- Romper guardia
+- Pulso primordial
+- Polen urticante
+- Embate primordial
+- Paso imposible
+- Impacto soberano
+- Aceleración
+- Concentración intensa
+- Disrupción
+- Fortificar
+- Intimidar
+- Mente firme
+- Postura firme
+- Romper concentración
+- Desborde mítico
+- Fuerza titánica
+- Retorno arcano
+- Ruptura absoluta
+- Consumir el vínculo
+- Barrera de fuerza
+
+**Técnica exclusiva:** A la vida, lo que es de la vida (CANON-TECHNIQUES > 182. Genethor).
+
+---
+
+## 183. Ouregon
+
+**Tipo:** Tierra / Mítico  
+**Categoría de poder:** Primordial  
+**Rareza:** Única  
+**Descripción:** Simio mineral de proporciones montañosas. Permanece acostado de lado y dormido desde hace siglos; una de sus manos es visible. Su cuerpo forma parte del paisaje y los habitantes de la región lo conocen como la Montaña del Mono, una montaña de forma peculiar. Sus manos pueden manipular objetos pequeños con delicadeza. Su verdadera identidad es conocimiento de autor.  
+**Tamaño:** 1,5–2 km de longitud corporal recostado y 500–700 m de relieve visible.  
+**Peso:** 500–1.500 millones de t, estimación por volumen montañoso y densidad mineral.  
+**Transfiguración:** Ninguna.  
+**Hábitat — conocimiento de autor:** Montaña del Mono, montañas de Kelanor.
+
+### Naturaleza primordial
+
+Nace de la lucha de Typherion y Thaumarion. Representa la materia sólida y engendra a Genethor, proporcionando suelo a la vida.
+
+### Capacidades del Vínculo
+
+No concede Capacidades del Vínculo: Primordial de existencia independiente; sus facultades pertenecen a su naturaleza propia.
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 230 |
+| Ataque mágico | 110 |
+| Defensa | 350 |
+| Defensa mágica | 350 |
+| Velocidad | 120 |
+| Vitalidad | 3400 |
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Pedrada
+- Nivel 1: Bala arcana
+- Nivel 1: Puñetazo
+- Nivel 1: Embestida
+- Nivel 1: Patada
+- Nivel 1: Pisotón
+- Nivel 1: Gancho ascendente
+- Nivel 1: Patadón
+- Nivel 1: Puño preciso
+- Nivel 1: Embestida pesada
+- Nivel 1: Impacto acorazado
+- Nivel 1: Pisotón aplastante
+- Nivel 9: Esquirla de cuarzo
+- Nivel 13: Embate de roca
+- Nivel 27: Salto de arena
+- Nivel 28: Proyectil arcano
+- Nivel 29: Fractura
+- Nivel 34: Jabalina de hierro
+- Nivel 35: Maza de basalto
+- Nivel 39: Embate primordial
+- Nivel 42: Salva arcana
+- Nivel 47: Sacudida
+- Nivel 52: Impacto soberano
+- Nivel 85: Terremoto
+- Nivel 100: Avalancha
+- Nivel 100: Prensa tectónica
+
+#### Aprende por entrenamiento
+- Canalizar
+- Debilitar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Resguardo
+- Romper guardia
+- Pulso primordial
+- Salva de esquirlas
+- Granalla mineral
+- Ruptura primordial
+- Paso imposible
+- Bala de plata
+- Golpe soberano
+- Afilar
+- Disrupción
+- Fortificar
+- Intimidar
+- Mente firme
+- Postura firme
+- Quebrar postura
+- Desborde mítico
+- Fuerza titánica
+- Fractura de esencia
+- Colisión primordial
+- Consumir el vínculo
+
+**Técnica exclusiva:** Mazazo primordial (CANON-TECHNIQUES > 183. Ouregon).
+
+---
+
+## 184. Delphyreon
+
+**Tipo:** Aire / Mítico  
+**Categoría de poder:** Primordial  
+**Rareza:** Única  
+**Descripción:** Delfín atmosférico que nada por las nubes y recorre la atmósfera de Somundar. Su naturaleza representa el aire y el espíritu; su función es protectora del mundo.  
+**Tamaño:** 15–20 m de longitud total.  
+**Peso:** 500–900 kg; masa extraordinariamente baja respecto a su volumen, propia de su naturaleza atmosférica.  
+**Transfiguración:** Ninguna.  
+**Hábitat — conocimiento de autor:** Atmósfera de Somundar; itinerante.
+
+### Naturaleza primordial
+
+Nace de la vida engendrada por Genethor y encarna el aire y el espíritu. Del espíritu y del movimiento nace Keraunippos.
+
+### Capacidades del Vínculo
+
+No concede Capacidades del Vínculo: Primordial de existencia independiente; sus facultades pertenecen a su naturaleza propia.
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 170 |
+| Ataque mágico | 255 |
+| Defensa | 170 |
+| Defensa mágica | 255 |
+| Velocidad | 350 |
+| Vitalidad | 3000 |
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Corte Viento
+- Nivel 1: Bala arcana
+- Nivel 1: Mordisco
+- Nivel 1: Coletazo
+- Nivel 1: Golpe de aleta
+- Nivel 1: Embestida
+- Nivel 1: Mordisco de presa
+- Nivel 1: Aleta cortante
+- Nivel 1: Embestida pesada
+- Nivel 4: Ráfaga
+- Nivel 13: Cortes de viento
+- Nivel 25: Onda sónica
+- Nivel 27: Corrientes cambiantes
+- Nivel 27: Desorientar
+- Nivel 28: Proyectil arcano
+- Nivel 29: Hoja de viento
+- Nivel 37: Ruptura primordial
+- Nivel 42: Salva arcana
+- Nivel 47: Vendaval cortante
+- Nivel 48: Turbulencia
+- Nivel 52: Golpe soberano
+- Nivel 100: Tornado
+
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Frenar
+- Resguardo
+- Pulso primordial
+- Embate primordial
+- Paso imposible
+- Impacto soberano
+- Aceleración
+- Concentración intensa
+- Desestabilizar
+- Impulso mágico
+- Romper concentración
+- Desborde mítico
+- Retorno arcano
+- Ruptura absoluta
+- Consumir el vínculo
+- Estela
+- Velocidad invertida
+
+**Técnica exclusiva:** Hipercán (CANON-TECHNIQUES > 184. Delphyreon).
+
+---
+
+## 185. Keraunippos
+
+**Tipo:** Rayo / Mítico  
+**Categoría de poder:** Primordial  
+**Rareza:** Única  
+**Descripción:** Unicornio de anatomía equina, con una gran melena entre cuyos pelos circulan corrientes eléctricas y un cuerno de grandes proporciones mediante el cual controla los rayos. Puede galopar sobre las nubes.  
+**Tamaño:** 1,7–2 m de altura a la cruz; 2,5–3 m de longitud corporal sin cola; cuerno de 0,7–1 m.  
+**Peso:** 650–950 kg.  
+**Transfiguración:** Ninguna.  
+**Hábitat — conocimiento de autor:** Islas septentrionales del Dominio de Aurelia.
+
+### Naturaleza primordial
+
+Nace del espíritu y del movimiento. Encarna la energía y el impulso que permite actuar a los seres vivos.
+
+### Capacidades del Vínculo
+
+No concede Capacidades del Vínculo: Primordial de existencia independiente; sus facultades pertenecen a su naturaleza propia.
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 100 |
+| Ataque mágico | 510 |
+| Defensa | 110 |
+| Defensa mágica | 110 |
+| Velocidad | 510 |
+| Vitalidad | 1600 |
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Estática
+- Nivel 1: Bala arcana
+- Nivel 1: Embestida
+- Nivel 1: Patada
+- Nivel 1: Cornada
+- Nivel 1: Pisotón
+- Nivel 1: Patadón
+- Nivel 1: Embestida pesada
+- Nivel 1: Cornada poderosa
+- Nivel 1: Pisotón aplastante
+- Nivel 4: Chispa
+- Nivel 13: Cadena de chispas
+- Nivel 25: Calambre
+- Nivel 27: Carga excesiva
+- Nivel 28: Proyectil arcano
+- Nivel 29: Relámpago
+- Nivel 30: Salto de voltaje
+- Nivel 37: Ruptura primordial
+- Nivel 42: Salva arcana
+- Nivel 47: Lanza de plasma
+- Nivel 52: Golpe soberano
+- Nivel 100: Rayo
+
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Frenar
+- Resguardo
+- Pulso primordial
+- Arco eléctrico
+- Garra de tormenta
+- Paso imposible
+- Aceleración
+- Concentración intensa
+- Romper concentración
+- Desborde mítico
+- Retorno arcano
+- Ruptura absoluta
+- Consumir el vínculo
+
+**Técnica exclusiva:** Carga de las Valquirias (CANON-TECHNIQUES > 185. Keraunippos).
+
+---
+
+## 186. Photerion
 
 **Tipo:** Luz / Mítico  
 **Categoría de poder:** Primordial  
 **Rareza:** Única  
-**Descripción:** Photerion es una manifestación de la luz absoluta convertida en una criatura viva. Su silueta recuerda a un gran cérvido imposible: posee un cuerpo alto y extremadamente esbelto, largas patas que terminan en pequeñas pezuñas negras y una cabeza estrecha coronada por dos astas negras que se elevan como agujas. La mayor parte de su cuerpo está cubierta por un pelaje blanco azulado, largo y ligero, mientras de la espalda, el cuello y la larga cola surgen velos de resplandor iridiscente que parecen moverse como auroras incluso cuando no sopla viento. No emite una simple iluminación brillante; su presencia vuelve el mundo demasiado nítido. Los colores se separan, las sombras pierden profundidad y aquello que estaba oculto resulta difícil de mantener fuera de la vista. Su aspecto es sereno y casi delicado pese a su escala, y sus movimientos son lentos y precisos, como si cada paso estuviera determinado mucho antes de producirse.  
+**Descripción:** Photerion es una manifestación de la luz absoluta convertida en una criatura viva. Su silueta recuerda a un gran cérvido imposible: posee un cuerpo alto y extremadamente esbelto, largas patas que terminan en pequeñas pezuñas negras y una cabeza estrecha coronada por dos astas negras que se elevan como agujas. La mayor parte de su cuerpo está cubierta por un pelaje blanco azulado, largo y ligero, mientras de la espalda, el cuello y la larga cola surgen velos de resplandor iridiscente que parecen moverse como auroras incluso cuando no sopla viento. No emite una simple iluminación brillante; su presencia vuelve el mundo demasiado nítido. Los colores se separan, las sombras pierden profundidad y aquello que estaba oculto resulta difícil de mantener fuera de la vista. Su aspecto es sereno y casi delicado pese a su escala, y sus movimientos son lentos y precisos, como si cada paso estuviera determinado mucho antes de producirse. Conocimiento de autor: nace al reconstituirse el Cristal del Tiempo, en una etapa temprana de su existencia. Ayudará a Adriano a acceder al Continente Baldío y restaurar el equilibrio con Skoterion. La paridad final no fija anatomía ni estadísticas nuevas; su desaparición de escena no extingue la luz.  
 **Tamaño:** Aproximadamente 220–280 m de altura a la cruz. Con las astas elevadas puede superar los 330 m; desde el pecho hasta el extremo de las emanaciones caudales puede ocupar unos 350–430 m.  
 **Peso:** Indeterminado. Gran parte de su volumen parece estar compuesto por materia mítica y radiancia cohesionada; una equivalencia puramente material se estimaría en torno a 1,8–2,8 millones de toneladas.  
+**Hábitat — conocimiento de autor:** Desconocido.
 
 | Stat | Valor a NV 50 |
 |---|---:|
@@ -12075,6 +13086,8 @@ No concede Capacidades del Vínculo: Primordial de existencia independiente; sus
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
+- Nivel 1: Bala arcana
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Cornada
@@ -12127,14 +13140,15 @@ No concede Capacidades del Vínculo: Primordial de existencia independiente; sus
 
 ---
 
-## 181. Skoterion
+## 187. Skoterion
 
 **Tipo:** Oscuro / Mítico  
 **Categoría de poder:** Primordial  
 **Rareza:** Única  
-**Descripción:** Skoterion encarna la oscuridad absoluta en una forma animal apenas estable. Su cuerpo recuerda vagamente al de una bestia cuadrúpeda gigantesca de postura inclinada hacia delante: una espalda arqueada y masiva, extremidades delanteras demasiado largas y poderosas terminadas en garras capaces de hundirse en roca, y unas extremidades posteriores más cortas y compactas. La cabeza está coronada por grandes cuernos oscuros y permanece oculta bajo una maraña de materia negra; su boca, llena de dientes irregulares, suele ser el único rasgo claramente visible del rostro. Una enorme cola nace gruesa en la base y se estrecha progresivamente hasta perder definición dentro de la oscuridad que rodea el cuerpo, actuando como contrapeso mientras avanza con una postura baja. La piel y el pelaje no parecen simplemente negros: absorben el contraste del entorno, y la luz cercana se debilita antes de tocarlos como si no pudiera regresar de ellos. Skoterion no representa la sombra, la noche ni la ausencia cotidiana de iluminación, sino la oscuridad entendida como negación: aquello que existe donde nada puede ser visto, distinguido o reconocido. Su sola proximidad amortigua sonidos, vuelve inciertas las distancias y produce la sensación de que los espacios a su alrededor son más profundos de lo que deberían.  
+**Descripción:** Skoterion encarna la oscuridad absoluta en una forma animal apenas estable. Su cuerpo recuerda vagamente al de una bestia cuadrúpeda gigantesca de postura inclinada hacia delante: una espalda arqueada y masiva, extremidades delanteras demasiado largas y poderosas terminadas en garras capaces de hundirse en roca, y unas extremidades posteriores más cortas y compactas. La cabeza está coronada por grandes cuernos oscuros y permanece oculta bajo una maraña de materia negra; su boca, llena de dientes irregulares, suele ser el único rasgo claramente visible del rostro. Una enorme cola nace gruesa en la base y se estrecha progresivamente hasta perder definición dentro de la oscuridad que rodea el cuerpo, actuando como contrapeso mientras avanza con una postura baja. La piel y el pelaje no parecen simplemente negros: absorben el contraste del entorno, y la luz cercana se debilita antes de tocarlos como si no pudiera regresar de ellos. Skoterion no representa la sombra, la noche ni la ausencia cotidiana de iluminación, sino la oscuridad entendida como negación: aquello que existe donde nada puede ser visto, distinguido o reconocido. Su sola proximidad amortigua sonidos, vuelve inciertas las distancias y produce la sensación de que los espacios a su alrededor son más profundos de lo que deberían. Conocimiento de autor: nace de manera inversa a Photerion y aparece inicialmente antiguo y desarrollado. Su oscuridad absoluta desequilibrada ocupa el Continente Baldío; Adriano, con Photerion y el cristal, devolverá a Skoterion al estado de nacimiento y equilibrio. Su desaparición no extingue la oscuridad; no constituye un principio moral maligno.  
 **Tamaño:** Aproximadamente 170–220 m de altura en la joroba cuando adopta su postura habitual. Desde el hocico hasta el extremo de la cola puede alcanzar 320–390 m.  
 **Peso:** Indeterminado. Su cuerpo posee una densidad que no se comporta de forma completamente material; una equivalencia física se estimaría entre 2,5 y 4 millones de toneladas.  
+**Hábitat — conocimiento de autor:** Continente Baldío.
 
 | Stat | Valor a NV 50 |
 |---|---:|
@@ -12152,6 +13166,8 @@ No concede Capacidades del Vínculo: Primordial de existencia independiente; sus
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
+- Nivel 1: Bala arcana
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
@@ -12211,16 +13227,17 @@ No concede Capacidades del Vínculo: Primordial de existencia independiente; sus
 
 ---
 
-## 182. Chronoboros
+## 188. Chronoboros
 
 **Tipo:** Mítico  
 **Categoría de poder:** Primordial  
 **Rareza:** Única  
-**Descripción:** Serpiente blanca de cuerpo extraordinariamente largo y esbelto, sin extremidades, cubierta de escamas marfileñas con reflejos nacarados. Su cabeza estrecha, ligeramente triangular, posee ojos rojos de pupila vertical y una gema violeta integrada en la frente, el Cristal del Tiempo. Sus ondulaciones parecen continuar incluso cuando permanece inmóvil; las curvas del cuerpo se desplazan sin que sus escamas parezcan cambiar de lugar. Su longitud es finita, pero resulta difícil seguirla visualmente hasta el extremo de la cola. Distintas partes de su anatomía no parecen ocupar necesariamente el mismo instante. Chronoboros encarna el tiempo sin estar enteramente sometido a su sucesión. No se conoce su origen ni puede establecerse si ha existido siempre.  
+**Descripción:** Serpiente blanca de cuerpo extraordinariamente largo y esbelto, sin extremidades, cubierta de escamas marfileñas con reflejos nacarados. Su cabeza estrecha, ligeramente triangular, posee ojos rojos de pupila vertical y una gema violeta integrada en la frente, el Cristal del Tiempo. Sus ondulaciones parecen continuar incluso cuando permanece inmóvil; las curvas del cuerpo se desplazan sin que sus escamas parezcan cambiar de lugar. Su longitud es finita, pero resulta difícil seguirla visualmente hasta el extremo de la cola. Distintas partes de su anatomía no parecen ocupar necesariamente el mismo instante. Chronoboros encarna el tiempo sin estar enteramente sometido a su sucesión. Su origen y edad son desconocidos para los habitantes del mundo; como verdad de autor, nace del Cristal del Tiempo y existe en todas sus edades y tiempos (CANON-WORLD > Cosmología de los nueve Primordiales). Conocimiento de autor: la vida engendra el cristal, que los Vercosalvi dividen y sellan en veinte piezas. Tras reunirse y restaurarse el equilibrio de luz y oscuridad, Chronoboros aparecerá en el Continente Baldío y devorará el cristal: ese acto constituye simultáneamente su nacimiento y muerte. La gema de su frente en su estado constituido permanece inseparable. La visión de la creación al reconstituir el cristal es un acontecimiento específico, no una ampliación universal del efecto de mirar la gema.  
 **Tamaño:** Aproximadamente 1,8–2,2 km de longitud plenamente manifestada, suficiente para rodear el núcleo habitado de Versants, al pie de la Aguja del Mediodía; diámetro máximo de 3–4 m y cabeza de unos 5 m. No necesita manifestar todo el cuerpo simultáneamente.  
 **Peso:** Indeterminado; su presencia material no mantiene una relación constante con su volumen aparente.  
 **Transfiguración:** Ninguna.  
-**Hábitat — conocimiento de autor:** Aguja del Mediodía, Corona Azur.
+**Hábitat — conocimiento de autor:** No fijo. Se desplaza a través del tiempo; su localización depende del lugar y del momento. Aparecerá en el Continente Baldío al cierre de la creación, no reside allí de forma permanente.
+**Avistamiento:** Ha sido avistada una vez en la Aguja del Mediodía, Corona Azur.
 
 ### Cristal del Tiempo
 
@@ -12232,7 +13249,7 @@ Chronoboros se alimenta del tiempo vivido por otros seres vivos. Repta alrededor
 
 En la Aguja del Mediodía este fenómeno afecta aproximadamente una jornada al año al núcleo habitado de Versants, situado a sus pies, habitualmente durante la Vigilia de las Candelas. La razón de esa coincidencia no está establecida. Una discontinuidad espacial auténtica que permita abandonar el perímetro antes de consumarse la alimentación puede preservar la experiencia del individuo que escapa. La facultad es natural, no una Manifestación del Vínculo; no implica resurrección, omnisciencia ni capacidad ilimitada de reescribir acontecimientos históricos.
 
-Chronoboros puede refugiarse en espacios menores que su longitud aparente porque no toda su anatomía necesita coexistir en un instante. No se trata del Intermedio ni de Materialización parcial. Su comportamiento no es necesariamente hostil: la constricción constituye su forma de alimentación. Su inteligencia, edad e intenciones permanecen indeterminadas.
+Chronoboros puede refugiarse en espacios menores que su longitud aparente porque no toda su anatomía necesita coexistir en un instante. No se trata del Intermedio ni de Materialización parcial. Su comportamiento no es necesariamente hostil: la constricción constituye su forma de alimentación. Su inteligencia e intenciones permanecen indeterminadas; para los habitantes del mundo su edad sigue siendo desconocida. Como verdad de autor, todas las edades de Chronoboros coexisten.
 
 | Stat | Valor a NV 50 |
 |---|---:|
@@ -12250,6 +13267,7 @@ No concede Capacidades del Vínculo: Primordial de existencia independiente; sus
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Bala arcana
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
 - Nivel 1: Embestida
@@ -12285,6 +13303,12 @@ No concede Capacidades del Vínculo: Primordial de existencia independiente; sus
 - Romper concentración
 - Mente firme
 - Anular impulso
+- Anular prioridad
+- Velocidad invertida
+
+FIN_FUENTE: CANON-CREATURES
+
+lso
 - Anular prioridad
 - Velocidad invertida
 

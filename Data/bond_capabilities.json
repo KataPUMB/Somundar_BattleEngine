@@ -7,7 +7,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 6979
+        "line": 7937
       },
       "description": "Transmite calor ígneo por contacto directo al enemigo; daño mágico de Fuego.",
       "sourceSpeciesList": [
@@ -57,7 +57,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 6987
+        "line": 7945
       },
       "description": "Aplica agua sanadora por contacto a sí mismo o a un aliado viable. No causa daño ni aplica Saturado. El simulador resuelve la curación a partir de su potencia curativa 25; la conversión exacta no está fijada (ISS-019).",
       "sourceSpeciesList": [
@@ -110,7 +110,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 6995
+        "line": 7953
       },
       "description": "Hace crecer malas hierbas y enredaderas espinosas alrededor del enemigo; las espinas se clavan y causan daño mágico de Planta, también al arrancarlas durante la resolución del impacto. Son fáciles de desprender y no inmovilizan al objetivo: no aplican Enraizado, no impiden el movimiento ni la Retirada y no causan daño persistente ni impactos adicionales.",
       "sourceSpeciesList": [
@@ -160,7 +160,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7003
+        "line": 7961
       },
       "description": "Envuelve el puño en piedra y golpea al enemigo mediante contacto; daño físico de Tierra.",
       "sourceSpeciesList": [
@@ -211,7 +211,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7011
+        "line": 7969
       },
       "description": "Proyecta una pequeña cuchilla de aire contra un enemigo; daño mágico de Aire.",
       "sourceSpeciesList": [
@@ -262,7 +262,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7019
+        "line": 7977
       },
       "description": "Transmite una descarga eléctrica básica mediante contacto; daño mágico de Rayo.",
       "sourceSpeciesList": [
@@ -312,7 +312,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7027
+        "line": 7985
       },
       "description": "Proyecta una saeta de luz contra un enemigo; daño mágico de Luz.",
       "sourceSpeciesList": [
@@ -363,7 +363,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7035
+        "line": 7993
       },
       "description": "Proyecta una saeta de oscuridad contra un enemigo; daño mágico de Oscuridad.",
       "sourceSpeciesList": [
@@ -416,7 +416,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7043
+        "line": 8001
       },
       "description": "Proyecta magia arcana inespecífica contra un enemigo; daño mágico de Mítico.",
       "sourceSpeciesList": [
@@ -462,7 +462,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7051
+        "line": 8009
       },
       "description": "Transmite frío glacial mediante contacto; daño mágico de Hielo, sin establecer Campo Helado.",
       "sourceSpeciesList": [
@@ -500,7 +500,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7061
+        "line": 8019
       },
       "description": "Descarga eléctrica dirigida; 25% de probabilidad de Paralizar.",
       "kind": "technique",
@@ -534,7 +534,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7069
+        "line": 8027
       },
       "description": "Esfera luminosa proyectada; 25% de probabilidad de reducir la Precisión del objetivo un 25% durante sus próximos 3 turnos. Una aplicación activa por objetivo.",
       "kind": "technique",
@@ -568,7 +568,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7077
+        "line": 8035
       },
       "description": "Genera niebla alrededor del objetivo; baja su Precisión un 25% durante sus próximos 3 turnos. Una aplicación activa por objetivo.",
       "kind": "technique",
@@ -602,7 +602,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7085
+        "line": 8043
       },
       "description": "Descarga de Rayo mediante contacto físico; 50% de probabilidad de Paralizar.",
       "kind": "technique",
@@ -636,7 +636,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7093
+        "line": 8051
       },
       "description": "Sube mucho la Defensa del usuario.",
       "kind": "technique",
@@ -672,7 +672,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7101
+        "line": 8059
       },
       "description": "Onda acústica dirigida; 25% de probabilidad de bajar una etapa la Defensa mágica.",
       "kind": "technique",
@@ -706,7 +706,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7109
+        "line": 8067
       },
       "description": "Recupera 25% de la Vitalidad máxima de un usuario o aliado viable mediante contacto.",
       "kind": "technique",
@@ -742,7 +742,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7117
+        "line": 8075
       },
       "description": "Desvía la luz alrededor de su cuerpo y adquiere invisibilidad visual. Durante la ronda de activación, desde que se resuelve la técnica, el usuario realiza una Esquiva con 100% de probabilidad de éxito. La siguiente técnica de daño del Invocador causa +50% de daño.",
       "kind": "technique",
@@ -778,7 +778,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7125
+        "line": 8083
       },
       "description": "Sube mucho la Velocidad del usuario.",
       "kind": "technique",
@@ -814,7 +814,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7133
+        "line": 8091
       },
       "description": "Impulso magnético dirigido que causa daño. Si el objetivo porta un arma externa ferromagnética, la separa de su cuerpo. Las técnicas equipadas y objetos integrados conservan su disponibilidad.",
       "kind": "technique",
@@ -848,7 +848,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7141
+        "line": 8099
       },
       "description": "Aplica Enraizado; requiere suelo penetrable bajo el objetivo.",
       "kind": "technique",
@@ -882,7 +882,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7149
+        "line": 8107
       },
       "description": "Dispersa el polen de la Flor hipnótica y baja mucho la Velocidad durante los próximos 3 turnos del objetivo mediante somnolencia. Una aplicación temporal de -2 etapas por objetivo; al concluir, se retira este modificador.",
       "kind": "technique",
@@ -916,7 +916,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7159
+        "line": 8117
       },
       "description": "Recupera 25% de la Vitalidad máxima del usuario mediante las hojas de la Forma solar, en contacto con luz solar directa.",
       "kind": "technique",
@@ -952,7 +952,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7169
+        "line": 8127
       },
       "description": "Haz luminoso concentrado; daño directo.",
       "kind": "technique",
@@ -986,7 +986,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7177
+        "line": 8135
       },
       "description": "Protege a un aliado o al usuario: divide entre dos el daño del siguiente impacto directo antes del fin de la ronda. Los efectos secundarios se resuelven normalmente; se consume tras un impacto.",
       "kind": "technique",
@@ -1022,7 +1022,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7185
+        "line": 8143
       },
       "description": "Durante los próximos 2 turnos del objetivo interrumpe técnicas cuya ejecución requiere emitir sonido expresamente. La comunicación del Vínculo y las técnicas de ejecución silenciosa conservan su funcionamiento.",
       "kind": "technique",
@@ -1056,7 +1056,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7193
+        "line": 8151
       },
       "description": "Zarpazo con las garras de Raflegor que transmite toxinas; 30% de probabilidad de aplicar Paralizado.",
       "kind": "technique",
@@ -1090,7 +1090,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7203
+        "line": 8161
       },
       "description": "Proyecta un doble visual que reproduce la silueta y los movimientos del usuario durante la ronda de activación. Cada ataque que seleccione individualmente al usuario tiene un 50% de probabilidad de dirigirse al original y un 50% de dirigirse al doble. Si se dirige al original, se resuelve su Precisión habitual; si alcanza al doble, el impacto se pierde en la ilusión. Las técnicas de área que abarcan al original siguen su resolución ordinaria.",
       "kind": "technique",
@@ -1126,7 +1126,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7211
+        "line": 8169
       },
       "description": "Baja la Precisión del objetivo un 25% durante sus próximos 3 turnos; exige línea de visión. Una aplicación activa por objetivo.",
       "kind": "technique",
@@ -1160,7 +1160,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7219
+        "line": 8177
       },
       "description": "Proyecta una onda de aire abrasador que alcanza a todos los enemigos situados dentro de su alcance. Cada objetivo alcanzado recibe daño de Fuego y tiene un 10% de probabilidad de quedar Quemado.",
       "kind": "technique",
@@ -1194,7 +1194,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7227
+        "line": 8185
       },
       "description": "Los enemigos alcanzados pierden 25% de Precisión durante sus próximos 3 turnos por una ilusión sensorial. Una aplicación activa por objetivo.",
       "kind": "technique",
@@ -1228,7 +1228,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7235
+        "line": 8193
       },
       "description": "Una corriente de alta presión baja mucho la Velocidad del objetivo y dificulta su vuelo. Conserva su posición y puede seguir actuando.",
       "kind": "technique",
@@ -1262,7 +1262,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7243
+        "line": 8201
       },
       "description": "Descarga conducida por una corriente de aire; 25% de probabilidad de Paralizar.",
       "kind": "technique",
@@ -1296,7 +1296,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7251
+        "line": 8209
       },
       "description": "Hasta terminar la ronda, divide entre dos el daño del primer impacto físico recibido.",
       "kind": "technique",
@@ -1332,7 +1332,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7259
+        "line": 8217
       },
       "description": "Envuelve al objetivo con fibras vegetales flotantes; baja mucho su Velocidad. El objetivo conserva su acción y sus demás movimientos viables.",
       "kind": "technique",
@@ -1366,7 +1366,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7267
+        "line": 8225
       },
       "description": "Recupera 50% de la Vitalidad máxima de un usuario o aliado consciente y con Vitalidad positiva.",
       "kind": "technique",
@@ -1402,7 +1402,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7275
+        "line": 8233
       },
       "description": "Surge un cepo de lodo mineral desde suelo existente bajo el objetivo; 25% de probabilidad de Agrietar.",
       "kind": "technique",
@@ -1436,7 +1436,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7283
+        "line": 8241
       },
       "description": "Desestabiliza el suelo mineral bajo un objetivo que esté en contacto con él; 25% de probabilidad de Agrietar.",
       "kind": "technique",
@@ -1470,7 +1470,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7291
+        "line": 8249
       },
       "description": "Proyecta tres fragmentos de hielo contra el adversario. Cada impacto realiza su propia comprobación de Precisión. No establece Campo Helado.",
       "kind": "technique",
@@ -1504,7 +1504,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7299
+        "line": 8257
       },
       "description": "Genera un chorro de agua a presión y lo proyecta. Calcula el daño utilizando el 75% de la Defensa mágica efectiva del objetivo.",
       "kind": "technique",
@@ -1538,7 +1538,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7307
+        "line": 8265
       },
       "description": "Conjura y proyecta desde las muñecas una telaraña adherente que fija al objetivo a una superficie próxima. Baja mucho su Velocidad y aplica Enraizado conforme a las inmunidades ordinarias. El objetivo puede dedicar una acción a romper la red y retirar la bajada de Velocidad producida por esta técnica; Enraizado conserva sus reglas propias.",
       "kind": "technique",
@@ -1572,7 +1572,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7315
+        "line": 8273
       },
       "description": "Incrementa la corriente eléctrica de la musculatura y sube mucho el Ataque físico (+2 etapas). Se puede ejecutar en forma humana si está equipada y también forma parte del repertorio propio de la Forma de gorila de NV60.",
       "kind": "technique",
@@ -1608,7 +1608,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7323
+        "line": 8281
       },
       "description": "Proyecta una lanza de hielo contra el adversario. No establece Campo Helado.",
       "kind": "technique",
@@ -1642,7 +1642,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7331
+        "line": 8289
       },
       "description": "Se impulsa con llamaradas hacia un espacio libre visible mediante carrera, salto o corrección en el aire. Durante la ronda de activación, desde que se resuelve la técnica, el usuario realiza una Esquiva con 100% de probabilidad de éxito. La siguiente técnica Mágica de Fuego que ejecute el Invocador causa +50% de daño.",
       "kind": "technique",
@@ -1678,7 +1678,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7339
+        "line": 8297
       },
       "description": "Recupera 25% de la Vitalidad máxima mediante agua sanadora por contacto con un receptor viable.",
       "kind": "technique",
@@ -1714,7 +1714,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7347
+        "line": 8305
       },
       "description": "Crea apoyos sucesivos de aire bajo los pies y recorre en cualquier dirección hacia un espacio libre visible. Puede caminar, saltar, ascender o cambiar de rumbo. Durante la ronda de activación, desde que se resuelve la técnica, el usuario realiza una Esquiva con 100% de probabilidad de éxito.",
       "kind": "technique",
@@ -1750,7 +1750,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7355
+        "line": 8313
       },
       "description": "Acelera la percepción y el procesamiento de estímulos hasta producir una sensación de dilatación temporal. Sube la Velocidad del usuario y aumenta su Precisión un 25% durante sus próximos 3 turnos. Una aplicación de Precisión activa por usuario.",
       "kind": "technique",
@@ -1786,7 +1786,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7363
+        "line": 8321
       },
       "description": "Se traslada instantáneamente entre dos sombras visibles, con espacio libre en el destino. Conserva su posición de combate. Durante la ronda de activación, desde que se resuelve la técnica, el usuario realiza una Esquiva con 100% de probabilidad de éxito.",
       "kind": "technique",
@@ -1816,49 +1816,13 @@
       "class": "status"
     },
     {
-      "id": "vinculo_valdrakar_vigor_draconico",
-      "name": "Vigor dracónico",
-      "sourceSpecies": "valdrakar",
-      "level": 50,
-      "source": {
-        "id": "CANON-TECHNIQUES",
-        "line": 7371
-      },
-      "description": "Sube el Ataque físico y la Defensa del usuario mediante calor interno.",
-      "kind": "technique",
-      "category": "bond",
-      "targetText": "Objetivo único (usuario)",
-      "type": "fuego",
-      "requiresForm": false,
-      "power": {
-        "base": 0,
-        "perHit": 0,
-        "hits": {
-          "min": 1,
-          "max": 1
-        },
-        "effective": 0
-      },
-      "accuracy": 100,
-      "priority": 0,
-      "targeting": "single",
-      "bondCost": 0,
-      "rarity": null,
-      "species": null,
-      "mechanics": {},
-      "targetRules": {
-        "targetSide": "self"
-      },
-      "class": "status"
-    },
-    {
       "id": "vinculo_nerakous_rayo_dirigido",
       "name": "Rayo dirigido",
       "sourceSpecies": "nerakous",
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7379
+        "line": 8329
       },
       "description": "Descarga dirigida; 25% de probabilidad de Paralizar.",
       "kind": "technique",
@@ -1892,7 +1856,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7387
+        "line": 8337
       },
       "description": "Sube la Defensa mágica de los aliados capaces de percibir el rugido y del usuario, dentro de su alcance.",
       "kind": "technique",
@@ -1928,7 +1892,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7395
+        "line": 8345
       },
       "description": "Recupera 25% de la Vitalidad máxima del usuario consciente con Vitalidad positiva.",
       "kind": "technique",
@@ -1964,7 +1928,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7403
+        "line": 8353
       },
       "description": "Se impulsa hacia un punto libre visible mediante una descarga, por una trayectoria físicamente viable. Durante la ronda de activación, desde que se resuelve la técnica, el usuario realiza una Esquiva con 100% de probabilidad de éxito. La siguiente técnica Mágica de Rayo que ejecute el Invocador causa +50% de daño.",
       "kind": "technique",
@@ -2000,7 +1964,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7411
+        "line": 8361
       },
       "description": "Hace crecer rápidamente una enredadera espinosa desde semillas del usuario o vegetación viable cercana. Las espinas causan daño mágico de Planta y, al impactar, aplica Enraizado conforme a sus reglas e inmunidades ordinarias.",
       "kind": "technique",
@@ -2034,7 +1998,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7419
+        "line": 8369
       },
       "description": "Golpea con las garras de excavación de Palmatagma.",
       "kind": "technique",
@@ -2068,9 +2032,45 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7429
+        "line": 8379
       },
       "description": "Acumula energía en la musculatura mediante su afinidad con el Fuego y la libera de forma explosiva al moverse. Sube mucho la Velocidad del usuario (+2 etapas).",
+      "kind": "technique",
+      "category": "bond",
+      "targetText": "Objetivo único (usuario)",
+      "type": "fuego",
+      "requiresForm": false,
+      "power": {
+        "base": 0,
+        "perHit": 0,
+        "hits": {
+          "min": 1,
+          "max": 1
+        },
+        "effective": 0
+      },
+      "accuracy": 100,
+      "priority": 0,
+      "targeting": "single",
+      "bondCost": 0,
+      "rarity": null,
+      "species": null,
+      "mechanics": {},
+      "targetRules": {
+        "targetSide": "self"
+      },
+      "class": "status"
+    },
+    {
+      "id": "vinculo_valdrakar_sangre_de_la_forja",
+      "name": "Sangre de la forja",
+      "sourceSpecies": "valdrakar",
+      "level": 60,
+      "source": {
+        "id": "CANON-TECHNIQUES",
+        "line": 8389
+      },
+      "description": "Recupera el 50% de la Vitalidad máxima del usuario consciente con Vitalidad positiva y sube su Defensa mágica (+1 etapa). Se aplican los límites y modificadores ordinarios de curación y etapas. La fuerza y resistencia dracónicas y la tolerancia al calor constituyen las aplicaciones narrativas de la facultad descrita en CANON-CREATURES > Valdrakar > Capacidades del Vínculo.",
       "kind": "technique",
       "category": "bond",
       "targetText": "Objetivo único (usuario)",
@@ -2104,7 +2104,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7439
+        "line": 8397
       },
       "description": "Durante los próximos 3 turnos del usuario, recibe 25% menos daño de técnicas Físicas y puede levitar mediante nubes y corrientes que rodean su cuerpo material.",
       "kind": "technique",
@@ -2140,7 +2140,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7447
+        "line": 8405
       },
       "description": "Proyecta desde los cuernos una descarga de plasma abrasador que combina electricidad y calor. Tiene un 25% de probabilidad de aplicar Quemado.",
       "kind": "technique",
@@ -2174,7 +2174,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7457
+        "line": 8415
       },
       "description": "Absorbe Vitalidad de un enemigo viable mediante filamentos de micelio oscuro proyectados. Recupera el 50% de la Vitalidad realmente perdida por el objetivo, hasta la Vitalidad máxima.",
       "kind": "technique",
@@ -2208,7 +2208,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7467
+        "line": 8425
       },
       "description": "Dispersa polen fúngico de la Forma micelial. Por cada enemigo alcanzado, realiza una comprobación independiente con 50% de probabilidad de Enraizado y otra con 50% de Desvinculado. Se aplican las inmunidades y las reglas de ambos Problemas de estado, incluida la conservación de las Capacidades del Vínculo bajo Desvinculado.",
       "kind": "technique",
@@ -2242,7 +2242,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7477
+        "line": 8435
       },
       "description": "Recupera 12,5% de la Vitalidad máxima de un receptor viable y reduce un 25% el daño recibido de técnicas Mágicas hasta terminar la siguiente ronda. Una aplicación protectora activa por receptor.",
       "kind": "technique",
@@ -2278,7 +2278,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7485
+        "line": 8443
       },
       "description": "Sube la Defensa y la Defensa mágica del receptor; requiere vegetación viable próxima.",
       "kind": "technique",
@@ -2314,7 +2314,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7493
+        "line": 8451
       },
       "description": "Levanta una protección de roca que reduce un 50% el daño recibido de técnicas Físicas por el receptor hasta terminar la siguiente ronda. Una aplicación activa por receptor; requiere materia mineral próxima.",
       "kind": "technique",
@@ -2350,7 +2350,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7501
+        "line": 8459
       },
       "description": "Sube la Velocidad y permite sostenerse mediante corrientes sobre el terreno durante los próximos 3 turnos. Fuera de combate la suspensión se mantiene mientras se concentre y conserve disponibilidad.",
       "kind": "technique",
@@ -2386,7 +2386,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7509
+        "line": 8467
       },
       "description": "Hasta terminar la ronda, reduce 50% el daño de técnicas de Rayo recibido por todos los aliados y el usuario. Una aplicación activa por receptor.",
       "kind": "technique",
@@ -2422,7 +2422,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7517
+        "line": 8475
       },
       "description": "Divide entre dos el daño del siguiente impacto directo contra el receptor antes del fin de ronda siguiente; se consume con el impacto. Los efectos secundarios siguen sus reglas ordinarias.",
       "kind": "technique",
@@ -2458,7 +2458,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7525
+        "line": 8483
       },
       "description": "Los enemigos capaces de oírlo dentro de su alcance sufren una bajada de Ataque físico por el miedo que infunde.",
       "kind": "technique",
@@ -2492,7 +2492,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7533
+        "line": 8491
       },
       "description": "Establece el Clima Llovizna en todo el espacio de combate. Mientras permanezca activo, las técnicas de Agua causan un 50% más de daño, las de Fuego un 50% menos y las de Rayo nunca fallan. Permanece activo hasta que lo sustituya otro gran Campo, Clima o Anomalía, termine el combate, el usuario lo disipe o su fuente pierda disponibilidad. Su alcance y efectos ambientales se rigen por la mecánica canónica de Climas; la resolución concreta corresponde al simulador.",
       "kind": "technique",
@@ -2528,7 +2528,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7541
+        "line": 8499
       },
       "description": "Extiende y tensa filamentos de oscuridad casi invisibles y los dirige alrededor del objetivo para producir cortes profundos. La fuerza y precisión mágicas del usuario gobiernan el daño; la tensión de los hilos permite también las aplicaciones de sujeción y manipulación descritas en la capacidad.",
       "kind": "technique",
@@ -2562,7 +2562,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7549
+        "line": 8507
       },
       "description": "Despliega una de sus pinzas retráctiles para golpear; la cavitación del agua amplifica el impacto.",
       "kind": "technique",
@@ -2596,7 +2596,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7559
+        "line": 8517
       },
       "description": "Golpea al adversario con un puño recubierto de electricidad.",
       "kind": "technique",
@@ -2630,7 +2630,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7569
+        "line": 8527
       },
       "description": "Golpea con las garras envueltas en llamas.",
       "kind": "technique",
@@ -2664,7 +2664,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7579
+        "line": 8537
       },
       "description": "Crea una cúpula de hielo alrededor del usuario que reduce un 100% todo el daño recibido desde la resolución de la técnica hasta el fin de la ronda. Es la única acción personal de esa ronda. No establece Campo Helado.",
       "kind": "technique",
@@ -2700,7 +2700,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7589
+        "line": 8547
       },
       "description": "Inflige daño de Hielo y encierra al rival en una prisión de hielo. Al impactar, impide la Retirada voluntaria del objetivo durante sus próximos dos turnos. No establece Campo Helado.",
       "kind": "technique",
@@ -2734,7 +2734,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7599
+        "line": 8557
       },
       "description": "Lanza diez plumas endurecidas y las dirige mágicamente contra sus adversarios. Cada una tiene PB 10 y su propia comprobación independiente de Precisión del 95%; los impactos se calculan individualmente.",
       "kind": "technique",
@@ -2768,7 +2768,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7609
+        "line": 8567
       },
       "description": "Proyecta una descarga eléctrica dirigida contra el adversario.",
       "kind": "technique",
@@ -2802,7 +2802,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7619
+        "line": 8577
       },
       "description": "Proyecta una descarga eléctrica dirigida desde los cuernos. Tiene un 25% de probabilidad de aplicar Paralizado.",
       "kind": "technique",
@@ -2836,7 +2836,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7629
+        "line": 8587
       },
       "description": "Golpea con el aguijón de escorpión y recupera Vitalidad equivalente al 50% del daño infligido al adversario.",
       "kind": "technique",
@@ -2870,7 +2870,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7641
+        "line": 8599
       },
       "description": "Genera una potente propulsión ígnea y se desplaza hacia un punto libre visible. En Encarnación del fuego dispone de vuelo sostenido. Sube la Velocidad y el Ataque mágico del usuario.",
       "kind": "technique",
@@ -2906,7 +2906,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7651
+        "line": 8609
       },
       "description": "Proyecta una lanza de fuego; 25% de probabilidad de Quemar.",
       "kind": "technique",
@@ -2940,7 +2940,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7661
+        "line": 8619
       },
       "description": "Proyecta una llamarada circular dirigida a un enemigo y concentra parte de su fuego en un manto protector alrededor del cuerpo. Al impactar, sube la Defensa mágica del usuario.",
       "kind": "technique",
@@ -2974,7 +2974,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7671
+        "line": 8629
       },
       "description": "Corriente compacta; 25% de probabilidad de Saturar.",
       "kind": "technique",
@@ -3008,7 +3008,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7681
+        "line": 8639
       },
       "description": "Se desplaza sobre una corriente propia a un punto libre visible. Puede atravesar aberturas compatibles con la cohesión de su cuerpo de agua. Durante la ronda de activación, desde que se resuelve la técnica, el usuario realiza una Esquiva con 100% de probabilidad de éxito. La siguiente técnica Mágica de Agua que ejecute el Invocador causa +50% de daño.",
       "kind": "technique",
@@ -3044,7 +3044,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7691
+        "line": 8649
       },
       "description": "Sube la Defensa y la Defensa mágica del usuario mediante una corriente protectora.",
       "kind": "technique",
@@ -3080,7 +3080,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7701
+        "line": 8659
       },
       "description": "Se desliza sobre una plataforma mineral hacia el enemigo, sobre suelo mineral continuo. Con alta prioridad (+2) inicia el desplazamiento y adquiere un 25% de probabilidad de Esquiva frente a las técnicas enemigas durante el recorrido. Al finalizar la ronda, si puede completar la acción, golpea al objetivo con la plataforma y su propia inercia. El impacto se resuelve con el Poder Base y la Precisión indicados, con independencia del éxito de las Esquivas anteriores. El simulador resuelve la trayectoria, las interrupciones y el impacto final.",
       "kind": "technique",
@@ -3114,7 +3114,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7711
+        "line": 8669
       },
       "description": "Sube mucho la Defensa del usuario.",
       "kind": "technique",
@@ -3150,7 +3150,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7721
+        "line": 8679
       },
       "description": "Eleva y proyecta placas minerales por control mágico. 50% de probabilidad de Agrietar; requiere materia mineral accesible.",
       "kind": "technique",
@@ -3184,7 +3184,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7731
+        "line": 8689
       },
       "description": "Corte de viento dirigido; 25% de probabilidad de Desorientar.",
       "kind": "technique",
@@ -3218,7 +3218,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7741
+        "line": 8699
       },
       "description": "Cambia de dirección y se desplaza hacia un punto libre visible mediante una corriente. Puede volar mediante las corrientes de su Encarnación del aire. Durante la ronda de activación, desde que se resuelve la técnica, el usuario realiza una Esquiva con 100% de probabilidad de éxito.",
       "kind": "technique",
@@ -3254,7 +3254,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7751
+        "line": 8709
       },
       "description": "Sube mucho la Velocidad del usuario.",
       "kind": "technique",
@@ -3290,7 +3290,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7761
+        "line": 8719
       },
       "description": "Sube mucho la Velocidad del usuario mediante percepción y respuesta aceleradas.",
       "kind": "technique",
@@ -3326,7 +3326,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7771
+        "line": 8729
       },
       "description": "Acelera la percepción hasta experimentar una dilatación aparente del tiempo. Percibe los gestos iniciales, la trayectoria y el desarrollo de la siguiente técnica enemiga dirigida contra él y reacciona con una Esquiva con 100% de probabilidad de éxito. La protección se consume al resolver esa técnica y permanece disponible hasta finalizar la ronda de activación. El tiempo exterior conserva su curso habitual.",
       "kind": "technique",
@@ -3362,7 +3362,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7781
+        "line": 8739
       },
       "description": "Descarga dirigida mediante trayectoria conductora o aire ionizado; requiere continuidad eléctrica hasta el objetivo.",
       "kind": "technique",
@@ -3396,7 +3396,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7791
+        "line": 8749
       },
       "description": "Hace crecer rápidamente numerosas raíces que lo arrastran o proyectan hacia un punto libre visible. Requiere suelo penetrable o vegetación viable y trayectoria físicamente accesible. Puede deslizar su materia vegetal entre raíces conectadas. Durante la ronda de activación, desde que se resuelve la técnica, el usuario realiza una Esquiva con 100% de probabilidad de éxito.",
       "kind": "technique",
@@ -3432,7 +3432,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7801
+        "line": 8759
       },
       "description": "Sube la Defensa y la Defensa mágica del usuario al reforzar sus fibras.",
       "kind": "technique",
@@ -3468,7 +3468,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7811
+        "line": 8769
       },
       "description": "Espinas nacidas de vegetación existente o semillas del usuario; alcanza a todos los enemigos. Requiere material vegetal viable.",
       "kind": "technique",
@@ -3502,7 +3502,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7821
+        "line": 8779
       },
       "description": "Se traslada instantáneamente a un punto libre visible mediante un destello de Luz. Conserva su posición de combate. Durante la ronda de activación, desde que se resuelve la técnica, el usuario realiza una Esquiva con 100% de probabilidad de éxito.",
       "kind": "technique",
@@ -3538,7 +3538,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7831
+        "line": 8789
       },
       "description": "Columna de luz concentrada; 25% de probabilidad de aplicar Espíritu Cercenado.",
       "kind": "technique",
@@ -3572,7 +3572,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7841
+        "line": 8799
       },
       "description": "Sube el Ataque mágico y la Defensa mágica del usuario.",
       "kind": "technique",
@@ -3608,7 +3608,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7851
+        "line": 8809
       },
       "description": "Concentra una pequeña bala de oscuridad en la punta de un dedo y la proyecta a gran velocidad. Al impactar ejerce una intensa presión gravitatoria localizada sobre el objetivo y causa daño mágico de Oscuridad. El proyectil se disipa al impactar; no crea un campo ni un foco persistente.",
       "kind": "technique",
@@ -3642,7 +3642,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7861
+        "line": 8819
       },
       "description": "Concentra oscuridad densa alrededor de su cuerpo. Sube la Defensa y la Defensa mágica del usuario.",
       "kind": "technique",
@@ -3678,7 +3678,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7871
+        "line": 8829
       },
       "description": "Altera momentáneamente la atracción gravitatoria sobre su cuerpo mediante oscuridad cohesionada y se impulsa bruscamente hacia un punto libre visible por una trayectoria físicamente viable. Desde su resolución hasta el fin de la ronda de activación concede Esquiva con 100% de probabilidad de éxito. No es teletransporte ni concede una bonificación ofensiva.",
       "kind": "technique",
@@ -3714,7 +3714,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7881
+        "line": 8839
       },
       "description": "Aliento de fuego concentrado; 50% de probabilidad de Quemar.",
       "kind": "technique",
@@ -3748,7 +3748,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7891
+        "line": 8849
       },
       "description": "Golpe dracónico de contacto; para ese cálculo trata la Defensa del objetivo como una etapa positiva inferior cuando tenga mejoras de Defensa, hasta un mínimo de cero etapas positivas.",
       "kind": "technique",
@@ -3782,7 +3782,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7901
+        "line": 8859
       },
       "description": "Sube la Defensa y la Defensa mágica. Refuerza las escamas de la Ascensión dracónica. Las etapas se acumulan dentro del límite ordinario.",
       "kind": "technique",
@@ -3818,7 +3818,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7911
+        "line": 8869
       },
       "description": "Ola que alcanza a todos los enemigos; exige agua existente suficiente para una ola. Causa daño directo.",
       "kind": "technique",
@@ -3852,7 +3852,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7921
+        "line": 8879
       },
       "description": "Proyectil de agua comprimida; 50% de probabilidad de Saturar.",
       "kind": "technique",
@@ -3886,7 +3886,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7931
+        "line": 8889
       },
       "description": "Recupera 25% de la Vitalidad máxima de un aliado o del usuario y concede 25% menos daño de técnicas Mágicas hasta terminar la siguiente ronda. Una aplicación protectora activa por receptor.",
       "kind": "technique",
@@ -3922,7 +3922,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7941
+        "line": 8899
       },
       "description": "Hasta terminar la siguiente ronda, recibe 50% menos daño de técnicas Mágicas. Una aplicación activa por usuario.",
       "kind": "technique",
@@ -3958,7 +3958,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7951
+        "line": 8909
       },
       "description": "Ramas y raíces golpean al objetivo; aplica Enraizado si causa daño. Requiere vegetación viable próxima.",
       "kind": "technique",
@@ -3992,7 +3992,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7961
+        "line": 8919
       },
       "description": "Todos los aliados y el usuario recuperan 25% de su Vitalidad máxima; requiere vegetación viva próxima.",
       "kind": "technique",
@@ -4028,7 +4028,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7971
+        "line": 8929
       },
       "description": "Impacto de roca de contacto; 50% de probabilidad de Agrietar.",
       "kind": "technique",
@@ -4062,7 +4062,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7981
+        "line": 8939
       },
       "description": "Todos los aliados y el usuario reciben 25% menos daño de técnicas Físicas hasta terminar la siguiente ronda. Una aplicación activa por receptor; requiere suelo mineral.",
       "kind": "technique",
@@ -4098,7 +4098,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 7991
+        "line": 8949
       },
       "description": "Desplaza terreno mineral y golpea a todos los enemigos en contacto con él.",
       "kind": "technique",
@@ -4132,7 +4132,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8001
+        "line": 8959
       },
       "description": "Ráfagas de aire dirigidas a todos los enemigos; 25% de probabilidad de Desorientar por objetivo.",
       "kind": "technique",
@@ -4166,7 +4166,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8011
+        "line": 8969
       },
       "description": "Sube mucho la Velocidad del usuario; acompaña la acción con un salto o suspensión de la Ascensión de las nueve colas.",
       "kind": "technique",
@@ -4202,7 +4202,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8021
+        "line": 8979
       },
       "description": "Cuchilla de aire; atraviesa barreras laterales que sólo reduzcan daño. La Esquiva y las demás protecciones siguen sus reglas.",
       "kind": "technique",
@@ -4236,7 +4236,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8031
+        "line": 8989
       },
       "description": "Descarga; 50% de probabilidad de Paralizar.",
       "kind": "technique",
@@ -4270,7 +4270,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8041
+        "line": 8999
       },
       "description": "Descargas ramificadas a todos los enemigos; 25% de probabilidad de Paralizar por objetivo.",
       "kind": "technique",
@@ -4304,7 +4304,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8051
+        "line": 9009
       },
       "description": "Sube mucho la Velocidad del usuario. Permite montar la nube durante la maniobra en la Ascensión de la tormenta.",
       "kind": "technique",
@@ -4340,7 +4340,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8061
+        "line": 9019
       },
       "description": "Onda luminosa; 25% de probabilidad de aplicar Espíritu Cercenado por objetivo.",
       "kind": "technique",
@@ -4374,7 +4374,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8071
+        "line": 9029
       },
       "description": "Hasta terminar la siguiente ronda, todos los aliados y el usuario reciben 25% menos daño de técnicas Físicas y Mágicas. Una aplicación activa por receptor.",
       "kind": "technique",
@@ -4410,7 +4410,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8081
+        "line": 9039
       },
       "description": "Golpe de luz a corta distancia; 25% de probabilidad de aplicar Espíritu Cercenado.",
       "kind": "technique",
@@ -4444,7 +4444,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8091
+        "line": 9049
       },
       "description": "Ataque de sombra de corta distancia. Un usuario que se encuentre en el Mundo de las Sombras emerge por un umbral válido adyacente al objetivo como parte de la acción; exige haber recorrido previamente la distancia correspondiente. En el mundo material, ejecuta el ataque de garra desde su posición.",
       "kind": "technique",
@@ -4478,7 +4478,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8101
+        "line": 9059
       },
       "description": "Golpe de oscuridad cohesionada; 50% de probabilidad de aplicar Desvinculado. En Ascensión de las sombras, la pinza entre planos impide la siguiente Retirada voluntaria del objetivo durante sus próximos 2 turnos si causa daño. Los efectos de Desvinculado conservan las Capacidades del Vínculo; los demás tipos de Salida siguen sus reglas ordinarias. Una aplicación activa por objetivo.",
       "kind": "technique",
@@ -4512,7 +4512,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8111
+        "line": 9069
       },
       "description": "Todos los enemigos alcanzados pierden 25% de Precisión durante sus próximos 3 turnos. Una aplicación activa por objetivo. Es un efecto de percepción local y conserva el espacio ambiental disponible.",
       "kind": "technique",
@@ -4546,7 +4546,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8121
+        "line": 9079
       },
       "description": "Las tres cabezas de la Ascensión de la hidra muerden al objetivo: tres impactos de contacto, cada uno con su propia comprobación de Precisión, resueltos como una sola acción.",
       "kind": "technique",
@@ -4580,7 +4580,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8131
+        "line": 9089
       },
       "description": "Recupera 50% de la Vitalidad máxima del usuario consciente y con Vitalidad positiva. La reparación de lesiones complejas se rige por su facultad narrativa.",
       "kind": "technique",
@@ -4616,7 +4616,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8141
+        "line": 9099
       },
       "description": "Sube la Defensa y la Defensa mágica del usuario.",
       "kind": "technique",
@@ -4652,7 +4652,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8151
+        "line": 9109
       },
       "description": "Descarga móvil. En Ascensión del relámpago recorre esa trayectoria y acaba en un punto libre próximo al objetivo; requiere continuidad eléctrica.",
       "kind": "technique",
@@ -4686,7 +4686,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8161
+        "line": 9119
       },
       "description": "Proyecta filamentos eléctricos contra todos los enemigos; 25% de probabilidad de Paralizar por objetivo.",
       "kind": "technique",
@@ -4720,7 +4720,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8171
+        "line": 9129
       },
       "description": "Sube mucho la Velocidad del usuario. Las alas de la Ascensión del relámpago permiten acompañar la maniobra con vuelo.",
       "kind": "technique",
@@ -4756,7 +4756,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8185
+        "line": 9143
       },
       "description": "Su sustancia corporal se convierte en fuego cohesionado y conserva su apariencia habitual. Recibe el 10% del daño de técnicas Físicas. Las técnicas Mágicas se resuelven normalmente. En forma humana no adquiere tipo elemental (T=1 al recibir daño) ni otorga las estadísticas de una Encarnación. La Encarnación correspondiente incorpora esta pasiva de forma fija.",
       "kind": "passive"
@@ -4768,7 +4768,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8191
+        "line": 9149
       },
       "description": "Convierte la sustancia corporal en agua cohesionada y conserva su apariencia habitual. Recibe el 10% del daño de técnicas Físicas. Las técnicas Mágicas se resuelven normalmente. En forma humana no adquiere tipo elemental (T=1 al recibir daño) ni otorga las estadísticas de una Encarnación. La Encarnación correspondiente incorpora esta pasiva de forma fija.",
       "kind": "passive"
@@ -4780,7 +4780,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8197
+        "line": 9155
       },
       "description": "Su cuerpo se compone de roca y tierra cohesionadas y conserva su apariencia habitual. Recibe el 10% del daño de técnicas Físicas. Las técnicas Mágicas se resuelven normalmente. En forma humana no adquiere tipo elemental (T=1 al recibir daño) ni otorga las estadísticas de una Encarnación. La Encarnación correspondiente incorpora esta pasiva de forma fija.",
       "kind": "passive"
@@ -4792,7 +4792,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8203
+        "line": 9161
       },
       "description": "Convierte su sustancia corporal en aire cohesionado y conserva su apariencia habitual. Recibe el 10% del daño de técnicas Físicas. Las técnicas Mágicas se resuelven normalmente. En forma humana no adquiere tipo elemental (T=1 al recibir daño) ni otorga las estadísticas de una Encarnación. La Encarnación correspondiente incorpora esta pasiva de forma fija.",
       "kind": "passive"
@@ -4804,7 +4804,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8209
+        "line": 9167
       },
       "description": "Su sustancia se convierte en electricidad cohesionada y conserva su apariencia habitual. Recibe el 10% del daño de técnicas Físicas. Las técnicas Mágicas se resuelven normalmente. En forma humana no adquiere tipo elemental (T=1 al recibir daño) ni otorga las estadísticas de una Encarnación. La Encarnación correspondiente incorpora esta pasiva de forma fija.",
       "kind": "passive"
@@ -4816,7 +4816,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8215
+        "line": 9173
       },
       "description": "Su sustancia se vuelve madera, fibras y raíces cohesionadas y conserva su apariencia habitual. Recibe el 10% del daño de técnicas Físicas. Las técnicas Mágicas se resuelven normalmente. En forma humana no adquiere tipo elemental (T=1 al recibir daño) ni otorga las estadísticas de una Encarnación. La Encarnación correspondiente incorpora esta pasiva de forma fija.",
       "kind": "passive"
@@ -4828,7 +4828,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8221
+        "line": 9179
       },
       "description": "Su sustancia se convierte en luz cohesionada y conserva su apariencia habitual. Recibe el 10% del daño de técnicas Físicas. Las técnicas Mágicas se resuelven normalmente. En forma humana no adquiere tipo elemental (T=1 al recibir daño) ni otorga las estadísticas de una Encarnación. La Encarnación correspondiente incorpora esta pasiva de forma fija.",
       "kind": "passive"
@@ -4840,7 +4840,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8227
+        "line": 9185
       },
       "description": "Su sustancia se convierte en oscuridad cohesionada y conserva su apariencia habitual. Recibe el 10% del daño de técnicas Físicas. Las técnicas Mágicas se resuelven normalmente. En forma humana no adquiere tipo elemental (T=1 al recibir daño) ni otorga las estadísticas de una Encarnación. La Encarnación correspondiente incorpora esta pasiva de forma fija.",
       "kind": "passive"
@@ -4852,7 +4852,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8237
+        "line": 9195
       },
       "description": "Las manos del Invocador adquieren grandes garras curvas, gruesas y resistentes semejantes a las de Palmatagma, adaptadas a la excavación.",
       "kind": "form",
@@ -4876,7 +4876,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8251
+        "line": 9209
       },
       "description": "De la espalda del Invocador brota una gran flor, acompañada de brotes vegetales y enredaderas. La flor produce el perfume hipnótico de Nerponterre.",
       "kind": "form",
@@ -4900,7 +4900,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8265
+        "line": 9223
       },
       "description": "En los brazos del Invocador crecen grandes hojas resistentes y sobre su cabeza nace una delicada flor semejante a un narciso.",
       "kind": "form",
@@ -4924,7 +4924,7 @@
       "level": 50,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8279
+        "line": 9237
       },
       "description": "Los dedos del Invocador adquieren garras semejantes a las de Raflegor que transmiten una toxina paralizante al golpear. No produce cambio de tipo elemental.",
       "kind": "form",
@@ -4948,7 +4948,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8293
+        "line": 9251
       },
       "description": "La cabeza del Invocador adquiere el rostro alargado de un rinoceronte, con un cuerno principal y otro secundario. Aparecen grandes hombreras acorazadas; el resto del cuerpo conserva su anatomía humana. Para atacar puede echar los hombros hacia atrás e inclinar la cabeza hacia delante, orientando los cuernos que canalizan electricidad y calor. Su combate es mágico, no depende de embestidas físicas.",
       "kind": "form",
@@ -4976,7 +4976,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8307
+        "line": 9265
       },
       "description": "Filamentos negros recorren el cuerpo del Invocador y sus ojos se vuelven completamente negros. Conserva su anatomía humana y adquiere la capacidad de ejecutar Drenaje micelial y Polen parasitario mediante los filamentos fúngicos.",
       "kind": "form",
@@ -5004,7 +5004,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8321
+        "line": 9279
       },
       "description": "Sobre la espalda del Invocador nace un caparazón de hielo mágico, semejante al de una tortuga, compuesto por vetas cristalinas y rematado en puntas. Se lleva como una mochila protectora, sin peso para su usuario. La forma adquiere tipo Hielo/Luz.",
       "kind": "form",
@@ -5031,7 +5031,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8335
+        "line": 9293
       },
       "description": "Del dorso del Invocador nacen dos apéndices golpeadores articulados y retráctiles, semejantes a los de un camarón mantis. Se despliegan para golpear y vuelven a recogerse. Sus ojos adquieren las capacidades visuales de los ojos de mantis. No modifica el tipo elemental del Invocador.",
       "kind": "form",
@@ -5055,7 +5055,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8349
+        "line": 9307
       },
       "description": "Los brazos adquieren la anatomía poderosa de un gorila, el rostro presenta rasgos simiescos y aparece pelaje amarillo por la espalda y el cuerpo. El tipo de la forma es Rayo.",
       "kind": "form",
@@ -5082,7 +5082,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8363
+        "line": 9321
       },
       "description": "La cabeza del Invocador se alarga y adquiere rasgos de cefalópodo, con tentáculos alrededor de la boca y un aliento helador. El resto del cuerpo conserva su anatomía humana. La forma tiene el aspecto de un hechicero esotérico y expresa el dominio del hielo, la preservación y la inmovilidad. Adquiere tipo Hielo/Oscuridad.",
       "kind": "form",
@@ -5109,7 +5109,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8377
+        "line": 9335
       },
       "description": "El Invocador adquiere cabeza de cuervo, plumaje negro que desciende por la espalda y dos grandes alas negras que le permiten volar. El resto del cuerpo conserva anatomía humana. Sus plumas endurecidas se desprenden y pueden dirigirse mágicamente como proyectiles. Genera vendavales con las alas.",
       "kind": "form",
@@ -5136,7 +5136,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8391
+        "line": 9349
       },
       "description": "Mantiene la parte superior del cuerpo humano y, desde la cintura hacia abajo, adquiere el cuerpo segmentado de un ciempiés semejante a Omukade. Sus numerosas patas le proporcionan gran movilidad. La forma le permite proyectar rayos.",
       "kind": "form",
@@ -5163,7 +5163,7 @@
       "level": 60,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8405
+        "line": 9363
       },
       "description": "Conserva rostro y torso humanos, adquiere garras en las manos, piernas de pantera y una cola de escorpión terminada en aguijón. Su propio cabello se convierte en filamentos de fuego, formando una melena ardiente. Esta anatomía le proporciona gran movilidad, carrera y saltos extraordinarios.",
       "kind": "form",
@@ -5191,7 +5191,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8419
+        "line": 9377
       },
       "description": "Genera y proyecta llamas; puede volar indefinidamente mediante propulsión ígnea. El escape de llamas produce calor real; agua, disponibilidad de aire y dispersión mágica condicionan su cohesión.",
       "kind": "form",
@@ -5220,7 +5220,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8433
+        "line": 9391
       },
       "description": "Atraviesa huecos compatibles con su cohesión, se impulsa mediante corrientes y genera agua. Congelación, evaporación y dispersión condicionan su integridad.",
       "kind": "form",
@@ -5249,7 +5249,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8447
+        "line": 9405
       },
       "description": "Domina el movimiento de placas minerales, crea plataformas móviles y proyecta roca mediante su magia. Mantiene el surf terrestre y puede modificar la plataforma durante el desplazamiento.",
       "kind": "form",
@@ -5278,7 +5278,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8461
+        "line": 9419
       },
       "description": "Se sostiene y desplaza mediante corrientes propias, modifica trayectorias externas y dirige ráfagas.",
       "kind": "form",
@@ -5307,7 +5307,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8475
+        "line": 9433
       },
       "description": "Recorre trayectorias conductoras o aire ionizado y proyecta descargas dirigidas. La puesta a tierra y el aislamiento condicionan las rutas.",
       "kind": "form",
@@ -5336,7 +5336,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8489
+        "line": 9447
       },
       "description": "Reorganiza sus fibras, se ancla mediante raíces y proyecta espinas o estructuras de vegetación viable. El agua, los nutrientes y la exposición al calor condicionan su integridad.",
       "kind": "form",
@@ -5365,7 +5365,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8503
+        "line": 9461
       },
       "description": "Se desplaza a través de medios transparentes y aberturas con salida, se traslada instantáneamente a puntos visibles mediante Teletransporte, proyecta luz concentrada y mantiene su percepción clarificadora. La materia opaca delimita su trayectoria.",
       "kind": "form",
@@ -5394,7 +5394,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8517
+        "line": 9475
       },
       "description": "Se dispersa y recompone en penumbra, atraviesa aberturas oscuras compatibles con su cohesión, concentra sombras para reforzar sus defensas y comprime la oscuridad en proyectiles de presión gravitatoria y altera momentáneamente la atracción sobre su cuerpo para impulsarse. La iluminación intensa revela su contorno. El Paso Umbrío sigue disponible como técnica menor independiente del repertorio humano; no se añade a las tres técnicas de esta forma.",
       "kind": "form",
@@ -5423,9 +5423,9 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8531
+        "line": 9489
       },
-      "description": "Adopta la forma de un dracónido: cara y torso humanos, garras, piernas reptilianas de dragón, cola poderosa, dos alas membranosas y escamas negras extraordinariamente resistentes con acentos dorados. Vuela, genera y domina llamas y escupe fuego. Sus escamas resisten armas ordinarias; la resistencia frente a técnicas depende del perfil y Escamas de dragón.",
+      "description": "Adopta la forma de un hombre dragón de postura bípeda, con cabeza y rostro reptilianos, torso humanoide, manos dracónicas con garras y pulgares oponibles, piernas de dragón, cola poderosa, dos alas membranosas y escamas negras extraordinariamente resistentes con acentos dorados. Vuela, genera y domina llamas y escupe fuego. Sus escamas resisten armas ordinarias; la resistencia frente a técnicas depende del perfil y Escamas de dragón.",
       "kind": "form",
       "bonuses": {
         "atk": 700,
@@ -5452,7 +5452,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8545
+        "line": 9503
       },
       "description": "Conserva torso y brazos humanos; las piernas se funden en una larga cola serpentiforme marina. Posee branquias, escamas y aletas; nada con extraordinaria agilidad y soporta la presión de las profundidades. Genera agua y domina corrientes y masas acuáticas externas.",
       "kind": "form",
@@ -5481,7 +5481,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8559
+        "line": 9517
       },
       "description": "Adopta forma de centauro, torso humano sobre cuatro patas, melena de hojas y cornamenta arbórea. La corteza que recubre su cuerpo ofrece protección extraordinaria frente a magia. Dirige raíces, ramas y vegetación viva cercana, acelerando su crecimiento con recursos naturales.",
       "kind": "form",
@@ -5510,7 +5510,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8573
+        "line": 9531
       },
       "description": "Su cuerpo humano queda recubierto de placas negras de roca semejante a obsidiana y adquiere aspecto de gólem. Domina tierra y roca existentes; puede levantar muros y desplazar grandes masas de roca con apoyo y concentración. Las placas pueden fracturarse ante técnicas de potencia comparable.",
       "kind": "form",
@@ -5539,7 +5539,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8587
+        "line": 9545
       },
       "description": "Conserva cuerpo y rostro humanos, con nueve colas blancas que salen de la espalda baja, patas blancas de zorro, melena blanca, orejas vulpinas y bigotes de zorro. Realiza saltos enormes, se suspende y vuela mediante corrientes indefinidamente; controla aire externo.",
       "kind": "form",
@@ -5568,7 +5568,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8601
+        "line": 9559
       },
       "description": "Adopta cuerpo de hombre con cabeza de dragón oriental, largos bigotes y melena que despide rayos; se sienta sobre una nube estable que dirige voluntariamente y puede llevar acompañantes. Domina Rayo y atrae descargas de tormentas existentes.",
       "kind": "form",
@@ -5597,7 +5597,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8615
+        "line": 9573
       },
       "description": "Adopta forma de hombre león: cuerpo humanoide, cabeza leonina con melena luminosa, cola, garras y rugido sobrenatural. Domina luz y levanta grandes barreras; su resistencia se reparte sobre la superficie.",
       "kind": "form",
@@ -5626,9 +5626,9 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8629
+        "line": 9587
       },
-      "description": "Adopta forma de licántropo humanoide, cabeza y garras de lobo y pelaje hecho de oscuridad. Domina sombras y puede ejercer fuerza sobre los dos planos correspondientes, como una pinza entre la realidad física y su reflejo. Esta doble presencia permite sujetar una presa durante el inicio de su Retirada hacia el Intermedio mediante Fauces de la noche. Puede extender un umbral sobre la sombra de un conjunto material continuo, incluidos edificios completos, su mobiliario y sus ocupantes, y trasladarlo íntegramente a la posición correspondiente del Mundo de las Sombras. Requiere abarcar su perímetro con una sombra continua y concentrarse durante un intervalo proporcional al tamaño; el autor determina la duración del traslado. El traslado conserva la estructura y a sus ocupantes. Puede devolverla al punto material correspondiente cuando éste esté libre; el acceso físico al perímetro reflejado permite iniciar el retorno. Mantener el traslado requiere la disponibilidad de Umbrafen; ante su pérdida se aplica el retorno forzoso al lugar material correspondiente, priorizando la integridad de la estructura y sus ocupantes.",
+      "description": "Adopta forma de licántropo humanoide, cabeza y garras de lobo y pelaje hecho de oscuridad. Domina sombras y puede ejercer fuerza sobre los dos planos correspondientes, como una pinza entre la realidad física y su reflejo. Esta doble presencia permite sujetar una presa durante el inicio de su Retirada hacia el Intermedio mediante Fauces de la noche. El traslado de estructuras pertenece al Poder de Dominio de NV90 (CANON-MECHANICS > 38.13, D9). Puede devolverla al punto material correspondiente cuando éste esté libre; el acceso físico al perímetro reflejado permite iniciar el retorno. Mantener el traslado requiere la disponibilidad de Umbrafen; ante su pérdida se aplica el retorno forzoso al lugar material correspondiente, priorizando la integridad de la estructura y sus ocupantes.",
       "kind": "form",
       "bonuses": {
         "atk": 700,
@@ -5655,7 +5655,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8643
+        "line": 9601
       },
       "description": "Adopta torso humano, tres cabezas de dragón sobre cuellos serpentiformes, dos piernas terminadas en garras reptilianas, escamas azuladas y poderosa cola. Las cabezas comparten una conciencia y una acción; su percepción conjunta amplía la vigilancia. Regenera cabezas perdidas conforme a su facultad de regeneración.",
       "kind": "form",
@@ -5683,7 +5683,7 @@
       "level": 70,
       "source": {
         "id": "CANON-TECHNIQUES",
-        "line": 8657
+        "line": 9615
       },
       "description": "Adopta forma de hada de cuerpo humano: las alas de ave se convierten en alas feéricas ligeras y translúcidas; los colores iridiscentes azul, violeta y oro pasan al cabello y a la piel, que brilla mágicamente. Vuela a gran velocidad y puede convertirse momentáneamente en relámpago durante su tránsito personal hacia un espacio visible y libre por una trayectoria conductora o aire ionizado. En combate utiliza Embestida relámpago.",
       "kind": "form",

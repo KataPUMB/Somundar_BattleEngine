@@ -1,5 +1,10 @@
 # Guía completa de criaturas de Somundar
 
+SOURCE_ID: CANON-CREATURES
+REVISION_ACTIVA: r26
+FECHA_ACTUALIZACION: 2026-12-25
+TIPO: copia sincronizada de consulta; autoridad operativa en 04_CRIATURAS.md (DEC-060)
+
 Esta guía sirve como referencia completa sobre las criaturas extraordinarias conocidas en Somundar: su aspecto, capacidades, evolución, tamaño, poder y la forma general en que funcionan. Debe utilizarse para mantener consistencia cuando una criatura aparezca en la historia, cuando se describa una evolución o cuando sea necesario comprobar qué puede hacer una especie concreta.
 
 Las criaturas de esta guía **no sustituyen a la fauna normal**. Somundar posee animales corrientes, ganado, aves, peces, insectos y ecosistemas completos que existen con independencia de estas especies. Las criaturas aquí descritas son un añadido extraordinario a esa fauna. Incluso las especies clasificadas como típicas no aparecen constantemente delante de los habitantes.
@@ -27,6 +32,8 @@ Esta regla resulta especialmente importante para las especies cuya morfología p
 Los objetos que forman parte de algunas Transfiguraciones y quedan integrados en la criatura **pueden pasar con ella al Intermedio**. Targor, Dracendra y Corvexan son ejemplos de criaturas capaces de transportar de ese modo realidad material: esos objetos forman parte de la criatura y, por ello, de la relación metafísica entre invocador y criatura.
 
 El criterio es su integración en la criatura y el Vínculo. La regla no concede un inventario general para cualquier objeto que una criatura sostenga, lleve encima o encuentre.
+
+Tesoro compartido de Valdrakar (NV50) constituye una facultad específica: el Invocador y el dragón disponen de un espacio privado de almacenamiento en el Intermedio integrado en su Vínculo. Ambos pueden depositar, custodiar, recuperar y materializar sus objetos. La capacidad aumenta con la Profundidad y admite objetos colosales en grados superiores. En NV90, Tesoro del Vínculo permite conferir indestructibilidad a los objetos del tesoro y despertar y canalizar sus propiedades sobrenaturales inherentes. Se aplican las condiciones de CANON-MECHANICS > 38; no se generaliza esta facultad a otras líneas.
 
 ## Tipos, problemas de estado e inmunidades
 
@@ -105,14 +112,18 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 
 ## Criterios de distribución de técnicas
 
+- DEC-053: las técnicas mágicas elementales menores de coste 0 se incorporan a NV1 en formas de afinidad natural, salvo Llama cuyo nivel previo se conserva; la cobertura de otros elementos requiere el mismo acceso por nivel o entrenamiento que su equivalente de coste 6,25. No implica acceso a otras técnicas del tipo ni aprendizaje o equipamiento individual.
+
 - Las técnicas exclusivas propias de la primera forma de una línea se aprenden entre los Niveles de Vínculo 9 y 14.
-- Las técnicas exclusivas propias de la segunda forma se aprenden entre los Niveles de Vínculo 25 y 30.
+- Las técnicas exclusivas propias de la segunda forma se aprenden entre los Niveles de Vínculo 25 y 30, salvo excepción expresa de la ficha (Horda de Somícor al transfigurarse a NV19).
 - Las técnicas exclusivas propias de una tercera forma que no requiere una transfiguración por apoteosis se aprenden entre los Niveles de Vínculo 40 y 50.
 - Cuando una tercera forma se alcanza mediante una transfiguración por apoteosis, su técnica exclusiva propia se desbloquea al transfigurarse.
 - Una forma transfigurada aprende las técnicas exclusivas de sus preformas exactamente en el mismo Nivel de Vínculo en que aquellas las aprenden. La transfiguración no retrasa ni reinicia su aprendizaje.
 - La progresión natural sigue una curva comparable a la de Pokémon: las técnicas básicas y de bajo Poder Base aparecen pronto, las técnicas medias ocupan el desarrollo intermedio y las técnicas realmente poderosas quedan para niveles altos.
 - Una forma que todavía puede transfigurarse **no necesita extender artificialmente su lista hasta nivel 100**. Si se retrasa la transfiguración obtiene técnicas compartidas antes que la forma posterior, de modo que permanecer en una preforma tiene una recompensa de aprendizaje real.
 - Las formas tempranas pueden terminar su progresión natural en torno a niveles 70–80; las formas intermedias que todavía pueden transfigurarse pueden prolongarla algo más. Las formas finales son las que normalmente exploran por completo el tramo hasta nivel 100.
+- **Grados anatómicos:** T1 admite cualquier forma compatible; T2 sólo se aprende desde la primera Transfiguración, en segunda o tercera forma, según la anatomía y la lista particular. T3 es habitual en terceras formas y puede aprenderse también en segundas formas cuando el desarrollo anatómico y la identidad de la especie lo justifiquen expresamente en su ficha (DEC-059). No se concede por ser forma final ni por alcanzar un NV determinado. Los Primordiales conservan su repertorio particular. Las nuevas asignaciones NV1 de forma indican disponibilidad, no aprendizaje o equipamiento automático.
+- Barrido de cola (T2 anatómica) se aprende a NV1 en las segundas y terceras formas que enumeran Coletazo; no se añade a primeras formas ni a especies independientes.
 - Toda técnica anatómica disponible desde nivel 1 exige una estructura que pueda ejecutar realmente el movimiento. Se valora masa, dureza, fuerza, alcance y función corporal: una cola ligera o formada por corrientes no justifica Coletazo, y unas garras pequeñas no justifican Garra brutal.
 - El perfil estadístico modifica el orden: especialistas físicos desarrollan antes su rama física, especialistas mágicos su rama mágica, tanques reciben antes herramientas defensivas y especies curativas acceden antes a recuperación o limpieza.
 - Las técnicas sin elemento se obtienen habitualmente por entrenamiento. Las mejoras de +2 etapas y las combinaciones fuertes se concentran sobre todo en formas avanzadas.
@@ -142,7 +153,7 @@ Como referencia narrativa, un perfil muy ofensivo suele resistir alrededor de **
 | Luz / Oscuro | Archelia | Umbrafen | Protección asumida / lealtad mutua; luz y sombra complementarias |
 | Agua (Hielo mediante Corazón Glacial) | Gelápagos (no Mítico) | Vhalgrim | Protección / posesión |
 
-Las seis primeras parejas enfrentan una forma elemental/Mítica Legendaria a otra elemental/Oscuro Súper rara. Archelia/Umbrafen son ambas Legendarias/Míticas; Gelápagos/Vhalgrim son Súper raras no Míticas. Keraulí, la línea de Mítico puro de Lernyra y los tres Primordiales quedan fuera. Preprimordial es una condición ontológica de autor, no categoría ni tipo.
+Las seis primeras parejas enfrentan una forma elemental/Mítica Legendaria a otra elemental/Oscuro Súper rara. Archelia/Umbrafen son ambas Legendarias/Míticas; Gelápagos/Vhalgrim son Súper raras no Míticas. Keraulí, la línea de Mítico puro de Lernyra y los nueve Primordiales quedan fuera. Preprimordial es una condición ontológica de autor, no categoría ni tipo.
 
 Las fichas 168–182 incluyen propuestas expresamente identificadas; los valores sin cerrar no son reglas definitivas (ISS-016).
 
@@ -158,19 +169,23 @@ Las líneas completas permanecen juntas y se ordenan dentro de cada bloque por e
 | Elementales de tipo | 123–146 | 24 |
 | Dos Transfiguraciones con Apoteosis | 147–173 | 27 |
 | Míticas restantes | 174–179 | 6 |
-| Primordiales | 180–182 | 3 |
+| Primordiales | 180–188 | 9 |
 
 ## Capacidades del Vínculo
 
-Las 71 líneas vinculables otorgan poderes compartidos al alcanzar su última forma y Amplitud del Invocador ≥250: NV50 (71), NV60 (37 líneas de tres formas), NV70 (8 elementales excepcionales y 10 míticas). Las preformas no despiertan grados; una transfiguración final tardía abre los grados correspondientes al NV existente. Las fichas siguientes indican las facultades, técnicas y formas; no acreditan el despertar o equipamiento de un individuo. Las técnicas de capacidad de la criatura fuente pueden equiparse con Coste 0 en sus cuatro espacios habituales y no alteran su repertorio ordinario de aprendizaje. Las reglas completas están en CANON-MECHANICS > 38 y los parámetros en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo. Los tres Primordiales no conceden estas capacidades. El repertorio personal humano tiene cuatro espacios equipables compartidos por técnicas, pasivas y transformaciones; las técnicas fijas de una forma no ocupan espacios humanos adicionales. Las transformaciones menores no confieren tipo corporal: T=1 al recibir daño elemental.
+Las 71 líneas vinculables otorgan poderes compartidos al alcanzar su última forma y Amplitud del Invocador ≥250: NV50 (71), NV60 (37 líneas de tres formas), NV70 (8 elementales excepcionales y 10 míticas), NV90 (27 líneas de Apoteosis final). Las preformas no despiertan grados; una transfiguración final tardía abre los grados correspondientes al NV existente. Las fichas siguientes indican las facultades, técnicas y formas; no acreditan el despertar o equipamiento de un individuo. Las técnicas de capacidad de la criatura fuente pueden equiparse con Coste 0 en sus cuatro espacios habituales y no alteran su repertorio ordinario de aprendizaje. Las reglas completas están en CANON-MECHANICS > 38 y los parámetros en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo. Los nueve Primordiales no conceden estas capacidades. El repertorio personal humano tiene cuatro espacios equipables compartidos por técnicas, pasivas y transformaciones; las técnicas fijas de una forma no ocupan espacios humanos adicionales. Las transformaciones menores no confieren tipo corporal: T=1 al recibir daño elemental.
 
-Al despertar NV50, cada una de las 71 líneas vinculables concede, además de su único poder menor propio, las técnicas elementales básicas de todos los tipos naturales de su forma final. Gelápagos y Vhalgrim conceden también Toque helador por su despertar especial de Corazón Glacial; ninguna otra criatura lo concede por equipar esa Manifestación. Los tres Primordiales quedan excluidos. Las básicas son técnicas compartidas de magia personal, no poderes menores propios adicionales; no se acumulan duplicados por disponer de varias fuentes del mismo tipo. Requieren al menos una fuente disponible de ese elemento, forma final, NV50 y Amplitud ≥250. Ocupan uno de los cuatro espacios humanos si se equipan, tienen Coste de Vínculo 0 y no amplían los repertorios cerrados de transformación. No modifican el tipo corporal ni el repertorio ordinario de las criaturas. Véase CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo > Magia elemental básica (NV50).
+Al despertar NV50, cada una de las 71 líneas vinculables concede, además de su único poder menor propio, las técnicas elementales básicas de todos los tipos naturales de su forma final. Gelápagos y Vhalgrim conceden también Toque helador por su despertar especial de Corazón Glacial; ninguna otra criatura lo concede por equipar esa Manifestación. Los nueve Primordiales quedan excluidos. Las básicas son técnicas compartidas de magia personal, no poderes menores propios adicionales; no se acumulan duplicados por disponer de varias fuentes del mismo tipo. Requieren al menos una fuente disponible de ese elemento, forma final, NV50 y Amplitud ≥250. Ocupan uno de los cuatro espacios humanos si se equipan, tienen Coste de Vínculo 0 y no amplían los repertorios cerrados de transformación. No modifican el tipo corporal ni el repertorio ordinario de las criaturas. Véase CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo > Magia elemental básica (NV50).
+
+Los nueve Primordiales tienen Coste de Vínculo 0 para todas sus técnicas. Los seis perfiles nuevos se distribuyen a NV50 con referencia editorial Vitalidad/10 + AF + DF + AM + DM + Velocidad = 1500; no es una fórmula de combate ni altera los perfiles originales de Photerion, Skoterion y Chronoboros.
+
+La Transfiguración final por Apoteosis concede protección al Invocador frente a efectos personales de Dominio, desde su consumación y con independencia del NV. Las excepciones y facultades activas de las contrapartes se rigen por CANON-MECHANICS > 38.13, D2; el catálogo de los 27 poderes de NV90 figura en §§38.13–38.14.
 
 ## 1. Brasal
 
 **Tipo:** Fuego  
 **Categoría de poder:** Típica  
-**Descripción:** Pequeño dragón cuadrúpedo de cuerpo compacto, patas robustas, cuello corto y una cola larga que utiliza como contrapeso. En la parte alta de la espalda, cerca de los hombros, posee dos pequeñas alas membranosas todavía incapaces de sostener su peso. Su cuerpo está cubierto por escamas cálidas al tacto; la temperatura aumenta cuando se excita y suele dormir sobre piedra caliente. El calor que genera se concentra cerca del cuerpo y sólo se vuelve peligroso cuando decide liberarlo, evitando incendiar constantemente su propio hábitat. Su piel conserva pequeñas marcas minerales o cromáticas del entorno donde crece, de modo que dos individuos pueden resultar fáciles de distinguir.  
+**Descripción:** Pequeño dragón cuadrúpedo de cuerpo compacto, patas robustas, cuello corto y una cola larga que utiliza como contrapeso. En la parte alta de la espalda, cerca de los hombros, posee dos pequeñas alas membranosas todavía incapaces de sostener su peso. Su cuerpo está cubierto por escamas cálidas al tacto; la temperatura aumenta cuando se excita y suele dormir sobre piedra caliente. El calor que genera se concentra cerca del cuerpo y sólo se vuelve peligroso cuando decide liberarlo, evitando incendiar constantemente su propio hábitat. Su piel conserva pequeñas marcas minerales o cromáticas del entorno donde crece, de modo que dos individuos pueden resultar fáciles de distinguir. Nota de continuidad individual (no regla de especie): la reacción anticipada de Risco al Nilloh de Silvia se planifica en CANON-NOVELS durante segundo curso; no acredita antagonismo universal entre formas iniciales.  
 **Tamaño:** 0,9–1,2 m de largo, sin contar la cola.  
 **Peso:** 12–20 kg  
 **Transfiguración:** Nivel 18.  
@@ -245,12 +260,16 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Golpe de ala
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
 - Nivel 1: Zarpazo
 - Nivel 1: Mordisco de presa
+- Nivel 1: Barrido de ala
+- Nivel 1: Garra hendiente
+- Nivel 1: Mordisco profundo
 - Nivel 8: Llama
 - Nivel 10: Proyectil ígneo
 - Nivel 18: Fauces en llamas
@@ -277,7 +296,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Tipo:** Fuego / Mítico  
 **Categoría de poder:** Legendaria  
-**Descripción:** Dragón cuadrúpedo gigantesco, de cuerpo largo y musculoso, pecho profundo, cuello grueso y una cola pesada que se afina progresivamente. La cabeza es enorme y muy ancha, con hocico corto, grandes mandíbulas y ojos anaranjados. Su cuerpo está cubierto de escamas y placas casi negras, mientras una franja dorada recorre el morro, la cabeza, el lomo y la cola, integrada en el propio blindaje dorsal. Sus alas son descomunales, oscuras y de membranas rojizas. Pese a sus enormes alas, un Valdrakar pesa demasiado para sostenerse únicamente mediante el aleteo. Durante el vuelo calienta intensamente el aire bajo las membranas, generando corrientes ascendentes que aumentan su sustentación; detrás de las patas traseras y a lo largo de la cola puede dirigir ese mismo calor hacia atrás para ganar impulso y corregir su trayectoria. El aire tiembla a su paso incluso cuando no expulsa llamas. Su enorme masa sigue exigiéndole espacio: alterna aleteos poderosos con largos planeos y, para despegar, aprovecha desniveles y terreno elevado siempre que puede. Siente odio natural y recíproco hacia Manticorax, su contraparte.  
+**Descripción:** Dragón cuadrúpedo gigantesco, de cuerpo largo y musculoso, pecho profundo, cuello grueso y una cola pesada que se afina progresivamente. La cabeza es enorme y muy ancha, con hocico corto, grandes mandíbulas y ojos anaranjados. Su cuerpo está cubierto de escamas y placas casi negras, mientras una franja dorada recorre el morro, la cabeza, el lomo y la cola, integrada en el propio blindaje dorsal. Sus alas son descomunales, oscuras y de membranas rojizas. Pese a sus enormes alas, un Valdrakar pesa demasiado para sostenerse únicamente mediante el aleteo. Durante el vuelo calienta intensamente el aire bajo las membranas, generando corrientes ascendentes que aumentan su sustentación; detrás de las patas traseras y a lo largo de la cola puede dirigir ese mismo calor hacia atrás para ganar impulso y corregir su trayectoria. El aire tiembla a su paso incluso cuando no expulsa llamas. Su enorme masa sigue exigiéndole espacio: alterna aleteos poderosos con largos planeos y, para despegar, aprovecha desniveles y terreno elevado siempre que puede. Siente odio natural y recíproco hacia Manticorax, su contraparte. Conocimiento de autor: el Vínculo de Risco y su tesoro compartido participarán en la reunión de los veinte fragmentos del Cristal del Tiempo. Al reunir los veinte fragmentos del sello en el Tesoro compartido, Adriano y Risco canalizarán su propiedad inherente mediante Tesoro del Vínculo a NV90 para abrir ese sello concreto y reconstituir el cristal (DEC-050). No constituye una brújula ni un método universal de apertura.  
 **Tamaño:** 22–30 m de largo y hasta unos 35 m de envergadura; enorme, pero comparable en longitud a un gran navío de guerra.  
 **Peso:** 25–45 t  
 **Apoteósis:** **El tesoro.** El invocador debe entregar voluntariamente a Dracendra un gran tesoro. Dracendra debe aceptarlo como suyo y decidir custodiarlo y defenderlo como una posesión propia.  
@@ -303,23 +322,27 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **NV50 — magia elemental básica compartida:** Toque de fuego; Proyectil arcano. Se equipa en el repertorio humano, independientemente del poder menor propio.
 
-**NV50 — poder menor. Vigor dracónico (Fuego).** Activa la fuerza física y resistencia heredadas del dragón mediante calor interno.
+**NV50 — poder menor. Tesoro compartido (Fuego, narrativa).** El Invocador y Valdrakar disponen de un espacio privado de almacenamiento en el Intermedio, integrado en su Vínculo. Ambos pueden depositar, custodiar, recuperar y materializar los objetos de su tesoro compartido. Su capacidad, inicialmente reducida, aumenta progresivamente con la Profundidad del Vínculo y permite almacenar objetos de dimensiones colosales en sus grados superiores. No ocupa un espacio de técnica.
 
-**NV60 — poder mayor. Sangre de la forja (Fuego, narrativa).** Tolera temperaturas de hornos y fuego ordinario con su cuerpo humano, incluidos los pulmones durante la exposición al calor. El aire respirable y los ataques mágicos conservan sus efectos propios. Puede atravesar incendios, trabajar en forjas extremas y manipular material incandescente mediante contacto directo.
+**NV60 — poder mayor. Sangre de la forja (Fuego).** El calor interno activa la fuerza física y la resistencia heredadas del dragón. Tolera temperaturas de hornos y fuego ordinario con su cuerpo humano, incluidos los pulmones durante la exposición al calor. El aire respirable y los ataques mágicos conservan sus efectos propios. Puede atravesar incendios, trabajar en forjas extremas y manipular material incandescente mediante contacto directo. Su técnica personal de Estado recupera el 50% de la Vitalidad máxima del usuario consciente con Vitalidad positiva y sube su Defensa mágica (+1 etapa).
 
-**NV70 — transformación. Ascensión dracónica (Fuego; tipo de la forma: Fuego/Mítico).** Adopta la forma de un dracónido: cara y torso humanos, garras, piernas reptilianas de dragón, cola poderosa, dos alas membranosas y escamas negras extraordinariamente resistentes con acentos dorados. Vuela, genera y domina llamas y escupe fuego. Sus escamas resisten armas ordinarias; la resistencia frente a técnicas depende del perfil y Escamas de dragón. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +700%; Ataque mágico +300%; Defensa +700%; Defensa mágica +300%; Velocidad +300%; Vitalidad +700%.
+**NV70 — transformación. Ascensión dracónica (Fuego; tipo de la forma: Fuego/Mítico).** Adopta la forma de un hombre dragón de postura bípeda, con cabeza y rostro reptilianos, torso humanoide, manos dracónicas con garras y pulgares oponibles, piernas de dragón, cola poderosa, dos alas membranosas y escamas negras extraordinariamente resistentes con acentos dorados. Vuela, genera y domina llamas y escupe fuego. Sus escamas resisten armas ordinarias; la resistencia frente a técnicas depende del perfil y Escamas de dragón. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +700%; Ataque mágico +300%; Defensa +700%; Defensa mágica +300%; Velocidad +300%; Vitalidad +700%.
 
 **Técnicas de transformación:** Aliento ígneo; Garra incandescente; Escamas de dragón.
 
-**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Vigor dracónico; Aliento ígneo; Garra incandescente; Escamas de dragón. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+**Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Sangre de la forja; Aliento ígneo; Garra incandescente; Escamas de dragón. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+**NV90 — Trascendencia. Tesoro del Vínculo.** Confiere indestructibilidad a los objetos del tesoro compartido y permite al Invocador y Valdrakar despertar y canalizar las propiedades sobrenaturales inherentes a cualquiera de ellos. El grado NV90 desarrolla la facultad de almacenamiento de NV50 y abarca el conjunto del tesoro, que puede contener numerosos objetos. Véase CANON-MECHANICS > 38.14 > T8. Facultad narrativa según las condiciones de despertar y disponibilidad de §38. **Liberación por contraparte:** Disuelve los pactos de Manticorax y restituye vida y libertad. Véase CANON-MECHANICS > 38.13, D2.2.
 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Bala arcana
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Golpe de ala
 - Nivel 1: Patada
@@ -333,6 +356,10 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Garra brutal
 - Nivel 1: Mordida brutal
 - Nivel 1: Pisotón aplastante
+- Nivel 1: Arrollar
+- Nivel 1: Barrido de ala
+- Nivel 1: Garra hendiente
+- Nivel 1: Mordisco profundo
 - Nivel 9: Llama
 - Nivel 11: Proyectil ígneo
 - Nivel 12: Golpe candente (exclusiva)
@@ -349,7 +376,6 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 55: Incinerar
 - Nivel 58: Aliento de fuego
 - Nivel 70: Envite ardiente
-- Nivel 100: Aliento de dragón
 - Al transfigurarse: Fauces incandescentes (exclusiva)
 
 #### Aprende por entrenamiento
@@ -364,6 +390,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Paso imposible
 - Bola de fuego
 - Golpe soberano
+- Impulso mágico
 - Aceleración
 - Afilar
 - Danza de combate
@@ -402,6 +429,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
 - Nivel 1: Golpe de aleta
@@ -453,11 +481,14 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Golpe de aleta
 - Nivel 1: Latigazo
 - Nivel 1: Mordisco de presa
+- Nivel 1: Mordisco profundo
 - Nivel 4: Chorro
 - Nivel 10: Sentir la corriente (exclusiva)
 - Nivel 12: Salva a presión
@@ -520,16 +551,22 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Corriente protectora; Marea creciente; Lanza de profundidad; Corriente reparadora. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Trascendencia. El Mar que Recuerda.** Desplaza una masa de agua cohesionada como embarcación capaz de transportar personas y objetos. Véase CANON-MECHANICS > 38.14 > T9. Facultad narrativa según las condiciones de despertar y disponibilidad de §38. **Liberación por contraparte:** Deshace las ilusiones de Naugrima. Véase CANON-MECHANICS > 38.13, D2.2.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Bala arcana
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Golpe de aleta
 - Nivel 1: Latigazo
 - Nivel 1: Mordisco de presa
 - Nivel 1: Aleta cortante
 - Nivel 1: Mordida brutal
+- Nivel 1: Mordisco profundo
 - Nivel 4: Chorro
 - Nivel 10: Sentir la corriente (exclusiva)
 - Nivel 13: Salva a presión
@@ -587,8 +624,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 50 |
 | Ataque mágico | 65 |
-| Defensa | 60 |
-| Defensa mágica | 70 |
+| Defensa | 55 |
+| Defensa mágica | 75 |
 | Velocidad | 55 |
 | Vitalidad | 250 |
 
@@ -599,6 +636,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -638,8 +676,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 85 |
 | Ataque mágico | 105 |
-| Defensa | 100 |
-| Defensa mágica | 120 |
+| Defensa | 85 |
+| Defensa mágica | 135 |
 | Velocidad | 90 |
 | Vitalidad | 550 |
 
@@ -650,11 +688,13 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Cornada
 - Nivel 1: Cornada poderosa
+- Nivel 1: Barrido de cornamenta
 - Nivel 6: Semilla acerada
 - Nivel 10: Rocío de astas (exclusiva)
 - Nivel 14: Lluvia de espinas
@@ -686,7 +726,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Tipo:** Planta / Mítico  
 **Categoría de poder:** Legendaria  
-**Descripción:** Gran ciervo de aspecto antiguo y solemne, con cuerpo fuerte pero todavía elegante y una cornamenta tan extensa que recuerda a la copa completa de un árbol. Ramas, hojas, musgos y pequeños crecimientos vegetales cubren las astas y parte del cuello, de modo que un ejemplar inmóvil entre árboles viejos puede confundirse durante unos instantes con el propio bosque. Allí donde permanece durante años, el ecosistema empieza a organizarse alrededor de su presencia. La condición mítica se percibe como una densidad extraña en su presencia: incluso quieto parece cargar con símbolos, relatos y expectativas que exceden su cuerpo físico. La posición de orejas, cabeza y cornamenta comunica casi tanto como sus vocalizaciones, especialmente dentro de grupos estables. Siente odio natural y recíproco hacia Holómicor, su contraparte.  
+**Descripción:** Gran ciervo de aspecto antiguo y solemne, con cuerpo fuerte pero todavía elegante y una cornamenta tan extensa que recuerda a la copa completa de un árbol. Ramas, hojas, musgos y pequeños crecimientos vegetales cubren las astas y parte del cuello, de modo que un ejemplar inmóvil entre árboles viejos puede confundirse durante unos instantes con el propio bosque. Allí donde permanece durante años, el ecosistema empieza a organizarse alrededor de su presencia. La condición mítica se percibe como una densidad extraña en su presencia: incluso quieto parece cargar con símbolos, relatos y expectativas que exceden su cuerpo físico. La posición de orejas, cabeza y cornamenta comunica casi tanto como sus vocalizaciones, especialmente dentro de grupos estables. Siente odio natural y recíproco hacia Holómicor, su contraparte. Conocimiento de autor: los Vercosalvi son hijos directos y predilectos de Genethor. Dividieron el Cristal del Tiempo en veinte fragmentos, cada uno sellado en savia áurea, para preservar el tiempo hasta el nacimiento de Chronoboros. No es saber instintivo universal ni prueba de empleo de T10 sin Invocador.  
 **Tamaño:** 2,4–2,8 m hasta el lomo; la cornamenta puede abrirse 5–6 m.  
 **Peso:** 900–1.400 kg  
 **Apoteósis:** **La semilla y el regreso.** Varemar debe entregar una semilla propia a su invocador. El invocador debe plantarla; ambos deben alejarse y regresar cuando la semilla haya arraigado.
@@ -718,9 +758,13 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Raíz guardiana; Corteza protectora; Abrazo del bosque; Arboleda reparadora. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Trascendencia. Sello de Ámbar.** Sella materia y propiedades sobrenaturales en su savia áurea, preservando la individualidad de lo sellado. Véase CANON-MECHANICS > 38.14 > T10. Facultad narrativa según las condiciones de despertar y disponibilidad de §38. **Liberación por contraparte:** Extingue las colonias de Holómicor. Véase CANON-MECHANICS > 38.13, D2.2.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
+- Nivel 1: Bala arcana
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -729,6 +773,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Patadón
 - Nivel 1: Embestida pesada
 - Nivel 1: Cornada poderosa
+- Nivel 1: Barrido de cornamenta
 - Nivel 4: Semilla acerada
 - Nivel 10: Rocío de astas (exclusiva)
 - Nivel 13: Lluvia de espinas
@@ -791,8 +836,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 70 |
 | Ataque mágico | 40 |
-| Defensa | 95 |
-| Defensa mágica | 60 |
+| Defensa | 85 |
+| Defensa mágica | 70 |
 | Velocidad | 35 |
 | Vitalidad | 440 |
 
@@ -803,6 +848,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
 - Nivel 1: Puñetazo
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -842,8 +888,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 110 |
 | Ataque mágico | 65 |
-| Defensa | 165 |
-| Defensa mágica | 105 |
+| Defensa | 150 |
+| Defensa mágica | 120 |
 | Velocidad | 55 |
 | Vitalidad | 715 |
 
@@ -854,13 +900,17 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
 - Nivel 1: Puñetazo
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Pisotón
 - Nivel 1: Puño preciso
 - Nivel 1: Gancho ascendente
-- Nivel 1: Impacto acorazado
+- Nivel 1: Arrollar
+- Nivel 1: Doble impacto
+- Nivel 1: Golpe circular
+- Nivel 1: Puño cruzado
 - Nivel 8: Esquirla de cuarzo
 - Nivel 10: Puño de piedra (exclusiva)
 - Nivel 12: Embate de roca
@@ -903,8 +953,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 155 |
 | Ataque mágico | 90 |
-| Defensa | 280 |
-| Defensa mágica | 190 |
+| Defensa | 260 |
+| Defensa mágica | 210 |
 | Velocidad | 80 |
 | Vitalidad | 850 |
 
@@ -924,9 +974,13 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Muralla mineral; Puño de obsidiana; Bastión mineral; Fractura terrestre. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Trascendencia. Memoria de la Piedra.** Percibe las huellas materiales del pasado al tocar piedras y minerales. Véase CANON-MECHANICS > 38.14 > T11. Facultad narrativa según las condiciones de despertar y disponibilidad de §38. **Liberación por contraparte:** Rompe el dominio espacial de Gremorak. Véase CANON-MECHANICS > 38.13, D2.2.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
+- Nivel 1: Bala arcana
 - Nivel 1: Puñetazo
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -937,6 +991,10 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Embestida pesada
 - Nivel 1: Impacto acorazado
 - Nivel 1: Pisotón aplastante
+- Nivel 1: Arrollar
+- Nivel 1: Doble impacto
+- Nivel 1: Golpe circular
+- Nivel 1: Puño cruzado
 - Nivel 9: Esquirla de cuarzo
 - Nivel 10: Puño de piedra (exclusiva)
 - Nivel 13: Embate de roca
@@ -1009,6 +1067,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
@@ -1057,6 +1116,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
@@ -1126,9 +1186,13 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Suspensión aérea; Vendaval de nueve colas; Salto de las nubes; Corte del horizonte. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Trascendencia. Espíritu Errante.** Proyecta su espíritu mientras su cuerpo permanece en meditación; puede desplazarse y regresar a él. Véase CANON-MECHANICS > 38.14 > T12. Facultad narrativa según las condiciones de despertar y disponibilidad de §38. **Liberación por contraparte:** Libera a los habitantes de la Jaula de Tenguro. Véase CANON-MECHANICS > 38.13, D2.2.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
+- Nivel 1: Bala arcana
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
@@ -1207,6 +1271,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
@@ -1254,14 +1319,17 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Patada
 - Nivel 1: Latigazo
 - Nivel 1: Zarpazo
 - Nivel 1: Mordisco de presa
+- Nivel 1: Mordisco profundo
 - Nivel 4: Chispa
 - Nivel 10: Arranque (exclusiva)
 - Nivel 12: Cadena de chispas
@@ -1324,13 +1392,18 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Rayo dirigido; Pararrayos; Rayo de tormenta; Lluvia de rayos; Nube de tormenta. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Trascendencia. Corazón de la Tormenta.** Permite almacenar y liberar energía eléctrica de manera controlada en objetos preparados. Véase CANON-MECHANICS > 38.14 > T16. Facultad narrativa según las condiciones de despertar y disponibilidad de §38. **Liberación por contraparte:** Restituye el control corporal a los sometidos por Omukade. Véase CANON-MECHANICS > 38.13, D2.2.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
+- Nivel 1: Bala arcana
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Patada
 - Nivel 1: Cornada
 - Nivel 1: Latigazo
@@ -1338,6 +1411,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Mordisco de presa
 - Nivel 1: Cornada poderosa
 - Nivel 1: Mordida brutal
+- Nivel 1: Mordisco profundo
 - Nivel 4: Chispa
 - Nivel 10: Arranque (exclusiva)
 - Nivel 13: Cadena de chispas
@@ -1402,6 +1476,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
@@ -1454,15 +1529,19 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
 - Nivel 1: Zarpazo
 - Nivel 1: Mordisco de presa
+- Nivel 1: Garra hendiente
+- Nivel 1: Mordisco profundo
 - Nivel 6: Haz de luz
 - Nivel 10: Fogonazo (exclusiva)
 - Nivel 14: Salva radiante
@@ -1526,13 +1605,18 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Rugido de valor; Barrera luminosa; Rugido del alba; Santuario luminoso; Garra luminosa. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Dominio. Purga de Dominio.** Purga los Dominios ajenos en su alcance y libera a los afectados; las esferas glaciales constituyen excepciones expresas. Véase CANON-MECHANICS > 38.13 > D10. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
+- Nivel 1: Bala arcana
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
@@ -1542,6 +1626,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Embestida pesada
 - Nivel 1: Garra brutal
 - Nivel 1: Mordida brutal
+- Nivel 1: Garra hendiente
+- Nivel 1: Mordisco profundo
 - Nivel 6: Haz de luz
 - Nivel 10: Fogonazo (exclusiva)
 - Nivel 15: Salva radiante
@@ -1617,6 +1703,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
@@ -1666,15 +1753,19 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
 - Nivel 1: Zarpazo
 - Nivel 1: Mordisco de presa
+- Nivel 1: Garra hendiente
+- Nivel 1: Mordisco profundo
 - Nivel 8: Saeta umbría
 - Nivel 10: Rastro (exclusiva)
 - Nivel 18: Desgarro maldito
@@ -1731,19 +1822,24 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **NV60 — poder mayor. Aullido de la noche (Oscuridad).** Emite un aullido sobrenatural que infunde miedo en los enemigos alcanzados, debilitando su Ataque físico.
 
-**NV70 — transformación. Ascensión de las sombras (Oscuridad; tipo de la forma: Oscuridad/Mítico).** Adopta forma de licántropo humanoide, cabeza y garras de lobo y pelaje hecho de oscuridad. Domina sombras y puede ejercer fuerza sobre los dos planos correspondientes, como una pinza entre la realidad física y su reflejo. Esta doble presencia permite sujetar una presa durante el inicio de su Retirada hacia el Intermedio mediante Fauces de la noche. Puede extender un umbral sobre la sombra de un conjunto material continuo, incluidos edificios completos, su mobiliario y sus ocupantes, y trasladarlo íntegramente a la posición correspondiente del Mundo de las Sombras. Requiere abarcar su perímetro con una sombra continua y concentrarse durante un intervalo proporcional al tamaño; el autor determina la duración del traslado. El traslado conserva la estructura y a sus ocupantes. Puede devolverla al punto material correspondiente cuando éste esté libre; el acceso físico al perímetro reflejado permite iniciar el retorno. Mantener el traslado requiere la disponibilidad de Umbrafen; ante su pérdida se aplica el retorno forzoso al lugar material correspondiente, priorizando la integridad de la estructura y sus ocupantes. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +700%; Ataque mágico +300%; Defensa +300%; Defensa mágica +300%; Velocidad +700%; Vitalidad +700%.
+**NV70 — transformación. Ascensión de las sombras (Oscuridad; tipo de la forma: Oscuridad/Mítico).** Adopta forma de licántropo humanoide, cabeza y garras de lobo y pelaje hecho de oscuridad. Domina sombras y puede ejercer fuerza sobre los dos planos correspondientes, como una pinza entre la realidad física y su reflejo. Esta doble presencia permite sujetar una presa durante el inicio de su Retirada hacia el Intermedio mediante Fauces de la noche. Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +700%; Ataque mágico +300%; Defensa +300%; Defensa mágica +300%; Velocidad +700%; Vitalidad +700%.
 
 **Técnicas de transformación:** Emboscada sombría; Fauces de la noche; Manto de penumbra.
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Aullido de la noche; Emboscada sombría; Fauces de la noche; Manto de penumbra. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Dominio. Dominio de las Sombras.** Traslada conjuntos materiales, incluidos edificios y ciudades enteras con sus ocupantes, al Mundo de las Sombras; los retornos y la extinción obedecen su régimen particular. Véase CANON-MECHANICS > 38.13 > D9. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
+- Nivel 1: Bala arcana
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
@@ -1753,6 +1849,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Embestida pesada
 - Nivel 1: Garra brutal
 - Nivel 1: Mordida brutal
+- Nivel 1: Garra hendiente
+- Nivel 1: Mordisco profundo
 - Nivel 9: Saeta umbría
 - Nivel 10: Rastro (exclusiva)
 - Nivel 18: Absorber vida
@@ -1868,6 +1966,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
@@ -1877,6 +1976,10 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Mordisco de presa
 - Nivel 1: Embestida pesada
 - Nivel 1: Garra perforante
+- Nivel 1: Arrollar
+- Nivel 1: Barrido de cola
+- Nivel 1: Coletazo
+- Nivel 1: Mordisco profundo
 - Nivel 9: Esquirla de cuarzo
 - Nivel 9: Llama
 - Nivel 10: Hollín ardiente (exclusiva)
@@ -1921,8 +2024,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 70 |
 | Ataque mágico | 70 |
-| Defensa | 45 |
-| Defensa mágica | 45 |
+| Defensa | 55 |
+| Defensa mágica | 35 |
 | Velocidad | 70 |
 | Vitalidad | 285 |
 
@@ -1962,8 +2065,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 125 |
 | Ataque mágico | 125 |
-| Defensa | 80 |
-| Defensa mágica | 80 |
+| Defensa | 105 |
+| Defensa mágica | 55 |
 | Velocidad | 90 |
 | Vitalidad | 460 |
 
@@ -1980,11 +2083,13 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Impacto de caparazón
 - Nivel 1: Embestida pesada
 - Nivel 1: Impacto acorazado
+- Nivel 1: Arrollar
 - Nivel 6: Chispa
 - Nivel 6: Llama
 - Nivel 10: Proyectil ígneo
@@ -2019,9 +2124,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 ## 29. Cauzarzas
 
-**Tipo:** Fuego  
+**Tipo:** Planta / Fuego  
 **Categoría de poder:** Típica  
-**Descripción:** Lagarto de cuerpo bajo y alargado, cabeza triangular, cuatro patas cortas y una cola gruesa casi tan larga como el tronco. Una línea de pequeñas espinas oscuras recorre el lomo desde la nuca hasta la cola; sus puntas parecen carbonizadas incluso cuando la criatura está fría. El calor que genera se concentra cerca del cuerpo y sólo se vuelve peligroso cuando decide liberarlo, evitando incendiar constantemente su propio hábitat. Se orienta por calor, vibraciones y olor más que por la vista, y puede permanecer inmóvil durante horas antes de actuar con una rapidez inesperada.  
+**Descripción:** Lagarto de cuerpo bajo y alargado, cabeza triangular, cuatro patas cortas y una cola gruesa casi tan larga como el tronco. Una línea de pequeñas espinas oscuras recorre el lomo desde la nuca hasta la cola; sus puntas parecen carbonizadas incluso cuando la criatura está fría. El calor que genera se concentra cerca del cuerpo y sólo se vuelve peligroso cuando decide liberarlo, evitando incendiar constantemente su propio hábitat. Se orienta por calor, vibraciones y olor más que por la vista, y puede permanecer inmóvil durante horas antes de actuar con una rapidez inesperada. También aprovecha carroña y se siente atraído por el olor a quemado; no depende exclusivamente de esta alimentación.  
 **Tamaño:** 0,5–0,9 m de largo.  
 **Peso:** 4,6–7,7 kg  
 **Transfiguración:** Nivel 17.  
@@ -2064,7 +2169,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 ## 30. Zarpiroza
 
-**Tipo:** Fuego / Planta  
+**Tipo:** Planta / Fuego  
 **Categoría de poder:** Rara  
 **Descripción:** Lagarto robusto de cuerpo bajo y alargado, cuatro patas fuertes y cola gruesa. Una hilera de grandes espinas recorre el lomo desde la nuca hasta la base de la cola, y después de incendios o periodos de calor esas estructuras pueden germinar y cubrirse de hojas y flores resistentes a temperaturas extremas. Puede orientar lentamente raíces, hojas o brotes cercanos y aprovechar la luz como parte de su metabolismo. En libertad desarrolla rutinas territoriales marcadas y reacciona de manera distinta ante alimento, amenazas y criaturas conocidas.  
 **Tamaño:** 1,5–2,5 m en su dimensión principal.  
@@ -2090,15 +2195,19 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
 - Nivel 1: Zarpazo
 - Nivel 1: Mordisco de presa
+- Nivel 1: Mordisco profundo
+- Nivel 1: Embestida pesada
 - Nivel 9: Llama
 - Nivel 9: Semilla acerada
 - Nivel 10: Espinas candentes (exclusiva)
@@ -2203,15 +2312,18 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
 - Nivel 1: Zarpazo
 - Nivel 1: Mordisco de presa
+- Nivel 1: Mordisco profundo
 - Nivel 6: Haz de luz
 - Nivel 6: Llama
 - Nivel 10: Proyectil ígneo
@@ -2329,10 +2441,12 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Patada
 - Nivel 4: Haz de luz
 - Nivel 4: Llama
@@ -2394,6 +2508,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 8: Chorro
@@ -2441,6 +2556,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Pedrada
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -2502,6 +2619,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 4: Chorro
@@ -2554,6 +2672,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Púa
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -2619,6 +2739,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 1: Golpe tentáculo
 - Nivel 4: Chorro
 - Nivel 10: Campana de presión (exclusiva)
@@ -2668,8 +2789,11 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Corte Viento
 - Nivel 1: Golpe tentáculo
 - Nivel 1: Latigazo
+- Nivel 1: Azote tentacular
 - Nivel 4: Chorro
 - Nivel 4: Ráfaga
 - Nivel 10: Campana de presión (exclusiva)
@@ -2730,6 +2854,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
 - Nivel 1: Latigazo
@@ -2779,10 +2904,15 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Estática
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Latigazo
 - Nivel 1: Mordisco de presa
+- Nivel 1: Mordisco profundo
+- Nivel 1: Mordida brutal
 - Nivel 9: Chispa
 - Nivel 9: Chorro
 - Nivel 10: Latigazo sinuoso (exclusiva)
@@ -2833,6 +2963,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -2879,6 +3010,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
+- Nivel 1: Pedrada
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -2886,6 +3019,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Pisotón
 - Nivel 1: Patadón
 - Nivel 1: Embestida pesada
+- Nivel 1: Arrollar
+- Nivel 1: Mordisco profundo
+- Nivel 1: Impacto acorazado
 - Nivel 9: Esquirla de cuarzo
 - Nivel 9: Semilla acerada
 - Nivel 10: Hocico de brotes (exclusiva)
@@ -2929,8 +3065,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 60 |
 | Ataque mágico | 60 |
-| Defensa | 70 |
-| Defensa mágica | 65 |
+| Defensa | 45 |
+| Defensa mágica | 90 |
 | Velocidad | 45 |
 | Vitalidad | 320 |
 
@@ -2941,6 +3077,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -2974,8 +3111,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 100 |
 | Ataque mágico | 100 |
-| Defensa | 125 |
-| Defensa mágica | 115 |
+| Defensa | 85 |
+| Defensa mágica | 155 |
 | Velocidad | 60 |
 | Vitalidad | 605 |
 
@@ -2990,6 +3127,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Púa
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -3058,6 +3197,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
 - Nivel 4: Semilla acerada
 - Nivel 10: Hoja trampa (exclusiva)
 - Nivel 11: Lluvia de espinas
@@ -3111,6 +3251,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
+- Nivel 1: Tinieblas
 - Nivel 4: Saeta umbría
 - Nivel 4: Semilla acerada
 - Nivel 10: Hoja trampa (exclusiva)
@@ -3176,6 +3318,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -3236,6 +3379,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
+- Nivel 1: Resplandor
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -3308,6 +3453,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
 
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
@@ -3370,6 +3516,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
 
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
@@ -3382,6 +3529,11 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Garra brutal
 - Nivel 1: Mordida brutal
 - Nivel 1: Embestida pesada
+- Nivel 1: Doble impacto
+- Nivel 1: Garra hendiente
+- Nivel 1: Golpe circular
+- Nivel 1: Mordisco profundo
+- Nivel 1: Puño cruzado
 - Nivel 4: Semilla acerada
 - Nivel 10: Garra paralizante (exclusiva)
 - Nivel 12: Látigo de lianas
@@ -3441,6 +3593,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -3490,6 +3643,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
+- Nivel 1: Pedrada
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -3497,6 +3652,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Mordisco de presa
 - Nivel 1: Embestida pesada
 - Nivel 1: Impacto acorazado
+- Nivel 1: Arrollar
+- Nivel 1: Mordisco profundo
 - Nivel 9: Esquirla de cuarzo
 - Nivel 9: Semilla acerada
 - Nivel 10: Rodar en placas (exclusiva)
@@ -3552,6 +3709,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
@@ -3610,6 +3768,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
@@ -3618,6 +3777,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Zarpazo
 - Nivel 1: Mordisco de presa
 - Nivel 1: Garra perforante
+- Nivel 1: Mordisco profundo
 - Nivel 9: Esquirla de cuarzo
 - Nivel 9: Llama
 - Nivel 10: Socavar (exclusiva)
@@ -3659,8 +3819,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 70 |
 | Ataque mágico | 35 |
-| Defensa | 70 |
-| Defensa mágica | 70 |
+| Defensa | 90 |
+| Defensa mágica | 50 |
 | Velocidad | 55 |
 | Vitalidad | 360 |
 
@@ -3671,6 +3831,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
 - Nivel 1: Latigazo
@@ -3705,8 +3866,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 130 |
 | Ataque mágico | 55 |
-| Defensa | 120 |
-| Defensa mágica | 110 |
+| Defensa | 160 |
+| Defensa mágica | 70 |
 | Velocidad | 85 |
 | Vitalidad | 615 |
 
@@ -3721,11 +3882,15 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
+- Nivel 1: Tinieblas
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Latigazo
 - Nivel 1: Mordisco de presa
 - Nivel 1: Impacto acorazado
+- Nivel 1: Mordisco profundo
 - Nivel 9: Esquirla de cuarzo
 - Nivel 9: Saeta umbría
 - Nivel 10: Muda de pizarra (exclusiva)
@@ -3770,8 +3935,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 35 |
 | Ataque mágico | 75 |
-| Defensa | 60 |
-| Defensa mágica | 90 |
+| Defensa | 45 |
+| Defensa mágica | 105 |
 | Velocidad | 40 |
 | Vitalidad | 390 |
 
@@ -3782,6 +3947,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
 - Nivel 4: Esquirla de cuarzo
 - Nivel 10: Cristal opaco (exclusiva)
 - Nivel 11: Salva de esquirlas
@@ -3812,8 +3978,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 55 |
 | Ataque mágico | 140 |
-| Defensa | 100 |
-| Defensa mágica | 150 |
+| Defensa | 70 |
+| Defensa mágica | 180 |
 | Velocidad | 55 |
 | Vitalidad | 650 |
 
@@ -3828,6 +3994,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
+- Nivel 1: Resplandor
 - Nivel 4: Esquirla de cuarzo
 - Nivel 4: Haz de luz
 - Nivel 10: Cristal opaco (exclusiva)
@@ -3889,6 +4057,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
 - Nivel 1: Picoteo frenético
 - Nivel 1: Picotazo
 - Nivel 1: Golpe de ala
@@ -3934,6 +4103,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
+- Nivel 1: Estática
 - Nivel 1: Arañazo
 - Nivel 1: Picoteo frenético
 - Nivel 1: Picotazo
@@ -3941,6 +4112,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Zarpazo
 - Nivel 1: Taladrar
 - Nivel 1: Descenso aéreo
+- Nivel 1: Garra brutal
 - Nivel 9: Chispa
 - Nivel 9: Ráfaga
 - Nivel 10: Rasante (exclusiva)
@@ -3989,6 +4161,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
 - Nivel 4: Ráfaga
 - Nivel 10: Polvillo de alas (exclusiva)
 - Nivel 11: Cortes de viento
@@ -4035,6 +4208,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
+- Nivel 1: Corte Viento
 - Nivel 4: Ráfaga
 - Nivel 4: Semilla acerada
 - Nivel 10: Polvillo de alas (exclusiva)
@@ -4093,6 +4268,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
 - Nivel 1: Embestida
 - Nivel 6: Ráfaga
 - Nivel 10: Deshilado (exclusiva)
@@ -4142,6 +4318,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
+- Nivel 1: Resplandor
 - Nivel 6: Haz de luz
 - Nivel 6: Ráfaga
 - Nivel 10: Deshilado (exclusiva)
@@ -4204,6 +4382,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
 - Nivel 1: Mordisco
 - Nivel 6: Ráfaga
 - Nivel 10: Eco exacto (exclusiva)
@@ -4255,6 +4434,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
+- Nivel 1: Tinieblas
 - Nivel 1: Mordisco
 - Nivel 1: Golpe de ala
 - Nivel 1: Mordisco de presa
@@ -4320,6 +4501,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
@@ -4368,10 +4550,13 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
+- Nivel 1: Estática
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Zarpazo
@@ -4424,6 +4609,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -4471,6 +4657,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
+- Nivel 1: Estática
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -4479,6 +4667,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Patadón
 - Nivel 1: Embestida pesada
 - Nivel 1: Cornada poderosa
+- Nivel 1: Arrollar
+- Nivel 1: Barrido de cornamenta
 - Nivel 9: Chispa
 - Nivel 9: Esquirla de cuarzo
 - Nivel 10: Cornada estática (exclusiva)
@@ -4534,6 +4724,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 4: Chispa
 - Nivel 10: Pulso intermitente (exclusiva)
 - Nivel 11: Cadena de chispas
@@ -4578,6 +4769,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
+- Nivel 1: Resplandor
 - Nivel 4: Chispa
 - Nivel 4: Haz de luz
 - Nivel 10: Pulso intermitente (exclusiva)
@@ -4638,6 +4831,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
@@ -4692,15 +4886,19 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
+- Nivel 1: Tinieblas
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
 - Nivel 1: Zarpazo
 - Nivel 1: Mordisco de presa
+- Nivel 1: Mordisco profundo
 - Nivel 4: Chispa
 - Nivel 4: Saeta umbría
 - Nivel 10: Reflejo galvánico (exclusiva)
@@ -4765,6 +4963,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
 - Nivel 6: Haz de luz
 - Nivel 10: Salto de luz (exclusiva)
 - Nivel 12: Salva radiante
@@ -4816,6 +5015,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
 - Nivel 1: Patada
 - Nivel 1: Impacto de caparazón
 - Nivel 1: Patadón
@@ -4879,6 +5079,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
 - Nivel 4: Haz de luz
 - Nivel 10: Escamas prismáticas (exclusiva)
 - Nivel 11: Salva radiante
@@ -4925,6 +5126,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
+- Nivel 1: Resplandor
 - Nivel 4: Haz de luz
 - Nivel 4: Ráfaga
 - Nivel 10: Escamas prismáticas (exclusiva)
@@ -4985,6 +5188,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
 - Nivel 1: Coletazo
 - Nivel 1: Golpe de aleta
 - Nivel 4: Haz de luz
@@ -5036,8 +5240,11 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Resplandor
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Golpe de aleta
 - Nivel 4: Chorro
 - Nivel 4: Haz de luz
@@ -5091,8 +5298,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 50 |
 | Ataque mágico | 50 |
-| Defensa | 80 |
-| Defensa mágica | 80 |
+| Defensa | 55 |
+| Defensa mágica | 105 |
 | Velocidad | 40 |
 | Vitalidad | 380 |
 
@@ -5103,6 +5310,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
@@ -5145,8 +5353,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 80 |
 | Ataque mágico | 80 |
-| Defensa | 130 |
-| Defensa mágica | 130 |
+| Defensa | 95 |
+| Defensa mágica | 165 |
 | Velocidad | 80 |
 | Vitalidad | 640 |
 
@@ -5163,10 +5371,13 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
+- Nivel 1: Resplandor
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
@@ -5174,6 +5385,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Zarpazo
 - Nivel 1: Mordisco de presa
 - Nivel 1: Impacto acorazado
+- Nivel 1: Arrollar
+- Nivel 1: Mordisco profundo
 - Nivel 6: Esquirla de cuarzo
 - Nivel 6: Haz de luz
 - Nivel 10: Escama espejo (exclusiva)
@@ -5243,6 +5456,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -5298,6 +5512,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -5306,6 +5521,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Patadón
 - Nivel 1: Embestida pesada
 - Nivel 1: Cornada poderosa
+- Nivel 1: Arrollar
+- Nivel 1: Barrido de cornamenta
+- Nivel 1: Pisotón aplastante
 - Nivel 9: Haz de luz
 - Nivel 10: Cabeza baja (exclusiva)
 - Nivel 20: Envite radiante
@@ -5359,6 +5577,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
@@ -5406,16 +5625,21 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Tinieblas
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
 - Nivel 1: Zarpazo
 - Nivel 1: Mordisco de presa
 - Nivel 1: Patadón
+- Nivel 1: Garra hendiente
+- Nivel 1: Mordisco profundo
 - Nivel 9: Chorro
 - Nivel 9: Saeta umbría
 - Nivel 10: Mordida baja (exclusiva)
@@ -5469,6 +5693,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
 - Nivel 4: Saeta umbría
 - Nivel 10: Borrar el contorno (exclusiva)
 - Nivel 11: Salva de saetas
@@ -5519,6 +5744,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
+- Nivel 1: Tinieblas
 - Nivel 4: Ráfaga
 - Nivel 4: Saeta umbría
 - Nivel 10: Borrar el contorno (exclusiva)
@@ -5567,8 +5794,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 35 |
 | Ataque mágico | 90 |
-| Defensa | 55 |
-| Defensa mágica | 80 |
+| Defensa | 45 |
+| Defensa mágica | 90 |
 | Velocidad | 40 |
 | Vitalidad | 345 |
 
@@ -5579,6 +5806,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
 - Nivel 4: Saeta umbría
 - Nivel 10: Mueca (exclusiva)
 - Nivel 11: Salva de saetas
@@ -5610,8 +5838,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 60 |
 | Ataque mágico | 150 |
-| Defensa | 90 |
-| Defensa mágica | 130 |
+| Defensa | 70 |
+| Defensa mágica | 150 |
 | Velocidad | 70 |
 | Vitalidad | 580 |
 
@@ -5626,6 +5854,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
 - Nivel 4: Llama
 - Nivel 4: Saeta umbría
 - Nivel 10: Mueca (exclusiva)
@@ -5688,6 +5917,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 1: Puñetazo
 - Nivel 1: Golpe de aleta
 - Nivel 1: Embestida
@@ -5737,12 +5967,17 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 1: Puñetazo
 - Nivel 1: Golpe de aleta
 - Nivel 1: Embestida
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Impacto de caparazón
 - Nivel 1: Zarpazo
+- Nivel 1: Doble impacto
+- Nivel 1: Golpe circular
+- Nivel 1: Puño cruzado
 - Nivel 4: Chorro
 - Nivel 12: Puño de marea (exclusiva)
 - Nivel 14: Salva a presión
@@ -5815,16 +6050,22 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 1: Puñetazo
 - Nivel 1: Golpe de aleta
 - Nivel 1: Embestida
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Impacto de caparazón
 - Nivel 1: Zarpazo
 - Nivel 1: Golpe de ala
 - Nivel 1: Descenso aéreo
 - Nivel 1: Embestida pesada
 - Nivel 1: Garra brutal
+- Nivel 1: Doble impacto
+- Nivel 1: Garra hendiente
+- Nivel 1: Golpe circular
+- Nivel 1: Puño cruzado
 - Nivel 4: Chorro
 - Nivel 12: Puño de marea (exclusiva)
 - Nivel 15: Salva a presión
@@ -5882,6 +6123,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 1: Picoteo frenético
 - Nivel 1: Picotazo
 - Nivel 1: Golpe de ala
@@ -5931,10 +6173,12 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 1: Picoteo frenético
 - Nivel 1: Picotazo
 - Nivel 1: Golpe de ala
 - Nivel 1: Taladrar
+- Nivel 1: Barrido de ala
 - Nivel 4: Chorro
 - Nivel 10: Disparo gular (exclusiva)
 - Nivel 12: Salva a presión
@@ -5991,11 +6235,13 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 1: Picoteo frenético
 - Nivel 1: Picotazo
 - Nivel 1: Golpe de ala
 - Nivel 1: Taladrar
 - Nivel 1: Descenso aéreo
+- Nivel 1: Barrido de ala
 - Nivel 4: Chorro
 - Nivel 10: Disparo gular (exclusiva)
 - Nivel 13: Salva a presión
@@ -6045,8 +6291,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 30 |
 | Ataque mágico | 70 |
-| Defensa | 55 |
-| Defensa mágica | 85 |
+| Defensa | 45 |
+| Defensa mágica | 95 |
 | Velocidad | 60 |
 | Vitalidad | 405 |
 
@@ -6057,6 +6303,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
 - Nivel 4: Semilla acerada
 - Nivel 10: Prenderse (exclusiva)
 - Nivel 11: Lluvia de espinas
@@ -6093,8 +6340,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 45 |
 | Ataque mágico | 115 |
-| Defensa | 80 |
-| Defensa mágica | 140 |
+| Defensa | 65 |
+| Defensa mágica | 155 |
 | Velocidad | 120 |
 | Vitalidad | 615 |
 
@@ -6105,6 +6352,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
+- Nivel 1: Corte Viento
 - Nivel 4: Ráfaga
 - Nivel 4: Semilla acerada
 - Nivel 10: Prenderse (exclusiva)
@@ -6155,8 +6404,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 60 |
 | Ataque mágico | 165 |
-| Defensa | 110 |
-| Defensa mágica | 200 |
+| Defensa | 90 |
+| Defensa mágica | 220 |
 | Velocidad | 215 |
 | Vitalidad | 935 |
 
@@ -6175,6 +6424,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
+- Nivel 1: Corte Viento
 - Nivel 4: Ráfaga
 - Nivel 4: Semilla acerada
 - Nivel 10: Prenderse (exclusiva)
@@ -6246,6 +6497,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -6294,6 +6546,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
+- Nivel 1: Corte Viento
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -6361,6 +6615,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
+- Nivel 1: Corte Viento
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
@@ -6369,6 +6625,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Patadón
 - Nivel 1: Embestida pesada
 - Nivel 1: Garra perforante
+- Nivel 1: Garra hendiente
 - Nivel 6: Esquirla de cuarzo
 - Nivel 6: Ráfaga
 - Nivel 10: Patada rasante (exclusiva)
@@ -6433,6 +6690,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
@@ -6480,6 +6738,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
@@ -6488,6 +6747,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Zarpazo
 - Nivel 1: Mordisco de presa
 - Nivel 1: Garra perforante
+- Nivel 1: Arrollar
+- Nivel 1: Garra hendiente
+- Nivel 1: Mordisco profundo
 - Nivel 8: Esquirla de cuarzo
 - Nivel 10: Encajar (exclusiva)
 - Nivel 12: Embate de roca
@@ -6541,6 +6803,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
@@ -6556,6 +6819,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Garra brutal
 - Nivel 1: Mordida brutal
 - Nivel 1: Pisotón aplastante
+- Nivel 1: Arrollar
+- Nivel 1: Garra hendiente
+- Nivel 1: Mordisco profundo
 - Nivel 9: Esquirla de cuarzo
 - Nivel 10: Encajar (exclusiva)
 - Nivel 13: Embate de roca
@@ -6598,9 +6864,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 35 |
-| Ataque mágico | 75 |
-| Defensa | 60 |
-| Defensa mágica | 90 |
+| Ataque mágico | 80 |
+| Defensa | 80 |
+| Defensa mágica | 65 |
 | Velocidad | 40 |
 | Vitalidad | 390 |
 
@@ -6611,6 +6877,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
 - Nivel 4: Ráfaga
 - Nivel 10: Compresión (exclusiva)
 - Nivel 11: Cortes de viento
@@ -6621,6 +6888,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 42: Vendaval cortante
 - Nivel 78: Tornado
 #### Aprende por entrenamiento
+- Puñetazo
 - Puño preciso
 - Debilitar
 - Desconcentrar
@@ -6644,9 +6912,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 55 |
-| Ataque mágico | 140 |
-| Defensa | 100 |
-| Defensa mágica | 150 |
+| Ataque mágico | 155 |
+| Defensa | 130 |
+| Defensa mágica | 105 |
 | Velocidad | 55 |
 | Vitalidad | 650 |
 
@@ -6657,6 +6925,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Corte Viento
 - Nivel 4: Chorro
 - Nivel 4: Ráfaga
 - Nivel 10: Compresión (exclusiva)
@@ -6702,11 +6972,11 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 70 |
-| Ataque mágico | 220 |
-| Defensa | 110 |
-| Defensa mágica | 170 |
+| Ataque mágico | 225 |
+| Defensa | 145 |
+| Defensa mágica | 115 |
 | Velocidad | 180 |
-| Vitalidad | 360 |
+| Vitalidad | 420 |
 
 ### Capacidades del Vínculo
 
@@ -6723,6 +6993,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
+- Nivel 1: Estática
 - Nivel 4: Chispa
 - Nivel 4: Ráfaga
 - Nivel 10: Compresión (exclusiva)
@@ -6788,6 +7060,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -6830,6 +7103,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -6838,6 +7112,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Taladrar
 - Nivel 1: Embestida pesada
 - Nivel 1: Cornada poderosa
+- Nivel 1: Arrollar
 - Nivel 8: Chispa
 - Nivel 8: Llama
 - Nivel 10: Embestida de chispa (exclusiva)
@@ -6898,6 +7173,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -6908,6 +7184,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Embestida pesada
 - Nivel 1: Cornada poderosa
 - Nivel 1: Pisotón aplastante
+- Nivel 1: Arrollar
 - Nivel 9: Chispa
 - Nivel 9: Llama
 - Nivel 10: Embestida de chispa (exclusiva)
@@ -6972,6 +7249,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Puñetazo
 - Nivel 1: Patada
 - Nivel 1: Embestida
@@ -7023,6 +7301,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Puñetazo
 - Nivel 1: Patada
 - Nivel 1: Embestida
@@ -7030,6 +7309,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Gancho ascendente
 - Nivel 1: Puño preciso
 - Nivel 1: Mordisco de presa
+- Nivel 1: Doble impacto
+- Nivel 1: Golpe circular
+- Nivel 1: Puño cruzado
 - Nivel 4: Chispa
 - Nivel 10: Electroestimulación (exclusiva)
 - Nivel 13: Cadena de chispas
@@ -7096,6 +7378,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Puñetazo
 - Nivel 1: Patada
 - Nivel 1: Embestida
@@ -7107,6 +7390,10 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Patadón
 - Nivel 1: Pisotón
 - Nivel 1: Pisotón aplastante
+- Nivel 1: Arrollar
+- Nivel 1: Doble impacto
+- Nivel 1: Golpe circular
+- Nivel 1: Puño cruzado
 - Nivel 4: Chispa
 - Nivel 10: Electroestimulación (exclusiva)
 - Nivel 13: Cadena de chispas
@@ -7164,6 +7451,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -7213,6 +7501,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
+- Nivel 1: Resplandor
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -7285,6 +7575,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
+- Nivel 1: Resplandor
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Patada
@@ -7361,6 +7653,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 4: Saeta umbría
@@ -7410,11 +7703,14 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
+- Nivel 1: Tinieblas
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Colmillazo
 - Nivel 1: Desgarrar
 - Nivel 1: Zarpazo
+- Nivel 1: Choque acorazado
 - Nivel 4: Saeta umbría
 - Nivel 6: Esquirla de cuarzo
 - Nivel 10: Seda umbría (exclusiva)
@@ -7484,6 +7780,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
+- Nivel 1: Tinieblas
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
@@ -7493,6 +7791,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Zarpazo
 - Nivel 1: Gancho ascendente
 - Nivel 1: Mordisco de presa
+- Nivel 1: Doble impacto
+- Nivel 1: Golpe circular
+- Nivel 1: Puño cruzado
 - Nivel 4: Saeta umbría
 - Nivel 6: Esquirla de cuarzo
 - Nivel 10: Seda umbría (exclusiva)
@@ -7553,9 +7854,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 45 |
-| Ataque mágico | 105 |
-| Defensa | 55 |
-| Defensa mágica | 65 |
+| Ataque mágico | 110 |
+| Defensa | 65 |
+| Defensa mágica | 50 |
 | Velocidad | 80 |
 | Vitalidad | 325 |
 
@@ -7600,8 +7901,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 50 |
 | Ataque mágico | 125 |
-| Defensa | 60 |
-| Defensa mágica | 75 |
+| Defensa | 75 |
+| Defensa mágica | 60 |
 | Velocidad | 90 |
 | Vitalidad | 405 |
 
@@ -7649,9 +7950,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 100 |
-| Ataque mágico | 250 |
-| Defensa | 135 |
-| Defensa mágica | 145 |
+| Ataque mágico | 265 |
+| Defensa | 145 |
+| Defensa mágica | 115 |
 | Velocidad | 170 |
 | Vitalidad | 765 |
 
@@ -7670,6 +7971,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 **Repertorio fijo equipado de la Encarnación:** Cuerpo elemental (Fuego); Impulso de fuego; Lanza de fuego; Manto de llamas.
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Propulsión ígnea; Impulso de fuego; Lanza de fuego; Manto de llamas. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+**NV90 — Trascendencia. El Juicio de la Llama.** El Invocador transformado decide con precisión qué arde por sus propias técnicas de fuego y los ataques de fuego de sus criaturas. Véase CANON-MECHANICS > 38.14 > T2. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
 
 ### Técnicas
 
@@ -7716,9 +8019,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 35 |
-| Ataque mágico | 90 |
-| Defensa | 65 |
-| Defensa mágica | 100 |
+| Ataque mágico | 100 |
+| Defensa | 85 |
+| Defensa mágica | 70 |
 | Velocidad | 60 |
 | Vitalidad | 470 |
 
@@ -7729,6 +8032,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 4: Chorro
 - Nivel 10: Ceder (exclusiva)
 - Nivel 11: Salva a presión
@@ -7738,6 +8042,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 42: Lanza de hielo
 - Nivel 78: Helar
 #### Aprende por entrenamiento
+- Puñetazo
 - Puño preciso
 - Debilitar
 - Desconcentrar
@@ -7764,9 +8069,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 40 |
-| Ataque mágico | 110 |
-| Defensa | 75 |
-| Defensa mágica | 110 |
+| Ataque mágico | 120 |
+| Defensa | 95 |
+| Defensa mágica | 80 |
 | Velocidad | 65 |
 | Vitalidad | 570 |
 
@@ -7777,6 +8082,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 4: Chorro
 - Nivel 10: Ceder (exclusiva)
 - Nivel 12: Salva a presión
@@ -7815,9 +8121,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 70 |
-| Ataque mágico | 220 |
-| Defensa | 150 |
-| Defensa mágica | 220 |
+| Ataque mágico | 250 |
+| Defensa | 190 |
+| Defensa mágica | 150 |
 | Velocidad | 140 |
 | Vitalidad | 1140 |
 
@@ -7837,9 +8143,12 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Agua sanadora; Látigo de agua; Reflujo; Corriente envolvente. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Trascendencia. Cuerpo sin Cauce.** Fusiona cuerpo y consciencia con una masa de agua conectada y permite desplazarse y reconstruir el cuerpo dentro de ella. Véase CANON-MECHANICS > 38.14 > T3. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 4: Chorro
 - Nivel 10: Ceder (exclusiva)
 - Nivel 13: Salva a presión
@@ -7898,6 +8207,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
 - Nivel 4: Semilla acerada
 - Nivel 10: Arraigo (exclusiva)
 - Nivel 11: Lluvia de espinas
@@ -7933,8 +8243,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 50 |
 | Ataque mágico | 105 |
-| Defensa | 90 |
-| Defensa mágica | 105 |
+| Defensa | 85 |
+| Defensa mágica | 110 |
 | Velocidad | 50 |
 | Vitalidad | 585 |
 
@@ -7945,6 +8255,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
 - Nivel 4: Semilla acerada
 - Nivel 10: Arraigo (exclusiva)
 - Nivel 12: Lluvia de espinas
@@ -7977,7 +8288,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Tipo:** Planta  
 **Categoría de poder:** Excepcional  
-**Descripción:** Gran entidad vegetal cuya figura parece literalmente un árbol antiguo que hubiese adquirido capacidad de caminar. Un tronco grueso forma torso y cabeza, grandes ramas funcionan como brazos y masas de raíces entrelazadas forman piernas capaces de levantarse del suelo; sobre la parte superior se extiende una verdadera copa de hojas y ramas. Su presencia acelera germinación, crecimiento y recuperación de otras formas vegetales. Las estructuras vegetales de su cuerpo responden a humedad, estación y estado emocional, ofreciendo señales visibles de salud y temperamento. No necesita respirar ni alimentarse de la misma manera que un animal, pero sí alterna periodos de actividad y reposo y muestra preferencias muy definidas por ciertos lugares.  
+**Descripción:** Gran entidad vegetal cuya figura parece literalmente un árbol antiguo que hubiese adquirido capacidad de caminar. Un tronco grueso forma torso y cabeza, grandes ramas funcionan como brazos y masas de raíces entrelazadas forman piernas capaces de levantarse del suelo; sobre la parte superior se extiende una verdadera copa de hojas y ramas. Su presencia acelera germinación, crecimiento y recuperación de otras formas vegetales. Las estructuras vegetales de su cuerpo responden a humedad, estación y estado emocional, ofreciendo señales visibles de salud y temperamento. No necesita respirar ni alimentarse de la misma manera que un animal, pero sí alterna periodos de actividad y reposo y muestra preferencias muy definidas por ciertos lugares. Aplicación reservada de Raíces del Legado: antiguos Arcontes enraizados junto a Mairahda custodian el círculo del núcleo profundo de Verdalrin. Conservan otros Vínculos y su capacidad ordinaria de convocarlos; su existencia es finita. Véase CANON-WORLD §7.6.2 y CANON-MECHANICS T4.  
 **Tamaño:** 5–6 m de altura.  
 **Peso:** 4–7 t  
 **Apoteósis:** **La paciencia.** Dariad y su invocador deben afrontar una situación en la que su ánimo, deseo o preocupación los impulse a actuar, pero en la que intervenir antes de tiempo perjudicaría aquello que buscan conseguir. Ambos deben contener deliberadamente ese impulso y esperar el momento adecuado, comprendiendo que la paciencia no consiste en no querer actuar, sino en saber cuándo todavía no se debe hacerlo.  
@@ -8007,9 +8318,13 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Prisión de espinas; Impulso de raíces; Corteza reforzada; Bosque de espinas. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Trascendencia. Raíces del Legado.** El Invocador y Mairahda se fusionan voluntariamente en una sola esencia y consciencia de existencia arbórea, conservando los demás Vínculos y la capacidad de convocarlos. La reversión por voluntad propia queda fuera de sus facultades. Véase CANON-MECHANICS > 38.14 > T4. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
+- Nivel 1: Golpe circular
 - Nivel 4: Semilla acerada
 - Nivel 10: Arraigo (exclusiva)
 - Nivel 13: Lluvia de espinas
@@ -8068,6 +8383,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
 - Nivel 1: Golpe de aleta
 - Nivel 8: Esquirla de cuarzo
 - Nivel 10: Aletazo de pala (exclusiva)
@@ -8102,8 +8418,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 80 |
-| Ataque mágico | 65 |
-| Defensa | 100 |
+| Ataque mágico | 70 |
+| Defensa | 95 |
 | Defensa mágica | 75 |
 | Velocidad | 80 |
 | Vitalidad | 365 |
@@ -8115,8 +8431,10 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
 - Nivel 1: Golpe de aleta
 - Nivel 1: Aleta cortante
+- Nivel 1: Choque acorazado
 - Nivel 6: Esquirla de cuarzo
 - Nivel 10: Aletazo de pala (exclusiva)
 - Nivel 14: Salva de esquirlas
@@ -8152,9 +8470,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 170 |
-| Ataque mágico | 130 |
-| Defensa | 190 |
-| Defensa mágica | 130 |
+| Ataque mágico | 135 |
+| Defensa | 175 |
+| Defensa mágica | 140 |
 | Velocidad | 180 |
 | Vitalidad | 780 |
 
@@ -8174,9 +8492,12 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Deslizamiento terrestre; Coraza mineral; Salva de roca. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Trascendencia. La Arcilla del Mundo.** Modela materia terrestre mediante sus manos y conserva las propiedades físicas del material al terminar. Véase CANON-MECHANICS > 38.14 > T14. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
 - Nivel 1: Golpe de aleta
 - Nivel 1: Aleta cortante
 - Nivel 1: Impacto acorazado
@@ -8226,8 +8547,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 35 |
 | Ataque mágico | 80 |
-| Defensa | 40 |
-| Defensa mágica | 70 |
+| Defensa | 60 |
+| Defensa mágica | 50 |
 | Velocidad | 125 |
 | Vitalidad | 385 |
 
@@ -8238,6 +8559,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
 - Nivel 4: Ráfaga
 - Nivel 10: Sin inercia (exclusiva)
 - Nivel 11: Cortes de viento
@@ -8271,8 +8593,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 40 |
 | Ataque mágico | 95 |
-| Defensa | 45 |
-| Defensa mágica | 80 |
+| Defensa | 70 |
+| Defensa mágica | 55 |
 | Velocidad | 140 |
 | Vitalidad | 470 |
 
@@ -8283,6 +8605,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
 - Nivel 4: Ráfaga
 - Nivel 10: Sin inercia (exclusiva)
 - Nivel 12: Cortes de viento
@@ -8320,9 +8643,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 75 |
-| Ataque mágico | 190 |
-| Defensa | 85 |
-| Defensa mágica | 150 |
+| Ataque mágico | 210 |
+| Defensa | 120 |
+| Defensa mágica | 95 |
 | Velocidad | 300 |
 | Vitalidad | 965 |
 
@@ -8342,9 +8665,12 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Paso aéreo; Cuchilla de viento; Quiebro de viento; Viento a favor. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Trascendencia. Desprendimiento Espiritual.** Permite al Invocador hacerse incorpóreo, desplazarse a través de materia y recuperar su cuerpo. Véase CANON-MECHANICS > 38.14 > T15. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
 - Nivel 4: Ráfaga
 - Nivel 10: Sin inercia (exclusiva)
 - Nivel 13: Cortes de viento
@@ -8406,6 +8732,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
@@ -8457,15 +8784,19 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
 - Nivel 1: Zarpazo
 - Nivel 1: Mordisco de presa
+- Nivel 1: Garra hendiente
+- Nivel 1: Mordisco profundo
 - Nivel 6: Chispa
 - Nivel 10: Salto estático (exclusiva)
 - Nivel 14: Cadena de chispas
@@ -8502,8 +8833,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 160 |
 | Ataque mágico | 195 |
-| Defensa | 95 |
-| Defensa mágica | 100 |
+| Defensa | 105 |
+| Defensa mágica | 90 |
 | Velocidad | 250 |
 | Vitalidad | 910 |
 
@@ -8523,13 +8854,17 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Instante dilatado; Respuesta nerviosa; Percepción acelerada; Arco conductor. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Trascendencia. Instante Infinito.** Acelera el tiempo subjetivo del Invocador para el pensamiento, sin acelerar el transcurso material del mundo. Véase CANON-MECHANICS > 38.14 > T5. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
@@ -8539,6 +8874,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Embestida pesada
 - Nivel 1: Garra brutal
 - Nivel 1: Mordida brutal
+- Nivel 1: Garra hendiente
+- Nivel 1: Mordisco profundo
 - Nivel 6: Chispa
 - Nivel 10: Salto estático (exclusiva)
 - Nivel 15: Cadena de chispas
@@ -8586,8 +8923,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 35 |
 | Ataque mágico | 95 |
-| Defensa | 55 |
-| Defensa mágica | 105 |
+| Defensa | 70 |
+| Defensa mágica | 90 |
 | Velocidad | 60 |
 | Vitalidad | 510 |
 
@@ -8598,6 +8935,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
 - Nivel 4: Haz de luz
 - Nivel 10: Corona de motas (exclusiva)
 - Nivel 11: Salva radiante
@@ -8632,9 +8970,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 40 |
-| Ataque mágico | 115 |
-| Defensa | 60 |
-| Defensa mágica | 120 |
+| Ataque mágico | 120 |
+| Defensa | 75 |
+| Defensa mágica | 100 |
 | Velocidad | 65 |
 | Vitalidad | 540 |
 
@@ -8645,6 +8983,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
 - Nivel 4: Haz de luz
 - Nivel 10: Corona de motas (exclusiva)
 - Nivel 12: Salva radiante
@@ -8684,9 +9023,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 70 |
-| Ataque mágico | 230 |
-| Defensa | 120 |
-| Defensa mágica | 240 |
+| Ataque mágico | 240 |
+| Defensa | 155 |
+| Defensa mágica | 195 |
 | Velocidad | 140 |
 | Vitalidad | 1085 |
 
@@ -8706,9 +9045,12 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Teletransporte; Pilar de luz; Luz interior. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Trascendencia. El Sendero de los Reflejos.** Permite el tránsito propio y el traslado de otros seres vivos entre superficies reflectantes previamente elegidas y tocadas por el Invocador, incluidos charcos, lagos y otras superficies de agua. No concede transporte independiente de objetos inertes. Véase CANON-MECHANICS > 38.14 > T6. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
 - Nivel 4: Haz de luz
 - Nivel 10: Corona de motas (exclusiva)
 - Nivel 13: Salva radiante
@@ -8758,8 +9100,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 65 |
 | Ataque mágico | 65 |
-| Defensa | 50 |
-| Defensa mágica | 60 |
+| Defensa | 60 |
+| Defensa mágica | 50 |
 | Velocidad | 110 |
 | Vitalidad | 340 |
 
@@ -8770,6 +9112,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
 - Nivel 1: Mordisco
 - Nivel 1: Puñetazo
 - Nivel 1: Patada
@@ -8810,8 +9153,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 75 |
 | Ataque mágico | 85 |
-| Defensa | 60 |
-| Defensa mágica | 70 |
+| Defensa | 70 |
+| Defensa mágica | 60 |
 | Velocidad | 110 |
 | Vitalidad | 405 |
 
@@ -8822,6 +9165,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
 - Nivel 1: Mordisco
 - Nivel 1: Puñetazo
 - Nivel 1: Patada
@@ -8866,9 +9210,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 130 |
-| Ataque mágico | 220 |
-| Defensa | 105 |
-| Defensa mágica | 155 |
+| Ataque mágico | 230 |
+| Defensa | 140 |
+| Defensa mágica | 110 |
 | Velocidad | 190 |
 | Vitalidad | 870 |
 
@@ -8888,9 +9232,12 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Paso Umbrío; Bala del vacío; Manto de oscuridad; Salto del vacío. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Trascendencia. El Abismo Interior.** Permite entrar en sueños y establecer experiencias oníricas recurrentes conforme a las condiciones de la facultad. Véase CANON-MECHANICS > 38.14 > T7. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
 - Nivel 4: Saeta umbría
 - Nivel 10: Aprovechar hueco (exclusiva)
 - Nivel 13: Salva de saetas
@@ -8996,6 +9343,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
 - Nivel 1: Picoteo frenético
 - Nivel 1: Picotazo
 - Nivel 1: Golpe de ala
@@ -9055,18 +9403,22 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **NV50 — poder menor. Onda ígnea (Fuego).** Proyecta una amplia corriente de aire abrasador que alcanza a todos los enemigos dentro de su alcance y puede Quemarlos.
 
-**NV60 — poder mayor. Renacimiento (Fuego, narrativa).** El Invocador retorna de su muerte real una única vez en toda su existencia, tres días después, junto a la mayor parte de sus cenizas. Fényrax debe figurar en la Preparación al morir; la facultad opera incluso si Fényrax está derrotado o muerto. El Vínculo se conserva excepcionalmente durante ese intervalo. La edad biológica se conserva; el retorno restaura el cuerpo vivo. La segunda vida constituye una oportunidad única del individuo.
+**NV60 — poder mayor. Renacimiento (Fuego, narrativa).** Concede una resurrección tres días después de la muerte real, junto a la mayor parte de las cenizas, conservando la edad biológica. Fényrax debe integrar la Preparación al morir, incluso derrotado o muerto. Sólo su Vínculo se conserva; los demás se rompen definitivamente. Véase CANON-MECHANICS > 38.14, T18.
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Onda ígnea. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
+
+**NV90 — Trascendencia. Renacimiento (segundo retorno).** Amplía a dos el número acumulado de resurrecciones; cada retorno conserva exclusivamente su Vínculo y exige construir de nuevo los demás. Véase CANON-MECHANICS > 38.14 > T18. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
 - Nivel 1: Picoteo frenético
 - Nivel 1: Picotazo
 - Nivel 1: Golpe de ala
 - Nivel 1: Taladrar
 - Nivel 1: Descenso aéreo
+- Nivel 1: Barrido de ala
 - Nivel 4: Llama
 - Nivel 4: Ráfaga
 - Nivel 8: Proyectil ígneo
@@ -9127,6 +9479,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 1: Coletazo
 - Nivel 1: Golpe de aleta
 - Nivel 4: Chorro
@@ -9174,8 +9527,11 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Tinieblas
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Golpe de aleta
 - Nivel 4: Chorro
 - Nivel 4: Saeta umbría
@@ -9247,11 +9603,16 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Espejismo sensorial. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Dominio. Velo de la Realidad.** Proyecta ilusiones colectivas multisensoriales, capaces de alterar la percepción de territorios y poblaciones sin modificar la materia. Véase CANON-MECHANICS > 38.13 > D4. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Tinieblas
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Golpe de aleta
 - Nivel 4: Chorro
 - Nivel 4: Saeta umbría
@@ -9318,8 +9679,8 @@ Habita preferentemente en costas frías, lagos de montaña, ríos de aguas clara
 |---|---:|
 | Ataque físico | 40 |
 | Ataque mágico | 85 |
-| Defensa | 95 |
-| Defensa mágica | 90 |
+| Defensa | 105 |
+| Defensa mágica | 80 |
 | Velocidad | 30 |
 | Vitalidad | 320 |
 
@@ -9330,6 +9691,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 1: Mordisco
 - Nivel 1: Golpe de aleta
 - Nivel 1: Impacto de caparazón
@@ -9375,8 +9737,8 @@ Conserva una excelente capacidad natatoria y su anatomía le permite desenvolver
 |---|---:|
 | Ataque físico | 85 |
 | Ataque mágico | 145 |
-| Defensa | 155 |
-| Defensa mágica | 145 |
+| Defensa | 165 |
+| Defensa mágica | 135 |
 | Velocidad | 45 |
 | Vitalidad | 590 |
 
@@ -9387,12 +9749,16 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Resplandor
 - Nivel 1: Mordisco
 - Nivel 1: Golpe de aleta
 - Nivel 1: Embestida
 - Nivel 1: Impacto de caparazón
 - Nivel 1: Patada
-- Nivel 1: Impacto acorazado
+- Nivel 1: Choque acorazado
+- Nivel 1: Aleta cortante
+- Nivel 1: Mordisco profundo
 - Nivel 5: Chorro
 - Nivel 7: Haz de luz
 - Nivel 10: Salva cristalina (exclusiva)
@@ -9453,8 +9819,8 @@ Gelápagos conserva el temperamento paciente y protector de sus formas anteriore
 |---|---:|
 | Ataque físico | 150 |
 | Ataque mágico | 210 |
-| Defensa | 235 |
-| Defensa mágica | 210 |
+| Defensa | 250 |
+| Defensa mágica | 195 |
 | Velocidad | 50 |
 | Vitalidad | 1050 |
 
@@ -9474,12 +9840,17 @@ Gelápagos conserva el temperamento paciente y protector de sus formas anteriore
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Esquirlas de hielo; Cúpula de hielo. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Dominio. Refugio de Cristal.** Constituye una esfera de cristal indestructible con un espacio interior de refugio y acceso libre según sus condiciones particulares. Véase CANON-MECHANICS > 38.13 > D11.3. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Resplandor
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Impacto de caparazón
 - Nivel 1: Pisotón
@@ -9489,6 +9860,9 @@ Gelápagos conserva el temperamento paciente y protector de sus formas anteriore
 - Nivel 1: Garra brutal
 - Nivel 1: Mordida brutal
 - Nivel 1: Pisotón aplastante
+- Nivel 1: Arrollar
+- Nivel 1: Garra hendiente
+- Nivel 1: Mordisco profundo
 - Nivel 6: Chorro
 - Nivel 8: Haz de luz
 - Nivel 10: Salva cristalina (exclusiva)
@@ -9554,6 +9928,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
 - Nivel 1: Golpe tentáculo
 - Nivel 1: Latigazo
 - Nivel 4: Chorro
@@ -9602,9 +9977,12 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Tinieblas
 - Nivel 1: Golpe tentáculo
 - Nivel 1: Latigazo
 - Nivel 1: Puño preciso
+- Nivel 1: Azote tentacular
 - Nivel 4: Chorro
 - Nivel 4: Saeta umbría
 - Nivel 10: Tentáculos umbríos (exclusiva)
@@ -9680,12 +10058,17 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Lanza glacial; Prisión glacial. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Dominio. Cárcel de Hielo.** Constituye una esfera indestructible de confinamiento; puede capturar individuos susceptibles mediante contacto y decisión deliberada, con el régimen particular de visita y liberación. Véase CANON-MECHANICS > 38.13 > D11.4. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Tinieblas
 - Nivel 1: Golpe tentáculo
 - Nivel 1: Latigazo
 - Nivel 1: Puño preciso
+- Nivel 1: Azote tentacular
 - Nivel 4: Chorro
 - Nivel 4: Saeta umbría
 - Nivel 10: Tentáculos umbríos (exclusiva)
@@ -9754,6 +10137,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
 - Nivel 1: Picotazo
 - Nivel 1: Picoteo frenético
 - Nivel 1: Golpe de ala
@@ -9803,6 +10187,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
+- Nivel 1: Tinieblas
 - Nivel 1: Arañazo
 - Nivel 1: Picotazo
 - Nivel 1: Picoteo frenético
@@ -9882,9 +10268,13 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Plumas cortantes. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Dominio. Jaula Invisible.** Confina a los habitantes de un territorio mediante una jaula invisible; puede cesarla voluntariamente. Véase CANON-MECHANICS > 38.13 > D6. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Corte Viento
+- Nivel 1: Tinieblas
 - Nivel 1: Arañazo
 - Nivel 1: Picotazo
 - Nivel 1: Picoteo frenético
@@ -9893,6 +10283,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Taladrar
 - Nivel 1: Descenso aéreo
 - Nivel 1: Garra brutal
+- Nivel 1: Barrido de ala
 - Nivel 4: Ráfaga
 - Nivel 4: Saeta umbría
 - Nivel 10: Remolino de plumas (exclusiva)
@@ -9945,16 +10336,16 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 **Tamaño:** 40–70 cm de longitud.  
 **Peso:** 1,5–3 kg.  
 **Transfiguración:** Nivel 20.  
-**Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
+**Factor de Profundización de la línea Mukiri → Mukarón → Omukade:** Difícil (×1,50), común a las tres formas. **Perfil:** atacante mágico resistente, con elevada Defensa física y Velocidad relativamente baja. Estadísticas NV50 fijadas en el cierre técnico DEC-047 (selección editorial del perfil aprobado).
 
-| Stat | Valor a NV 50 (pendiente) |
+| Stat | Valor a NV 50 |
 |---|---:|
-| Ataque físico | — |
-| Ataque mágico | — |
-| Defensa | — |
-| Defensa mágica | — |
-| Velocidad | — |
-| Vitalidad | — |
+| Ataque físico | 45 |
+| Ataque mágico | 85 |
+| Defensa | 80 |
+| Defensa mágica | 55 |
+| Velocidad | 45 |
+| Vitalidad | 345 |
 
 ### Capacidades del Vínculo
 
@@ -9963,6 +10354,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Impacto de caparazón
@@ -9995,16 +10387,16 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 **Peso:** 65–120 kg.  
 **Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **El cielo encadenado.** Mukarón y su invocador deben derribar y mantener sometido a un adversario poderoso que domina las alturas, privándolo deliberadamente de su capacidad de escapar por el cielo. Es un acontecimiento real y excepcional que exige un objetivo concreto; no concede una regla universal para derribar criaturas voladoras ni exige que ya exista Campo Magnético antes de transfigurarse.  
 
-**Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
+**Factor de Profundización de la línea Mukiri → Mukarón → Omukade:** Difícil (×1,50), común a las tres formas. **Perfil:** atacante mágico resistente, con elevada Defensa física y Velocidad relativamente baja. Estadísticas NV50 fijadas en el cierre técnico DEC-047 (selección editorial del perfil aprobado).
 
-| Stat | Valor a NV 50 (pendiente) |
+| Stat | Valor a NV 50 |
 |---|---:|
-| Ataque físico | — |
-| Ataque mágico | — |
-| Defensa | — |
-| Defensa mágica | — |
-| Velocidad | — |
-| Vitalidad | — |
+| Ataque físico | 85 |
+| Ataque mágico | 145 |
+| Defensa | 140 |
+| Defensa mágica | 95 |
+| Velocidad | 65 |
+| Vitalidad | 515 |
 
 ### Capacidades del Vínculo
 
@@ -10013,11 +10405,14 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
+- Nivel 1: Tinieblas
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Impacto de caparazón
 - Nivel 1: Mordisco de presa
-- Nivel 1: Impacto acorazado
+- Nivel 1: Choque acorazado
+- Nivel 1: Mordisco profundo
 - Nivel 4: Chispa
 - Nivel 4: Saeta umbría
 - Nivel 10: Atracción magnética (exclusiva)
@@ -10061,18 +10456,18 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 **Tamaño:** 18–25 m de longitud.  
 **Peso:** 4–8 t.  
 
-**Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
+**Factor de Profundización de la línea Mukiri → Mukarón → Omukade:** Difícil (×1,50), común a las tres formas. **Perfil:** atacante mágico resistente, con elevada Defensa física y Velocidad relativamente baja. Estadísticas NV50 fijadas en el cierre técnico DEC-047 (selección editorial del perfil aprobado).
 
 **Contraparte — Nerakous (18):** Gran dragón oriental eléctrico, azul y serpentiforme, sin alas, capaz de surcar el cielo. Su Apoteosis une a criatura e invocador pese a su separación física, frente al dominio desde el suelo de Omukade. Siente un odio natural hacia Nerakous por representar su antítesis; el odio es mutuo.
 
-| Stat | Valor a NV 50 (pendiente) |
+| Stat | Valor a NV 50 |
 |---|---:|
-| Ataque físico | — |
-| Ataque mágico | — |
-| Defensa | — |
-| Defensa mágica | — |
-| Velocidad | — |
-| Vitalidad | — |
+| Ataque físico | 120 |
+| Ataque mágico | 220 |
+| Defensa | 200 |
+| Defensa mágica | 140 |
+| Velocidad | 80 |
+| Vitalidad | 800 |
 
 ### Capacidades del Vínculo
 
@@ -10090,9 +10485,13 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Descarga eléctrica. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Dominio. Marionetas Vivientes.** Somete físicamente a los individuos susceptibles mediante su campo magnético, conservando la consciencia de los afectados. Véase CANON-MECHANICS > 38.13 > D8. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
+- Nivel 1: Tinieblas
 - Nivel 1: Mordisco
 - Nivel 1: Embestida
 - Nivel 1: Impacto de caparazón
@@ -10100,6 +10499,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Impacto acorazado
 - Nivel 1: Embestida pesada
 - Nivel 1: Mordida brutal
+- Nivel 1: Mordisco profundo
 - Nivel 4: Chispa
 - Nivel 4: Saeta umbría
 - Nivel 10: Atracción magnética (exclusiva)
@@ -10168,6 +10568,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
 - Nivel 1: Puñetazo
 - Nivel 1: Patada
 - Nivel 8: Saeta umbría
@@ -10213,10 +10614,15 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
+- Nivel 1: Tinieblas
 - Nivel 1: Puñetazo
 - Nivel 1: Patada
 - Nivel 1: Gancho ascendente
-- Nivel 1: Impacto acorazado
+- Nivel 1: Choque acorazado
+- Nivel 1: Doble impacto
+- Nivel 1: Golpe circular
+- Nivel 1: Puño cruzado
 - Nivel 8: Esquirla de cuarzo
 - Nivel 8: Saeta umbría
 - Nivel 10: Mano larga (exclusiva)
@@ -10261,8 +10667,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 180 |
 | Ataque mágico | 100 |
-| Defensa | 190 |
-| Defensa mágica | 150 |
+| Defensa | 220 |
+| Defensa mágica | 120 |
 | Velocidad | 130 |
 | Vitalidad | 940 |
 
@@ -10278,15 +10684,23 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Trampa de barro. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Dominio. Reino Usurpado.** Domina el espacio y los accesos del territorio que reconoce la autoridad del señor de su guarida. Véase CANON-MECHANICS > 38.13 > D5. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Pedrada
+- Nivel 1: Tinieblas
 - Nivel 1: Puñetazo
 - Nivel 1: Patada
 - Nivel 1: Gancho ascendente
 - Nivel 1: Puño preciso
 - Nivel 1: Embestida pesada
 - Nivel 1: Impacto acorazado
+- Nivel 1: Arrollar
+- Nivel 1: Doble impacto
+- Nivel 1: Golpe circular
+- Nivel 1: Puño cruzado
 - Nivel 9: Esquirla de cuarzo
 - Nivel 9: Saeta umbría
 - Nivel 10: Mano larga (exclusiva)
@@ -10339,9 +10753,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Tipo:** Oscuro  
 **Categoría de poder:** Típica  
-**Descripción:** Pequeño organismo fúngico compuesto por un cuerpo blando semejante a un tallo corto y grueso, coronado por un sombrero oscuro y húmedo. Bajo el borde del sombrero aparecen dos ojos brillantes, mientras pequeñas raíces móviles en la base le permiten desplazarse lentamente sobre madera, suelo o restos orgánicos. No es agresivo por naturaleza, pero su ciclo vital explica por qué las formas evolucionadas de la especie resultan tan inquietantes.  
-**Tamaño:** 0,3–0,6 m de altura.  
-**Peso:** 1,2–2,1 kg  
+**Descripción:** Pequeño organismo fúngico compuesto por un cuerpo blando semejante a un tallo corto y grueso, coronado por un sombrero oscuro y húmedo. Bajo el borde del sombrero aparecen dos ojos brillantes, mientras pequeñas raíces móviles en la base le permiten desplazarse lentamente sobre madera, suelo o restos orgánicos. No es agresivo por naturaleza, pero su ciclo vital explica por qué las formas evolucionadas de la especie resultan tan inquietantes. Puede ocupar y controlar un cadáver de persona, animal o criatura mediante su micelio. El cuerpo ocupado forma parte de una sola entidad colonial, sin revivir al huésped ni recuperar sus antiguos poderes.   Cada colonia ocupa una posición y tiene una única reserva de Vitalidad, repartida entre los cuerpos controlados a efectos de su estado. Los cuerpos inutilizados por pérdida de Vitalidad pueden volver a levantarse mediante Regeneración micelial cuando la recuperación sea suficiente; los totalmente destruidos no se reconstruyen. Véase CANON-MECHANICS §26.4; el simulador determina la distribución concreta.
+**Tamaño:** 0,3–0,6 m de altura sin huésped; con huésped, variable según el cadáver ocupado.  
+**Peso:** 1,2–2,1 kg sin huésped; con huésped, masa del cuerpo más tejido fúngico.  
 **Transfiguración:** Nivel 19.  
 
 | Stat | Valor a NV 50 |
@@ -10360,8 +10774,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
 - Nivel 4: Saeta umbría
-- Nivel 10: Infección (exclusiva)
+- Nivel 10: Regeneración micelial (exclusiva)
 - Nivel 11: Salva de saetas
 - Nivel 24: Desvanecerse
 - Nivel 26: Corte de vínculo
@@ -10383,17 +10798,17 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Tipo:** Oscuro / Planta  
 **Categoría de poder:** Rara  
-**Descripción:** Colonia de hongos oscuros que utiliza un cadáver como cuerpo móvil. El huésped puede proceder de una persona, un animal o una criatura y conserva su anatomía original, por lo que Somícor no posee una silueta única; lo constante es el entramado de micelio que sustituye o refuerza músculos, atraviesa articulaciones y emerge en forma de cuerpos fúngicos visibles. El cadáver forma parte real de la criatura mientras está ocupado y continúa deteriorándose, de modo que la colonia lo refuerza con tejido fúngico, corteza y raíces. Un invocador puede escoger deliberadamente cadáveres útiles o poderosos para proporcionar a la colonia cuerpos con capacidades físicas distintas.  
-**Tamaño:** Variable; depende por completo del cadáver huésped.  
-**Peso:** Variable; corresponde al huésped más la masa de la colonia fúngica.  
+**Descripción:** Colonia de hongos oscuros que controla entre tres y cinco cadáveres a la vez, según el individuo. Los huéspedes pueden ser personas, animales o criaturas; conservan su anatomía original y se coordinan como una sola entidad. El micelio sustituye o refuerza músculos, atraviesa articulaciones y emerge en cuerpos fúngicos visibles. Los cuerpos continúan deteriorándose y la colonia los refuerza con tejido fúngico, corteza y raíces. Un invocador puede escoger cadáveres útiles por su anatomía. No revive a los huéspedes ni recupera sus antiguos poderes. La multiplicidad corporal no concede acciones o Vínculos adicionales.   Cada colonia ocupa una posición y tiene una única reserva de Vitalidad, repartida entre los cuerpos controlados a efectos de su estado. Los cuerpos inutilizados por pérdida de Vitalidad pueden volver a levantarse mediante Regeneración micelial cuando la recuperación sea suficiente; los totalmente destruidos no se reconstruyen. Véase CANON-MECHANICS §26.4; el simulador determina la distribución concreta.
+**Tamaño:** Variable; depende del número, tamaño y disposición de los tres a cinco cuerpos.  
+**Peso:** Variable; masa conjunta de los cuerpos ocupados y el micelio.  
 **Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **El conjunto sobre el individuo.** Tras la muerte de un ser amado por el invocador, este debe permitir que Somícor lo incorpore a la colonia y aceptar la lógica del conjunto sobre el individuo.  
 
 | Stat | Valor a NV 50 |
 |---|---:|
 | Ataque físico | 85 |
 | Ataque mágico | 120 |
-| Defensa | 110 |
-| Defensa mágica | 105 |
+| Defensa | 145 |
+| Defensa mágica | 70 |
 | Velocidad | 80 |
 | Vitalidad | 405 |
 
@@ -10404,17 +10819,19 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
+- Nivel 1: Tinieblas
 - Nivel 4: Saeta umbría
 - Nivel 4: Semilla acerada
-- Nivel 10: Infección (exclusiva)
+- Nivel 10: Regeneración micelial (exclusiva)
 - Nivel 12: Lluvia de espinas
 - Nivel 12: Salva de saetas
+- Al transfigurarse: Horda (exclusiva)
+- Nivel 21: Corte de vínculo
 - Nivel 22: Renovar
 - Nivel 26: Presa de raíces
 - Nivel 26: Rebrotar
 - Nivel 27: Desvanecerse
-- Nivel 28: Corte de vínculo
-- Nivel 30: Regeneración micelial (exclusiva)
 - Nivel 32: Drenar vida
 - Nivel 34: Calavera maldita
 - Nivel 34: Fruto explosivo
@@ -10439,7 +10856,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Tipo:** Oscuro / Planta  
 **Categoría de poder:** Súper rara  
-**Descripción:** Colonia fúngica distribuida entre varios cadáveres que funcionan juntos como un único organismo. Los huéspedes pueden ser personas, animales o criaturas de especies y tamaños diferentes, de modo que tampoco existe una silueta corporal fija: la identidad visual reside en el micelio oscuro, los nódulos y cuerpos fúngicos que invaden cada cadáver y en la coordinación imposible entre todos ellos. Al ser invocada puede manifestar simultáneamente varios de los cuerpos que la colonia ha incorporado a lo largo del tiempo; para quien la observa desde fuera puede parecer un grupo entero de criaturas, aunque el Vínculo corresponde a una sola entidad. Los invocadores experimentados buscan cadáveres especialmente poderosos para ampliar ese repertorio. La colonia no siente apego por cada huésped y redistribuye esporas y materia cuando uno queda inutilizado. Siente odio natural y recíproco hacia Vercosalvi, su contraparte.  
+**Descripción:** Colonia fúngica distribuida entre varios cadáveres que funcionan juntos como un único organismo. Los huéspedes pueden ser personas, animales o criaturas de especies y tamaños diferentes, de modo que tampoco existe una silueta corporal fija: la identidad visual reside en el micelio oscuro, los nódulos y cuerpos fúngicos que invaden cada cadáver y en la coordinación imposible entre todos ellos. Al ser invocada puede manifestar simultáneamente varios de los cuerpos que la colonia ha incorporado a lo largo del tiempo; para quien la observa desde fuera puede parecer un grupo entero de criaturas, aunque el Vínculo corresponde a una sola entidad. Los invocadores experimentados buscan cadáveres especialmente poderosos para ampliar ese repertorio. La colonia no siente apego por cada huésped y redistribuye esporas y materia cuando uno queda inutilizado. Siente odio natural y recíproco hacia Vercosalvi, su contraparte. El número de cadáveres controlados es indeterminado y depende del desarrollo, tamaño y circunstancias de la colonia. No revive a los huéspedes ni recupera sus antiguos poderes; esta anatomía es distinta de Esporas de Devoción, que afecta a seres vivos. Horda conserva tres golpes y la colonia no obtiene acciones gratuitas.   Cada colonia ocupa una posición y tiene una única reserva de Vitalidad, repartida entre los cuerpos controlados a efectos de su estado. Los cuerpos inutilizados por pérdida de Vitalidad pueden volver a levantarse mediante Regeneración micelial cuando la recuperación sea suficiente; los totalmente destruidos no se reconstruyen. Véase CANON-MECHANICS §26.4; el simulador determina la distribución concreta.
 **Tamaño:** Variable; depende del número, tamaño y especie de los cadáveres que la colonia haya incorporado.  
 **Peso:** Variable; depende del conjunto de cuerpos controlados y de la masa fúngica que los conecta.  
 **Apoteósis:** **El conjunto sobre el individuo.** Tras la muerte de un ser amado por el invocador, este debe permitir que Somícor lo incorpore a la colonia y aceptar la lógica del conjunto sobre el individuo.
@@ -10450,8 +10867,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 120 |
 | Ataque mágico | 210 |
-| Defensa | 170 |
-| Defensa mágica | 150 |
+| Defensa | 205 |
+| Defensa mágica | 115 |
 | Velocidad | 100 |
 | Vitalidad | 800 |
 
@@ -10473,27 +10890,31 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Drenaje micelial; Polen parasitario. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Dominio. Esporas de Devoción.** Implanta colonias de esporas que alteran la lealtad hacia el Invocador hasta el sometimiento absoluto, conservando la personalidad y la inteligencia del huésped. La infección persiste hasta una causa de extinción o liberación. Véase CANON-MECHANICS > 38.13 > D3. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Púa
+- Nivel 1: Tinieblas
 - Nivel 4: Saeta umbría
 - Nivel 4: Semilla acerada
-- Nivel 10: Infección (exclusiva)
+- Nivel 10: Regeneración micelial (exclusiva)
 - Nivel 13: Lluvia de espinas
 - Nivel 13: Salva de saetas
+- Nivel 19: Horda (exclusiva)
+- Nivel 21: Corte de vínculo
 - Nivel 24: Renovar
 - Nivel 28: Presa de raíces
 - Nivel 28: Rebrotar
 - Nivel 30: Desvanecerse
-- Nivel 30: Regeneración micelial (exclusiva)
-- Nivel 31: Corte de vínculo
 - Nivel 35: Drenar vida
 - Nivel 38: Calavera maldita
 - Nivel 38: Fruto explosivo
 - Nivel 50: Lanza de espinas
 - Nivel 50: Mal de ojo
 - Nivel 100: Hueste espectral
-- Al transfigurarse: Horda (exclusiva)
+- Al transfigurarse: Infección (exclusiva)
 #### Aprende por entrenamiento
 - Acelerar
 - Canalizar
@@ -10521,7 +10942,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Tipo:** Oscuro  
 **Categoría de poder:** Típica  
-**Descripción:** Pequeño felino de cuerpo largo y flexible, enormes orejas triangulares, hocico corto y una cola desproporcionadamente larga. El pelaje negro, corto y mate recuerda al hollín y permite que el cuerpo desaparezca visualmente entre chimeneas, hornos y edificios abandonados. Puede apagar reflejos y distorsionar contornos a corta distancia. Su musculatura favorece aceleraciones cortas y potentes seguidas de largos periodos de descanso.  
+**Descripción:** Pequeño felino de cuerpo largo y flexible, enormes orejas triangulares, hocico corto y una cola desproporcionadamente larga. El pelaje negro, corto y mate recuerda al hollín y permite que el cuerpo desaparezca visualmente entre chimeneas, hornos y edificios abandonados. Puede apagar reflejos y distorsionar contornos a corta distancia. Su musculatura favorece aceleraciones cortas y potentes seguidas de largos periodos de descanso. Nota de continuidad individual (no regla de especie): el Nilloh de Silvia y Risco reaccionarán mutuamente con desagrado antes de sus formas finales; no identifican la causa ni se atribuye una capacidad extrasensorial.  
 **Tamaño:** 0,5–0,8 m de largo.  
 **Peso:** 5–10 kg  
 **Transfiguración:** Nivel 17.  
@@ -10542,6 +10963,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
@@ -10586,15 +11008,19 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
 - Nivel 1: Zarpazo
 - Nivel 1: Mordisco de presa
+- Nivel 1: Garra hendiente
+- Nivel 1: Mordisco profundo
 - Nivel 9: Llama
 - Nivel 9: Saeta umbría
 - Nivel 10: Salto de hollín (exclusiva)
@@ -10663,13 +11089,17 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Zarpazo de fuego; Aguijón drenante. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Dominio. Tributo de Sangre.** Establece pactos recíprocos de vida y sumisión con condiciones convenidas; puede disolverlos restituyendo vida y libertad. Véase CANON-MECHANICS > 38.13 > D7. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
@@ -10679,6 +11109,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Garra brutal
 - Nivel 1: Mordida brutal
 - Nivel 1: Embestida pesada
+- Nivel 1: Garra hendiente
+- Nivel 1: Mordisco profundo
 - Nivel 9: Llama
 - Nivel 9: Saeta umbría
 - Nivel 10: Salto de hollín (exclusiva)
@@ -10741,6 +11173,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
+- Nivel 1: Bala arcana
 - Nivel 1: Picoteo frenético
 - Nivel 1: Picotazo
 - Nivel 4: Chispa
@@ -10793,6 +11227,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
+- Nivel 1: Bala arcana
 - Nivel 1: Picoteo frenético
 - Nivel 1: Picotazo
 - Nivel 1: Taladrar
@@ -10863,9 +11299,13 @@ No se ha definido causa, fecha, posibilidad de alcanzar la condición Primordial
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Impulso eléctrico; Embestida relámpago; Lluvia de centellas; Vuelo relámpago. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Trascendencia. Brújula Primordial.** Conoce la manera de encontrar a los nueve Primordiales y puede guiar a su Invocador, incluida la búsqueda espacio-temporal de Chronoboros. Véase CANON-MECHANICS > 38.14 > T19. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Estática
+- Nivel 1: Bala arcana
 - Nivel 1: Picoteo frenético
 - Nivel 1: Picotazo
 - Nivel 1: Taladrar
@@ -10917,8 +11357,8 @@ No se ha definido causa, fecha, posibilidad de alcanzar la condición Primordial
 |---|---:|
 | Ataque físico | 75 |
 | Ataque mágico | 65 |
-| Defensa | 80 |
-| Defensa mágica | 75 |
+| Defensa | 70 |
+| Defensa mágica | 85 |
 | Velocidad | 55 |
 | Vitalidad | 280 |
 
@@ -10929,6 +11369,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Bala arcana
 - Nivel 1: Arañazo
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
@@ -10966,8 +11407,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 90 |
 | Ataque mágico | 70 |
-| Defensa | 95 |
-| Defensa mágica | 90 |
+| Defensa | 85 |
+| Defensa mágica | 100 |
 | Velocidad | 55 |
 | Vitalidad | 520 |
 
@@ -10978,15 +11419,18 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Bala arcana
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
 - Nivel 1: Zarpazo
 - Nivel 1: Mordisco de presa
+- Nivel 1: Mordisco profundo
 - Nivel 9: Proyectil arcano
 - Nivel 11: Tres mordiscos (exclusiva)
 - Nivel 30: Regenerar cabezas (exclusiva)
@@ -11023,8 +11467,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 |---|---:|
 | Ataque físico | 210 |
 | Ataque mágico | 150 |
-| Defensa | 190 |
-| Defensa mágica | 170 |
+| Defensa | 160 |
+| Defensa mágica | 200 |
 | Velocidad | 80 |
 | Vitalidad | 1070 |
 
@@ -11044,13 +11488,17 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Técnicas de capacidad equipables por la criatura fuente (Coste 0; cuatro espacios habituales):** Regeneración reptiliana; Triple mordida; Renovación de la hidra; Guardia de tres cabezas. Consultar sus grados y requisitos en CANON-TECHNIQUES > Técnicas de Capacidad del Vínculo.
 
+**NV90 — Trascendencia. Nueve Encarnaciones.** El Invocador puede controlar hasta nueve encarnaciones simultáneas mientras medita. Véase CANON-MECHANICS > 38.14 > T13. Facultad narrativa según las condiciones de despertar y disponibilidad de §38.
+
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Bala arcana
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
+- Nivel 1: Barrido de cola
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Desgarrar
@@ -11062,6 +11510,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 1: Garra brutal
 - Nivel 1: Mordida brutal
 - Nivel 1: Pisotón aplastante
+- Nivel 1: Arrollar
+- Nivel 1: Mordisco profundo
 - Nivel 10: Proyectil arcano
 - Nivel 11: Tres mordiscos (exclusiva)
 - Nivel 30: Regenerar cabezas (exclusiva)
@@ -11093,14 +11543,524 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 ---
 
-## 180. Photerion
+## 180. Typherion
+
+**Tipo:** Fuego / Mítico  
+**Categoría de poder:** Primordial  
+**Rareza:** Única  
+**Descripción:** Dragón colosal de magma, cuadrúpedo y sin alas, de anatomía próxima a la de una tortuga. Su cuerpo sostiene un gran caparazón volcánico del que se eleva un volcán gigantesco. El propio Typherion constituye el Islote de Nerion, y su volcán forma parte de su organismo. Encarna el fuego originario. Conocimiento de autor: su calor contribuye al clima de Solmer y las emanaciones de Nerion contienen las nieblas de Skoterion. No puede resolver por sí solo el desequilibrio ni derrotar definitivamente a Skoterion.  
+**Tamaño:** 350–450 m desde el hocico hasta el extremo de la cola.  
+**Peso:** 300.000–800.000 t, estimación de masa por escala corporal y composición mineral y magmática.  
+**Transfiguración:** Ninguna.  
+**Hábitat — conocimiento de autor:** Islote de Nerion, en Solmer. El islote es Typherion; el volcán se encuentra sobre su caparazón.
+
+### Naturaleza primordial
+
+Constituye, junto a Thaumarion, el origen de la cadena generadora de los Primordiales. De su lucha nace Ouregon.
+
+### Capacidades del Vínculo
+
+No concede Capacidades del Vínculo: Primordial de existencia independiente; sus facultades pertenecen a su naturaleza propia.
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 350 |
+| Ataque mágico | 130 |
+| Defensa | 350 |
+| Defensa mágica | 245 |
+| Velocidad | 125 |
+| Vitalidad | 3000 |
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Bala arcana
+- Nivel 1: Arañazo
+- Nivel 1: Ráfaga de zarpazos
+- Nivel 1: Mordisco
+- Nivel 1: Coletazo
+- Nivel 1: Embestida
+- Nivel 1: Patada
+- Nivel 1: Desgarrar
+- Nivel 1: Pisotón
+- Nivel 1: Zarpazo
+- Nivel 1: Mordisco de presa
+- Nivel 1: Patadón
+- Nivel 1: Embestida pesada
+- Nivel 1: Garra brutal
+- Nivel 1: Mordida brutal
+- Nivel 1: Pisotón aplastante
+- Nivel 9: Llama
+- Nivel 11: Proyectil ígneo
+- Nivel 20: Fauces en llamas
+- Nivel 28: Proyectil arcano
+- Nivel 31: Proyectiles ígneos
+- Nivel 32: Prender
+- Nivel 38: Llamarada
+- Nivel 39: Embate primordial
+- Nivel 40: Bomba de magma
+- Nivel 42: Salva arcana
+- Nivel 52: Impacto soberano
+- Nivel 55: Incinerar
+- Nivel 58: Aliento de fuego
+- Nivel 70: Envite ardiente
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Endurecer
+- Enfado
+- Romper guardia
+- Pulso primordial
+- Ruptura primordial
+- Martillo magmático
+- Paso imposible
+- Bola de fuego
+- Golpe soberano
+- Aceleración
+- Afilar
+- Danza de combate
+- Quebrar postura
+- Conflagración
+- Desborde mítico
+- Fuerza titánica
+- Fractura de esencia
+- Colisión primordial
+- Consumir el vínculo
+
+**Técnica exclusiva:** Lluvia de piroclastos (CANON-TECHNIQUES > 180. Typherion).
+
+---
+
+## 181. Thaumarion
+
+**Tipo:** Agua / Mítico  
+**Categoría de poder:** Primordial  
+**Rareza:** Única  
+**Descripción:** Cefalópodo colosal de naturaleza abisal, semejante a un calamar gigantesco. Puede descender a las mayores profundidades del océano y ascender hasta la superficie. Su presencia transmite el misterio de las profundidades.  
+**Tamaño:** 350–450 m desde el extremo del manto hasta la punta de los tentáculos extendidos; cuerpo principal de 110–150 m.  
+**Peso:** 100.000–250.000 t, estimación por volumen del manto, brazos y tentáculos y densidad cercana a la del agua.  
+**Transfiguración:** Ninguna.  
+**Hábitat — conocimiento de autor:** Cueva abisal del océano meridional, entre Verdantis y el Dominio de las Mareas.
+
+### Naturaleza primordial
+
+Junto a Typherion constituye uno de los dos primeros Primordiales. De su enfrentamiento con el fuego nace Ouregon.
+
+### Capacidades del Vínculo
+
+No concede Capacidades del Vínculo: Primordial de existencia independiente; sus facultades pertenecen a su naturaleza propia.
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 130 |
+| Ataque mágico | 350 |
+| Defensa | 245 |
+| Defensa mágica | 350 |
+| Velocidad | 125 |
+| Vitalidad | 3000 |
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Empapar
+- Nivel 1: Bala arcana
+- Nivel 1: Mordisco
+- Nivel 1: Coletazo
+- Nivel 1: Golpe de aleta
+- Nivel 1: Latigazo
+- Nivel 1: Mordisco de presa
+- Nivel 1: Aleta cortante
+- Nivel 1: Mordida brutal
+- Nivel 4: Chorro
+- Nivel 13: Salva a presión
+- Nivel 22: Agua curativa
+- Nivel 28: Depurar
+- Nivel 28: Proyectil arcano
+- Nivel 28: Saturar
+- Nivel 30: Descarga de presión
+- Nivel 32: Gelifracción
+- Nivel 35: Cavitación
+- Nivel 37: Ruptura primordial
+- Nivel 42: Salva arcana
+- Nivel 47: Lanza de hielo
+- Nivel 52: Golpe soberano
+- Nivel 100: Helar
+
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Desconcentrar
+- Endurecer
+- Enfado
+- Resguardo
+- Pulso primordial
+- Vapor abrasador
+- Cola de agua
+- Paso imposible
+- Aceleración
+- Concentración intensa
+- Disrupción
+- Intimidar
+- Romper concentración
+- Desborde mítico
+- Retorno arcano
+- Ruptura absoluta
+- Consumir el vínculo
+- Anular impulso
+- Zona antimagia
+- Velocidad invertida
+
+**Técnica exclusiva:** Ola primordial (CANON-TECHNIQUES > 181. Thaumarion).
+
+---
+
+## 182. Genethor
+
+**Tipo:** Planta / Mítico  
+**Categoría de poder:** Primordial  
+**Rareza:** Única  
+**Descripción:** Pequeño hongo de sombrero semejante al de una seta corriente. En el tallo presenta dos ojos grandes y redondos y una boca pequeña. Del tallo nacen dos brazos y dos piernas diminutos. Su aspecto inofensivo contrasta con su naturaleza. Vaga por la gran selva de Verdantis, que considera su jardín privado. Puede sentir a todos los seres vivos del planeta, absorber la vida de quienes se acercan y conoce verdades insondables sobre la existencia. Conocimiento de autor: Genethor es el Árbol de la Vida, no una entidad separada, y mantiene su forma de seta. La vida engendra el Cristal del Tiempo. Los Vercosalvi son sus hijos directos y predilectos.  
+**Tamaño:** 12–18 cm de altura, incluido el sombrero; inferior a 20 cm.  
+**Peso:** 100–250 g.  
+**Transfiguración:** Ninguna.  
+**Hábitat — conocimiento de autor:** Gran selva de Verdantis; recorre libremente su jardín privado.
+
+### Naturaleza primordial
+
+Engendrado por Ouregon, es el origen de la vida orgánica de Somundar. De la vida nacen el aire y el espíritu, encarnados por Delphyreon.
+
+### Capacidades del Vínculo
+
+No concede Capacidades del Vínculo: Primordial de existencia independiente; sus facultades pertenecen a su naturaleza propia.
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 20 |
+| Ataque mágico | 240 |
+| Defensa | 240 |
+| Defensa mágica | 400 |
+| Velocidad | 200 |
+| Vitalidad | 4000 |
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Púa
+- Nivel 1: Bala arcana
+- Nivel 1: Puñetazo
+- Nivel 1: Patada
+- Nivel 4: Semilla acerada
+- Nivel 13: Lluvia de espinas
+- Nivel 17: Renovar
+- Nivel 18: Rebrotar
+- Nivel 28: Presa de raíces
+- Nivel 28: Proyectil arcano
+- Nivel 30: Maraña
+- Nivel 34: Drenar
+- Nivel 35: Fruto explosivo
+- Nivel 37: Ruptura primordial
+- Nivel 42: Salva arcana
+- Nivel 47: Lanza de espinas
+- Nivel 52: Golpe soberano
+- Nivel 100: Florecer
+
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Resguardo
+- Romper guardia
+- Pulso primordial
+- Polen urticante
+- Embate primordial
+- Paso imposible
+- Impacto soberano
+- Aceleración
+- Concentración intensa
+- Disrupción
+- Fortificar
+- Intimidar
+- Mente firme
+- Postura firme
+- Romper concentración
+- Desborde mítico
+- Fuerza titánica
+- Retorno arcano
+- Ruptura absoluta
+- Consumir el vínculo
+- Barrera de fuerza
+
+**Técnica exclusiva:** A la vida, lo que es de la vida (CANON-TECHNIQUES > 182. Genethor).
+
+---
+
+## 183. Ouregon
+
+**Tipo:** Tierra / Mítico  
+**Categoría de poder:** Primordial  
+**Rareza:** Única  
+**Descripción:** Simio mineral de proporciones montañosas. Permanece acostado de lado y dormido desde hace siglos; una de sus manos es visible. Su cuerpo forma parte del paisaje y los habitantes de la región lo conocen como la Montaña del Mono, una montaña de forma peculiar. Sus manos pueden manipular objetos pequeños con delicadeza. Su verdadera identidad es conocimiento de autor.  
+**Tamaño:** 1,5–2 km de longitud corporal recostado y 500–700 m de relieve visible.  
+**Peso:** 500–1.500 millones de t, estimación por volumen montañoso y densidad mineral.  
+**Transfiguración:** Ninguna.  
+**Hábitat — conocimiento de autor:** Montaña del Mono, montañas de Kelanor.
+
+### Naturaleza primordial
+
+Nace de la lucha de Typherion y Thaumarion. Representa la materia sólida y engendra a Genethor, proporcionando suelo a la vida.
+
+### Capacidades del Vínculo
+
+No concede Capacidades del Vínculo: Primordial de existencia independiente; sus facultades pertenecen a su naturaleza propia.
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 230 |
+| Ataque mágico | 110 |
+| Defensa | 350 |
+| Defensa mágica | 350 |
+| Velocidad | 120 |
+| Vitalidad | 3400 |
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Pedrada
+- Nivel 1: Bala arcana
+- Nivel 1: Puñetazo
+- Nivel 1: Embestida
+- Nivel 1: Patada
+- Nivel 1: Pisotón
+- Nivel 1: Gancho ascendente
+- Nivel 1: Patadón
+- Nivel 1: Puño preciso
+- Nivel 1: Embestida pesada
+- Nivel 1: Impacto acorazado
+- Nivel 1: Pisotón aplastante
+- Nivel 9: Esquirla de cuarzo
+- Nivel 13: Embate de roca
+- Nivel 27: Salto de arena
+- Nivel 28: Proyectil arcano
+- Nivel 29: Fractura
+- Nivel 34: Jabalina de hierro
+- Nivel 35: Maza de basalto
+- Nivel 39: Embate primordial
+- Nivel 42: Salva arcana
+- Nivel 47: Sacudida
+- Nivel 52: Impacto soberano
+- Nivel 85: Terremoto
+- Nivel 100: Avalancha
+- Nivel 100: Prensa tectónica
+
+#### Aprende por entrenamiento
+- Canalizar
+- Debilitar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Resguardo
+- Romper guardia
+- Pulso primordial
+- Salva de esquirlas
+- Granalla mineral
+- Ruptura primordial
+- Paso imposible
+- Bala de plata
+- Golpe soberano
+- Afilar
+- Disrupción
+- Fortificar
+- Intimidar
+- Mente firme
+- Postura firme
+- Quebrar postura
+- Desborde mítico
+- Fuerza titánica
+- Fractura de esencia
+- Colisión primordial
+- Consumir el vínculo
+
+**Técnica exclusiva:** Mazazo primordial (CANON-TECHNIQUES > 183. Ouregon).
+
+---
+
+## 184. Delphyreon
+
+**Tipo:** Aire / Mítico  
+**Categoría de poder:** Primordial  
+**Rareza:** Única  
+**Descripción:** Delfín atmosférico que nada por las nubes y recorre la atmósfera de Somundar. Su naturaleza representa el aire y el espíritu; su función es protectora del mundo.  
+**Tamaño:** 15–20 m de longitud total.  
+**Peso:** 500–900 kg; masa extraordinariamente baja respecto a su volumen, propia de su naturaleza atmosférica.  
+**Transfiguración:** Ninguna.  
+**Hábitat — conocimiento de autor:** Atmósfera de Somundar; itinerante.
+
+### Naturaleza primordial
+
+Nace de la vida engendrada por Genethor y encarna el aire y el espíritu. Del espíritu y del movimiento nace Keraunippos.
+
+### Capacidades del Vínculo
+
+No concede Capacidades del Vínculo: Primordial de existencia independiente; sus facultades pertenecen a su naturaleza propia.
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 170 |
+| Ataque mágico | 255 |
+| Defensa | 170 |
+| Defensa mágica | 255 |
+| Velocidad | 350 |
+| Vitalidad | 3000 |
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Corte Viento
+- Nivel 1: Bala arcana
+- Nivel 1: Mordisco
+- Nivel 1: Coletazo
+- Nivel 1: Golpe de aleta
+- Nivel 1: Embestida
+- Nivel 1: Mordisco de presa
+- Nivel 1: Aleta cortante
+- Nivel 1: Embestida pesada
+- Nivel 4: Ráfaga
+- Nivel 13: Cortes de viento
+- Nivel 25: Onda sónica
+- Nivel 27: Corrientes cambiantes
+- Nivel 27: Desorientar
+- Nivel 28: Proyectil arcano
+- Nivel 29: Hoja de viento
+- Nivel 37: Ruptura primordial
+- Nivel 42: Salva arcana
+- Nivel 47: Vendaval cortante
+- Nivel 48: Turbulencia
+- Nivel 52: Golpe soberano
+- Nivel 100: Tornado
+
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Frenar
+- Resguardo
+- Pulso primordial
+- Embate primordial
+- Paso imposible
+- Impacto soberano
+- Aceleración
+- Concentración intensa
+- Desestabilizar
+- Impulso mágico
+- Romper concentración
+- Desborde mítico
+- Retorno arcano
+- Ruptura absoluta
+- Consumir el vínculo
+- Estela
+- Velocidad invertida
+
+**Técnica exclusiva:** Hipercán (CANON-TECHNIQUES > 184. Delphyreon).
+
+---
+
+## 185. Keraunippos
+
+**Tipo:** Rayo / Mítico  
+**Categoría de poder:** Primordial  
+**Rareza:** Única  
+**Descripción:** Unicornio de anatomía equina, con una gran melena entre cuyos pelos circulan corrientes eléctricas y un cuerno de grandes proporciones mediante el cual controla los rayos. Puede galopar sobre las nubes.  
+**Tamaño:** 1,7–2 m de altura a la cruz; 2,5–3 m de longitud corporal sin cola; cuerno de 0,7–1 m.  
+**Peso:** 650–950 kg.  
+**Transfiguración:** Ninguna.  
+**Hábitat — conocimiento de autor:** Islas septentrionales del Dominio de Aurelia.
+
+### Naturaleza primordial
+
+Nace del espíritu y del movimiento. Encarna la energía y el impulso que permite actuar a los seres vivos.
+
+### Capacidades del Vínculo
+
+No concede Capacidades del Vínculo: Primordial de existencia independiente; sus facultades pertenecen a su naturaleza propia.
+
+| Stat | Valor a NV 50 |
+|---|---:|
+| Ataque físico | 100 |
+| Ataque mágico | 510 |
+| Defensa | 110 |
+| Defensa mágica | 110 |
+| Velocidad | 510 |
+| Vitalidad | 1600 |
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Estática
+- Nivel 1: Bala arcana
+- Nivel 1: Embestida
+- Nivel 1: Patada
+- Nivel 1: Cornada
+- Nivel 1: Pisotón
+- Nivel 1: Patadón
+- Nivel 1: Embestida pesada
+- Nivel 1: Cornada poderosa
+- Nivel 1: Pisotón aplastante
+- Nivel 4: Chispa
+- Nivel 13: Cadena de chispas
+- Nivel 25: Calambre
+- Nivel 27: Carga excesiva
+- Nivel 28: Proyectil arcano
+- Nivel 29: Relámpago
+- Nivel 30: Salto de voltaje
+- Nivel 37: Ruptura primordial
+- Nivel 42: Salva arcana
+- Nivel 47: Lanza de plasma
+- Nivel 52: Golpe soberano
+- Nivel 100: Rayo
+
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Enfado
+- Frenar
+- Resguardo
+- Pulso primordial
+- Arco eléctrico
+- Garra de tormenta
+- Paso imposible
+- Aceleración
+- Concentración intensa
+- Romper concentración
+- Desborde mítico
+- Retorno arcano
+- Ruptura absoluta
+- Consumir el vínculo
+
+**Técnica exclusiva:** Carga de las Valquirias (CANON-TECHNIQUES > 185. Keraunippos).
+
+---
+
+## 186. Photerion
 
 **Tipo:** Luz / Mítico  
 **Categoría de poder:** Primordial  
 **Rareza:** Única  
-**Descripción:** Photerion es una manifestación de la luz absoluta convertida en una criatura viva. Su silueta recuerda a un gran cérvido imposible: posee un cuerpo alto y extremadamente esbelto, largas patas que terminan en pequeñas pezuñas negras y una cabeza estrecha coronada por dos astas negras que se elevan como agujas. La mayor parte de su cuerpo está cubierta por un pelaje blanco azulado, largo y ligero, mientras de la espalda, el cuello y la larga cola surgen velos de resplandor iridiscente que parecen moverse como auroras incluso cuando no sopla viento. No emite una simple iluminación brillante; su presencia vuelve el mundo demasiado nítido. Los colores se separan, las sombras pierden profundidad y aquello que estaba oculto resulta difícil de mantener fuera de la vista. Su aspecto es sereno y casi delicado pese a su escala, y sus movimientos son lentos y precisos, como si cada paso estuviera determinado mucho antes de producirse.  
+**Descripción:** Photerion es una manifestación de la luz absoluta convertida en una criatura viva. Su silueta recuerda a un gran cérvido imposible: posee un cuerpo alto y extremadamente esbelto, largas patas que terminan en pequeñas pezuñas negras y una cabeza estrecha coronada por dos astas negras que se elevan como agujas. La mayor parte de su cuerpo está cubierta por un pelaje blanco azulado, largo y ligero, mientras de la espalda, el cuello y la larga cola surgen velos de resplandor iridiscente que parecen moverse como auroras incluso cuando no sopla viento. No emite una simple iluminación brillante; su presencia vuelve el mundo demasiado nítido. Los colores se separan, las sombras pierden profundidad y aquello que estaba oculto resulta difícil de mantener fuera de la vista. Su aspecto es sereno y casi delicado pese a su escala, y sus movimientos son lentos y precisos, como si cada paso estuviera determinado mucho antes de producirse. Conocimiento de autor: nace al reconstituirse el Cristal del Tiempo, en una etapa temprana de su existencia. Ayudará a Adriano a acceder al Continente Baldío y restaurar el equilibrio con Skoterion. La paridad final no fija anatomía ni estadísticas nuevas; su desaparición de escena no extingue la luz.  
 **Tamaño:** Aproximadamente 220–280 m de altura a la cruz. Con las astas elevadas puede superar los 330 m; desde el pecho hasta el extremo de las emanaciones caudales puede ocupar unos 350–430 m.  
 **Peso:** Indeterminado. Gran parte de su volumen parece estar compuesto por materia mítica y radiancia cohesionada; una equivalencia puramente material se estimaría en torno a 1,8–2,8 millones de toneladas.  
+**Hábitat — conocimiento de autor:** Desconocido.
 
 | Stat | Valor a NV 50 |
 |---|---:|
@@ -11118,6 +12078,8 @@ No concede Capacidades del Vínculo: Primordial de existencia independiente; sus
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Resplandor
+- Nivel 1: Bala arcana
 - Nivel 1: Embestida
 - Nivel 1: Patada
 - Nivel 1: Cornada
@@ -11170,14 +12132,15 @@ No concede Capacidades del Vínculo: Primordial de existencia independiente; sus
 
 ---
 
-## 181. Skoterion
+## 187. Skoterion
 
 **Tipo:** Oscuro / Mítico  
 **Categoría de poder:** Primordial  
 **Rareza:** Única  
-**Descripción:** Skoterion encarna la oscuridad absoluta en una forma animal apenas estable. Su cuerpo recuerda vagamente al de una bestia cuadrúpeda gigantesca de postura inclinada hacia delante: una espalda arqueada y masiva, extremidades delanteras demasiado largas y poderosas terminadas en garras capaces de hundirse en roca, y unas extremidades posteriores más cortas y compactas. La cabeza está coronada por grandes cuernos oscuros y permanece oculta bajo una maraña de materia negra; su boca, llena de dientes irregulares, suele ser el único rasgo claramente visible del rostro. Una enorme cola nace gruesa en la base y se estrecha progresivamente hasta perder definición dentro de la oscuridad que rodea el cuerpo, actuando como contrapeso mientras avanza con una postura baja. La piel y el pelaje no parecen simplemente negros: absorben el contraste del entorno, y la luz cercana se debilita antes de tocarlos como si no pudiera regresar de ellos. Skoterion no representa la sombra, la noche ni la ausencia cotidiana de iluminación, sino la oscuridad entendida como negación: aquello que existe donde nada puede ser visto, distinguido o reconocido. Su sola proximidad amortigua sonidos, vuelve inciertas las distancias y produce la sensación de que los espacios a su alrededor son más profundos de lo que deberían.  
+**Descripción:** Skoterion encarna la oscuridad absoluta en una forma animal apenas estable. Su cuerpo recuerda vagamente al de una bestia cuadrúpeda gigantesca de postura inclinada hacia delante: una espalda arqueada y masiva, extremidades delanteras demasiado largas y poderosas terminadas en garras capaces de hundirse en roca, y unas extremidades posteriores más cortas y compactas. La cabeza está coronada por grandes cuernos oscuros y permanece oculta bajo una maraña de materia negra; su boca, llena de dientes irregulares, suele ser el único rasgo claramente visible del rostro. Una enorme cola nace gruesa en la base y se estrecha progresivamente hasta perder definición dentro de la oscuridad que rodea el cuerpo, actuando como contrapeso mientras avanza con una postura baja. La piel y el pelaje no parecen simplemente negros: absorben el contraste del entorno, y la luz cercana se debilita antes de tocarlos como si no pudiera regresar de ellos. Skoterion no representa la sombra, la noche ni la ausencia cotidiana de iluminación, sino la oscuridad entendida como negación: aquello que existe donde nada puede ser visto, distinguido o reconocido. Su sola proximidad amortigua sonidos, vuelve inciertas las distancias y produce la sensación de que los espacios a su alrededor son más profundos de lo que deberían. Conocimiento de autor: nace de manera inversa a Photerion y aparece inicialmente antiguo y desarrollado. Su oscuridad absoluta desequilibrada ocupa el Continente Baldío; Adriano, con Photerion y el cristal, devolverá a Skoterion al estado de nacimiento y equilibrio. Su desaparición no extingue la oscuridad; no constituye un principio moral maligno.  
 **Tamaño:** Aproximadamente 170–220 m de altura en la joroba cuando adopta su postura habitual. Desde el hocico hasta el extremo de la cola puede alcanzar 320–390 m.  
 **Peso:** Indeterminado. Su cuerpo posee una densidad que no se comporta de forma completamente material; una equivalencia física se estimaría entre 2,5 y 4 millones de toneladas.  
+**Hábitat — conocimiento de autor:** Continente Baldío.
 
 | Stat | Valor a NV 50 |
 |---|---:|
@@ -11195,6 +12158,8 @@ No concede Capacidades del Vínculo: Primordial de existencia independiente; sus
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Tinieblas
+- Nivel 1: Bala arcana
 - Nivel 1: Arañazo
 - Nivel 1: Ráfaga de zarpazos
 - Nivel 1: Mordisco
@@ -11254,16 +12219,17 @@ No concede Capacidades del Vínculo: Primordial de existencia independiente; sus
 
 ---
 
-## 182. Chronoboros
+## 188. Chronoboros
 
 **Tipo:** Mítico  
 **Categoría de poder:** Primordial  
 **Rareza:** Única  
-**Descripción:** Serpiente blanca de cuerpo extraordinariamente largo y esbelto, sin extremidades, cubierta de escamas marfileñas con reflejos nacarados. Su cabeza estrecha, ligeramente triangular, posee ojos rojos de pupila vertical y una gema violeta integrada en la frente, el Cristal del Tiempo. Sus ondulaciones parecen continuar incluso cuando permanece inmóvil; las curvas del cuerpo se desplazan sin que sus escamas parezcan cambiar de lugar. Su longitud es finita, pero resulta difícil seguirla visualmente hasta el extremo de la cola. Distintas partes de su anatomía no parecen ocupar necesariamente el mismo instante. Chronoboros encarna el tiempo sin estar enteramente sometido a su sucesión. No se conoce su origen ni puede establecerse si ha existido siempre.  
+**Descripción:** Serpiente blanca de cuerpo extraordinariamente largo y esbelto, sin extremidades, cubierta de escamas marfileñas con reflejos nacarados. Su cabeza estrecha, ligeramente triangular, posee ojos rojos de pupila vertical y una gema violeta integrada en la frente, el Cristal del Tiempo. Sus ondulaciones parecen continuar incluso cuando permanece inmóvil; las curvas del cuerpo se desplazan sin que sus escamas parezcan cambiar de lugar. Su longitud es finita, pero resulta difícil seguirla visualmente hasta el extremo de la cola. Distintas partes de su anatomía no parecen ocupar necesariamente el mismo instante. Chronoboros encarna el tiempo sin estar enteramente sometido a su sucesión. Su origen y edad son desconocidos para los habitantes del mundo; como verdad de autor, nace del Cristal del Tiempo y existe en todas sus edades y tiempos (CANON-WORLD > Cosmología de los nueve Primordiales). Conocimiento de autor: la vida engendra el cristal, que los Vercosalvi dividen y sellan en veinte piezas. Tras reunirse y restaurarse el equilibrio de luz y oscuridad, Chronoboros aparecerá en el Continente Baldío y devorará el cristal: ese acto constituye simultáneamente su nacimiento y muerte. La gema de su frente en su estado constituido permanece inseparable. La visión de la creación al reconstituir el cristal es un acontecimiento específico, no una ampliación universal del efecto de mirar la gema.  
 **Tamaño:** Aproximadamente 1,8–2,2 km de longitud plenamente manifestada, suficiente para rodear el núcleo habitado de Versants, al pie de la Aguja del Mediodía; diámetro máximo de 3–4 m y cabeza de unos 5 m. No necesita manifestar todo el cuerpo simultáneamente.  
 **Peso:** Indeterminado; su presencia material no mantiene una relación constante con su volumen aparente.  
 **Transfiguración:** Ninguna.  
-**Hábitat — conocimiento de autor:** Aguja del Mediodía, Corona Azur.
+**Hábitat — conocimiento de autor:** No fijo. Se desplaza a través del tiempo; su localización depende del lugar y del momento. Aparecerá en el Continente Baldío al cierre de la creación, no reside allí de forma permanente.
+**Avistamiento:** Ha sido avistada una vez en la Aguja del Mediodía, Corona Azur.
 
 ### Cristal del Tiempo
 
@@ -11275,7 +12241,7 @@ Chronoboros se alimenta del tiempo vivido por otros seres vivos. Repta alrededor
 
 En la Aguja del Mediodía este fenómeno afecta aproximadamente una jornada al año al núcleo habitado de Versants, situado a sus pies, habitualmente durante la Vigilia de las Candelas. La razón de esa coincidencia no está establecida. Una discontinuidad espacial auténtica que permita abandonar el perímetro antes de consumarse la alimentación puede preservar la experiencia del individuo que escapa. La facultad es natural, no una Manifestación del Vínculo; no implica resurrección, omnisciencia ni capacidad ilimitada de reescribir acontecimientos históricos.
 
-Chronoboros puede refugiarse en espacios menores que su longitud aparente porque no toda su anatomía necesita coexistir en un instante. No se trata del Intermedio ni de Materialización parcial. Su comportamiento no es necesariamente hostil: la constricción constituye su forma de alimentación. Su inteligencia, edad e intenciones permanecen indeterminadas.
+Chronoboros puede refugiarse en espacios menores que su longitud aparente porque no toda su anatomía necesita coexistir en un instante. No se trata del Intermedio ni de Materialización parcial. Su comportamiento no es necesariamente hostil: la constricción constituye su forma de alimentación. Su inteligencia e intenciones permanecen indeterminadas; para los habitantes del mundo su edad sigue siendo desconocida. Como verdad de autor, todas las edades de Chronoboros coexisten.
 
 | Stat | Valor a NV 50 |
 |---|---:|
@@ -11293,6 +12259,7 @@ No concede Capacidades del Vínculo: Primordial de existencia independiente; sus
 ### Técnicas
 
 #### Aprende por nivel
+- Nivel 1: Bala arcana
 - Nivel 1: Mordisco
 - Nivel 1: Coletazo
 - Nivel 1: Embestida
