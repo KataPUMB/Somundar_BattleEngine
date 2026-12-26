@@ -1,8 +1,8 @@
 # Dirección editorial de Somundar
 
 SOURCE_ID: EDITORIAL-HANDBOOK
-REVISION: 33
-FECHA_ACTUALIZACION: 2026-12-25
+REVISION: 34
+FECHA_ACTUALIZACION: 2026-12-26
 TIPO: contenedor de normativa editorial y protocolos
 
 ## Acceso por responsabilidad
@@ -93,17 +93,18 @@ FIN_BLOQUE: EDITORIAL-PROCEDURES
 
 SOURCE_ID: STYLE-GUIDE
 REVISION_IMPORTACION: r1
+REVISION_ACTIVA: r2
 NOMBRE_FISICO_OBSERVADO: guia_de_estilo(8).md
 TIPO: Normativa editorial especializada
 AUTORIDAD: Cómo crear, evaluar y reescribir prosa; no crea hechos por sus ejemplos
 ALCANCE: Criterios locales y estructurales
-RELACION_DE_VERSION: Sin revisión interna numerada. Contenido íntegro; el encargo amplía tareas/escala sin reescribir la guía. Ver ISS-006.
+RELACION_DE_VERSION: r2 sustituye los criterios de representación del sistema de la importación r1 (DEC-065).
 
 ### Navegación local de STYLE-GUIDE
 
-Índice de encabezados, no resumen ni segunda autoridad. Líneas relativas al original importado r1; después de una edición se relocaliza por encabezado y contenido. No son líneas del contenedor.
+Índice de encabezados, no resumen ni segunda autoridad. Líneas relativas al cuerpo vigente r2; línea 1 es el primer contenido tras INICIO_FUENTE. No son líneas del contenedor.
 
-| Línea del original r1 | Ruta / encabezado literal |
+| Línea de la fuente r2 | Ruta / encabezado literal |
 |---:|---|
 | 13 | Tradición literaria |
 | 50 | Principio general de escritura |
@@ -114,62 +115,70 @@ RELACION_DE_VERSION: Sin revisión interna numerada. Contenido íntegro; el enca
 | 250 | Descripción |
 | 295 | Fantasía descriptiva |
 | 330 | Fantasía descriptiva > Primera aparición de criaturas |
+| 340 | Fantasía descriptiva > Primera aparición de criaturas > Error: mencionar sin permitir visualizar |
+| 346 | Fantasía descriptiva > Primera aparición de criaturas > Error: detener la escena para describir |
+| 352 | Fantasía descriptiva > Primera aparición de criaturas > Correcto: descripción mediante comportamiento |
 | 400 | Fantasía descriptiva > Nombre propio, especie y descriptor morfológico |
+| 413 | Fantasía descriptiva > Nombre propio, especie y descriptor morfológico > Orden de preferencia |
+| 431 | Fantasía descriptiva > Nombre propio, especie y descriptor morfológico > Cuándo utilizar el descriptor morfológico |
+| 463 | Fantasía descriptiva > Nombre propio, especie y descriptor morfológico > Cuándo no utilizarlo |
+| 501 | Fantasía descriptiva > Nombre propio, especie y descriptor morfológico > El descriptor no sustituye la especie |
+| 515 | Fantasía descriptiva > Nombre propio, especie y descriptor morfológico > Regla de revisión |
 | 525 | Lo extraordinario tratado con naturalidad |
 | 543 | Representación narrativa del sistema |
-| 569 | Menús |
-| 602 | Números y estadísticas |
-| 640 | Habilidades |
-| 660 | Combate |
-| 690 | Combate > El combate pertenece físicamente a las invocaciones |
-| 700 | Combate > Las criaturas no son proyectiles del invocador |
-| 712 | Combate > Acción, reacción y decisión |
-| 722 | Combate > Ritmo |
-| 744 | Personajes antes que estadísticas |
-| 770 | Diálogo |
-| 821 | Diálogo > No confundas evitar ping-pong con eliminar diálogo |
-| 891 | Diálogo > Prohibición del diálogo de ping-pong |
-| 957 | Diálogo > Masa y asimetría de las intervenciones |
-| 983 | Diálogo > Narrador y conversación |
-| 1010 | Diálogo > Conocimiento compartido |
-| 1022 | Diálogo > Subtexto |
-| 1044 | Diálogo > Voz individual |
-| 1087 | Diálogo > Voz relacional |
-| 1111 | Diálogo > Humor |
-| 1158 | Diálogo > Interrupciones y habla imperfecta |
-| 1168 | Diálogo > Selección narrativa |
-| 1190 | Diálogo > Revisión obligatoria de diálogo |
-| 1219 | Psicología |
-| 1243 | Punto de vista |
-| 1261 | Percepción individual |
-| 1291 | Exposición |
-| 1323 | Ritmo |
-| 1346 | Ritmo > Progresión, no acumulación |
-| 1364 | Concisión |
-| 1384 | Metáforas |
-| 1408 | Belleza discreta |
-| 1422 | Español literario |
-| 1455 | Evitar prosa reconociblemente generada por IA |
-| 1459 | Evitar prosa reconociblemente generada por IA > Evita la simetría excesiva |
-| 1473 | Evitar prosa reconociblemente generada por IA > Evita falsas sentencias profundas |
-| 1487 | Evitar prosa reconociblemente generada por IA > No expliques dos veces |
-| 1497 | Evitar prosa reconociblemente generada por IA > No expliques una buena imagen |
-| 1507 | Evitar prosa reconociblemente generada por IA > No hagas inventarios sensoriales |
-| 1521 | Evitar prosa reconociblemente generada por IA > Evita el dramatismo permanente |
-| 1537 | Evitar prosa reconociblemente generada por IA > Evita gestos genéricos repetidos |
-| 1557 | Evitar prosa reconociblemente generada por IA > Evita la falsa continuidad de párrafo |
-| 1569 | Evitar prosa reconociblemente generada por IA > Evita descripciones de criatura en modo ficha |
-| 1577 | Evitar prosa reconociblemente generada por IA > Evita el diálogo reconociblemente generado |
-| 1598 | Evitar prosa reconociblemente generada por IA > No des a todos la misma voz |
-| 1604 | Evitar prosa reconociblemente generada por IA > No termines todas las escenas con un golpe dramático |
-| 1619 | Evitar prosa reconociblemente generada por IA > No sobreproduzcas metáforas |
-| 1625 | Evitar prosa reconociblemente generada por IA > No reformules continuamente |
-| 1639 | Evitar prosa reconociblemente generada por IA > No anuncies la importancia futura |
-| 1651 | Evitar prosa reconociblemente generada por IA > Evita la prosa excesivamente ordenada |
-| 1670 | Continuidad |
-| 1701 | No improvisar cambios retroactivos |
-| 1721 | Preparación interna de cada escena |
-| 1746 | Jerarquía narrativa |
+| 547 | Menús |
+| 551 | Números y estadísticas |
+| 557 | Habilidades |
+| 577 | Combate |
+| 609 | Combate > El combate pertenece físicamente a las invocaciones |
+| 619 | Combate > Las criaturas no son proyectiles del invocador |
+| 631 | Combate > Acción, reacción y decisión |
+| 641 | Combate > Ritmo |
+| 663 | Personajes antes que estadísticas |
+| 689 | Diálogo |
+| 740 | Diálogo > No confundas evitar ping-pong con eliminar diálogo |
+| 810 | Diálogo > Prohibición del diálogo de ping-pong |
+| 876 | Diálogo > Masa y asimetría de las intervenciones |
+| 902 | Diálogo > Narrador y conversación |
+| 929 | Diálogo > Conocimiento compartido |
+| 941 | Diálogo > Subtexto |
+| 963 | Diálogo > Voz individual |
+| 1006 | Diálogo > Voz relacional |
+| 1030 | Diálogo > Humor |
+| 1077 | Diálogo > Interrupciones y habla imperfecta |
+| 1087 | Diálogo > Selección narrativa |
+| 1109 | Diálogo > Revisión obligatoria de diálogo |
+| 1138 | Psicología |
+| 1162 | Punto de vista |
+| 1180 | Percepción individual |
+| 1210 | Exposición |
+| 1242 | Ritmo |
+| 1265 | Ritmo > Progresión, no acumulación |
+| 1283 | Concisión |
+| 1303 | Metáforas |
+| 1327 | Belleza discreta |
+| 1341 | Español literario |
+| 1374 | Evitar prosa reconociblemente generada por IA |
+| 1378 | Evitar prosa reconociblemente generada por IA > Evita la simetría excesiva |
+| 1392 | Evitar prosa reconociblemente generada por IA > Evita falsas sentencias profundas |
+| 1406 | Evitar prosa reconociblemente generada por IA > No expliques dos veces |
+| 1416 | Evitar prosa reconociblemente generada por IA > No expliques una buena imagen |
+| 1426 | Evitar prosa reconociblemente generada por IA > No hagas inventarios sensoriales |
+| 1440 | Evitar prosa reconociblemente generada por IA > Evita el dramatismo permanente |
+| 1456 | Evitar prosa reconociblemente generada por IA > Evita gestos genéricos repetidos |
+| 1476 | Evitar prosa reconociblemente generada por IA > Evita la falsa continuidad de párrafo |
+| 1488 | Evitar prosa reconociblemente generada por IA > Evita descripciones de criatura en modo ficha |
+| 1496 | Evitar prosa reconociblemente generada por IA > Evita el diálogo reconociblemente generado |
+| 1517 | Evitar prosa reconociblemente generada por IA > No des a todos la misma voz |
+| 1523 | Evitar prosa reconociblemente generada por IA > No termines todas las escenas con un golpe dramático |
+| 1538 | Evitar prosa reconociblemente generada por IA > No sobreproduzcas metáforas |
+| 1544 | Evitar prosa reconociblemente generada por IA > No reformules continuamente |
+| 1558 | Evitar prosa reconociblemente generada por IA > No anuncies la importancia futura |
+| 1570 | Evitar prosa reconociblemente generada por IA > Evita la prosa excesivamente ordenada |
+| 1589 | Continuidad |
+| 1620 | No improvisar cambios retroactivos |
+| 1640 | Preparación interna de cada escena |
+| 1665 | Jerarquía narrativa |
 
 INICIO_FUENTE: STYLE-GUIDE
 
@@ -717,98 +726,15 @@ La reacción narrativa depende de lo extraordinario que sea realmente un acontec
 
 ## Representación narrativa del sistema
 
-Cuando aparezcan elementos sistematizados como niveles, estados, habilidades, inventarios, mapas o categorías, deben integrarse en la prosa sin convertir la novela en una descripción de interfaz.
-
-La información sistemática puede representarse de forma visual cuando resulte útil para el lector, pero siempre debe estar rodeada de experiencia narrativa.
-
-Por ejemplo:
-
-> Concentró la atención en Lumbel y aquella otra percepción respondió.
->
-> **Lumbel**
->
-> **Nivel 7**
->
-> Herido
->
-> Bajo aquella última certeza había algo menos preciso: dolor en la pata izquierda, agotamiento y unas ganas considerables de que todo el mundo lo dejara tranquilo.
-
-La información sistemática proporciona precisión.
-
-La prosa proporciona experiencia.
-
-Combina ambas.
-
----
+Las cifras y parámetros del sistema pertenecen exclusivamente al trabajo de autor y al simulador: garantizan consistencia, límites y equidad. El lector no recibe NV, PB, estadísticas, costes, porcentajes, prioridades numéricas, rondas de simulación, tablas ni interfaces, ni siquiera en explicaciones, tratados o evaluaciones. Los personajes perciben sensaciones y fenómenos, no valores numéricos. Explica rapidez, estados, esfuerzo, Intercambios, aprendizaje y Manifestaciones por sus efectos observables o por la experiencia del Vínculo, respetando perspectiva y conocimiento. Los estamentos, requisitos y resultados institucionales de Amplitud se conservan; el progreso, comparación y acreditación se narran cualitativamente.
 
 ## Menús
 
-Los menús pueden aparecer, pero deben sentirse integrados en la experiencia del personaje.
-
-Evita:
-
-> Abrió el menú.
->
-> Seleccionó Inventario.
->
-> Pulsó Objetos.
->
-> Seleccionó Espada.
-
-Prefiere:
-
-> Buscó mentalmente entre sus pertenencias. La sensación todavía le resultaba extraña: sabía que llevaba diecisiete objetos aunque apenas conseguía recordar diez. Al concentrarse, aquella certeza se abrió en categorías menores hasta que encontró la espada.
-
-Cuando sea importante mostrar información concreta, puede representarse:
-
-> **Inventario**
->
-> Espada de Valdara  
-> Cantimplora  
-> Fragmento de ámbar  
-> Llave desconocida
-
-Pero mostrar un menú debe servir a la escena.
-
-No presentes continuamente interfaces únicamente porque existen.
-
----
+No representar menús ni interfaces del sistema en la prosa. Una búsqueda de una pertenencia o la percepción del Vínculo se describe como experiencia del personaje, sin inventar facultades, inventarios mentales o información que no posea.
 
 ## Números y estadísticas
 
-Las estadísticas son herramientas narrativas.
-
-No sustituyen la narración.
-
-Una diferencia entre:
-
-> Fuerza: 17
-
-y:
-
-> Fuerza: 18
-
-carece de importancia si el lector no comprende qué implica.
-
-Utiliza cifras cuando representen:
-
-- peligro;
-- progreso;
-- limitación;
-- comparación;
-- excepción;
-- decisión;
-- descubrimiento.
-
-Por ejemplo:
-
-> **Resistencia al fuego: 92 %**
->
-> Aquello explicaba cómo había atravesado las llamas.
->
-> No explicaba el ocho por ciento restante.
-
-Una estadística puede convertirse en una pregunta narrativa.
+Las estadísticas son control interno y no aparecen en la narración. Las cantidades ordinarias del mundo (edad, dinero, distancias, objetos y tiempo observable) no están prohibidas. El peligro, progreso y límites del sistema se expresan mediante consecuencias, sensaciones y comparaciones cualitativas.
 
 ---
 
@@ -833,6 +759,8 @@ Utiliza ambos niveles cuando corresponda.
 ---
 
 ## Combate
+
+Aplicar los límites del sistema sin privilegio del protagonista. En segundo curso un Arconte plenamente preparado o un Primordial supera ampliamente a Adriano; no fijar una duración universal del combate. Conservar causalidad y autonomía de las criaturas; no exponer cifras ni turnos de simulación.
 
 Los combates pueden poseer una dimensión táctica importante, pero no deben convertirse en una sucesión visible de órdenes, técnicas o turnos.
 
@@ -1951,9 +1879,9 @@ para mostrar una mecánica.
 
 Las mecánicas deben producir oportunidades narrativas.
 
-Los menús deben sentirse como percepciones.
+Las percepciones del Vínculo se narran sin menús ni interfaces.
 
-Las estadísticas deben tener consecuencias.
+Las estadísticas internas deben traducirse en consecuencias observables.
 
 Las habilidades deben sentirse en el cuerpo.
 
@@ -1974,7 +1902,7 @@ INICIO_BLOQUE: SOURCE-ISSUES
 # Incidencias y criterios de autoridad
 
 SOURCE_ID: SOURCE-ISSUES
-REVISION: 25
+REVISION: 26
 ESTADO: registro inicial; no auditoría exhaustiva de canon
 
 ## ISS-001 · Manuscritos íntegros ausentes
@@ -2181,6 +2109,10 @@ Cauzarzas y Zarpiroza son Planta/Fuego desde primera forma; Raíces Invasoras co
 
 Normalizadas tres celdas de Objetivos y seis entradas de aprendizaje. Sin cambios de canon. build_data.py original ejecutado correctamente.
 
+## ISS-034 · Lurena: atribuciones individuales pendientes
+
+Darian/Relevo Protector y Sarah/Arsenal ligero no se instalan como hechos confirmados. Los pasajes literales del guion v3.4 no se han aportado; se conserva su referencia sin inventarlos. No bloquea los demás cambios.
+
 FIN_BLOQUE: SOURCE-ISSUES
 
 INICIO_BLOQUE: CANON-DECISIONS
@@ -2188,7 +2120,7 @@ INICIO_BLOQUE: CANON-DECISIONS
 # Decisiones explícitas del autor
 
 SOURCE_ID: CANON-DECISIONS
-REVISION: 32
+REVISION: 33
 FECHA_APLICACION: 2026-12-24
 RESPONSABILIDAD: conservar cambios inequívocos y su alcance; no sustituir las fuentes
 
@@ -2903,6 +2835,48 @@ Mota, Eosmis/Brumarina y Gútula adoptan sus ataques básicos mágicos en lugar 
 
 **Aplicación:** CANON-CREATURES r25 y espejo, 51 fichas. CANON-NOVELS r28: 17 tablas individuales NV100 recalculadas con los mismos NV y Fortaleza mediante CANON-MECHANICS (redondeo único); CP-23C, parámetros base de Somícor para Verdalrin. Los equipos, resultados previstos y narración no se cambian. Las simulaciones de combate quedan por ejecutar con los nuevos valores; no se generan logs ni se modifican manuscritos. Permanecen los pendientes ISS-030/031.
 
+## DEC-061 · Locomoción y monturas
+
+**Fecha y autoridad:** 26/12/2026, decisión expresa del autor (delta v3.7 y petición de Llamarada).
+
+CANON-CREATURES: matriz completa de 188 fichas; CANON-MECHANICS: locomoción y transporte; CANON-SOLMER: Faresban es mensajero de carga, no montura, Pirarín no sostiene mensajería larga. Faresban y Pelaskos no llevan personas. Posibilidad física no implica disponibilidad. Matriz editorial instalada por autorización expresa.
+
+## DEC-062 · Verdalrin y continuidad de segundo
+
+**Fecha y autoridad:** 26/12/2026, decisión expresa del autor (delta v3.7 y petición de Llamarada).
+
+CP-07/09/10/11/12/13/14/18/26/27/28: logística escalonada, pernoctación, Cornelín ayudado por Maelle y conducta de especie, moneda vibra antes de perder el sendero, Brinco, Sabina y sospecha de Silvia, práctica Galo y aprendizaje de Puño preciso. Planificación, no hechos narrados.
+
+## DEC-063 · Consultas de Lurena
+
+**Fecha y autoridad:** 26/12/2026, decisión expresa del autor (delta v3.7 y petición de Llamarada).
+
+CP-24/30 y CANON-SOLMER: estudio de Manifestaciones raras separado del Tratado edición 330 EI, dos jornadas, Orsen conoce Oleaje Purificador, Aster y Hagen conocidos por Horno Blanco. Darian/Relevo Protector y Sarah/Arsenal ligero siguen propuestas pendientes. No instalar registro del Viajero ni alterar Preparaciones. Pasajes completos del guion no aportados.
+
+## DEC-064 · Sucesión imperial
+
+**Fecha y autoridad:** 26/12/2026, decisión expresa del autor (delta v3.7 y petición de Llamarada).
+
+Lucerio I, II, III y IV en orden; Lucerio III muere en conflicto con Liran en Arvensa, su hijo accede con unos dieciocho años. Aster amigo de III y maestro de IV. Sin fechas exactas ni nuevos parentescos.
+
+## DEC-065 · Representación narrativa del sistema
+
+**Fecha y autoridad:** 26/12/2026, decisión expresa del autor (delta v3.7 y petición de Llamarada).
+
+STYLE-GUIDE y CANON-MECHANICS §37: números del sistema, tablas, interfaces y rondas sólo para control interno; experiencia cualitativa incluso en academia. Estamentos, Amplitud, fórmulas, resolución y autoridad de log aprobado intactos. Sin privilegios del protagonista ni reescritura de manuscritos.
+
+## DEC-066 · Puño preciso: daño e interrupción
+
+**Fecha y autoridad:** 26/12/2026, decisión expresa del autor (delta v3.7 y petición de Llamarada).
+
+T1 PB15 precisión 100%, coste 0, prioridad +3. Daño siempre conforme a resolución ordinaria; interrupción sólo en primer turno habilitado tras cada materialización si la acción del objetivo está pendiente. No reservar oportunidad. Sustituye fallo completo posterior; CP-09/27 actualizados.
+
+## DEC-067 · Llamarada
+
+**Fecha y autoridad:** 26/12/2026, decisión expresa del autor (delta v3.7 y petición de Llamarada).
+
+PB55 pasa a PB70, sin probabilidad de Quemado ni efectos secundarios. Conserva Fuego, Mágica, precisión 100%, coste 25, prioridad +0 y A todos. Mundano aplica bonificación de daño sin efectos adicionales. No se cambian Preparaciones ni costes.
+
 FIN_BLOQUE: CANON-DECISIONS
 
 INICIO_BLOQUE: SOURCE-MANIFEST
@@ -2910,7 +2884,7 @@ INICIO_BLOQUE: SOURCE-MANIFEST
 # Manifiesto de fuentes de Somundar
 
 SOURCE_ID: SOURCE-MANIFEST
-REVISION: 34
+REVISION: 35
 FECHA: 2026-12-24
 RESPONSABILIDAD: identidad, procedencia, autoridad, versión y destino
 UBICACION_OPERATIVA: bloque SOURCE-MANIFEST de EDITORIAL-HANDBOOK
@@ -2944,15 +2918,15 @@ Los nombres siguientes identifican los documentos de origen. Las copias operativ
 | SOURCE_ID | Versión / relación comprobable | Rango o responsabilidad |
 |---|---|---|
 | CORE-LEGACY | Sin revisión interna declarada; el nuevo encargo sustituye su alcance de una única novela. Conservado íntegro. | Coordinación y pautas previas |
-| CANON-TECHNIQUES | Activa r25 (DEC-059; normalización de formato); 188 posiciones, doce exclusivas primordiales y Coste de Vínculo 0 para usuarios Primordiales. | Repertorio completo del documento |
+| CANON-TECHNIQUES | Activa r26 (DEC-066/067); 188 posiciones, doce exclusivas primordiales y Coste de Vínculo 0 para usuarios Primordiales. | Repertorio completo del documento |
 | CANON-MANIFESTATIONS | Activa r7 (vigente tras DEC-046–050); Distinción de capacidades y Manifestaciones; Corazón Glacial intacto. | Existencia de autor; conocimiento distribuido |
-| CANON-CREATURES | Activa r26 (DEC-060; normalización de formato); 188 fichas, 27 grados NV90, 179 vinculables y nueve Primordiales. | 188 fichas de especie y criterios generales |
-| STYLE-GUIDE | Sin revisión interna numerada. Contenido íntegro; el encargo amplía tareas/escala sin reescribir la guía. Ver ISS-006. | Criterios locales y estructurales |
-| CANON-SOLMER | Activa r5 (vigente tras DEC-046–050); geografía de Nerion y estados de autor del Consejo, periodo original preservado. | Presente narrativo de novela II y antecedentes indicados |
-| CANON-MECHANICS | Activa r19 (vigente tras DEC-055–058); §§25.6, 38.12–38.15, Coste 0 y Desvinculado preservado. | Reglas generales; aplicación según estado narrativo |
+| CANON-CREATURES | Activa r27 (DEC-061/062); 188 fichas, 27 grados NV90, 179 vinculables y nueve Primordiales. | 188 fichas de especie y criterios generales |
+| STYLE-GUIDE | Activa r2 (DEC-065); criterio narrativo cualitativo consolidado. | Criterios locales y estructurales |
+| CANON-SOLMER | Activa r6 (DEC-061–064); geografía de Nerion y estados de autor del Consejo, periodo original preservado. | Presente narrativo de novela II y antecedentes indicados |
+| CANON-MECHANICS | Activa r20 (DEC-061/065); §§25.6, 38.12–38.15, Coste 0 y Desvinculado preservado. | Reglas generales; aplicación según estado narrativo |
 | CANON-TEACHERS-LEGACY | Sustituido expresamente por CANON-NOVELS > PROFESORES; comparación de los ocho bloques confirma la relación. Ver ISS-003. | Antecedente íntegro; propuestas no canónicas |
-| CANON-WORLD | Activa r16 (vigente tras DEC-046–050); cosmología circular y localizaciones; decisiones anteriores independientes preservadas. | Marco de mundo y regiones; periodos señalados en el contenido |
-| CANON-NOVELS | Activa r28 (vigente tras DEC-060); Néspira de Maelle al ingreso, Preparación y medición diferenciadas; cambios previos conservados; conocimiento de autor separado. | Partes PERSONAJES / PROFESORES / PROGRESIÓN; estados I–III y planes IV–VIII; anexos 349–350 EI (histórico) y 350–351 EI (planificación) |
+| CANON-WORLD | Activa r17 (DEC-064); cosmología circular y localizaciones; decisiones anteriores independientes preservadas. | Marco de mundo y regiones; periodos señalados en el contenido |
+| CANON-NOVELS | Activa r29 (DEC-062–064/066/067); Néspira de Maelle al ingreso, Preparación y medición diferenciadas; cambios previos conservados; conocimiento de autor separado. | Partes PERSONAJES / PROFESORES / PROGRESIÓN; estados I–III y planes IV–VIII; anexos 349–350 EI (histórico) y 350–351 EI (planificación) |
 | BRIEF-ARCHITECTURE | Aportado como prompt base de la petición actual. No se ejecuta de nuevo al consultarlo. | Arquitectura editorial general y presupuesto de archivos |
 
 La sustitución de profesores se acredita por el propio texto y por sus diferencias, no por similitud de nombres. La identidad del dossier unificado no convierte en hechos narrados sus planes. Los originales históricos se preservan fuera del conjunto permanente para evitar competencia de instrucciones y versiones.
@@ -2962,20 +2936,20 @@ La sustitución de profesores se acredita por el propio texto y por sus diferenc
 | SOURCE_ID | Tipo / autoridad | Versión | Destino operativo |
 |---|---|---|---|
 | CORE-PROJECT | Coordinador editorial, derivado del encargo y garantías de fuentes | 1 | Campo de Instrucciones; copia en INSTRUCCIONES_PROYECTO.md |
-| GLOBAL-INDEX | Índice único; localización, no canon | 33 | 00_INDICE_GLOBAL.md |
-| EDITORIAL-HANDBOOK | Contenedor; autoridad de cada bloque | 32 | 01_DIRECCION_EDITORIAL.md |
+| GLOBAL-INDEX | Índice único; localización, no canon | 35 | 00_INDICE_GLOBAL.md |
+| EDITORIAL-HANDBOOK | Contenedor; autoridad de cada bloque | 34 | 01_DIRECCION_EDITORIAL.md |
 | EDITORIAL-PROCEDURES | Coordinación por tarea/escala y mantenimiento | 3 | Bloque en EDITORIAL-HANDBOOK |
-| SOURCE-MANIFEST | Registro de procedencia y versiones | 33 | Bloque en EDITORIAL-HANDBOOK; copia externa de instalación |
-| SOURCE-ISSUES | Incidencias y límites de verificación | 24 | Bloque en EDITORIAL-HANDBOOK |
-| CANON-DECISIONS | DEC-001 a DEC-060 documentadas; alcance y trazabilidad | 32 | Bloque en EDITORIAL-HANDBOOK |
+| SOURCE-MANIFEST | Registro de procedencia y versiones | 35 | Bloque en EDITORIAL-HANDBOOK; copia externa de instalación |
+| SOURCE-ISSUES | Incidencias y límites de verificación | 26 | Bloque en EDITORIAL-HANDBOOK |
+| CANON-DECISIONS | DEC-001 a DEC-067 documentadas; alcance y trazabilidad | 33 | Bloque en EDITORIAL-HANDBOOK |
 | CONTINUITY-STANDARD | Protocolo estable de evidencia y referencias | 2 | Bloque en EDITORIAL-HANDBOOK; copia externa de instalación |
 | INDEXING-PROMPT | Encargo reutilizable; no se ejecuta por mera lectura | 1 | Bloque en EDITORIAL-HANDBOOK; copia externa |
-| WORLD-CORPUS | Contenedor, no una nueva síntesis del mundo | 17 | 02_MUNDO_Y_SOLMER.md |
-| CHARACTER-CORPUS | Contenedor del dossier íntegro, incluido anexo de Preparaciones 349–350 | 28 | 03_PERSONAJES_Y_TRAYECTORIAS.md |
-| CREATURE-CORPUS | Contenedor de fichas de especie | 25 | 04_CRIATURAS.md |
-| SYSTEM-CORPUS | Contenedor de los tres especialistas mecánicos | 24 | 05_SISTEMA_DE_INVOCACION.md |
+| WORLD-CORPUS | Contenedor, no una nueva síntesis del mundo | 18 | 02_MUNDO_Y_SOLMER.md |
+| CHARACTER-CORPUS | Contenedor del dossier íntegro, incluido anexo de Preparaciones 349–350 | 29 | 03_PERSONAJES_Y_TRAYECTORIAS.md |
+| CREATURE-CORPUS | Contenedor de fichas de especie | 27 | 04_CRIATURAS.md |
+| SYSTEM-CORPUS | Contenedor de los tres especialistas mecánicos | 26 | 05_SISTEMA_DE_INVOCACION.md |
 | NARRATIVE-CORPUS | Contenedor preparado; sin cuerpos narrativos iniciales | 2 | 06_MANUSCRITOS_ACEPTADOS.md |
-| CONTINUITY-INDEX | Índice especializado; cobertura SIN_INDEXAR | 30 | 07_CONTINUIDAD_NARRATIVA.md |
+| CONTINUITY-INDEX | Índice especializado; cobertura SIN_INDEXAR | 31 | 07_CONTINUIDAD_NARRATIVA.md |
 | PROJECT-ARCHITECTURE | Documentación de instalación; no ocupa plaza permanente | 1 | ARQUITECTURA_PROYECTO.md, fuera de la carga habitual |
 
 ## Archivos operativos modificados — revisiones vigentes
@@ -3213,6 +3187,10 @@ GLOBAL-INDEX r33; EDITORIAL-HANDBOOK r32; SOURCE-ISSUES r24; CANON-DECISIONS r32
 ## Normalización de formato v2.3.1 (25/12/2026)
 
 GLOBAL-INDEX r34; EDITORIAL-HANDBOOK r33; SOURCE-ISSUES r25; SOURCE-MANIFEST r34; CREATURE-CORPUS/CANON-CREATURES r26; SYSTEM-CORPUS/CANON-TECHNIQUES r25. Espejos sincronizados. DEC-060 y restantes fuentes intactas.
+
+## Actualización v3.7 (26/12/2026)
+
+GLOBAL-INDEX r35; EDITORIAL-HANDBOOK r34; SOURCE-ISSUES r26; CANON-DECISIONS r33; SOURCE-MANIFEST r35; WORLD-CORPUS r18; CANON-WORLD r17; CANON-SOLMER r6; CHARACTER-CORPUS r29; CANON-NOVELS r29; CREATURE-CORPUS r27; CANON-CREATURES r27; SYSTEM-CORPUS r26; CANON-MECHANICS r20; CANON-TECHNIQUES r26; CONTINUITY-INDEX r31; STYLE-GUIDE r2; CANON-MANIFESTATIONS r7; NARRATIVE-CORPUS r2. DEC-061–067. Espejos sincronizados; manuscritos intactos; las referencias de versiones anteriores son históricas.
 
 FIN_BLOQUE: SOURCE-MANIFEST
 

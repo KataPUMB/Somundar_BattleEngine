@@ -1,8 +1,8 @@
 # Índice de continuidad narrativa de Somundar
 
 SOURCE_ID: CONTINUITY-INDEX
-REVISION: 30
-FECHA_ACTUALIZACION: 2026-12-24
+REVISION: 31
+FECHA_ACTUALIZACION: 2026-12-26
 TIPO: índice especializado derivado
 ESTADO: SIN_INDEXAR; no se han aportado manuscritos íntegros
 ESTANDAR: CONTINUITY-STANDARD, revisión 2
@@ -258,14 +258,14 @@ No se indexan eventos ni estados narrados. Fuente: CANON-NOVELS > ANEXO DE PREPA
 | Noviembre | Kairil | Brinco, Lucio; anuncio previo de relación Brenn/Maelle; no inferir que Adriano vio el beso con Elvia. |
 | Marzo | Medición | Empate Adriano/Brenn 237,5; resultados privados hasta clasificación de primavera. Galo ofrece atención excepcional; Tulia/Gaio tutores. Pareja de hecho de estos últimos sólo autor. |
 | Abril, Verdalrin | Permisos | Tulia entrega permisos personales a Adriano y Brenn; vigentes después, controles en puertas. Lurena autorización propia. |
-| Abril, Verdalrin | Guardianes | Adriano y Risco perciben atracción de la moneda sin entender origen; Adriano ve cadáveres sin filamentos, oye profecía y vuelve por reflejos. No reconoce Parohim ni sabe del círculo. |
+| Abril, Verdalrin | Guardianes | La moneda vibra mientras espera a Lucio; Adriano y Risco perciben la sensación sin entender su origen, antes de abandonar el sendero; Adriano ve cadáveres sin filamentos, oye profecía y vuelve por reflejos. No reconoce Parohim ni sabe del círculo. |
 | Abril, regreso | Conocimiento dividido | Tutores reciben informe de separación, desorientación y retorno; amigos oyen relato privado y profecía. Hipótesis árbol/desapariciones; no finalidad del círculo. Brenn reconoce Valdrakar, no explica fuente ni conoce procedimiento. |
 | Abril, bosque | Nuevos vínculos | Lucio/Talíade, Maelle/Cornelín, Brenn/Filsin, Silvia/Cauzarzas tras combate. Encuentros no narrados; no asignar niveles o técnicas automáticamente. |
 | Después de Verdalrin | Puño preciso | Investigación de Adriano/Silvia no da método de Valdrakar; aprendizaje por entrenamiento de Brumarina, Gútula, Lefaries. No adelantar a primero. |
 | Junio | Evaluación/visita | Brenn no se acredita ni supera 237,5. Aveline y primer ministro llegan discretamente por Umbrafen/Tenguro (autor; lector no presencia). Adriano oye nombres en azurés y traducciones interesadas; no conoce rango real ni traslado. |
 | Junio | Rumor | Silvia oye confesión y atracción, no elección de Adriano; cuenta a Octavia/Prisca/Neria. Neria transforma en acusación, Marcia pregunta, Leandro cambia tema; no prueba de difusión por él ni infidelidad. |
 | Julio | Torneo y cierre | Resultados CP-23: Adriano vence a Crispo y Darío, pierde ante Lerio; Silvia pierde ante Lerio en segunda; recuperación puede tardar horas tras Derrota total. Adriano acredita 250 antes del torneo (82.3); prueba específica de Invocador y clasificación pública en 87; NV Risco35 Mota32 Brumarina30 Gútula18; configuración definitiva de coste 250 verificada (DEC-054). Ruptura Adriano/Silvia; reconciliación reservada a tercero. |
-| Verano | Biblioteca y viaje | Registro de Mundano accesible al publicarse la clasificación oficial de julio con media >200, volumen en Lurena. Adriano retira mil lucerios, viaja con Lucio, visita biblioteca unas veinte jornadas; deduce parentesco Hagen/Brenn, sin confirmación. No adquiere capacidad ni método de Valdrakar. |
+| Verano | Biblioteca y viaje | Registro del estudio de Manifestaciones raras con Mundano accesible al publicarse la clasificación oficial de julio con media >200, volumen en Lurena; separado del Tratado de 330 EI. Adriano retira mil lucerios, viaja con Lucio, visita biblioteca unas veinte jornadas; deduce parentesco Hagen/Brenn, sin confirmación. No adquiere capacidad ni método de Valdrakar. |
 | Posterior | Villa Ámbrela | Regreso previsto entre tercero y cuarto, antes de Apoteosis de Risco, no en verano de segundo. |
 
 Las cifras y escenas de la reescritura sólo se incorporarán como registros de eventos cuando se recupere texto aceptado. Los hilos de continuidad quedan abiertos; ISS-022–029 recogen límites y pendientes.
@@ -300,3 +300,7 @@ Choque acorazado (T2) e Impacto acorazado (T3) se consultan en CANON-TECHNIQUES 
 ## 35. Control de autor — DEC-060
 
 Estadísticas base NV50 actualizadas en CANON-CREATURES r25; referencias individuales en CANON-NOVELS r28 y CP-23C (Somícor). No se modifican el aprendizaje, las Preparaciones, la Fortaleza individual ni los hitos de torneo y Verdalrin. Las simulaciones pendientes deberán utilizar las cifras vigentes; no hay nuevos hechos narrados ni escenas indexadas.
+
+## Control de planificación v3.7 — DEC-061–067
+
+Abril: viaje escalonado a cabaña de guardabosques junto al lago; todos pernoctan, al día siguiente se forman partidas. La moneda vibra mientras Adriano espera a Lucio, antes de abandonar el sendero; Risco percibe la sensación. Maelle reconoce el remiendo, ayuda a Cornelín con Noctargo, la colonia se repliega y se establece Vínculo voluntario. Cinco colonias posteriores, no seis. Marzo: primera ejecución de Corrientes cambiantes con Brumarina NV26. Después de Verdalrin, compendio de Dracendra remite a Puño preciso; Adriano y Silvia enseñan a las tres criaturas esa tarde; Lefaries interrumpe al entrar y después golpea sin interrumpir. Lucio conoce la técnica por explicación previa a 82.3. Verano: estudio de Manifestaciones raras separado del Tratado de 330 EI; Orsen/Oleaje Purificador, Aster y Hagen/Horno Blanco públicos; Darian y Sarah pendientes de atribución. Adriano sospecha parentesco Hagen/Brenn, no aprende patrones ni método de Valdrakar. Sin registro histórico del Viajero. Sucesión pública Lucerio I–IV; secretos de Aster reservados. Llamarada PB70 sin Quemado; no cambian cargas ni resultados previstos. No son escenas indexadas.

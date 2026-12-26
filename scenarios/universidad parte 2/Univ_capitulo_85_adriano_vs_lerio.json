@@ -1,0 +1,339 @@
+{
+  "_nota": "LOG-06. Preparaciones de combate Universidad parte 2 v2.4; estadísticas, IDs y costes de fuentes v2.3.1. Despliegue inicial operativo cuando el documento no lo fija. Adeptos comienzan con una criatura; Fortaleza sin bonificaciones asignadas. Amplitud del JSON igual a carga equipada documentada para el corte. No se fuerza el resultado. Risco conserva Zarpazo (DEC-054) por la alternativa explícita del documento mientras Garra hendiente no esté ratificada.",
+  "mode": "normal",
+  "seed": 1,
+  "config": {
+    "effectsMode": "strict",
+    "maxRounds": 30
+  },
+  "sides": [
+    {
+      "summoner": {
+        "id": "adriano",
+        "name": "Adriano Valerio",
+        "estamento": "invocador",
+        "amplitude": 250.0,
+        "fortalezaCapacity": 40,
+        "fortalezaMaxPerStat": 20,
+        "simultaneity": "stable",
+        "partialMaterialization": true,
+        "manifestationRepertoire": [
+          "mundano",
+          "fluidez_aerea",
+          "formacion_de_caza",
+          "marea_reparadora"
+        ]
+      },
+      "preparation": {
+        "creatures": [
+          {
+            "id": "adriano_risco",
+            "speciesId": "dracendra",
+            "nv": 35,
+            "types": [
+              "fuego"
+            ],
+            "baseStatsNV50": {
+              "atk": 145,
+              "matk": 95,
+              "def": 100,
+              "mdef": 70,
+              "spe": 90,
+              "hp": 295
+            },
+            "fortaleza": {},
+            "orientations": [
+              "atk",
+              "spe"
+            ],
+            "equippedTechniques": [
+              "ariete_draconico",
+              "llamarada",
+              "barrido_de_cola",
+              "zarpazo"
+            ],
+            "equippedManifestations": [
+              "mundano"
+            ],
+            "persistentStatuses": [],
+            "nickname": "Risco",
+            "priorForms": [
+              "brasal"
+            ]
+          },
+          {
+            "id": "adriano_mota",
+            "speciesId": "nimbaro",
+            "nv": 32,
+            "types": [
+              "aire"
+            ],
+            "baseStatsNV50": {
+              "atk": 65,
+              "matk": 120,
+              "def": 65,
+              "mdef": 95,
+              "spe": 155,
+              "hp": 515
+            },
+            "fortaleza": {},
+            "orientations": [
+              "matk",
+              "spe"
+            ],
+            "equippedTechniques": [
+              "rebufo",
+              "cortes_de_viento",
+              "desorientar",
+              "corte_viento"
+            ],
+            "equippedManifestations": [
+              "fluidez_aerea"
+            ],
+            "persistentStatuses": [],
+            "nickname": "Mota",
+            "priorForms": [
+              "nimburu"
+            ]
+          },
+          {
+            "id": "adriano_brumarina",
+            "speciesId": "brumarina",
+            "nv": 30,
+            "types": [
+              "aire",
+              "agua"
+            ],
+            "baseStatsNV50": {
+              "atk": 55,
+              "matk": 155,
+              "def": 130,
+              "mdef": 105,
+              "spe": 55,
+              "hp": 650
+            },
+            "fortaleza": {},
+            "orientations": [
+              "matk",
+              "spe"
+            ],
+            "equippedTechniques": [
+              "corrientes_cambiantes",
+              "lluvia_propia",
+              "puno_preciso",
+              "corte_viento"
+            ],
+            "equippedManifestations": [
+              "formacion_de_caza"
+            ],
+            "persistentStatuses": [],
+            "priorForms": [
+              "eosmis"
+            ]
+          },
+          {
+            "id": "adriano_gutula",
+            "speciesId": "gutula",
+            "nv": 18,
+            "types": [
+              "agua"
+            ],
+            "baseStatsNV50": {
+              "atk": 35,
+              "matk": 100,
+              "def": 85,
+              "mdef": 70,
+              "spe": 60,
+              "hp": 470
+            },
+            "fortaleza": {},
+            "orientations": [
+              "def",
+              "mdef"
+            ],
+            "equippedTechniques": [
+              "descarga_de_presion",
+              "depurar",
+              "puno_preciso",
+              "empapar"
+            ],
+            "equippedManifestations": [
+              "marea_reparadora"
+            ],
+            "persistentStatuses": []
+          }
+        ]
+      },
+      "initialDeployment": [
+        "adriano_risco",
+        "adriano_mota"
+      ]
+    },
+    {
+      "summoner": {
+        "id": "lerio",
+        "name": "Lerio Saval",
+        "estamento": "invocador",
+        "amplitude": 250.0,
+        "fortalezaCapacity": 40,
+        "fortalezaMaxPerStat": 20,
+        "simultaneity": "stable",
+        "partialMaterialization": true,
+        "manifestationRepertoire": [
+          "filo_del_viento",
+          "combustion",
+          "saturacion",
+          "marea_reparadora",
+          "descarga_paralizante"
+        ]
+      },
+      "preparation": {
+        "creatures": [
+          {
+            "id": "lerio_brelatadire",
+            "speciesId": "brelatadire",
+            "nv": 45,
+            "types": [
+              "tierra",
+              "aire"
+            ],
+            "baseStatsNV50": {
+              "atk": 140,
+              "matk": 170,
+              "def": 120,
+              "mdef": 120,
+              "spe": 200,
+              "hp": 670
+            },
+            "fortaleza": {},
+            "orientations": [
+              "matk",
+              "spe"
+            ],
+            "equippedTechniques": [
+              "quiebro_aereo",
+              "hoja_de_viento",
+              "pedrada",
+              "corte_viento"
+            ],
+            "equippedManifestations": [
+              "filo_del_viento"
+            ],
+            "persistentStatuses": [],
+            "priorForms": [
+              "nairen",
+              "valeduno"
+            ]
+          },
+          {
+            "id": "lerio_dracendra",
+            "speciesId": "dracendra",
+            "nv": 48,
+            "types": [
+              "fuego"
+            ],
+            "baseStatsNV50": {
+              "atk": 145,
+              "matk": 95,
+              "def": 100,
+              "mdef": 70,
+              "spe": 90,
+              "hp": 295
+            },
+            "fortaleza": {},
+            "orientations": [
+              "atk",
+              "hp"
+            ],
+            "equippedTechniques": [
+              "ariete_draconico",
+              "fauces_en_llamas",
+              "barrido_de_cola",
+              "garra_hendiente"
+            ],
+            "equippedManifestations": [
+              "combustion"
+            ],
+            "persistentStatuses": [],
+            "priorForms": [
+              "brasal"
+            ]
+          },
+          {
+            "id": "lerio_talassar",
+            "speciesId": "talassar",
+            "nv": 50,
+            "types": [
+              "agua"
+            ],
+            "baseStatsNV50": {
+              "atk": 75,
+              "matk": 125,
+              "def": 90,
+              "mdef": 125,
+              "spe": 85,
+              "hp": 435
+            },
+            "fortaleza": {},
+            "orientations": [
+              "spe",
+              "matk"
+            ],
+            "equippedTechniques": [
+              "chorro_a_reaccion",
+              "gelifraccion",
+              "empapar",
+              "barrido_de_cola"
+            ],
+            "equippedManifestations": [
+              "saturacion",
+              "marea_reparadora"
+            ],
+            "persistentStatuses": [],
+            "priorForms": [
+              "neril"
+            ]
+          },
+          {
+            "id": "lerio_raigral",
+            "speciesId": "raigral",
+            "nv": 42,
+            "types": [
+              "rayo"
+            ],
+            "baseStatsNV50": {
+              "atk": 80,
+              "matk": 95,
+              "def": 50,
+              "mdef": 50,
+              "spe": 125,
+              "hp": 445
+            },
+            "fortaleza": {},
+            "orientations": [
+              "hp",
+              "def"
+            ],
+            "equippedTechniques": [
+              "puas_cargadas",
+              "salto_estatico",
+              "estatica",
+              "garra_hendiente"
+            ],
+            "equippedManifestations": [
+              "descarga_paralizante"
+            ],
+            "persistentStatuses": [],
+            "priorForms": [
+              "cistra"
+            ]
+          }
+        ]
+      },
+      "initialDeployment": [
+        "lerio_talassar",
+        "lerio_raigral"
+      ]
+    }
+  ]
+}

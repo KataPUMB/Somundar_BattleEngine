@@ -1,0 +1,338 @@
+{
+  "_nota": "LOG-03. Preparaciones de combate Universidad parte 2 v2.4; estadísticas, IDs y costes de fuentes v2.3.1. Despliegue inicial operativo cuando el documento no lo fija. Adeptos comienzan con una criatura; Fortaleza sin bonificaciones asignadas. Amplitud del JSON igual a carga equipada documentada para el corte. No se fuerza el resultado. Risco conserva Zarpazo (DEC-054) por la alternativa explícita del documento mientras Garra hendiente no esté ratificada.",
+  "mode": "normal",
+  "seed": 1,
+  "config": {
+    "effectsMode": "strict",
+    "maxRounds": 30
+  },
+  "sides": [
+    {
+      "summoner": {
+        "id": "adriano",
+        "name": "Adriano Valerio",
+        "estamento": "invocador",
+        "amplitude": 250.0,
+        "fortalezaCapacity": 40,
+        "fortalezaMaxPerStat": 20,
+        "simultaneity": "stable",
+        "partialMaterialization": true,
+        "manifestationRepertoire": [
+          "mundano",
+          "fluidez_aerea",
+          "formacion_de_caza",
+          "marea_reparadora"
+        ]
+      },
+      "preparation": {
+        "creatures": [
+          {
+            "id": "adriano_risco",
+            "speciesId": "dracendra",
+            "nv": 35,
+            "types": [
+              "fuego"
+            ],
+            "baseStatsNV50": {
+              "atk": 145,
+              "matk": 95,
+              "def": 100,
+              "mdef": 70,
+              "spe": 90,
+              "hp": 295
+            },
+            "fortaleza": {},
+            "orientations": [
+              "atk",
+              "spe"
+            ],
+            "equippedTechniques": [
+              "ariete_draconico",
+              "llamarada",
+              "barrido_de_cola",
+              "zarpazo"
+            ],
+            "equippedManifestations": [
+              "mundano"
+            ],
+            "persistentStatuses": [],
+            "nickname": "Risco",
+            "priorForms": [
+              "brasal"
+            ]
+          },
+          {
+            "id": "adriano_mota",
+            "speciesId": "nimbaro",
+            "nv": 32,
+            "types": [
+              "aire"
+            ],
+            "baseStatsNV50": {
+              "atk": 65,
+              "matk": 120,
+              "def": 65,
+              "mdef": 95,
+              "spe": 155,
+              "hp": 515
+            },
+            "fortaleza": {},
+            "orientations": [
+              "matk",
+              "spe"
+            ],
+            "equippedTechniques": [
+              "rebufo",
+              "cortes_de_viento",
+              "desorientar",
+              "corte_viento"
+            ],
+            "equippedManifestations": [
+              "fluidez_aerea"
+            ],
+            "persistentStatuses": [],
+            "nickname": "Mota",
+            "priorForms": [
+              "nimburu"
+            ]
+          },
+          {
+            "id": "adriano_brumarina",
+            "speciesId": "brumarina",
+            "nv": 30,
+            "types": [
+              "aire",
+              "agua"
+            ],
+            "baseStatsNV50": {
+              "atk": 55,
+              "matk": 155,
+              "def": 130,
+              "mdef": 105,
+              "spe": 55,
+              "hp": 650
+            },
+            "fortaleza": {},
+            "orientations": [
+              "matk",
+              "spe"
+            ],
+            "equippedTechniques": [
+              "corrientes_cambiantes",
+              "lluvia_propia",
+              "puno_preciso",
+              "corte_viento"
+            ],
+            "equippedManifestations": [
+              "formacion_de_caza"
+            ],
+            "persistentStatuses": [],
+            "priorForms": [
+              "eosmis"
+            ]
+          },
+          {
+            "id": "adriano_gutula",
+            "speciesId": "gutula",
+            "nv": 18,
+            "types": [
+              "agua"
+            ],
+            "baseStatsNV50": {
+              "atk": 35,
+              "matk": 100,
+              "def": 85,
+              "mdef": 70,
+              "spe": 60,
+              "hp": 470
+            },
+            "fortaleza": {},
+            "orientations": [
+              "def",
+              "mdef"
+            ],
+            "equippedTechniques": [
+              "descarga_de_presion",
+              "depurar",
+              "puno_preciso",
+              "empapar"
+            ],
+            "equippedManifestations": [
+              "marea_reparadora"
+            ],
+            "persistentStatuses": []
+          }
+        ]
+      },
+      "initialDeployment": [
+        "adriano_risco",
+        "adriano_mota"
+      ]
+    },
+    {
+      "summoner": {
+        "id": "crispo",
+        "name": "Crispo Servilio",
+        "estamento": "adepto",
+        "amplitude": 218.75,
+        "fortalezaCapacity": 30,
+        "fortalezaMaxPerStat": 15,
+        "simultaneity": "limited",
+        "partialMaterialization": false,
+        "manifestationRepertoire": [
+          "alta_tension",
+          "reflejos_electricos",
+          "resplandor",
+          "punto_de_ignicion"
+        ]
+      },
+      "preparation": {
+        "creatures": [
+          {
+            "id": "crispo_voltacerno",
+            "speciesId": "voltacerno",
+            "nv": 28,
+            "types": [
+              "rayo",
+              "fuego"
+            ],
+            "baseStatsNV50": {
+              "atk": 145,
+              "matk": 70,
+              "def": 120,
+              "mdef": 80,
+              "spe": 85,
+              "hp": 460
+            },
+            "fortaleza": {},
+            "orientations": [
+              "atk",
+              "spe"
+            ],
+            "equippedTechniques": [
+              "embestida_de_chispa",
+              "arco_electrico",
+              "canalizar",
+              "enfado"
+            ],
+            "equippedManifestations": [
+              "alta_tension"
+            ],
+            "persistentStatuses": [],
+            "priorForms": [
+              "fulgocerno"
+            ]
+          },
+          {
+            "id": "crispo_bramentor",
+            "speciesId": "bramentor",
+            "nv": 27,
+            "types": [
+              "rayo",
+              "oscuridad"
+            ],
+            "baseStatsNV50": {
+              "atk": 80,
+              "matk": 110,
+              "def": 70,
+              "mdef": 70,
+              "spe": 170,
+              "hp": 495
+            },
+            "fortaleza": {},
+            "orientations": [
+              "spe",
+              "matk"
+            ],
+            "equippedTechniques": [
+              "mordisco_profundo",
+              "chispa",
+              "reflejo_galvanico",
+              "cadena_de_chispas"
+            ],
+            "equippedManifestations": [
+              "reflejos_electricos"
+            ],
+            "persistentStatuses": [],
+            "priorForms": [
+              "noxilo"
+            ]
+          },
+          {
+            "id": "crispo_zularem",
+            "speciesId": "zularem",
+            "nv": 26,
+            "types": [
+              "luz",
+              "agua"
+            ],
+            "baseStatsNV50": {
+              "atk": 55,
+              "matk": 140,
+              "def": 100,
+              "mdef": 150,
+              "spe": 55,
+              "hp": 650
+            },
+            "fortaleza": {},
+            "orientations": [
+              "mdef",
+              "matk"
+            ],
+            "equippedTechniques": [
+              "barrido_de_cola",
+              "senal_de_banco",
+              "saturar",
+              "empapar"
+            ],
+            "equippedManifestations": [
+              "resplandor"
+            ],
+            "persistentStatuses": [],
+            "priorForms": [
+              "pelnir"
+            ]
+          },
+          {
+            "id": "crispo_vetamur",
+            "speciesId": "vetamur",
+            "nv": 19,
+            "types": [
+              "fuego",
+              "tierra"
+            ],
+            "baseStatsNV50": {
+              "atk": 140,
+              "matk": 55,
+              "def": 150,
+              "mdef": 105,
+              "spe": 50,
+              "hp": 715
+            },
+            "fortaleza": {},
+            "orientations": [
+              "atk",
+              "spe"
+            ],
+            "equippedTechniques": [
+              "arrollar",
+              "mordisco_profundo",
+              "hollin_ardiente",
+              "granalla_mineral"
+            ],
+            "equippedManifestations": [
+              "punto_de_ignicion"
+            ],
+            "persistentStatuses": [],
+            "priorForms": [
+              "broncian"
+            ]
+          }
+        ]
+      },
+      "initialDeployment": [
+        "crispo_voltacerno"
+      ]
+    }
+  ]
+}

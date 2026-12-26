@@ -1,0 +1,337 @@
+{
+  "_nota": "LOG-05. Preparaciones de combate Universidad parte 2 v2.4; estadísticas, IDs y costes de fuentes v2.3.1. Despliegue inicial operativo cuando el documento no lo fija. Adeptos comienzan con una criatura; Fortaleza sin bonificaciones asignadas. Amplitud del JSON igual a carga equipada documentada para el corte. No se fuerza el resultado.",
+  "mode": "normal",
+  "seed": 1,
+  "config": {
+    "effectsMode": "strict",
+    "maxRounds": 30
+  },
+  "sides": [
+    {
+      "summoner": {
+        "id": "silvia",
+        "name": "Silvia Vardana",
+        "estamento": "adepto",
+        "amplitude": 225.0,
+        "fortalezaCapacity": 30,
+        "fortalezaMaxPerStat": 15,
+        "simultaneity": "limited",
+        "partialMaterialization": false,
+        "manifestationRepertoire": [
+          "resplandor",
+          "descarga_paralizante",
+          "ruptura_del_vinculo",
+          "raices_invasoras"
+        ]
+      },
+      "preparation": {
+        "creatures": [
+          {
+            "id": "silvia_lefaries",
+            "speciesId": "lefaries",
+            "nv": 29,
+            "types": [
+              "luz"
+            ],
+            "baseStatsNV50": {
+              "atk": 40,
+              "matk": 120,
+              "def": 75,
+              "mdef": 100,
+              "spe": 65,
+              "hp": 540
+            },
+            "fortaleza": {},
+            "orientations": [
+              "matk",
+              "mdef"
+            ],
+            "equippedTechniques": [
+              "haz_de_luz",
+              "salva_radiante",
+              "corte_espiritual",
+              "puno_preciso"
+            ],
+            "equippedManifestations": [
+              "resplandor"
+            ],
+            "persistentStatuses": [],
+            "priorForms": [
+              "aelio"
+            ]
+          },
+          {
+            "id": "silvia_raigral",
+            "speciesId": "raigral",
+            "nv": 28,
+            "types": [
+              "rayo"
+            ],
+            "baseStatsNV50": {
+              "atk": 80,
+              "matk": 95,
+              "def": 50,
+              "mdef": 50,
+              "spe": 125,
+              "hp": 445
+            },
+            "fortaleza": {},
+            "orientations": [
+              "spe",
+              "matk"
+            ],
+            "equippedTechniques": [
+              "salto_estatico",
+              "calambre",
+              "arco_electrico",
+              "estatica"
+            ],
+            "equippedManifestations": [
+              "descarga_paralizante"
+            ],
+            "persistentStatuses": [],
+            "priorForms": [
+              "cistra"
+            ]
+          },
+          {
+            "id": "silvia_cinthera",
+            "speciesId": "cinthera",
+            "nv": 19,
+            "types": [
+              "oscuridad",
+              "fuego"
+            ],
+            "baseStatsNV50": {
+              "atk": 140,
+              "matk": 60,
+              "def": 90,
+              "mdef": 70,
+              "spe": 140,
+              "hp": 295
+            },
+            "fortaleza": {},
+            "orientations": [
+              "atk",
+              "spe"
+            ],
+            "equippedTechniques": [
+              "salto_de_hollin",
+              "prender",
+              "saeta_umbria",
+              "garra_hendiente"
+            ],
+            "equippedManifestations": [
+              "ruptura_del_vinculo"
+            ],
+            "persistentStatuses": [],
+            "priorForms": [
+              "nilloh"
+            ]
+          },
+          {
+            "id": "silvia_cauzarzas",
+            "speciesId": "cauzarzas",
+            "nv": 12,
+            "types": [
+              "planta",
+              "fuego"
+            ],
+            "baseStatsNV50": {
+              "atk": 85,
+              "matk": 30,
+              "def": 80,
+              "mdef": 55,
+              "spe": 50,
+              "hp": 345
+            },
+            "fortaleza": {},
+            "orientations": [
+              "atk",
+              "hp"
+            ],
+            "equippedTechniques": [
+              "espinas_candentes",
+              "resguardo",
+              "romper_guardia",
+              "llama"
+            ],
+            "equippedManifestations": [
+              "raices_invasoras"
+            ],
+            "persistentStatuses": []
+          }
+        ]
+      },
+      "initialDeployment": [
+        "silvia_raigral"
+      ]
+    },
+    {
+      "summoner": {
+        "id": "lerio",
+        "name": "Lerio Saval",
+        "estamento": "invocador",
+        "amplitude": 250.0,
+        "fortalezaCapacity": 40,
+        "fortalezaMaxPerStat": 20,
+        "simultaneity": "stable",
+        "partialMaterialization": true,
+        "manifestationRepertoire": [
+          "filo_del_viento",
+          "combustion",
+          "saturacion",
+          "marea_reparadora",
+          "descarga_paralizante"
+        ]
+      },
+      "preparation": {
+        "creatures": [
+          {
+            "id": "lerio_brelatadire",
+            "speciesId": "brelatadire",
+            "nv": 45,
+            "types": [
+              "tierra",
+              "aire"
+            ],
+            "baseStatsNV50": {
+              "atk": 140,
+              "matk": 170,
+              "def": 120,
+              "mdef": 120,
+              "spe": 200,
+              "hp": 670
+            },
+            "fortaleza": {},
+            "orientations": [
+              "matk",
+              "spe"
+            ],
+            "equippedTechniques": [
+              "quiebro_aereo",
+              "hoja_de_viento",
+              "pedrada",
+              "corte_viento"
+            ],
+            "equippedManifestations": [
+              "filo_del_viento"
+            ],
+            "persistentStatuses": [],
+            "priorForms": [
+              "nairen",
+              "valeduno"
+            ]
+          },
+          {
+            "id": "lerio_dracendra",
+            "speciesId": "dracendra",
+            "nv": 48,
+            "types": [
+              "fuego"
+            ],
+            "baseStatsNV50": {
+              "atk": 145,
+              "matk": 95,
+              "def": 100,
+              "mdef": 70,
+              "spe": 90,
+              "hp": 295
+            },
+            "fortaleza": {},
+            "orientations": [
+              "atk",
+              "hp"
+            ],
+            "equippedTechniques": [
+              "ariete_draconico",
+              "fauces_en_llamas",
+              "barrido_de_cola",
+              "garra_hendiente"
+            ],
+            "equippedManifestations": [
+              "combustion"
+            ],
+            "persistentStatuses": [],
+            "priorForms": [
+              "brasal"
+            ]
+          },
+          {
+            "id": "lerio_talassar",
+            "speciesId": "talassar",
+            "nv": 50,
+            "types": [
+              "agua"
+            ],
+            "baseStatsNV50": {
+              "atk": 75,
+              "matk": 125,
+              "def": 90,
+              "mdef": 125,
+              "spe": 85,
+              "hp": 435
+            },
+            "fortaleza": {},
+            "orientations": [
+              "spe",
+              "matk"
+            ],
+            "equippedTechniques": [
+              "chorro_a_reaccion",
+              "gelifraccion",
+              "empapar",
+              "barrido_de_cola"
+            ],
+            "equippedManifestations": [
+              "saturacion",
+              "marea_reparadora"
+            ],
+            "persistentStatuses": [],
+            "priorForms": [
+              "neril"
+            ]
+          },
+          {
+            "id": "lerio_raigral",
+            "speciesId": "raigral",
+            "nv": 42,
+            "types": [
+              "rayo"
+            ],
+            "baseStatsNV50": {
+              "atk": 80,
+              "matk": 95,
+              "def": 50,
+              "mdef": 50,
+              "spe": 125,
+              "hp": 445
+            },
+            "fortaleza": {},
+            "orientations": [
+              "hp",
+              "def"
+            ],
+            "equippedTechniques": [
+              "puas_cargadas",
+              "salto_estatico",
+              "estatica",
+              "garra_hendiente"
+            ],
+            "equippedManifestations": [
+              "descarga_paralizante"
+            ],
+            "persistentStatuses": [],
+            "priorForms": [
+              "cistra"
+            ]
+          }
+        ]
+      },
+      "initialDeployment": [
+        "lerio_brelatadire",
+        "lerio_dracendra"
+      ]
+    }
+  ]
+}

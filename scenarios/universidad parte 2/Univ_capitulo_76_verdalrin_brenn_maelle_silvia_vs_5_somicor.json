@@ -1,0 +1,590 @@
+{
+  "_nota": "LOG-02, escena 76.1. Preparaciones v2.4 y estadísticas/IDs del catálogo v2.3.1. El modo battle usa los dos contenedores técnicos del ejemplo de Valdir: arconte y Fortaleza 60/25 no son estamento ni capacidad real de los alumnos; no hay invocador real de los Somícor. Brenn 237,5, Maelle 187,5, Silvia 200; no comparten Amplitud ni control de Vínculos. Cada colonia es una única posición con Vitalidad compartida, cinco acciones principales; NV de salvajes es equivalencia, no Vínculo. Despliegue de trabajo: Brenn 2, Maelle 1, Silvia 2 (segundas posiciones temporales de Adepto). Sin Filsin, Cornelín ni Cauzarzas. _colonias y _invocadores son metadatos de planificación, no campos ejecutables comprobados. El motor debe resolver Horda con sus propias reglas y soportar el control individual de las posiciones; no se han inventado semillas ni estadísticas de huéspedes. No se fuerza el resultado.",
+  "_invocadores": [
+    {
+      "id": "brenn",
+      "name": "Brenn Veyr",
+      "estamento": "adepto",
+      "amplitude": 237.5,
+      "creatureIds": [
+        "brenn_dracendra",
+        "brenn_litharra",
+        "brenn_cervolasto"
+      ]
+    },
+    {
+      "id": "maelle",
+      "name": "Maelle Vaurin",
+      "estamento": "adepto",
+      "amplitude": 187.5,
+      "creatureIds": [
+        "maelle_noctargo",
+        "maelle_curmin",
+        "maelle_deinarach"
+      ]
+    },
+    {
+      "id": "silvia",
+      "name": "Silvia Vardana",
+      "estamento": "adepto",
+      "amplitude": 200.0,
+      "creatureIds": [
+        "silvia_lefaries",
+        "silvia_raigral",
+        "silvia_nilloh"
+      ]
+    }
+  ],
+  "_colonias": [
+    {
+      "creatureId": "somicor_s1",
+      "cadaveres": 3,
+      "equivalenciaNV": 19,
+      "huespedes": "humanos ordinarios"
+    },
+    {
+      "creatureId": "somicor_s2",
+      "cadaveres": 3,
+      "equivalenciaNV": 19,
+      "huespedes": "humanos ordinarios"
+    },
+    {
+      "creatureId": "somicor_s3",
+      "cadaveres": 3,
+      "equivalenciaNV": 21,
+      "huespedes": "humanos ordinarios"
+    },
+    {
+      "creatureId": "somicor_s4",
+      "cadaveres": 3,
+      "equivalenciaNV": 21,
+      "huespedes": "humanos ordinarios"
+    },
+    {
+      "creatureId": "somicor_s5",
+      "cadaveres": 4,
+      "equivalenciaNV": 22,
+      "huespedes": "humanos ordinarios"
+    }
+  ],
+  "mode": "battle",
+  "seed": 42,
+  "config": {
+    "effectsMode": "strict",
+    "maxRounds": 40
+  },
+  "sides": [
+    {
+      "summoner": {
+        "id": "alianza_verdalrin",
+        "name": "Brenn Veyr + Maelle Vaurin + Silvia Vardana",
+        "estamento": "arconte",
+        "amplitude": null,
+        "fortalezaCapacity": 60,
+        "fortalezaMaxPerStat": 25,
+        "simultaneity": "stable",
+        "partialMaterialization": false,
+        "manifestationRepertoire": [
+          "combustion",
+          "piel_de_piedra",
+          "alta_tension",
+          "velo_nocturno",
+          "noche_protectora",
+          "resplandor",
+          "descarga_paralizante",
+          "ruptura_del_vinculo"
+        ]
+      },
+      "preparation": {
+        "creatures": [
+          {
+            "id": "brenn_dracendra",
+            "speciesId": "dracendra",
+            "nv": 28,
+            "types": [
+              "fuego"
+            ],
+            "baseStatsNV50": {
+              "atk": 145,
+              "matk": 95,
+              "def": 100,
+              "mdef": 70,
+              "spe": 90,
+              "hp": 295
+            },
+            "fortaleza": {},
+            "orientations": [
+              "matk",
+              "def"
+            ],
+            "equippedTechniques": [
+              "proyectil_igneo",
+              "proyectiles_igneos",
+              "martillo_magmatico",
+              "bola_de_fuego"
+            ],
+            "equippedManifestations": [
+              "combustion"
+            ],
+            "persistentStatuses": [],
+            "priorForms": [
+              "brasal"
+            ]
+          },
+          {
+            "id": "brenn_litharra",
+            "speciesId": "litharra",
+            "nv": 25,
+            "types": [
+              "tierra"
+            ],
+            "baseStatsNV50": {
+              "atk": 80,
+              "matk": 70,
+              "def": 95,
+              "mdef": 75,
+              "spe": 80,
+              "hp": 365
+            },
+            "fortaleza": {},
+            "orientations": [
+              "atk",
+              "def"
+            ],
+            "equippedTechniques": [
+              "aleta_cortante",
+              "aletazo_de_pala",
+              "salva_de_esquirlas",
+              "granalla_mineral"
+            ],
+            "equippedManifestations": [
+              "piel_de_piedra"
+            ],
+            "persistentStatuses": [],
+            "priorForms": [
+              "artelar"
+            ]
+          },
+          {
+            "id": "brenn_cervolasto",
+            "speciesId": "cervolasto",
+            "nv": 23,
+            "types": [
+              "fuego",
+              "rayo"
+            ],
+            "baseStatsNV50": {
+              "atk": 125,
+              "matk": 125,
+              "def": 105,
+              "mdef": 55,
+              "spe": 90,
+              "hp": 460
+            },
+            "fortaleza": {},
+            "orientations": [
+              "def",
+              "atk"
+            ],
+            "equippedTechniques": [
+              "chispa",
+              "caparazon_incandescente",
+              "canalizar",
+              "bola_de_fuego"
+            ],
+            "equippedManifestations": [
+              "alta_tension"
+            ],
+            "persistentStatuses": [],
+            "priorForms": [
+              "brascajo"
+            ]
+          },
+          {
+            "id": "maelle_noctargo",
+            "speciesId": "noctargo",
+            "nv": 25,
+            "types": [
+              "oscuridad"
+            ],
+            "baseStatsNV50": {
+              "atk": 130,
+              "matk": 75,
+              "def": 70,
+              "mdef": 80,
+              "spe": 145,
+              "hp": 495
+            },
+            "fortaleza": {},
+            "orientations": [
+              "atk",
+              "spe"
+            ],
+            "equippedTechniques": [
+              "rastro",
+              "desgarro_maldito",
+              "ectoplasma_corrosivo",
+              "pisar_la_sombra"
+            ],
+            "equippedManifestations": [
+              "velo_nocturno"
+            ],
+            "persistentStatuses": [],
+            "priorForms": [
+              "umbrin"
+            ]
+          },
+          {
+            "id": "maelle_curmin",
+            "speciesId": "curmin",
+            "nv": 14,
+            "types": [
+              "aire"
+            ],
+            "baseStatsNV50": {
+              "atk": 55,
+              "matk": 55,
+              "def": 45,
+              "mdef": 45,
+              "spe": 100,
+              "hp": 285
+            },
+            "fortaleza": {},
+            "orientations": [
+              "spe",
+              "matk"
+            ],
+            "equippedTechniques": [
+              "mordisco",
+              "acelerar",
+              "desconcentrar",
+              "enfado"
+            ],
+            "equippedManifestations": [],
+            "persistentStatuses": []
+          },
+          {
+            "id": "maelle_deinarach",
+            "speciesId": "deinarach",
+            "nv": 22,
+            "types": [
+              "oscuridad",
+              "tierra"
+            ],
+            "baseStatsNV50": {
+              "atk": 55,
+              "matk": 140,
+              "def": 100,
+              "mdef": 150,
+              "spe": 55,
+              "hp": 650
+            },
+            "fortaleza": {},
+            "orientations": [
+              "def",
+              "hp"
+            ],
+            "equippedTechniques": [
+              "desgarrar",
+              "seda_umbria",
+              "ectoplasma_corrosivo",
+              "debilitar"
+            ],
+            "equippedManifestations": [
+              "noche_protectora"
+            ],
+            "persistentStatuses": [],
+            "priorForms": [
+              "nespira"
+            ]
+          },
+          {
+            "id": "silvia_lefaries",
+            "speciesId": "lefaries",
+            "nv": 28,
+            "types": [
+              "luz"
+            ],
+            "baseStatsNV50": {
+              "atk": 40,
+              "matk": 120,
+              "def": 75,
+              "mdef": 100,
+              "spe": 65,
+              "hp": 540
+            },
+            "fortaleza": {},
+            "orientations": [
+              "matk",
+              "mdef"
+            ],
+            "equippedTechniques": [
+              "haz_de_luz",
+              "salva_radiante",
+              "corte_espiritual",
+              "oleada_sagrada"
+            ],
+            "equippedManifestations": [
+              "resplandor"
+            ],
+            "persistentStatuses": [],
+            "priorForms": [
+              "aelio"
+            ]
+          },
+          {
+            "id": "silvia_raigral",
+            "speciesId": "raigral",
+            "nv": 26,
+            "types": [
+              "rayo"
+            ],
+            "baseStatsNV50": {
+              "atk": 80,
+              "matk": 95,
+              "def": 50,
+              "mdef": 50,
+              "spe": 125,
+              "hp": 445
+            },
+            "fortaleza": {},
+            "orientations": [
+              "spe",
+              "matk"
+            ],
+            "equippedTechniques": [
+              "salto_estatico",
+              "calambre",
+              "arco_electrico",
+              "garra_de_tormenta"
+            ],
+            "equippedManifestations": [
+              "descarga_paralizante"
+            ],
+            "persistentStatuses": [],
+            "priorForms": [
+              "cistra"
+            ]
+          },
+          {
+            "id": "silvia_nilloh",
+            "speciesId": "nilloh",
+            "nv": 13,
+            "types": [
+              "oscuridad"
+            ],
+            "baseStatsNV50": {
+              "atk": 80,
+              "matk": 35,
+              "def": 55,
+              "mdef": 45,
+              "spe": 85,
+              "hp": 170
+            },
+            "fortaleza": {},
+            "orientations": [
+              "atk",
+              "spe"
+            ],
+            "equippedTechniques": [
+              "salto_de_hollin",
+              "saeta_umbria",
+              "aranazo",
+              "mordisco"
+            ],
+            "equippedManifestations": [
+              "ruptura_del_vinculo"
+            ],
+            "persistentStatuses": []
+          }
+        ]
+      },
+      "initialDeployment": [
+        "brenn_dracendra",
+        "brenn_litharra",
+        "maelle_noctargo",
+        "silvia_lefaries",
+        "silvia_raigral"
+      ]
+    },
+    {
+      "summoner": {
+        "id": "somicor_salvajes",
+        "name": "Cinco Somícor salvajes de Verdalrin",
+        "estamento": "arconte",
+        "amplitude": null,
+        "fortalezaCapacity": 60,
+        "fortalezaMaxPerStat": 25,
+        "simultaneity": "stable",
+        "partialMaterialization": false,
+        "manifestationRepertoire": []
+      },
+      "preparation": {
+        "creatures": [
+          {
+            "id": "somicor_s1",
+            "nickname": "Somícor S1",
+            "speciesId": "somicor",
+            "priorForms": [
+              "micora"
+            ],
+            "types": [
+              "oscuridad",
+              "planta"
+            ],
+            "nv": 19,
+            "baseStatsNV50": {
+              "atk": 85,
+              "matk": 120,
+              "def": 145,
+              "mdef": 70,
+              "spe": 80,
+              "hp": 405
+            },
+            "fortaleza": {},
+            "orientations": [],
+            "equippedTechniques": [
+              "horda",
+              "regeneracion_micelial",
+              "ectoplasma_corrosivo",
+              "pua"
+            ],
+            "equippedManifestations": [],
+            "persistentStatuses": []
+          },
+          {
+            "id": "somicor_s2",
+            "nickname": "Somícor S2",
+            "speciesId": "somicor",
+            "priorForms": [
+              "micora"
+            ],
+            "types": [
+              "oscuridad",
+              "planta"
+            ],
+            "nv": 19,
+            "baseStatsNV50": {
+              "atk": 85,
+              "matk": 120,
+              "def": 145,
+              "mdef": 70,
+              "spe": 80,
+              "hp": 405
+            },
+            "fortaleza": {},
+            "orientations": [],
+            "equippedTechniques": [
+              "horda",
+              "regeneracion_micelial",
+              "ectoplasma_corrosivo",
+              "pua"
+            ],
+            "equippedManifestations": [],
+            "persistentStatuses": []
+          },
+          {
+            "id": "somicor_s3",
+            "nickname": "Somícor S3",
+            "speciesId": "somicor",
+            "priorForms": [
+              "micora"
+            ],
+            "types": [
+              "oscuridad",
+              "planta"
+            ],
+            "nv": 21,
+            "baseStatsNV50": {
+              "atk": 85,
+              "matk": 120,
+              "def": 145,
+              "mdef": 70,
+              "spe": 80,
+              "hp": 405
+            },
+            "fortaleza": {},
+            "orientations": [],
+            "equippedTechniques": [
+              "horda",
+              "regeneracion_micelial",
+              "corte_de_vinculo",
+              "pua"
+            ],
+            "equippedManifestations": [],
+            "persistentStatuses": []
+          },
+          {
+            "id": "somicor_s4",
+            "nickname": "Somícor S4",
+            "speciesId": "somicor",
+            "priorForms": [
+              "micora"
+            ],
+            "types": [
+              "oscuridad",
+              "planta"
+            ],
+            "nv": 21,
+            "baseStatsNV50": {
+              "atk": 85,
+              "matk": 120,
+              "def": 145,
+              "mdef": 70,
+              "spe": 80,
+              "hp": 405
+            },
+            "fortaleza": {},
+            "orientations": [],
+            "equippedTechniques": [
+              "horda",
+              "regeneracion_micelial",
+              "corte_de_vinculo",
+              "pua"
+            ],
+            "equippedManifestations": [],
+            "persistentStatuses": []
+          },
+          {
+            "id": "somicor_s5",
+            "nickname": "Somícor S5",
+            "speciesId": "somicor",
+            "priorForms": [
+              "micora"
+            ],
+            "types": [
+              "oscuridad",
+              "planta"
+            ],
+            "nv": 22,
+            "baseStatsNV50": {
+              "atk": 85,
+              "matk": 120,
+              "def": 145,
+              "mdef": 70,
+              "spe": 80,
+              "hp": 405
+            },
+            "fortaleza": {},
+            "orientations": [],
+            "equippedTechniques": [
+              "horda",
+              "regeneracion_micelial",
+              "absorber_vida",
+              "pua"
+            ],
+            "equippedManifestations": [],
+            "persistentStatuses": []
+          }
+        ]
+      },
+      "initialDeployment": [
+        "somicor_s1",
+        "somicor_s2",
+        "somicor_s3",
+        "somicor_s4",
+        "somicor_s5"
+      ]
+    }
+  ]
+}

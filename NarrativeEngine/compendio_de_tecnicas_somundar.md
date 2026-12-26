@@ -1,9 +1,9 @@
-# Compendio de técnicas Somundar — revisión 25
+# Compendio de técnicas Somundar — revisión 26
 
 SOURCE_ID: CANON-TECHNIQUES
-REVISION_ACTIVA: r25
-FECHA_ACTUALIZACION: 2026-12-25
-TIPO: copia sincronizada de consulta; autoridad operativa en 05_SISTEMA_DE_INVOCACION.md (DEC-059)
+REVISION_ACTIVA: r26
+FECHA_ACTUALIZACION: 2026-12-26
+TIPO: copia sincronizada de consulta; autoridad operativa en 05_SISTEMA_DE_INVOCACION.md (DEC-066/067)
 
 Este documento reorganiza el sistema de técnicas de Somundar sin convertir los tipos en repertorios automáticos. Una criatura sólo puede aprender las técnicas que su especie, anatomía, afinidad y desarrollo permitan. El objetivo del catálogo es que las técnicas compartidas proporcionen un lenguaje común al sistema mientras las técnicas especiales definan funciones de combate propias para cada especie.
 
@@ -231,7 +231,7 @@ Estas técnicas formalizan acciones físicas. Se agrupan por grado T1/T2/T3 seg�
 |---:|---:|---:|---:|---|---|
 | 15 | 100% | 0 | +3 | Objetivo único | T1 |
 
-**Descripción de efectos:** La criatura lanza un puñetazo rápido contra un punto vulnerable del oponente. Si impacta, causa daño y, si el objetivo todavía no ha actuado, lo hace retroceder y le impide actuar durante ese turno. Solo funciona en el primer turno tras cada materialización; en los turnos posteriores falla, aunque no se haya utilizado antes. Para volver a usarla, la criatura debe retirarse al Intermedio y materializarse de nuevo.
+**Descripción de efectos:** La criatura lanza un puñetazo rápido contra un punto vulnerable del oponente. Si impacta, causa daño. Si se ejecuta en el primer turno en que la criatura puede actuar tras cada materialización y el objetivo todavía no ha actuado, lo hace retroceder y le impide actuar durante ese turno. En los turnos posteriores la técnica conserva su daño y prioridad, pero no interrumpe al objetivo, aunque no se haya utilizado durante el primer turno. La posibilidad de interrumpir se recupera al retirar a la criatura al Intermedio y materializarla de nuevo.
 
 ### Desgarrar
 **Tipo:** Ninguno · **Clase:** Física
@@ -509,9 +509,9 @@ Las técnicas glaciales compartidas permanecen en el repertorio derivado de Agua
 
 | Poder base | Precisión | Coste de Vínculo | Prioridad | Objetivos |
 |---:|---:|---:|---:|---|
-| 55 | 100% | 25 | +0 | A todos |
+| 70 | 100% | 25 | +0 | A todos |
 
-**Descripción de efectos:** Expulsa una llamarada amplia. 10% de Quemado.
+**Descripción de efectos:** Expulsa una llamarada amplia.
 
 #### Fauces en llamas
 **Tipo:** Fuego · **Clase:** Física
@@ -5458,4 +5458,3 @@ Son técnicas equipables de cambio de forma del Invocador (Estado, subtipo Trans
 **Repertorio cerrado:** Embestida relámpago; Lluvia de centellas; Vuelo relámpago.
 
 **Facultades y condiciones particulares:** CANON-CREATURES > Keraulí > Capacidades del Vínculo; CANON-MECHANICS > 38.
-ulares:** CANON-CREATURES > Keraulí > Capacidades del Vínculo; CANON-MECHANICS > 38.
