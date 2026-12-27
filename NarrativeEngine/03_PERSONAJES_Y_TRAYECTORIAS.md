@@ -1,7 +1,7 @@
 # Personajes, profesores y trayectorias
 
 SOURCE_ID: CHARACTER-CORPUS
-REVISION: 30
+REVISION: 32
 FECHA_ACTUALIZACION: 2026-12-27
 TIPO: contenedor de fuentes completas con revisiones aceptadas del autor
 FUENTES: CANON-NOVELS
@@ -20,7 +20,7 @@ Actualización DEC-032 (22/12/2026): CANON-NOVELS r20. Néspira de Maelle al ing
 
 SOURCE_ID: CANON-NOVELS
 REVISION_IMPORTACION: r1
-REVISION_ACTIVA: r30
+REVISION_ACTIVA: r32
 CAMBIO_R7: Incorporado íntegramente al dossier el anexo de Preparaciones de los 16 alumnos del primer curso 349–350 EI. Tabla mensual canónica por DEC-012; equipamientos y aprendizaje como diseño técnico pendiente de aceptación narrativa individual. Se eliminan dependencias operativas del documento auxiliar.
 CAMBIO_R6: Ajuste explícito de la posición de Elvia (4.ª al ingreso; 3.ª al cierre) y exclusión de Fausto del cuarteto por coherencia con su procrastinación. Los equipamientos concretos se registran como propuesta de preparación, no como hechos ya narrados; DEC-011.
 CAMBIO_R5: Corrección explícita del autor: Ciro no lleva el apellido Lurigan; Lurigan es el nombre de su criatura. Incorporada la versión más reciente de personajes.md, conservando las fichas y cronología de r4. Decisiones registradas en CANON-DECISIONS DEC-007 a DEC-009.
@@ -62,11 +62,15 @@ CAMBIO_R28: DEC-060, recálculo de tablas individuales NV100 y base de Somícor 
 
 CAMBIO_R29: DEC-062–064/066/067: continuidad y consultas, sucesión, referencias técnicas. (26/12/2026). Localizadores regenerados.
 
+CAMBIO_R31: DEC-069; Verdalrin, Llamarada y trayectoria de Brenn conservada; resultados de trabajo del Coliseo y referencias bibliográficas reconciliados.
+
+CAMBIO_R32: DEC-070; repertorios conocidos de Darian y Sarah, Zarpazo de Risco y aceptación del desenlace de Verdalrin.
+
 ### Navegación local de CANON-NOVELS
 
-Índice de encabezados del cuerpo íntegro en **revisión activa r29**. Línea 1 = primera línea de contenido del cuerpo tras INICIO_FUENTE (sin las líneas en blanco iniciales). No son líneas del contenedor. Los encabezados sólo localizan; consultar el pasaje original.
+Índice de encabezados del cuerpo íntegro en **revisión activa r32**. Línea 1 = primera línea de contenido del cuerpo tras INICIO_FUENTE (sin las líneas en blanco iniciales). No son líneas del contenedor. Los encabezados sólo localizan; consultar el pasaje original.
 
-| Línea de la fuente r29 | Ruta / encabezado literal |
+| Línea de la fuente r32 | Ruta / encabezado literal |
 |---:|---|
 | 1 | CANON DE LAS NOVELAS I–III |
 | 12 | PARTE — PERSONAJES |
@@ -175,839 +179,839 @@ CAMBIO_R29: DEC-062–064/066/067: continuidad y consultas, sucesión, referenci
 | 809 | 1. Los Arcontes de Solmer > 1.1. Aster Valerio > Capacidades personales — Preparación principal > Repertorio NV90 y facultades de liberación |
 | 821 | 1. Los Arcontes de Solmer > 1.1. Aster Valerio > Capacidades personales — Preparación principal > Vínculos secundarios de Aster — composición aprobada |
 | 837 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan |
-| 851 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Aspecto |
-| 859 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Personalidad |
-| 867 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Preparación principal |
-| 871 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Preparación principal > Umbrafen — Oscuro/Mítico — NV 100 |
-| 899 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Preparación principal > Parohim — Luz — NV 100 |
-| 927 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Preparación principal > Naugrima — Agua/Oscuro — NV 100 |
-| 955 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Preparación principal > Keraulí — Rayo/Mítico — NV 100 |
-| 987 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Lógica de combate |
-| 994 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Estado de conocimiento al cierre de *Valerio* — hito histórico |
-| 996 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Estado de conocimiento al cierre de *Valerio* — hito histórico > Conocimiento confirmado |
-| 1001 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Estado de conocimiento al cierre de *Valerio* — hito histórico > Límites y cosas que no sabe |
-| 1007 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Estado de conocimiento al cierre de *Valerio* — hito histórico > Personas conocidas relevantes |
-| 1014 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Capacidades personales — Preparación principal |
-| 1020 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Capacidades personales — Preparación principal > Capacidades por fuente |
-| 1022 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Capacidades personales — Preparación principal > Capacidades por fuente > Umbrafen — NV100 (CANON-CREATURES, ficha 24) |
-| 1034 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Capacidades personales — Preparación principal > Capacidades por fuente > Parohim — NV100 (CANON-CREATURES, ficha 143) |
-| 1046 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Capacidades personales — Preparación principal > Capacidades por fuente > Naugrima — NV100 (CANON-CREATURES, ficha 152) |
-| 1054 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Capacidades personales — Preparación principal > Capacidades por fuente > Keraulí — NV100 (CANON-CREATURES, ficha 176) |
-| 1066 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Capacidades personales — Preparación principal > Repertorio NV90 y facultades de liberación |
-| 1080 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar |
-| 1095 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar > Aspecto |
-| 1101 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar > Personalidad |
-| 1107 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar > Preparación principal |
-| 1111 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar > Preparación principal > Maraviel — Agua/Mítico — NV 100 |
-| 1139 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar > Preparación principal > Tempestral — Aire/Rayo — NV 100 |
-| 1166 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar > Preparación principal > Vajrakar — Rayo — NV 100 |
-| 1194 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar > Preparación principal > Mairahda — Planta — NV100 |
-| 1224 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar > Lógica de combate y Fényrax |
-| 1233 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar > Capacidades personales — Preparación principal |
-| 1239 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar > Capacidades personales — Preparación principal > Capacidades por fuente |
-| 1241 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar > Capacidades personales — Preparación principal > Capacidades por fuente > Maraviel — NV100 (CANON-CREATURES, ficha 6) |
-| 1253 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar > Capacidades personales — Preparación principal > Capacidades por fuente > Tempestral — NV100 (CANON-CREATURES, ficha 110) |
-| 1259 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar > Capacidades personales — Preparación principal > Capacidades por fuente > Vajrakar — NV100 (CANON-CREATURES, ficha 140) |
-| 1271 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar > Capacidades personales — Preparación principal > Capacidades por fuente > Mairahda — NV100 (CANON-CREATURES, ficha 131) |
-| 1283 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar > Capacidades personales — Preparación principal > Repertorio NV90 y facultades de liberación |
-| 1298 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio |
-| 1314 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio > Aspecto |
-| 1322 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio > Personalidad |
-| 1330 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio > Preparación principal de combate |
-| 1334 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio > Preparación principal de combate > Anemarca — Aire — NV 100 |
-| 1363 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio > Preparación principal de combate > Numegor — Tierra/Mítico — NV 100 |
-| 1391 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio > Preparación principal de combate > Tamegona — Tierra — NV 100 |
-| 1419 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio > Preparación principal de combate > Undaria — Agua — NV 100 |
-| 1446 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio > Lógica de combate y trabajo de la caldera |
-| 1455 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio > Capacidades personales — Preparación principal |
-| 1461 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio > Capacidades personales — Preparación principal > Capacidades por fuente |
-| 1463 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio > Capacidades personales — Preparación principal > Capacidades por fuente > Anemarca — NV100 (CANON-CREATURES, ficha 137) |
-| 1475 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio > Capacidades personales — Preparación principal > Capacidades por fuente > Numegor — NV100 (CANON-CREATURES, ficha 12) |
-| 1487 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio > Capacidades personales — Preparación principal > Capacidades por fuente > Tamegona — NV100 (CANON-CREATURES, ficha 134) |
-| 1499 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio > Capacidades personales — Preparación principal > Capacidades por fuente > Undaria — NV100 (CANON-CREATURES, ficha 128) |
-| 1511 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio > Capacidades personales — Preparación principal > Repertorio NV90 y facultades de liberación |
-| 1525 | 2. Casa Imperial de Solmer |
-| 1527 | 2. Casa Imperial de Solmer > 2.1. Lucerio IV de Solmer |
-| 1539 | 2. Casa Imperial de Solmer > 2.1. Lucerio IV de Solmer > Aspecto |
-| 1547 | 2. Casa Imperial de Solmer > 2.1. Lucerio IV de Solmer > Personalidad |
-| 1560 | 2. Casa Imperial de Solmer > 2.1. Lucerio IV de Solmer > Estado de conocimiento al cierre de *Valerio* — hito histórico |
-| 1562 | 2. Casa Imperial de Solmer > 2.1. Lucerio IV de Solmer > Estado de conocimiento al cierre de *Valerio* — hito histórico > Conocimiento confirmado |
-| 1569 | 2. Casa Imperial de Solmer > 2.1. Lucerio IV de Solmer > Estado de conocimiento al cierre de *Valerio* — hito histórico > Límites y cosas que no sabe |
-| 1576 | 2. Casa Imperial de Solmer > 2.1. Lucerio IV de Solmer > Estado de conocimiento al cierre de *Valerio* — hito histórico > Personas conocidas relevantes |
-| 1583 | 2. Casa Imperial de Solmer > 2.2. Vermina |
-| 1594 | 2. Casa Imperial de Solmer > 2.2. Vermina > Aspecto |
-| 1600 | 2. Casa Imperial de Solmer > 2.2. Vermina > Personalidad |
-| 1608 | 2. Casa Imperial de Solmer > 2.3. Terenio de Solmer |
-| 1619 | 2. Casa Imperial de Solmer > 2.3. Terenio de Solmer > Aspecto |
-| 1625 | 2. Casa Imperial de Solmer > 2.3. Terenio de Solmer > Personalidad |
-| 1635 | 2. Casa Imperial de Solmer > 2.4. Caelio de Solmer |
-| 1646 | 2. Casa Imperial de Solmer > 2.4. Caelio de Solmer > Aspecto |
-| 1650 | 2. Casa Imperial de Solmer > 2.4. Caelio de Solmer > Personalidad |
-| 1660 | 3. Los Veinticuatro Magísteres del Consejo Imperial |
-| 1668 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio |
-| 1686 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Aspecto |
-| 1694 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Personalidad y familia |
-| 1702 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Preparación real |
-| 1706 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Preparación real > Holómicor — Oscuro/Planta — NV 100 |
-| 1734 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Preparación real > Holómicor — Oscuro/Planta — NV 100 > La madre de los Valerio — conocimiento de autor |
-| 1738 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Preparación real > Calignis — Oscuro/Fuego — NV 100 |
-| 1766 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Preparación real > Amra — Oscuro — NV 100 |
-| 1794 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Preparación real > Lernyra — Mítico — NV 100 |
-| 1822 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Lógica de combate y secreto de rango |
-| 1833 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Capacidades personales — Preparación principal |
-| 1839 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Capacidades personales — Preparación principal > Capacidades por fuente |
-| 1841 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Capacidades personales — Preparación principal > Capacidades por fuente > Holómicor — NV100 (CANON-CREATURES, ficha 170) |
-| 1855 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Capacidades personales — Preparación principal > Capacidades por fuente > Calignis — NV100 (CANON-CREATURES, ficha 92) |
-| 1859 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Capacidades personales — Preparación principal > Capacidades por fuente > Amra — NV100 (CANON-CREATURES, ficha 146) |
-| 1871 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Capacidades personales — Preparación principal > Capacidades por fuente > Lernyra — NV100 (CANON-CREATURES, ficha 179) |
-| 1883 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Capacidades personales — Preparación principal > Repertorio NV90 y facultades de liberación |
-| 1896 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.2. Meralda Torven |
-| 1909 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.2. Meralda Torven > Aspecto |
-| 1917 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.2. Meralda Torven > Persona y poder |
-| 1935 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.3. Decar Varen |
-| 1948 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.3. Decar Varen > Aspecto |
-| 1954 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.3. Decar Varen > Persona y poder |
-| 1968 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.4. Orren Calvio |
-| 1981 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.4. Orren Calvio > Aspecto |
-| 1987 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.4. Orren Calvio > Persona y poder |
-| 2003 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.5. Elian Arven |
-| 2016 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.5. Elian Arven > Aspecto |
-| 2022 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.5. Elian Arven > Historia en las Postas |
-| 2034 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.5. Elian Arven > Estado de conocimiento al cierre de *Valerio* — hito histórico |
-| 2036 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.5. Elian Arven > Estado de conocimiento al cierre de *Valerio* — hito histórico > Conocimiento confirmado |
-| 2042 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.5. Elian Arven > Estado de conocimiento al cierre de *Valerio* — hito histórico > Límites y cosas que no sabe |
-| 2048 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.5. Elian Arven > Estado de conocimiento al cierre de *Valerio* — hito histórico > Personas conocidas relevantes |
-| 2056 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.6. Celerio Veltar |
-| 2069 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.6. Celerio Veltar > Aspecto |
-| 2075 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.6. Celerio Veltar > Persona y poder |
-| 2089 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.7. Livia Marcena |
-| 2102 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.7. Livia Marcena > Aspecto |
-| 2108 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.7. Livia Marcena > Persona y poder |
-| 2122 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.8. Orvian Selcar |
-| 2135 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.8. Orvian Selcar > Aspecto |
-| 2141 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.8. Orvian Selcar > Persona y poder |
-| 2155 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.9. Doria Valcera |
-| 2167 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.9. Doria Valcera > Aspecto |
-| 2173 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.9. Doria Valcera > Persona y poder |
-| 2187 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.10. Tavio Cerlan |
-| 2200 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.10. Tavio Cerlan > Aspecto |
-| 2206 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.10. Tavio Cerlan > Persona y poder |
-| 2220 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.11. Cassia Mornal |
-| 2232 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.11. Cassia Mornal > Aspecto |
-| 2238 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.11. Cassia Mornal > Persona y poder |
-| 2252 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.12. Nerio Salven |
-| 2265 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.12. Nerio Salven > Aspecto |
-| 2271 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.12. Nerio Salven > Persona y poder |
-| 2287 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.13. Bereno Salvian |
-| 2300 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.13. Bereno Salvian > Aspecto |
-| 2306 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.13. Bereno Salvian > Persona y poder |
-| 2320 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.14. Mirella Cerdan |
-| 2332 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.14. Mirella Cerdan > Aspecto |
-| 2338 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.14. Mirella Cerdan > Persona y poder |
-| 2352 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.15. Vario Lucen |
-| 2365 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.15. Vario Lucen > Aspecto |
-| 2371 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.15. Vario Lucen > Persona y secreto |
-| 2391 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.16. Alisia Corven |
-| 2403 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.16. Alisia Corven > Aspecto |
-| 2409 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.16. Alisia Corven > Persona y poder |
-| 2425 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.17. Darcio Neral |
-| 2438 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.17. Darcio Neral > Aspecto |
-| 2444 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.17. Darcio Neral > Persona y poder |
-| 2458 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.18. Elara Montel |
-| 2471 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.18. Elara Montel > Aspecto |
-| 2477 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.18. Elara Montel > Persona y poder |
-| 2491 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.19. Savio Rencar |
-| 2503 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.19. Savio Rencar > Aspecto |
-| 2509 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.19. Savio Rencar > Persona y prestigio |
-| 2529 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.20. Marena Virel |
-| 2542 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.20. Marena Virel > Aspecto |
-| 2548 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.20. Marena Virel > Persona y poder |
-| 2566 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.21. Ceralio Padran |
-| 2578 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.21. Ceralio Padran > Aspecto |
-| 2584 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.21. Ceralio Padran > Persona y poder |
-| 2600 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.22. Favia Lurcen |
-| 2613 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.22. Favia Lurcen > Aspecto |
-| 2619 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.22. Favia Lurcen > Persona y poder |
-| 2635 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.23. Orelio Basten |
-| 2648 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.23. Orelio Basten > Aspecto |
-| 2654 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.23. Orelio Basten > Persona, negocios e información |
-| 2676 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.24. Talia Serano |
-| 2688 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.24. Talia Serano > Aspecto |
-| 2694 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.24. Talia Serano > Persona y privilegio |
-| 2714 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.25. Composición actual del Pacto de los Trece |
-| 2718 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.25. Composición actual del Pacto de los Trece > Pacto de los Trece — estado canónico de infección |
-| 2740 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.25. Composición actual del Pacto de los Trece > Magísteres ajenos al Pacto |
-| 2762 | 4. Villa Ámbrela y entorno familiar de los Valerio |
-| 2764 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1. Adriano Valerio |
-| 2779 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1. Adriano Valerio > Aspecto |
-| 2785 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1. Adriano Valerio > Personalidad |
-| 2794 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1. Adriano Valerio > Estado de conocimiento al cierre de *Valerio* — hito histórico |
-| 2796 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1. Adriano Valerio > Estado de conocimiento al cierre de *Valerio* — hito histórico > Conocimiento confirmado |
-| 2813 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1. Adriano Valerio > Estado de conocimiento al cierre de *Valerio* — hito histórico > Inferencias e información incompleta |
-| 2818 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1. Adriano Valerio > Estado de conocimiento al cierre de *Valerio* — hito histórico > Límites y cosas que no sabe |
-| 2826 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1. Adriano Valerio > Estado de conocimiento al cierre de *Valerio* — hito histórico > Personas conocidas relevantes |
-| 2833 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1. Adriano Valerio > Actualización canónica durante y al cierre de *Universidad* |
-| 2835 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1. Adriano Valerio > Actualización canónica durante y al cierre de *Universidad* > Conocimiento confirmado nuevo |
-| 2851 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1. Adriano Valerio > Actualización canónica durante y al cierre de *Universidad* > Información que sigue oculta o incompleta |
-| 2858 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.A. Risco |
-| 2874 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.A. Risco > Aspecto |
-| 2886 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.A. Risco > Personalidad |
-| 2900 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.A. Risco > Relación con Adriano |
-| 2914 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.A. Risco > Relación con Helena, Alex y la familia |
-| 2926 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.A. Risco > Comunicación y percepción |
-| 2936 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.A. Risco > Combate y desarrollo |
-| 2948 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.A. Risco > Estado de experiencia al cierre de *Valerio* — hito histórico |
-| 2950 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.A. Risco > Estado de experiencia al cierre de *Valerio* — hito histórico > Experiencia confirmada |
-| 2963 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.A. Risco > Estado de experiencia al cierre de *Valerio* — hito histórico > Límites |
-| 2970 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.A. Risco > Desarrollo futuro — planificación de autor, NO ocurrido todavía |
-| 2988 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.B. Mota |
-| 3004 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.B. Mota > Aspecto |
-| 3014 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.B. Mota > Personalidad |
-| 3028 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.B. Mota > Relación con Adriano |
-| 3042 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.B. Mota > Comunicación y percepción |
-| 3050 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.B. Mota > Combate y desarrollo |
-| 3062 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.B. Mota > Estado de experiencia al cierre de *Valerio* — hito histórico |
-| 3064 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.B. Mota > Estado de experiencia al cierre de *Valerio* — hito histórico > Experiencia confirmada |
-| 3077 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.B. Mota > Estado de experiencia al cierre de *Valerio* — hito histórico > Límites |
-| 3084 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.B. Mota > Desarrollo posterior a *Universidad* — planificación, NO ocurrido todavía |
-| 3098 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.C. Brumarina (antes Eosmis) |
-| 3115 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.C. Brumarina (antes Eosmis) > Etapa Eosmis — aspecto histórico |
-| 3125 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.C. Brumarina (antes Eosmis) > Personalidad |
-| 3139 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.C. Brumarina (antes Eosmis) > Relación con Adriano |
-| 3149 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.C. Brumarina (antes Eosmis) > Comunicación y percepción |
-| 3159 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.C. Brumarina (antes Eosmis) > Combate y desarrollo |
-| 3169 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.C. Brumarina (antes Eosmis) > Estado de experiencia al cierre de *Valerio* — hito histórico |
-| 3171 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.C. Brumarina (antes Eosmis) > Estado de experiencia al cierre de *Valerio* — hito histórico > Experiencia confirmada |
-| 3183 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.C. Brumarina (antes Eosmis) > Estado de experiencia al cierre de *Valerio* — hito histórico > Límites |
-| 3191 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.C. Brumarina (antes Eosmis) > Actualización de experiencia durante *Universidad* |
-| 3200 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.C. Brumarina (antes Eosmis) > Desarrollo posterior a *Universidad* — planificación, NO ocurrido todavía |
-| 3212 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.D. Náyara (antes Gútula) |
-| 3229 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.D. Náyara (antes Gútula) > Etapa Gútula — aspecto histórico |
-| 3239 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.D. Náyara (antes Gútula) > Personalidad |
-| 3253 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.D. Náyara (antes Gútula) > Relación con Adriano |
-| 3265 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.D. Náyara (antes Gútula) > Comunicación y percepción |
-| 3275 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.D. Náyara (antes Gútula) > Combate y desarrollo |
-| 3285 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.D. Náyara (antes Gútula) > Estado de experiencia al cierre de *Valerio* — hito histórico |
-| 3287 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.D. Náyara (antes Gútula) > Estado de experiencia al cierre de *Valerio* — hito histórico > Experiencia confirmada |
-| 3299 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.D. Náyara (antes Gútula) > Estado de experiencia al cierre de *Valerio* — hito histórico > Límites |
-| 3308 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.D. Náyara (antes Gútula) > Actualización de experiencia durante *Universidad* |
-| 3317 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.D. Náyara (antes Gútula) > Desarrollo posterior a *Universidad* — planificación, NO ocurrido todavía |
-| 3331 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.2. Olivia |
-| 3344 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.2. Olivia > Aspecto |
-| 3350 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.2. Olivia > Personalidad |
-| 3359 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.2. Olivia > Estado de conocimiento al cierre de *Valerio* — hito histórico |
-| 3361 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.2. Olivia > Estado de conocimiento al cierre de *Valerio* — hito histórico > Conocimiento confirmado |
-| 3372 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.2. Olivia > Estado de conocimiento al cierre de *Valerio* — hito histórico > Límites y cosas que no sabe |
-| 3379 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.2. Olivia > Estado de conocimiento al cierre de *Valerio* — hito histórico > Personas conocidas relevantes |
-| 3386 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.3. Marco Valerio |
-| 3400 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.3. Marco Valerio > Aspecto |
-| 3406 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.3. Marco Valerio > Personalidad |
-| 3415 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.3. Marco Valerio > Estado de conocimiento al cierre de *Valerio* — hito histórico |
-| 3417 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.3. Marco Valerio > Estado de conocimiento al cierre de *Valerio* — hito histórico > Conocimiento confirmado |
-| 3429 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.3. Marco Valerio > Estado de conocimiento al cierre de *Valerio* — hito histórico > Límites y cosas que no sabe |
-| 3436 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.3. Marco Valerio > Estado de conocimiento al cierre de *Valerio* — hito histórico > Personas conocidas relevantes |
-| 3443 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.4. Helena |
-| 3456 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.4. Helena > Aspecto |
-| 3462 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.4. Helena > Personalidad |
-| 3477 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.4. Helena > Estado de conocimiento al cierre de *Valerio* — hito histórico |
-| 3479 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.4. Helena > Estado de conocimiento al cierre de *Valerio* — hito histórico > Conocimiento confirmado |
-| 3487 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.4. Helena > Estado de conocimiento al cierre de *Valerio* — hito histórico > Límites, secretos mantenidos y cosas que no sabe |
-| 3494 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.4. Helena > Estado de conocimiento al cierre de *Valerio* — hito histórico > Personas conocidas relevantes |
-| 3501 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.5. Alex |
-| 3514 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.5. Alex > Aspecto |
-| 3520 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.5. Alex > Personalidad |
-| 3529 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.5. Alex > Estado de conocimiento al cierre de *Valerio* — hito histórico |
-| 3531 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.5. Alex > Estado de conocimiento al cierre de *Valerio* — hito histórico > Conocimiento confirmado |
-| 3540 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.5. Alex > Estado de conocimiento al cierre de *Valerio* — hito histórico > Límites y cosas que no sabe |
-| 3548 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.5. Alex > Estado de conocimiento al cierre de *Valerio* — hito histórico > Personas conocidas relevantes |
-| 3555 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.6. Ciro |
-| 3568 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.6. Ciro > Aspecto |
-| 3574 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.6. Ciro > Personalidad |
-| 3583 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.6. Ciro > Estado de conocimiento al morir en *Valerio* |
-| 3585 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.6. Ciro > Estado de conocimiento al morir en *Valerio* > Conocimiento confirmado |
-| 3592 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.6. Ciro > Estado de conocimiento al morir en *Valerio* > Límites al morir |
-| 3598 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.6. Ciro > Estado de conocimiento al morir en *Valerio* > Personas conocidas relevantes |
-| 3605 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.7. Valco |
-| 3618 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.7. Valco > Aspecto |
-| 3624 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.7. Valco > Personalidad |
-| 3633 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.7. Valco > Estado de conocimiento al morir en *Valerio* |
-| 3635 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.7. Valco > Estado de conocimiento al morir en *Valerio* > Conocimiento confirmado |
-| 3642 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.7. Valco > Estado de conocimiento al morir en *Valerio* > Límites al morir |
-| 3647 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.7. Valco > Estado de conocimiento al morir en *Valerio* > Personas conocidas relevantes |
-| 3653 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.8. Flavia Valco |
-| 3665 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.8. Flavia Valco > Aspecto |
-| 3669 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.8. Flavia Valco > Personalidad |
-| 3678 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.8. Flavia Valco > Estado de conocimiento al cierre de *Valerio* — hito histórico |
-| 3680 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.8. Flavia Valco > Estado de conocimiento al cierre de *Valerio* — hito histórico > Conocimiento confirmado |
-| 3691 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.8. Flavia Valco > Estado de conocimiento al cierre de *Valerio* — hito histórico > Límites y cosas que no sabe |
-| 3699 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.8. Flavia Valco > Estado de conocimiento al cierre de *Valerio* — hito histórico > Personas conocidas relevantes |
-| 3706 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.9. Sabina Cerio |
-| 3716 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.9. Sabina Cerio > Aspecto |
-| 3722 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.9. Sabina Cerio > Personalidad |
-| 3730 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.9. Sabina Cerio > Estado de conocimiento al cierre de *Valerio* — hito histórico |
-| 3732 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.9. Sabina Cerio > Estado de conocimiento al cierre de *Valerio* — hito histórico > Conocimiento confirmado |
-| 3740 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.9. Sabina Cerio > Estado de conocimiento al cierre de *Valerio* — hito histórico > Límites y cosas que no sabe |
-| 3747 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.9. Sabina Cerio > Estado de conocimiento al cierre de *Valerio* — hito histórico > Personas conocidas relevantes |
-| 3751 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.10. Gabino Varo |
-| 3764 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.10. Gabino Varo > Aspecto |
-| 3768 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.10. Gabino Varo > Personalidad |
-| 3774 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.10. Gabino Varo > Estado de conocimiento al cierre de *Despertar* — hito histórico |
-| 3776 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.10. Gabino Varo > Estado de conocimiento al cierre de *Despertar* — hito histórico > Conocimiento confirmado |
-| 3784 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.10. Gabino Varo > Estado de conocimiento al cierre de *Despertar* — hito histórico > Límites y cosas que no sabe |
-| 3791 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.10. Gabino Varo > Estado de conocimiento al cierre de *Despertar* — hito histórico > Personas conocidas relevantes |
-| 3797 | 5. Personajes incorporados o definidos en *Valerio* |
-| 3799 | 5. Personajes incorporados o definidos en *Valerio* > 5.1. Naim |
-| 3811 | 5. Personajes incorporados o definidos en *Valerio* > 5.1. Naim > Personalidad y función |
-| 3815 | 5. Personajes incorporados o definidos en *Valerio* > 5.1. Naim > Estado de conocimiento al cierre de *Valerio* — hito histórico |
-| 3817 | 5. Personajes incorporados o definidos en *Valerio* > 5.1. Naim > Estado de conocimiento al cierre de *Valerio* — hito histórico > Conocimiento confirmado |
-| 3825 | 5. Personajes incorporados o definidos en *Valerio* > 5.1. Naim > Estado de conocimiento al cierre de *Valerio* — hito histórico > Información falsa o incompleta |
-| 3836 | 5. Personajes incorporados o definidos en *Valerio* > 5.2. Haruen |
-| 3847 | 5. Personajes incorporados o definidos en *Valerio* > 5.2. Haruen > Aspecto y personalidad |
-| 3851 | 5. Personajes incorporados o definidos en *Valerio* > 5.2. Haruen > Estado de conocimiento al cierre de *Valerio* — hito histórico |
-| 3859 | 5. Personajes incorporados o definidos en *Valerio* > 5.2. Haruen > Estado de conocimiento al cierre de *Valerio* — hito histórico > Límites |
-| 3866 | 5. Personajes incorporados o definidos en *Valerio* > 5.3. Beltrán |
-| 3876 | 5. Personajes incorporados o definidos en *Valerio* > 5.3. Beltrán > Personalidad y continuidad |
-| 3880 | 5. Personajes incorporados o definidos en *Valerio* > 5.3. Beltrán > Estado de conocimiento al cierre de *Valerio* — hito histórico |
-| 3889 | 5. Personajes incorporados o definidos en *Valerio* > 5.4. Aulo |
-| 3899 | 5. Personajes incorporados o definidos en *Valerio* > 5.4. Aulo > Continuidad |
-| 3903 | 5. Personajes incorporados o definidos en *Valerio* > 5.4. Aulo > Continuidad > Límites |
-| 3909 | 5. Personajes incorporados o definidos en *Valerio* > 5.5. Lucano |
-| 3919 | 5. Personajes incorporados o definidos en *Valerio* > 5.5. Lucano > Continuidad |
-| 3923 | 5. Personajes incorporados o definidos en *Valerio* > 5.5. Lucano > Continuidad > Límites |
-| 3929 | 5. Personajes incorporados o definidos en *Valerio* > 5.6. Tacio |
-| 3939 | 5. Personajes incorporados o definidos en *Valerio* > 5.6. Tacio > Continuidad y conocimiento |
-| 3947 | 5. Personajes incorporados o definidos en *Valerio* > 5.7. Celsa |
-| 3957 | 5. Personajes incorporados o definidos en *Valerio* > 5.7. Celsa > Continuidad y conocimiento |
-| 3965 | 5. Personajes incorporados o definidos en *Valerio* > 5.8. Vibia |
-| 3975 | 5. Personajes incorporados o definidos en *Valerio* > 5.8. Vibia > Continuidad y conocimiento |
-| 3983 | 5. Personajes incorporados o definidos en *Valerio* > 5.9. Maro |
-| 3993 | 5. Personajes incorporados o definidos en *Valerio* > 5.9. Maro > Continuidad y conocimiento |
-| 4001 | 5. Personajes incorporados o definidos en *Valerio* > 5.10. Mirea |
-| 4014 | 5. Personajes incorporados o definidos en *Valerio* > 5.10. Mirea > Conocimiento de autor y continuidad histórica |
-| 4024 | Promoción de Adriano — Universidad Imperial de Invocadores |
-| 4031 | Promoción de Adriano — Universidad Imperial de Invocadores > Criterios generales de la promoción |
-| 4046 | 1. Celia Lousada |
-| 4056 | 1. Celia Lousada > Descripción física |
-| 4060 | 1. Celia Lousada > Motivación |
-| 4064 | 1. Celia Lousada > Psicología |
-| 4070 | 1. Celia Lousada > Al entrar en la Universidad |
-| 4075 | 1. Celia Lousada > Al entrar en la Universidad > Preparación principal |
-| 4082 | 1. Celia Lousada > Proyección previa de graduación — NO CANÓNICA |
-| 4087 | 1. Celia Lousada > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
-| 4098 | 2. Maelle Vaurin |
-| 4116 | 2. Maelle Vaurin > Descripción física |
-| 4122 | 2. Maelle Vaurin > Identidad de cobertura |
-| 4134 | 2. Maelle Vaurin > Vínculos y Preparación de ingreso (DEC-032) |
-| 4150 | 2. Maelle Vaurin > Vínculos y Preparación de ingreso (DEC-032) > Néspira de Maelle — ficha individual al ingreso |
-| 4170 | 2. Maelle Vaurin > Motivación |
-| 4184 | 2. Maelle Vaurin > Psicología |
-| 4194 | Familia real de Corona Azur |
-| 4196 | Familia real de Corona Azur > Casa Auvrelle |
-| 4204 | Familia real de Corona Azur > Geraud Auvrelle |
-| 4232 | Familia real de Corona Azur > Aveline Auvrelle |
-| 4254 | Familia real de Corona Azur > Bastien Auvrelle |
-| 4274 | Familia real de Corona Azur > El matrimonio con el Arconte |
-| 4292 | Familia real de Corona Azur > Planificación previa — NO CANÓNICA |
-| 4306 | Etienne de Versants — Arconte de Corona Azur |
-| 4322 | Etienne de Versants — Arconte de Corona Azur > Aspecto y vestimenta |
-| 4326 | Etienne de Versants — Arconte de Corona Azur > Personalidad y voz |
-| 4330 | Etienne de Versants — Arconte de Corona Azur > Historia y Casa Versants |
-| 4334 | Etienne de Versants — Arconte de Corona Azur > Preparación principal |
-| 4338 | Etienne de Versants — Arconte de Corona Azur > Preparación principal > Umbrafen — Oscuro / Mítico — NV 100 |
-| 4368 | Etienne de Versants — Arconte de Corona Azur > Preparación principal > Gelápagos — Agua / Luz — NV 100 |
-| 4399 | Etienne de Versants — Arconte de Corona Azur > Preparación principal > Tenguro — Aire / Oscuro — NV 100 |
-| 4423 | Etienne de Versants — Arconte de Corona Azur > Preparación principal > Gremorak — Oscuro / Tierra — NV 100 |
-| 4453 | Etienne de Versants — Arconte de Corona Azur > Preparación personal — Capacidades del Vínculo (DEC-029) |
-| 4457 | Etienne de Versants — Arconte de Corona Azur > Preparación personal — Capacidades del Vínculo (DEC-029) > Semilla estadística individual |
-| 4480 | Etienne de Versants — Arconte de Corona Azur > Preparación personal — Capacidades del Vínculo (DEC-029) > Equipamiento personal habitual — confirmado |
-| 4491 | Etienne de Versants — Arconte de Corona Azur > Preparación personal — Capacidades del Vínculo (DEC-029) > Repertorio completo desbloqueado |
-| 4502 | Etienne de Versants — Arconte de Corona Azur > Preparación personal — Capacidades del Vínculo (DEC-029) > Forma humana — magia preparada |
-| 4513 | Etienne de Versants — Arconte de Corona Azur > Preparación personal — Capacidades del Vínculo (DEC-029) > Ascensión de las sombras — forma completa equipada |
-| 4525 | Etienne de Versants — Arconte de Corona Azur > Preparación personal — Capacidades del Vínculo (DEC-029) > Caparazón de hielo — forma media equipada |
-| 4529 | Etienne de Versants — Arconte de Corona Azur > Preparación personal — Capacidades del Vínculo (DEC-029) > Capacidades no equipadas habitualmente |
-| 4535 | Etienne de Versants — Arconte de Corona Azur > Preparación personal — Capacidades del Vínculo (DEC-029) > Facultades narrativas poseídas — sin espacio de equipamiento |
-| 4541 | Etienne de Versants — Arconte de Corona Azur > Preparación personal — Capacidades del Vínculo (DEC-029) > Límites de uso y coherencia mecánica |
-| 4549 | Etienne de Versants — Arconte de Corona Azur > Lógica de combate |
-| 4553 | Etienne de Versants — Arconte de Corona Azur > Relaciones políticas y familiares |
-| 4559 | Etienne de Versants — Arconte de Corona Azur > Familia y relación con Versants |
-| 4563 | Etienne de Versants — Arconte de Corona Azur > Estado de conocimiento |
-| 4572 | Etienne de Versants — Arconte de Corona Azur > Estado de conocimiento > Capacidades personales — Preparación principal |
-| 4578 | Etienne de Versants — Arconte de Corona Azur > Estado de conocimiento > Capacidades personales — Preparación principal > Capacidades por fuente |
-| 4580 | Etienne de Versants — Arconte de Corona Azur > Estado de conocimiento > Capacidades personales — Preparación principal > Capacidades por fuente > Umbrafen — NV100 (CANON-CREATURES, ficha 24) |
-| 4592 | Etienne de Versants — Arconte de Corona Azur > Estado de conocimiento > Capacidades personales — Preparación principal > Capacidades por fuente > Gelápagos — NV100 (CANON-CREATURES, ficha 155) |
-| 4606 | Etienne de Versants — Arconte de Corona Azur > Estado de conocimiento > Capacidades personales — Preparación principal > Capacidades por fuente > Tenguro — NV100 (CANON-CREATURES, ficha 161) |
-| 4618 | Etienne de Versants — Arconte de Corona Azur > Estado de conocimiento > Capacidades personales — Preparación principal > Capacidades por fuente > Gremorak — NV100 (CANON-CREATURES, ficha 167) |
-| 4626 | Etienne de Versants — Arconte de Corona Azur > Estado de conocimiento > Capacidades personales — Preparación principal > Repertorio NV90 y facultades de liberación |
-| 4640 | 3. Prisca Eburia |
-| 4650 | 3. Prisca Eburia > Descripción física |
-| 4654 | 3. Prisca Eburia > Motivación |
-| 4658 | 3. Prisca Eburia > Psicología |
-| 4664 | 3. Prisca Eburia > Al entrar en la Universidad |
-| 4669 | 3. Prisca Eburia > Al entrar en la Universidad > Preparación principal |
-| 4677 | 3. Prisca Eburia > Proyección previa de graduación — NO CANÓNICA |
-| 4682 | 3. Prisca Eburia > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
-| 4695 | 4. Mara Fornia |
-| 4705 | 4. Mara Fornia > Descripción física |
-| 4709 | 4. Mara Fornia > Motivación |
-| 4713 | 4. Mara Fornia > Psicología |
-| 4719 | 4. Mara Fornia > Al entrar en la Universidad |
-| 4724 | 4. Mara Fornia > Al entrar en la Universidad > Preparación principal |
-| 4731 | 4. Mara Fornia > Proyección previa de graduación — NO CANÓNICA |
-| 4736 | 4. Mara Fornia > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
-| 4749 | 5. Silvia Vardana |
-| 4766 | 5. Silvia Vardana > Descripción física |
-| 4770 | 5. Silvia Vardana > Motivación |
-| 4778 | 5. Silvia Vardana > Psicología |
-| 4784 | 5. Silvia Vardana > Al entrar en la Universidad |
-| 4789 | 5. Silvia Vardana > Al entrar en la Universidad > Preparación principal |
-| 4796 | 5. Silvia Vardana > Vínculos previstos durante segundo curso — no narrados |
-| 4800 | 5. Silvia Vardana > Proyección previa de graduación — NO CANÓNICA |
-| 4805 | 5. Silvia Vardana > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
-| 4816 | 5. Silvia Vardana > Planificación previa — NO CANÓNICA |
-| 4823 | Familia Vardana — Ampliación de Silvia |
-| 4847 | Familia Vardana — Ampliación de Silvia > 1. El taller de sellos Vardana |
-| 4859 | Familia Vardana — Ampliación de Silvia > 1. El taller de sellos Vardana > Materiales y técnicas |
-| 4875 | Familia Vardana — Ampliación de Silvia > 1. El taller de sellos Vardana > Organización |
-| 4885 | Familia Vardana — Ampliación de Silvia > 2. Los padres de Silvia |
-| 4887 | Familia Vardana — Ampliación de Silvia > 2. Los padres de Silvia > Dacio Vardano — Padre |
-| 4931 | Familia Vardana — Ampliación de Silvia > 2. Los padres de Silvia > Sabina Vardana — Madre |
-| 4977 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores |
-| 4979 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Livia Vardana — Hermana mayor |
-| 4991 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Livia Vardana — Hermana mayor > Aspecto físico |
-| 5003 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Livia Vardana — Hermana mayor > Personalidad y ocupación |
-| 5019 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Livia Vardana — Hermana mayor > Matrimonio con Tiberio Varen |
-| 5035 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Livia Vardana — Hermana mayor > Hijos |
-| 5047 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Livia Vardana — Hermana mayor > Relación con Silvia |
-| 5065 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Claudia Vardana — Segunda hermana |
-| 5094 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Claudia Vardana — Segunda hermana > Darío Cerano — Esposo de Claudia |
-| 5117 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Emilia Vardana — Tercera hermana |
-| 5146 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Emilia Vardana — Tercera hermana > Néstor Arvenio — Esposo de Emilia |
-| 5171 | Familia Vardana — Ampliación de Silvia > 4. Las expectativas matrimoniales de los Vardana |
-| 5205 | Familia Vardana — Ampliación de Silvia > 5. El conflicto de Silvia |
-| 5253 | 6. Neria Tosca |
-| 5265 | 6. Neria Tosca > Descripción física |
-| 5269 | 6. Neria Tosca > Motivación |
-| 5273 | 6. Neria Tosca > Psicología |
-| 5279 | 6. Neria Tosca > Al entrar en la Universidad |
-| 5284 | 6. Neria Tosca > Al entrar en la Universidad > Preparación principal |
-| 5291 | 6. Neria Tosca > Proyección previa de graduación — NO CANÓNICA |
-| 5296 | 6. Neria Tosca > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
-| 5309 | 7. Marcia Bravia |
-| 5319 | 7. Marcia Bravia > Descripción física |
-| 5323 | 7. Marcia Bravia > Motivación |
-| 5327 | 7. Marcia Bravia > Psicología |
-| 5333 | 7. Marcia Bravia > Al entrar en la Universidad |
-| 5338 | 7. Marcia Bravia > Al entrar en la Universidad > Preparación principal |
-| 5345 | 7. Marcia Bravia > Proyección previa de graduación — NO CANÓNICA |
-| 5350 | 7. Marcia Bravia > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
-| 5361 | 8. Elvia Arven |
-| 5374 | 8. Elvia Arven > Descripción física |
-| 5378 | 8. Elvia Arven > Motivación |
-| 5382 | 8. Elvia Arven > Psicología |
-| 5388 | 8. Elvia Arven > Familia y relación con su padre |
-| 5396 | 8. Elvia Arven > Al entrar en la Universidad |
-| 5401 | 8. Elvia Arven > Al entrar en la Universidad > Preparación principal — ingreso, 28/09/349 EI (DEC-052) |
-| 5408 | 8. Elvia Arven > Proyección previa de graduación — NO CANÓNICA |
-| 5413 | 8. Elvia Arven > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
-| 5424 | 8. Elvia Arven > Elian Arven — Padre de Elvia |
-| 5441 | 9. Octavia Quintela |
-| 5451 | 9. Octavia Quintela > Descripción física |
-| 5455 | 9. Octavia Quintela > Motivación |
-| 5459 | 9. Octavia Quintela > Psicología |
-| 5465 | 9. Octavia Quintela > Al entrar en la Universidad |
-| 5470 | 9. Octavia Quintela > Al entrar en la Universidad > Preparación principal |
-| 5475 | 9. Octavia Quintela > Proyección previa de graduación — NO CANÓNICA |
-| 5480 | 9. Octavia Quintela > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
-| 5489 | 9. Octavia Quintela > Planificación previa — NO CANÓNICA |
-| 5494 | 10. Brenn Veyr |
-| 5519 | 10. Brenn Veyr > Descripción física |
-| 5525 | 10. Brenn Veyr > Familia |
-| 5549 | 10. Brenn Veyr > Familia > El silencio sobre su familia |
-| 5585 | 10. Brenn Veyr > Motivación |
-| 5605 | 10. Brenn Veyr > Psicología |
-| 5635 | 10. Brenn Veyr > Al entrar en la Universidad |
-| 5640 | 10. Brenn Veyr > Al entrar en la Universidad > Preparación principal |
-| 5654 | 10. Brenn Veyr > Proyección previa de graduación — NO CANÓNICA |
-| 5659 | 10. Brenn Veyr > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
-| 5675 | 10. Brenn Veyr > Planificación previa — NO CANÓNICA |
-| 5695 | Familia Veyr |
-| 5697 | Familia Veyr > Hagen Veyr |
-| 5714 | Familia Veyr > Hagen Veyr > Preparación y capacidades de autor — DEC-044 |
-| 5737 | Familia Veyr > Hagen Veyr > Descripción física |
-| 5747 | Familia Veyr > Hagen Veyr > Personalidad |
-| 5767 | Familia Veyr > Hagen Veyr > Sus hijos |
-| 5793 | Familia Veyr > Hagen Veyr > Brenn y su madre |
-| 5809 | Familia Veyr > Hagen Veyr > Paternidad |
-| 5837 | Familia Veyr > Brenn |
-| 5863 | Familia Veyr > Brenn > La Universidad |
-| 5881 | Familia Veyr > Brenn > Valdrakar |
-| 5905 | Familia Veyr > Los doce hijos |
-| 5909 | Familia Veyr > Los doce hijos > Primera madre |
-| 5923 | Familia Veyr > Los doce hijos > Segunda madre |
-| 5931 | Familia Veyr > Los doce hijos > Tercera madre |
-| 5939 | Familia Veyr > Los doce hijos > Rivalidad |
-| 5959 | Familia Veyr > Gerwin y Falk |
-| 5977 | Familia Veyr > Caelio de Solmer — conocimiento de autor |
-| 6013 | 11. Leandro Quirino |
-| 6023 | 11. Leandro Quirino > Descripción física |
-| 6027 | 11. Leandro Quirino > Motivación |
-| 6031 | 11. Leandro Quirino > Psicología |
-| 6037 | 11. Leandro Quirino > Al entrar en la Universidad |
-| 6042 | 11. Leandro Quirino > Al entrar en la Universidad > Preparación principal |
-| 6047 | 11. Leandro Quirino > Proyección previa de graduación — NO CANÓNICA |
-| 6052 | 11. Leandro Quirino > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
-| 6065 | 12. Crispo Servilio |
-| 6078 | 12. Crispo Servilio > Descripción física |
-| 6082 | 12. Crispo Servilio > Motivación |
-| 6086 | 12. Crispo Servilio > Psicología |
-| 6092 | 12. Crispo Servilio > Familia y relación con Trajano |
-| 6098 | 12. Crispo Servilio > Al entrar en la Universidad |
-| 6103 | 12. Crispo Servilio > Al entrar en la Universidad > Preparación principal |
-| 6109 | 12. Crispo Servilio > Proyección previa de graduación — NO CANÓNICA |
-| 6114 | 12. Crispo Servilio > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
-| 6129 | Trajano Servilio — Padre de Crispo |
-| 6141 | Trajano Servilio — Padre de Crispo > Descripción y carácter |
-| 6147 | Trajano Servilio — Padre de Crispo > Gobierno de Lurena |
-| 6153 | Trajano Servilio — Padre de Crispo > Relación con Crispo |
-| 6157 | Trajano Servilio — Padre de Crispo > Proyección en *El emperador de las cenizas* — Guion, no hecho narrado aceptado |
-| 6165 | 13. Fausto Merro |
-| 6175 | 13. Fausto Merro > Descripción física |
-| 6179 | 13. Fausto Merro > Motivación |
-| 6183 | 13. Fausto Merro > Psicología |
-| 6189 | 13. Fausto Merro > Al entrar en la Universidad |
-| 6194 | 13. Fausto Merro > Al entrar en la Universidad > Preparación principal — propuesta para la versión ampliada, 28/09/349 EI |
-| 6201 | 13. Fausto Merro > Proyección previa de graduación — NO CANÓNICA |
-| 6206 | 13. Fausto Merro > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
-| 6217 | 14. Aulo Bragano |
-| 6227 | 14. Aulo Bragano > Descripción física |
-| 6231 | 14. Aulo Bragano > Motivación |
-| 6235 | 14. Aulo Bragano > Psicología |
-| 6241 | 14. Aulo Bragano > Al entrar en la Universidad |
-| 6246 | 14. Aulo Bragano > Al entrar en la Universidad > Preparación principal |
-| 6251 | 14. Aulo Bragano > Proyección previa de graduación — NO CANÓNICA |
-| 6256 | 14. Aulo Bragano > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
-| 6269 | 15. Lucio Aredes |
-| 6282 | 15. Lucio Aredes > Descripción física |
-| 6286 | 15. Lucio Aredes > Motivación |
-| 6290 | 15. Lucio Aredes > Psicología |
-| 6296 | 15. Lucio Aredes > Al entrar en la Universidad |
-| 6301 | 15. Lucio Aredes > Al entrar en la Universidad > Preparación principal |
-| 6308 | 15. Lucio Aredes > Proyección previa de graduación — NO CANÓNICA |
-| 6313 | 15. Lucio Aredes > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
-| 6322 | 15. Lucio Aredes > Planificación previa — NO CANÓNICA |
-| 6330 | Familia Aredes — Ampliación de Lucio |
-| 6349 | Familia Aredes — Ampliación de Lucio > 1. El antiguo linaje y el taller Aredes |
-| 6351 | Familia Aredes — Ampliación de Lucio > 1. El antiguo linaje y el taller Aredes > Origen del apellido |
-| 6357 | Familia Aredes — Ampliación de Lucio > 1. El antiguo linaje y el taller Aredes > El taller de grabados |
-| 6363 | Familia Aredes — Ampliación de Lucio > 1. El antiguo linaje y el taller Aredes > La pluma de Fényrax |
-| 6367 | Familia Aredes — Ampliación de Lucio > 1. El antiguo linaje y el taller Aredes > La sucesión |
-| 6375 | Familia Aredes — Ampliación de Lucio > 2. La posada de Villa Estora |
-| 6385 | Familia Aredes — Ampliación de Lucio > 3. Los padres de Lucio |
-| 6387 | Familia Aredes — Ampliación de Lucio > 3. Los padres de Lucio > Servio — Padre |
-| 6408 | Familia Aredes — Ampliación de Lucio > 3. Los padres de Lucio > Mariela Aredes — Madre |
-| 6430 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes |
-| 6447 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Lucio Aredes — Primogénito |
-| 6453 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Dacio Aredes — Segundo hijo |
-| 6468 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Tadeo Aredes — Tercer hijo |
-| 6481 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Elia Aredes — Cuarta hija |
-| 6494 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Bruno Aredes — Quinto hijo |
-| 6507 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Nora Aredes — Sexta hija |
-| 6520 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Nela Aredes — Séptima hija |
-| 6533 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Milo Aredes — Octavo hijo |
-| 6548 | Familia Aredes — Ampliación de Lucio > 5. Los abuelos maternos |
-| 6550 | Familia Aredes — Ampliación de Lucio > 5. Los abuelos maternos > Octavio Aredes — Abuelo materno |
-| 6571 | Familia Aredes — Ampliación de Lucio > 5. Los abuelos maternos > Teresa Aredes — Abuela materna |
-| 6591 | Familia Aredes — Ampliación de Lucio > 6. Los abuelos paternos |
-| 6597 | Familia Aredes — Ampliación de Lucio > 7. El despertar de Lucio y las expectativas familiares |
-| 6609 | Familia Aredes — Ampliación de Lucio > 8. La influencia familiar y la contradicción de Lucio |
-| 6619 | Familia Aredes — Ampliación de Lucio > 9. Síntesis familiar |
-| 6625 | Resumen canónico de la promoción al cierre de la novela III |
-| 6647 | Resumen canónico de la promoción al cierre de la novela III > Distribución al comenzar |
-| 6654 | Resumen canónico de la promoción al cierre de la novela III > Relaciones narrativas canónicas con Adriano |
-| 6665 | PARTE — PROFESORES DE LA UNIVERSIDAD |
-| 6667 | PROFESORES DE LA UNIVERSIDAD IMPERIAL DE INVOCADORES |
-| 6675 | PROFESORES DE LA UNIVERSIDAD IMPERIAL DE INVOCADORES > Organización docente |
-| 6704 | 1. Eulalia Cordeia |
-| 6718 | 1. Eulalia Cordeia > La cátedra |
-| 6736 | 1. Eulalia Cordeia > Personalidad |
-| 6746 | 1. Eulalia Cordeia > Su entendimiento del Vínculo |
-| 6766 | 1. Eulalia Cordeia > Aproximación a los problemas |
-| 6783 | 1. Eulalia Cordeia > Forma de enseñar |
-| 6795 | 1. Eulalia Cordeia > Preparación principal |
-| 6802 | 1. Eulalia Cordeia > Intervención canónica en *Universidad* |
-| 6822 | 2. Galo Almeira |
-| 6836 | 2. Galo Almeira > La cátedra |
-| 6854 | 2. Galo Almeira > Personalidad |
-| 6864 | 2. Galo Almeira > Su entendimiento del tema |
-| 6892 | 2. Galo Almeira > Aproximación a los problemas |
-| 6912 | 2. Galo Almeira > Forma de enseñar |
-| 6928 | 2. Galo Almeira > Preparación principal |
-| 6935 | 2. Galo Almeira > Intervención canónica en *Universidad* |
-| 6952 | 3. Silvano Moure |
-| 6964 | 3. Silvano Moure > La cátedra |
-| 6981 | 3. Silvano Moure > Personalidad |
-| 6995 | 3. Silvano Moure > Su entendimiento del tema |
-| 7015 | 3. Silvano Moure > Aproximación a los problemas |
-| 7033 | 3. Silvano Moure > Forma de enseñar |
-| 7055 | 3. Silvano Moure > Preparación principal |
-| 7062 | 3. Silvano Moure > Intervención canónica en *Universidad* |
-| 7077 | 4. Teodora Gouveia |
-| 7089 | 4. Teodora Gouveia > La cátedra |
-| 7114 | 4. Teodora Gouveia > Personalidad |
-| 7122 | 4. Teodora Gouveia > Su entendimiento del tema |
-| 7148 | 4. Teodora Gouveia > Aproximación a los problemas |
-| 7164 | 4. Teodora Gouveia > Forma de enseñar |
-| 7182 | 4. Teodora Gouveia > Preparación principal |
-| 7189 | 4. Teodora Gouveia > Estado canónico en *Universidad* |
-| 7200 | 5. Domitia Serpa |
-| 7212 | 5. Domitia Serpa > La cátedra |
-| 7231 | 5. Domitia Serpa > Personalidad |
-| 7243 | 5. Domitia Serpa > Su entendimiento del tema |
-| 7265 | 5. Domitia Serpa > Aproximación a los problemas |
-| 7277 | 5. Domitia Serpa > Forma de enseñar |
-| 7287 | 5. Domitia Serpa > Preparación principal |
-| 7294 | 5. Domitia Serpa > Estado canónico en *Universidad* |
-| 7307 | 6. Feliciano Borga |
-| 7319 | 6. Feliciano Borga > La cátedra |
-| 7344 | 6. Feliciano Borga > Personalidad |
-| 7360 | 6. Feliciano Borga > Su entendimiento del tema |
-| 7384 | 6. Feliciano Borga > Aproximación a los problemas |
-| 7410 | 6. Feliciano Borga > Forma de enseñar |
-| 7422 | 6. Feliciano Borga > Preparación principal |
-| 7429 | 6. Feliciano Borga > Intervención canónica en *Universidad* |
-| 7440 | 7. Emilia Cabral |
-| 7454 | 7. Emilia Cabral > La cátedra |
-| 7479 | 7. Emilia Cabral > Personalidad |
-| 7493 | 7. Emilia Cabral > Su entendimiento del tema |
-| 7513 | 7. Emilia Cabral > Aproximación a los problemas |
-| 7531 | 7. Emilia Cabral > Forma de enseñar |
-| 7547 | 7. Emilia Cabral > Preparación principal |
-| 7554 | 7. Emilia Cabral > Intervención canónica en *Universidad* |
-| 7567 | 8. Tiberio Falcao |
-| 7579 | 8. Tiberio Falcao > La cátedra |
-| 7606 | 8. Tiberio Falcao > Personalidad |
-| 7616 | 8. Tiberio Falcao > Su entendimiento del tema |
-| 7650 | 8. Tiberio Falcao > Aproximación a los problemas |
-| 7664 | 8. Tiberio Falcao > Forma de enseñar |
-| 7681 | 8. Tiberio Falcao > Preparación principal |
-| 7690 | 8. Tiberio Falcao > Estado canónico en *Universidad* |
-| 7701 | Diferencias doctrinales entre los ocho |
-| 7747 | PARTE — PROGRESIÓN DE ADRIANO |
-| 7749 | PROGRESIÓN DE ADRIANO POR NOVELA |
-| 7753 | PROGRESIÓN DE ADRIANO POR NOVELA > Autoridad canónica de esta revisión |
-| 7767 | 1. CRONOLOGÍA CANÓNICA DE ADRIANO |
-| 7775 | 1. CRONOLOGÍA CANÓNICA DE ADRIANO > Anclas narrativas |
-| 7783 | 2. NOVELA I — DESPERTAR |
-| 7785 | 2. NOVELA I — DESPERTAR > Estado al comenzar |
-| 7793 | 2. NOVELA I — DESPERTAR > Progresión canónica |
-| 7803 | 2. NOVELA I — DESPERTAR > Estado al cierre |
-| 7820 | 3. NOVELA II — VALERIO |
-| 7822 | 3. NOVELA II — VALERIO > Estado al comenzar |
-| 7832 | 3. NOVELA II — VALERIO > Progresión de edad |
-| 7836 | 3. NOVELA II — VALERIO > Incorporación de los otros tres Vínculos |
-| 7838 | 3. NOVELA II — VALERIO > Incorporación de los otros tres Vínculos > Mota |
-| 7851 | 3. NOVELA II — VALERIO > Incorporación de los otros tres Vínculos > Eosmis |
-| 7858 | 3. NOVELA II — VALERIO > Incorporación de los otros tres Vínculos > Gútula |
-| 7865 | 3. NOVELA II — VALERIO > Risco durante Valerio |
-| 7877 | 3. NOVELA II — VALERIO > Simultaneidad y Estamento |
-| 7892 | 3. NOVELA II — VALERIO > Simultaneidad y Estamento > Distinción necesaria |
-| 7901 | 3. NOVELA II — VALERIO > Materialización parcial |
-| 7907 | 3. NOVELA II — VALERIO > Estado al cierre de Valerio |
-| 7924 | 4. NOVELA III — UNIVERSIDAD |
-| 7926 | 4. NOVELA III — UNIVERSIDAD > Estado al comenzar |
-| 7939 | 4. NOVELA III — UNIVERSIDAD > Estamento al ingreso |
-| 7947 | 4. NOVELA III — UNIVERSIDAD > Lo que la Universidad cambia en Adriano |
-| 7966 | 4. NOVELA III — UNIVERSIDAD > Transfiguraciones de Universidad — planificación vigente y antecedente |
-| 7968 | 4. NOVELA III — UNIVERSIDAD > Transfiguraciones de Universidad — planificación vigente y antecedente > Eosmis → Brumarina |
-| 7974 | 4. NOVELA III — UNIVERSIDAD > Transfiguraciones de Universidad — planificación vigente y antecedente > Gútula → Náyara |
-| 7986 | 4. NOVELA III — UNIVERSIDAD > Transfiguraciones de Universidad — planificación vigente y antecedente > Risco y Mota |
-| 7995 | 5. LA PREPARACIÓN UNIVERSITARIA FINAL |
-| 7999 | 5. LA PREPARACIÓN UNIVERSITARIA FINAL > Risco — Dracendra |
-| 8012 | 5. LA PREPARACIÓN UNIVERSITARIA FINAL > Mota — Nimbaro |
-| 8036 | 5. LA PREPARACIÓN UNIVERSITARIA FINAL > Brumarina |
-| 8056 | 5. LA PREPARACIÓN UNIVERSITARIA FINAL > Náyara |
-| 8069 | 6. ARQUITECTURA TÁCTICA AL CIERRE DE UNIVERSIDAD |
-| 8086 | 7. ESTAMENTO AL CIERRE DE UNIVERSIDAD |
-| 8096 | 7. ESTAMENTO AL CIERRE DE UNIVERSIDAD > Estado final del manuscrito anterior de la novela III — antecedente |
-| 8116 | 8. CORRECCIONES RESPECTO DE LA VERSIÓN ANTERIOR |
-| 8130 | 9. PLANIFICACIÓN POSTERIOR A LA NOVELA III |
-| 8137 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES |
-| 8139 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Estado al comenzar |
-| 8148 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Transfiguración central |
-| 8150 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Transfiguración central > Risco → Valdrakar |
-| 8162 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Objetivo de cierre |
-| 8173 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Preparación final de Adriano — Novela IV |
-| 8190 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Preparación final de Adriano — Novela IV > Risco — Valdrakar NV53 |
-| 8194 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Preparación final de Adriano — Novela IV > Mota — Nimbaro NV51 |
-| 8198 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Preparación final de Adriano — Novela IV > Brumarina NV37 |
-| 8202 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Preparación final de Adriano — Novela IV > Náyara NV42 |
-| 8210 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Identidad del equipo al final de la novela IV |
-| 8223 | 5. NOVELA V |
-| 8225 | 5. NOVELA V > Estado al comenzar |
-| 8234 | 5. NOVELA V > Transfiguraciones |
-| 8236 | 5. NOVELA V > Transfiguraciones > Mota → Nimburai |
-| 8242 | 5. NOVELA V > Transfiguraciones > Brumarina → Tempestral |
-| 8248 | 5. NOVELA V > Objetivo de cierre |
-| 8257 | 5. NOVELA V > Preparación de cierre |
-| 8259 | 5. NOVELA V > Preparación de cierre > Risco — Valdrakar NV58 |
-| 8272 | 5. NOVELA V > Preparación de cierre > Mota — Nimburai NV56 |
-| 8280 | 5. NOVELA V > Preparación de cierre > Tempestral NV50 |
-| 8313 | 5. NOVELA V > Preparación de cierre > Náyara NV52 |
-| 8332 | 5. NOVELA V > Identidad del equipo al final de la novela V |
-| 8343 | 6. NOVELA VI |
-| 8345 | 6. NOVELA VI > Estado al comenzar |
-| 8354 | 6. NOVELA VI > Transfiguración central |
-| 8356 | 6. NOVELA VI > Transfiguración central > Náyara → Undaria |
-| 8366 | 6. NOVELA VI > Objetivo de cierre |
-| 8375 | 6. NOVELA VI > Preparación de cierre |
-| 8377 | 6. NOVELA VI > Preparación de cierre > Risco — Valdrakar NV78 |
-| 8385 | 6. NOVELA VI > Preparación de cierre > Mota — Nimburai NV69 |
-| 8393 | 6. NOVELA VI > Preparación de cierre > Tempestral NV63 |
-| 8404 | 6. NOVELA VI > Preparación de cierre > Undaria NV66 |
-| 8432 | 6. NOVELA VI > Identidad del equipo al final de la novela VI |
-| 8446 | 7. NOVELA VII |
-| 8448 | 7. NOVELA VII > Estado al comenzar |
-| 8457 | 7. NOVELA VII > Objetivo de cierre |
-| 8470 | 7. NOVELA VII > Preparación de cierre |
-| 8472 | 7. NOVELA VII > Preparación de cierre > Risco — Valdrakar NV100 |
-| 8478 | 7. NOVELA VII > Preparación de cierre > Mota — Nimburai NV94 |
-| 8483 | 7. NOVELA VII > Preparación de cierre > Tempestral NV87 |
-| 8489 | 7. NOVELA VII > Preparación de cierre > Undaria NV91 |
-| 8494 | 7. NOVELA VII > Función narrativa |
-| 8508 | 8. NOVELA VIII — ADRIANO ARCONTE |
-| 8510 | 8. NOVELA VIII — ADRIANO ARCONTE > Estado al comenzar |
-| 8519 | 8. NOVELA VIII — ADRIANO ARCONTE > Objetivo de cierre |
-| 8532 | 8. NOVELA VIII — ADRIANO ARCONTE > Preparación principal definitiva |
-| 8534 | 8. NOVELA VIII — ADRIANO ARCONTE > Preparación principal definitiva > 8.1. Risco — Valdrakar NV100 |
-| 8565 | 8. NOVELA VIII — ADRIANO ARCONTE > Preparación principal definitiva > 8.2. Mota — Nimburai NV100 |
-| 8600 | 8. NOVELA VIII — ADRIANO ARCONTE > Preparación principal definitiva > 8.3. Tempestral NV100 |
-| 8632 | 8. NOVELA VIII — ADRIANO ARCONTE > Preparación principal definitiva > 8.4. Undaria NV100 |
-| 8663 | 8. NOVELA VIII — ADRIANO ARCONTE > Lógica final de combate |
-| 8667 | 8. NOVELA VIII — ADRIANO ARCONTE > Lógica final de combate > Eje físico |
-| 8671 | 8. NOVELA VIII — ADRIANO ARCONTE > Lógica final de combate > Eje mágico |
-| 8675 | 8. NOVELA VIII — ADRIANO ARCONTE > Lógica final de combate > Eje de reconstrucción |
-| 8679 | 8. NOVELA VIII — ADRIANO ARCONTE > Lógica final de combate > Eje de tempo |
-| 8685 | 9. MANIFESTACIÓN DE ARCONTE PENDIENTE |
-| 8696 | 9. MANIFESTACIÓN DE ARCONTE PENDIENTE > Candidato canónico existente |
-| 8700 | 9. MANIFESTACIÓN DE ARCONTE PENDIENTE > Dirección de diseño si se crea una Manifestación temporal |
-| 8706 | 10. RESUMEN DE HITOS |
-| 8720 | 11. FUENTES DE LA PLANIFICACIÓN ANTERIOR — NO CANÓNICAS EN ESTA REVISIÓN |
-| 8731 | 11. FUENTES DE LA PLANIFICACIÓN ANTERIOR — NO CANÓNICAS EN ESTA REVISIÓN > Fuentes canónicas usadas para las novelas I–III |
-| 8744 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 349–350 EI |
-| 8752 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI |
-| 8761 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Clasificación mensual canónica de Amplitud — justificada por el equipamiento diseñado |
-| 8786 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Clasificación mensual canónica de Amplitud — justificada por el equipamiento diseñado > Primeros puestos por medición |
-| 8805 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes |
-| 8809 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Prisca Eburia |
-| 8833 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Brenn Veyr |
-| 8862 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Adriano Valerio |
-| 8894 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Fausto Merro |
-| 8922 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Crispo Servilio |
-| 8951 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Silvia Vardana |
-| 8978 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Maelle Vaurin |
-| 9010 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Octavia Quintela |
-| 9034 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Elvia Arven |
-| 9063 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Marcia Bravia |
-| 9088 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Lucio Aredes |
-| 9114 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Leandro Quirino |
-| 9138 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Aulo Bragano |
-| 9163 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Mara Fornia |
-| 9188 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Celia Lousada |
-| 9213 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Neria Tosca |
-| 9237 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Anclajes temporales y límites |
-| 9247 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Procedencia y revisión |
-| 9258 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI |
-| 9262 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-01 · Calendario universitario y nomenclatura |
-| 9269 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-02 · Evaluación universitaria a partir del segundo curso |
-| 9283 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04 · Anexo de Preparaciones y Amplitud del segundo curso |
-| 9310 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) |
-| 9318 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Adriano Valerio |
-| 9363 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Brenn Veyr |
-| 9402 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Silvia Vardana |
-| 9441 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Elvia Arven |
-| 9476 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Prisca Eburia |
-| 9511 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Crispo Servilio |
-| 9556 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Lucio Aredes |
-| 9594 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Maelle Vaurin |
-| 9633 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Marcia Bravia |
-| 9658 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Octavia Quintela |
-| 9683 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Fausto Merro |
-| 9718 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Leandro Quirino |
-| 9743 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Aulo Bragano |
-| 9768 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Mara Fornia |
-| 9793 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Celia Lousada |
-| 9818 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Neria Tosca |
-| 9845 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 4. Preparaciones, Transfiguraciones y evolución técnica |
-| 9847 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 4. Preparaciones, Transfiguraciones y evolución técnica > CP-05 · Restaurar las Preparaciones previstas de los protagonistas |
-| 9862 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 4. Preparaciones, Transfiguraciones y evolución técnica > CP-06 · Néspira y reconciliación de la reescritura de primero |
-| 9866 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 4. Preparaciones, Transfiguraciones y evolución técnica > CP-07 · Orientación de Lucio y el motivo de la paciencia |
-| 9872 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 4. Preparaciones, Transfiguraciones y evolución técnica > CP-08 · Progresión de Adriano y el papel de Brumarina |
-| 9893 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 4. Preparaciones, Transfiguraciones y evolución técnica > CP-09 · Intercambios, Formación de Caza y nuevas aplicaciones |
-| 9903 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 4. Preparaciones, Transfiguraciones y evolución técnica > CP-10 · Puño preciso: corrección del anexo de primero |
-| 9909 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 5. Verdalrin y la historia antigua |
-| 9911 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 5. Verdalrin y la historia antigua > CP-11 · El bosque de Verdalrin y su gestión |
-| 9927 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 5. Verdalrin y la historia antigua > CP-12 · Mícora, Somícor y Holómicor: anatomía colonial y encuentro |
-| 9935 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 5. Verdalrin y la historia antigua > CP-13 · Moneda de Verdantis, círculo de Arcontes y profecía |
-| 9953 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 5. Verdalrin y la historia antigua > CP-14 · Valdrakar y el secreto de Brenn |
-| 9959 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado |
-| 9961 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-15 · Tulia, Gaio y Galo |
-| 9971 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-16 · Lucio y Elvia: relación casual, ruptura y amistad |
-| 9981 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-17 · Maelle y Brenn: vínculo desigual y cariño real |
-| 9991 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-18 · Silvia, Adriano y los compromisos de los Vardana |
-| 10001 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-20 · Visita privada de Aveline y el primer ministro |
-| 10009 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-21 · Nacimiento y propagación del rumor |
-| 10017 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-22 · Secundarios y alcance narrativo |
-| 10021 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23 · Segundo torneo estival |
-| 10041 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) |
-| 10045 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Adriano Valerio — variante de torneo no ratificada |
-| 10056 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Adriano Valerio — variante de torneo no ratificada > Dracendra · NV35 — 62,5 |
-| 10065 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Adriano Valerio — variante de torneo no ratificada > Nimbaro · NV32 — 62,5 |
-| 10074 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Adriano Valerio — variante de torneo no ratificada > Brumarina · NV30 — 62,5 |
-| 10083 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Adriano Valerio — variante de torneo no ratificada > Gútula · NV18 — 62,5 |
-| 10094 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Darío Pelmar |
-| 10105 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Darío Pelmar > Noctargo · NV40 — 87,5 |
-| 10114 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Darío Pelmar > Litófis · NV40 — 75 |
-| 10123 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Darío Pelmar > Torvalán · NV36 — 50 |
-| 10132 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Darío Pelmar > Zanolah · NV32 — 37,5 |
-| 10144 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Lerio Saval |
-| 10155 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Lerio Saval > Brelatadire · NV45 — 62,5 |
-| 10164 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Lerio Saval > Dracendra · NV48 — 62,5 |
-| 10173 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Lerio Saval > Talassar · NV50 — 62,5 |
-| 10182 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Lerio Saval > Raigral · NV42 — 62,5 |
-| 10194 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Crispo Servilio |
-| 10205 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Crispo Servilio > Voltacerno · NV28 — 75 |
-| 10214 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Crispo Servilio > Bramentor · NV27 — 43,75 |
-| 10223 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Crispo Servilio > Zularem · NV26 — 50 |
-| 10232 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Crispo Servilio > Vetamur · NV19 — 50 |
-| 10244 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Silvia Vardana |
-| 10255 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Silvia Vardana > Lefaries · NV29 — 43,75 |
-| 10264 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Silvia Vardana > Raigral · NV28 — 75 |
-| 10273 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Silvia Vardana > Cinthera · NV19 — 56,25 |
-| 10282 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Silvia Vardana > Cauzarzas · NV12 — 50 |
-| 10294 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23B · Verdalrin — Preparaciones al encuentro, no mediciones posteriores |
-| 10296 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23B · Verdalrin — Preparaciones al encuentro, no mediciones posteriores > Brenn Veyr — Verdalrin |
-| 10306 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23B · Verdalrin — Preparaciones al encuentro, no mediciones posteriores > Brenn Veyr — Verdalrin > Dracendra · NV28 — 93,75 |
-| 10315 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23B · Verdalrin — Preparaciones al encuentro, no mediciones posteriores > Brenn Veyr — Verdalrin > Litharra · NV25 — 62,5 |
-| 10324 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23B · Verdalrin — Preparaciones al encuentro, no mediciones posteriores > Brenn Veyr — Verdalrin > Cervolasto · NV23 — 81,25 |
-| 10335 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23B · Verdalrin — Preparaciones al encuentro, no mediciones posteriores > Maelle Vaurin — Verdalrin |
-| 10345 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23B · Verdalrin — Preparaciones al encuentro, no mediciones posteriores > Maelle Vaurin — Verdalrin > Noctargo · NV25 — 100 |
-| 10354 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23B · Verdalrin — Preparaciones al encuentro, no mediciones posteriores > Maelle Vaurin — Verdalrin > Curmin · NV14 — 37,5 |
-| 10363 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23B · Verdalrin — Preparaciones al encuentro, no mediciones posteriores > Maelle Vaurin — Verdalrin > Deinarach · NV22 — 50 |
-| 10374 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23B · Verdalrin — Preparaciones al encuentro, no mediciones posteriores > Silvia Vardana — Verdalrin |
-| 10384 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23B · Verdalrin — Preparaciones al encuentro, no mediciones posteriores > Silvia Vardana — Verdalrin > Lefaries · NV28 — 68,75 |
-| 10393 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23B · Verdalrin — Preparaciones al encuentro, no mediciones posteriores > Silvia Vardana — Verdalrin > Raigral · NV26 — 100 |
-| 10402 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23B · Verdalrin — Preparaciones al encuentro, no mediciones posteriores > Silvia Vardana — Verdalrin > Nilloh · NV13 — 31,25 |
-| 10413 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23C · Somícor del encuentro — parámetros de trabajo |
-| 10436 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-24 · Clasificación individual, clasificación de promoción y acceso a biblioteca |
-| 10442 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-25 · Nilloh, Manticorax y presencia de Risco |
-| 10448 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-26 · Enseñanza, comprensión del Vínculo y primeras escenas |
-| 10460 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-27 · Consolidación del guion 1.0 y reconciliación de referencias |
-| 10469 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-28 · Permisos de vuelo y conversación de Verdalrin |
-| 10478 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-30 · Biblioteca de Invocadores y Tratado de los Arcontes |
-| 10485 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-31 · Viaje de verano, Banco de Tarsia y continuidad con tercero |
-| 10490 | ARCO FINAL DE ADRIANO — DEC-033, PLANIFICACIÓN NO NARRADA |
-| 10496 | ARCO FINAL DE ADRIANO — DEC-033, PLANIFICACIÓN NO NARRADA > 5.2. Hitos del arco final — no ocurridos todavía |
-| 10508 | ARCO FINAL DE ADRIANO — DEC-033, PLANIFICACIÓN NO NARRADA > 5.3. Encuentros con Primordiales — orientación actual del autor |
+| 853 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Aspecto |
+| 861 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Personalidad |
+| 869 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Preparación principal |
+| 873 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Preparación principal > Umbrafen — Oscuro/Mítico — NV 100 |
+| 901 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Preparación principal > Parohim — Luz — NV 100 |
+| 929 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Preparación principal > Naugrima — Agua/Oscuro — NV 100 |
+| 957 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Preparación principal > Keraulí — Rayo/Mítico — NV 100 |
+| 989 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Lógica de combate |
+| 996 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Estado de conocimiento al cierre de *Valerio* — hito histórico |
+| 998 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Estado de conocimiento al cierre de *Valerio* — hito histórico > Conocimiento confirmado |
+| 1003 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Estado de conocimiento al cierre de *Valerio* — hito histórico > Límites y cosas que no sabe |
+| 1009 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Estado de conocimiento al cierre de *Valerio* — hito histórico > Personas conocidas relevantes |
+| 1016 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Capacidades personales — Preparación principal |
+| 1022 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Capacidades personales — Preparación principal > Capacidades por fuente |
+| 1024 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Capacidades personales — Preparación principal > Capacidades por fuente > Umbrafen — NV100 (CANON-CREATURES, ficha 24) |
+| 1036 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Capacidades personales — Preparación principal > Capacidades por fuente > Parohim — NV100 (CANON-CREATURES, ficha 143) |
+| 1048 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Capacidades personales — Preparación principal > Capacidades por fuente > Naugrima — NV100 (CANON-CREATURES, ficha 152) |
+| 1056 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Capacidades personales — Preparación principal > Capacidades por fuente > Keraulí — NV100 (CANON-CREATURES, ficha 176) |
+| 1068 | 1. Los Arcontes de Solmer > 1.2. Sarah Ordan > Capacidades personales — Preparación principal > Repertorio NV90 y facultades de liberación |
+| 1082 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar |
+| 1097 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar > Aspecto |
+| 1103 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar > Personalidad |
+| 1109 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar > Preparación principal |
+| 1113 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar > Preparación principal > Maraviel — Agua/Mítico — NV 100 |
+| 1141 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar > Preparación principal > Tempestral — Aire/Rayo — NV 100 |
+| 1168 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar > Preparación principal > Vajrakar — Rayo — NV 100 |
+| 1196 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar > Preparación principal > Mairahda — Planta — NV100 |
+| 1226 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar > Lógica de combate y Fényrax |
+| 1235 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar > Capacidades personales — Preparación principal |
+| 1241 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar > Capacidades personales — Preparación principal > Capacidades por fuente |
+| 1243 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar > Capacidades personales — Preparación principal > Capacidades por fuente > Maraviel — NV100 (CANON-CREATURES, ficha 6) |
+| 1255 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar > Capacidades personales — Preparación principal > Capacidades por fuente > Tempestral — NV100 (CANON-CREATURES, ficha 110) |
+| 1261 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar > Capacidades personales — Preparación principal > Capacidades por fuente > Vajrakar — NV100 (CANON-CREATURES, ficha 140) |
+| 1273 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar > Capacidades personales — Preparación principal > Capacidades por fuente > Mairahda — NV100 (CANON-CREATURES, ficha 131) |
+| 1285 | 1. Los Arcontes de Solmer > 1.3. Orsen Valmar > Capacidades personales — Preparación principal > Repertorio NV90 y facultades de liberación |
+| 1300 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio |
+| 1318 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio > Aspecto |
+| 1326 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio > Personalidad |
+| 1334 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio > Preparación principal de combate |
+| 1338 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio > Preparación principal de combate > Anemarca — Aire — NV 100 |
+| 1367 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio > Preparación principal de combate > Numegor — Tierra/Mítico — NV 100 |
+| 1395 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio > Preparación principal de combate > Tamegona — Tierra — NV 100 |
+| 1423 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio > Preparación principal de combate > Undaria — Agua — NV 100 |
+| 1450 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio > Lógica de combate y trabajo de la caldera |
+| 1459 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio > Capacidades personales — Preparación principal |
+| 1465 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio > Capacidades personales — Preparación principal > Capacidades por fuente |
+| 1467 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio > Capacidades personales — Preparación principal > Capacidades por fuente > Anemarca — NV100 (CANON-CREATURES, ficha 137) |
+| 1479 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio > Capacidades personales — Preparación principal > Capacidades por fuente > Numegor — NV100 (CANON-CREATURES, ficha 12) |
+| 1491 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio > Capacidades personales — Preparación principal > Capacidades por fuente > Tamegona — NV100 (CANON-CREATURES, ficha 134) |
+| 1503 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio > Capacidades personales — Preparación principal > Capacidades por fuente > Undaria — NV100 (CANON-CREATURES, ficha 128) |
+| 1515 | 1. Los Arcontes de Solmer > 1.4. Darian Nerio > Capacidades personales — Preparación principal > Repertorio NV90 y facultades de liberación |
+| 1529 | 2. Casa Imperial de Solmer |
+| 1531 | 2. Casa Imperial de Solmer > 2.1. Lucerio IV de Solmer |
+| 1543 | 2. Casa Imperial de Solmer > 2.1. Lucerio IV de Solmer > Aspecto |
+| 1551 | 2. Casa Imperial de Solmer > 2.1. Lucerio IV de Solmer > Personalidad |
+| 1564 | 2. Casa Imperial de Solmer > 2.1. Lucerio IV de Solmer > Estado de conocimiento al cierre de *Valerio* — hito histórico |
+| 1566 | 2. Casa Imperial de Solmer > 2.1. Lucerio IV de Solmer > Estado de conocimiento al cierre de *Valerio* — hito histórico > Conocimiento confirmado |
+| 1573 | 2. Casa Imperial de Solmer > 2.1. Lucerio IV de Solmer > Estado de conocimiento al cierre de *Valerio* — hito histórico > Límites y cosas que no sabe |
+| 1580 | 2. Casa Imperial de Solmer > 2.1. Lucerio IV de Solmer > Estado de conocimiento al cierre de *Valerio* — hito histórico > Personas conocidas relevantes |
+| 1587 | 2. Casa Imperial de Solmer > 2.2. Vermina |
+| 1598 | 2. Casa Imperial de Solmer > 2.2. Vermina > Aspecto |
+| 1604 | 2. Casa Imperial de Solmer > 2.2. Vermina > Personalidad |
+| 1612 | 2. Casa Imperial de Solmer > 2.3. Terenio de Solmer |
+| 1623 | 2. Casa Imperial de Solmer > 2.3. Terenio de Solmer > Aspecto |
+| 1629 | 2. Casa Imperial de Solmer > 2.3. Terenio de Solmer > Personalidad |
+| 1639 | 2. Casa Imperial de Solmer > 2.4. Caelio de Solmer |
+| 1650 | 2. Casa Imperial de Solmer > 2.4. Caelio de Solmer > Aspecto |
+| 1654 | 2. Casa Imperial de Solmer > 2.4. Caelio de Solmer > Personalidad |
+| 1664 | 3. Los Veinticuatro Magísteres del Consejo Imperial |
+| 1672 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio |
+| 1690 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Aspecto |
+| 1698 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Personalidad y familia |
+| 1706 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Preparación real |
+| 1710 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Preparación real > Holómicor — Oscuro/Planta — NV 100 |
+| 1738 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Preparación real > Holómicor — Oscuro/Planta — NV 100 > La madre de los Valerio — conocimiento de autor |
+| 1742 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Preparación real > Calignis — Oscuro/Fuego — NV 100 |
+| 1770 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Preparación real > Amra — Oscuro — NV 100 |
+| 1798 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Preparación real > Lernyra — Mítico — NV 100 |
+| 1826 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Lógica de combate y secreto de rango |
+| 1837 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Capacidades personales — Preparación principal |
+| 1843 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Capacidades personales — Preparación principal > Capacidades por fuente |
+| 1845 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Capacidades personales — Preparación principal > Capacidades por fuente > Holómicor — NV100 (CANON-CREATURES, ficha 170) |
+| 1859 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Capacidades personales — Preparación principal > Capacidades por fuente > Calignis — NV100 (CANON-CREATURES, ficha 92) |
+| 1863 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Capacidades personales — Preparación principal > Capacidades por fuente > Amra — NV100 (CANON-CREATURES, ficha 146) |
+| 1875 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Capacidades personales — Preparación principal > Capacidades por fuente > Lernyra — NV100 (CANON-CREATURES, ficha 179) |
+| 1887 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.1. Cassaro Valerio > Capacidades personales — Preparación principal > Repertorio NV90 y facultades de liberación |
+| 1900 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.2. Meralda Torven |
+| 1913 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.2. Meralda Torven > Aspecto |
+| 1921 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.2. Meralda Torven > Persona y poder |
+| 1939 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.3. Decar Varen |
+| 1952 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.3. Decar Varen > Aspecto |
+| 1958 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.3. Decar Varen > Persona y poder |
+| 1972 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.4. Orren Calvio |
+| 1985 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.4. Orren Calvio > Aspecto |
+| 1991 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.4. Orren Calvio > Persona y poder |
+| 2007 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.5. Elian Arven |
+| 2020 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.5. Elian Arven > Aspecto |
+| 2026 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.5. Elian Arven > Historia en las Postas |
+| 2038 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.5. Elian Arven > Estado de conocimiento al cierre de *Valerio* — hito histórico |
+| 2040 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.5. Elian Arven > Estado de conocimiento al cierre de *Valerio* — hito histórico > Conocimiento confirmado |
+| 2046 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.5. Elian Arven > Estado de conocimiento al cierre de *Valerio* — hito histórico > Límites y cosas que no sabe |
+| 2052 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.5. Elian Arven > Estado de conocimiento al cierre de *Valerio* — hito histórico > Personas conocidas relevantes |
+| 2060 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.6. Celerio Veltar |
+| 2073 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.6. Celerio Veltar > Aspecto |
+| 2079 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.6. Celerio Veltar > Persona y poder |
+| 2093 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.7. Livia Marcena |
+| 2106 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.7. Livia Marcena > Aspecto |
+| 2112 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.7. Livia Marcena > Persona y poder |
+| 2126 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.8. Orvian Selcar |
+| 2139 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.8. Orvian Selcar > Aspecto |
+| 2145 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.8. Orvian Selcar > Persona y poder |
+| 2159 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.9. Doria Valcera |
+| 2171 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.9. Doria Valcera > Aspecto |
+| 2177 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.9. Doria Valcera > Persona y poder |
+| 2191 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.10. Tavio Cerlan |
+| 2204 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.10. Tavio Cerlan > Aspecto |
+| 2210 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.10. Tavio Cerlan > Persona y poder |
+| 2224 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.11. Cassia Mornal |
+| 2236 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.11. Cassia Mornal > Aspecto |
+| 2242 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.11. Cassia Mornal > Persona y poder |
+| 2256 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.12. Nerio Salven |
+| 2269 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.12. Nerio Salven > Aspecto |
+| 2275 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.12. Nerio Salven > Persona y poder |
+| 2291 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.13. Bereno Salvian |
+| 2304 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.13. Bereno Salvian > Aspecto |
+| 2310 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.13. Bereno Salvian > Persona y poder |
+| 2324 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.14. Mirella Cerdan |
+| 2336 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.14. Mirella Cerdan > Aspecto |
+| 2342 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.14. Mirella Cerdan > Persona y poder |
+| 2356 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.15. Vario Lucen |
+| 2369 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.15. Vario Lucen > Aspecto |
+| 2375 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.15. Vario Lucen > Persona y secreto |
+| 2395 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.16. Alisia Corven |
+| 2407 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.16. Alisia Corven > Aspecto |
+| 2413 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.16. Alisia Corven > Persona y poder |
+| 2429 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.17. Darcio Neral |
+| 2442 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.17. Darcio Neral > Aspecto |
+| 2448 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.17. Darcio Neral > Persona y poder |
+| 2462 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.18. Elara Montel |
+| 2475 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.18. Elara Montel > Aspecto |
+| 2481 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.18. Elara Montel > Persona y poder |
+| 2495 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.19. Savio Rencar |
+| 2507 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.19. Savio Rencar > Aspecto |
+| 2513 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.19. Savio Rencar > Persona y prestigio |
+| 2533 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.20. Marena Virel |
+| 2546 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.20. Marena Virel > Aspecto |
+| 2552 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.20. Marena Virel > Persona y poder |
+| 2570 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.21. Ceralio Padran |
+| 2582 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.21. Ceralio Padran > Aspecto |
+| 2588 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.21. Ceralio Padran > Persona y poder |
+| 2604 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.22. Favia Lurcen |
+| 2617 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.22. Favia Lurcen > Aspecto |
+| 2623 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.22. Favia Lurcen > Persona y poder |
+| 2639 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.23. Orelio Basten |
+| 2652 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.23. Orelio Basten > Aspecto |
+| 2658 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.23. Orelio Basten > Persona, negocios e información |
+| 2680 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.24. Talia Serano |
+| 2692 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.24. Talia Serano > Aspecto |
+| 2698 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.24. Talia Serano > Persona y privilegio |
+| 2718 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.25. Composición actual del Pacto de los Trece |
+| 2722 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.25. Composición actual del Pacto de los Trece > Pacto de los Trece — estado canónico de infección |
+| 2744 | 3. Los Veinticuatro Magísteres del Consejo Imperial > 3.25. Composición actual del Pacto de los Trece > Magísteres ajenos al Pacto |
+| 2766 | 4. Villa Ámbrela y entorno familiar de los Valerio |
+| 2768 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1. Adriano Valerio |
+| 2783 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1. Adriano Valerio > Aspecto |
+| 2789 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1. Adriano Valerio > Personalidad |
+| 2798 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1. Adriano Valerio > Estado de conocimiento al cierre de *Valerio* — hito histórico |
+| 2800 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1. Adriano Valerio > Estado de conocimiento al cierre de *Valerio* — hito histórico > Conocimiento confirmado |
+| 2817 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1. Adriano Valerio > Estado de conocimiento al cierre de *Valerio* — hito histórico > Inferencias e información incompleta |
+| 2822 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1. Adriano Valerio > Estado de conocimiento al cierre de *Valerio* — hito histórico > Límites y cosas que no sabe |
+| 2830 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1. Adriano Valerio > Estado de conocimiento al cierre de *Valerio* — hito histórico > Personas conocidas relevantes |
+| 2837 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1. Adriano Valerio > Actualización canónica durante y al cierre de *Universidad* |
+| 2839 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1. Adriano Valerio > Actualización canónica durante y al cierre de *Universidad* > Conocimiento confirmado nuevo |
+| 2855 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1. Adriano Valerio > Actualización canónica durante y al cierre de *Universidad* > Información que sigue oculta o incompleta |
+| 2862 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.A. Risco |
+| 2878 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.A. Risco > Aspecto |
+| 2890 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.A. Risco > Personalidad |
+| 2904 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.A. Risco > Relación con Adriano |
+| 2918 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.A. Risco > Relación con Helena, Alex y la familia |
+| 2930 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.A. Risco > Comunicación y percepción |
+| 2940 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.A. Risco > Combate y desarrollo |
+| 2952 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.A. Risco > Estado de experiencia al cierre de *Valerio* — hito histórico |
+| 2954 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.A. Risco > Estado de experiencia al cierre de *Valerio* — hito histórico > Experiencia confirmada |
+| 2967 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.A. Risco > Estado de experiencia al cierre de *Valerio* — hito histórico > Límites |
+| 2974 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.A. Risco > Desarrollo futuro — planificación de autor, NO ocurrido todavía |
+| 2992 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.B. Mota |
+| 3008 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.B. Mota > Aspecto |
+| 3018 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.B. Mota > Personalidad |
+| 3032 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.B. Mota > Relación con Adriano |
+| 3046 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.B. Mota > Comunicación y percepción |
+| 3054 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.B. Mota > Combate y desarrollo |
+| 3066 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.B. Mota > Estado de experiencia al cierre de *Valerio* — hito histórico |
+| 3068 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.B. Mota > Estado de experiencia al cierre de *Valerio* — hito histórico > Experiencia confirmada |
+| 3081 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.B. Mota > Estado de experiencia al cierre de *Valerio* — hito histórico > Límites |
+| 3088 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.B. Mota > Desarrollo posterior a *Universidad* — planificación, NO ocurrido todavía |
+| 3102 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.C. Brumarina (antes Eosmis) |
+| 3119 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.C. Brumarina (antes Eosmis) > Etapa Eosmis — aspecto histórico |
+| 3129 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.C. Brumarina (antes Eosmis) > Personalidad |
+| 3143 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.C. Brumarina (antes Eosmis) > Relación con Adriano |
+| 3153 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.C. Brumarina (antes Eosmis) > Comunicación y percepción |
+| 3163 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.C. Brumarina (antes Eosmis) > Combate y desarrollo |
+| 3173 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.C. Brumarina (antes Eosmis) > Estado de experiencia al cierre de *Valerio* — hito histórico |
+| 3175 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.C. Brumarina (antes Eosmis) > Estado de experiencia al cierre de *Valerio* — hito histórico > Experiencia confirmada |
+| 3187 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.C. Brumarina (antes Eosmis) > Estado de experiencia al cierre de *Valerio* — hito histórico > Límites |
+| 3195 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.C. Brumarina (antes Eosmis) > Actualización de experiencia durante *Universidad* |
+| 3204 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.C. Brumarina (antes Eosmis) > Desarrollo posterior a *Universidad* — planificación, NO ocurrido todavía |
+| 3216 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.D. Náyara (antes Gútula) |
+| 3233 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.D. Náyara (antes Gútula) > Etapa Gútula — aspecto histórico |
+| 3243 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.D. Náyara (antes Gútula) > Personalidad |
+| 3257 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.D. Náyara (antes Gútula) > Relación con Adriano |
+| 3269 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.D. Náyara (antes Gútula) > Comunicación y percepción |
+| 3279 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.D. Náyara (antes Gútula) > Combate y desarrollo |
+| 3289 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.D. Náyara (antes Gútula) > Estado de experiencia al cierre de *Valerio* — hito histórico |
+| 3291 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.D. Náyara (antes Gútula) > Estado de experiencia al cierre de *Valerio* — hito histórico > Experiencia confirmada |
+| 3303 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.D. Náyara (antes Gútula) > Estado de experiencia al cierre de *Valerio* — hito histórico > Límites |
+| 3312 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.D. Náyara (antes Gútula) > Actualización de experiencia durante *Universidad* |
+| 3321 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.1.D. Náyara (antes Gútula) > Desarrollo posterior a *Universidad* — planificación, NO ocurrido todavía |
+| 3335 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.2. Olivia |
+| 3348 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.2. Olivia > Aspecto |
+| 3354 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.2. Olivia > Personalidad |
+| 3363 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.2. Olivia > Estado de conocimiento al cierre de *Valerio* — hito histórico |
+| 3365 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.2. Olivia > Estado de conocimiento al cierre de *Valerio* — hito histórico > Conocimiento confirmado |
+| 3376 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.2. Olivia > Estado de conocimiento al cierre de *Valerio* — hito histórico > Límites y cosas que no sabe |
+| 3383 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.2. Olivia > Estado de conocimiento al cierre de *Valerio* — hito histórico > Personas conocidas relevantes |
+| 3390 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.3. Marco Valerio |
+| 3404 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.3. Marco Valerio > Aspecto |
+| 3410 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.3. Marco Valerio > Personalidad |
+| 3419 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.3. Marco Valerio > Estado de conocimiento al cierre de *Valerio* — hito histórico |
+| 3421 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.3. Marco Valerio > Estado de conocimiento al cierre de *Valerio* — hito histórico > Conocimiento confirmado |
+| 3433 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.3. Marco Valerio > Estado de conocimiento al cierre de *Valerio* — hito histórico > Límites y cosas que no sabe |
+| 3440 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.3. Marco Valerio > Estado de conocimiento al cierre de *Valerio* — hito histórico > Personas conocidas relevantes |
+| 3447 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.4. Helena |
+| 3460 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.4. Helena > Aspecto |
+| 3466 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.4. Helena > Personalidad |
+| 3481 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.4. Helena > Estado de conocimiento al cierre de *Valerio* — hito histórico |
+| 3483 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.4. Helena > Estado de conocimiento al cierre de *Valerio* — hito histórico > Conocimiento confirmado |
+| 3491 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.4. Helena > Estado de conocimiento al cierre de *Valerio* — hito histórico > Límites, secretos mantenidos y cosas que no sabe |
+| 3498 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.4. Helena > Estado de conocimiento al cierre de *Valerio* — hito histórico > Personas conocidas relevantes |
+| 3505 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.5. Alex |
+| 3518 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.5. Alex > Aspecto |
+| 3524 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.5. Alex > Personalidad |
+| 3533 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.5. Alex > Estado de conocimiento al cierre de *Valerio* — hito histórico |
+| 3535 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.5. Alex > Estado de conocimiento al cierre de *Valerio* — hito histórico > Conocimiento confirmado |
+| 3544 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.5. Alex > Estado de conocimiento al cierre de *Valerio* — hito histórico > Límites y cosas que no sabe |
+| 3552 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.5. Alex > Estado de conocimiento al cierre de *Valerio* — hito histórico > Personas conocidas relevantes |
+| 3559 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.6. Ciro |
+| 3572 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.6. Ciro > Aspecto |
+| 3578 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.6. Ciro > Personalidad |
+| 3587 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.6. Ciro > Estado de conocimiento al morir en *Valerio* |
+| 3589 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.6. Ciro > Estado de conocimiento al morir en *Valerio* > Conocimiento confirmado |
+| 3596 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.6. Ciro > Estado de conocimiento al morir en *Valerio* > Límites al morir |
+| 3602 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.6. Ciro > Estado de conocimiento al morir en *Valerio* > Personas conocidas relevantes |
+| 3609 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.7. Valco |
+| 3622 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.7. Valco > Aspecto |
+| 3628 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.7. Valco > Personalidad |
+| 3637 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.7. Valco > Estado de conocimiento al morir en *Valerio* |
+| 3639 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.7. Valco > Estado de conocimiento al morir en *Valerio* > Conocimiento confirmado |
+| 3646 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.7. Valco > Estado de conocimiento al morir en *Valerio* > Límites al morir |
+| 3651 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.7. Valco > Estado de conocimiento al morir en *Valerio* > Personas conocidas relevantes |
+| 3657 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.8. Flavia Valco |
+| 3669 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.8. Flavia Valco > Aspecto |
+| 3673 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.8. Flavia Valco > Personalidad |
+| 3682 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.8. Flavia Valco > Estado de conocimiento al cierre de *Valerio* — hito histórico |
+| 3684 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.8. Flavia Valco > Estado de conocimiento al cierre de *Valerio* — hito histórico > Conocimiento confirmado |
+| 3695 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.8. Flavia Valco > Estado de conocimiento al cierre de *Valerio* — hito histórico > Límites y cosas que no sabe |
+| 3703 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.8. Flavia Valco > Estado de conocimiento al cierre de *Valerio* — hito histórico > Personas conocidas relevantes |
+| 3710 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.9. Sabina Cerio |
+| 3720 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.9. Sabina Cerio > Aspecto |
+| 3726 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.9. Sabina Cerio > Personalidad |
+| 3734 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.9. Sabina Cerio > Estado de conocimiento al cierre de *Valerio* — hito histórico |
+| 3736 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.9. Sabina Cerio > Estado de conocimiento al cierre de *Valerio* — hito histórico > Conocimiento confirmado |
+| 3744 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.9. Sabina Cerio > Estado de conocimiento al cierre de *Valerio* — hito histórico > Límites y cosas que no sabe |
+| 3751 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.9. Sabina Cerio > Estado de conocimiento al cierre de *Valerio* — hito histórico > Personas conocidas relevantes |
+| 3755 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.10. Gabino Varo |
+| 3768 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.10. Gabino Varo > Aspecto |
+| 3772 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.10. Gabino Varo > Personalidad |
+| 3778 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.10. Gabino Varo > Estado de conocimiento al cierre de *Despertar* — hito histórico |
+| 3780 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.10. Gabino Varo > Estado de conocimiento al cierre de *Despertar* — hito histórico > Conocimiento confirmado |
+| 3788 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.10. Gabino Varo > Estado de conocimiento al cierre de *Despertar* — hito histórico > Límites y cosas que no sabe |
+| 3795 | 4. Villa Ámbrela y entorno familiar de los Valerio > 4.10. Gabino Varo > Estado de conocimiento al cierre de *Despertar* — hito histórico > Personas conocidas relevantes |
+| 3801 | 5. Personajes incorporados o definidos en *Valerio* |
+| 3803 | 5. Personajes incorporados o definidos en *Valerio* > 5.1. Naim |
+| 3815 | 5. Personajes incorporados o definidos en *Valerio* > 5.1. Naim > Personalidad y función |
+| 3819 | 5. Personajes incorporados o definidos en *Valerio* > 5.1. Naim > Estado de conocimiento al cierre de *Valerio* — hito histórico |
+| 3821 | 5. Personajes incorporados o definidos en *Valerio* > 5.1. Naim > Estado de conocimiento al cierre de *Valerio* — hito histórico > Conocimiento confirmado |
+| 3829 | 5. Personajes incorporados o definidos en *Valerio* > 5.1. Naim > Estado de conocimiento al cierre de *Valerio* — hito histórico > Información falsa o incompleta |
+| 3840 | 5. Personajes incorporados o definidos en *Valerio* > 5.2. Haruen |
+| 3851 | 5. Personajes incorporados o definidos en *Valerio* > 5.2. Haruen > Aspecto y personalidad |
+| 3855 | 5. Personajes incorporados o definidos en *Valerio* > 5.2. Haruen > Estado de conocimiento al cierre de *Valerio* — hito histórico |
+| 3863 | 5. Personajes incorporados o definidos en *Valerio* > 5.2. Haruen > Estado de conocimiento al cierre de *Valerio* — hito histórico > Límites |
+| 3870 | 5. Personajes incorporados o definidos en *Valerio* > 5.3. Beltrán |
+| 3880 | 5. Personajes incorporados o definidos en *Valerio* > 5.3. Beltrán > Personalidad y continuidad |
+| 3884 | 5. Personajes incorporados o definidos en *Valerio* > 5.3. Beltrán > Estado de conocimiento al cierre de *Valerio* — hito histórico |
+| 3893 | 5. Personajes incorporados o definidos en *Valerio* > 5.4. Aulo |
+| 3903 | 5. Personajes incorporados o definidos en *Valerio* > 5.4. Aulo > Continuidad |
+| 3907 | 5. Personajes incorporados o definidos en *Valerio* > 5.4. Aulo > Continuidad > Límites |
+| 3913 | 5. Personajes incorporados o definidos en *Valerio* > 5.5. Lucano |
+| 3923 | 5. Personajes incorporados o definidos en *Valerio* > 5.5. Lucano > Continuidad |
+| 3927 | 5. Personajes incorporados o definidos en *Valerio* > 5.5. Lucano > Continuidad > Límites |
+| 3933 | 5. Personajes incorporados o definidos en *Valerio* > 5.6. Tacio |
+| 3943 | 5. Personajes incorporados o definidos en *Valerio* > 5.6. Tacio > Continuidad y conocimiento |
+| 3951 | 5. Personajes incorporados o definidos en *Valerio* > 5.7. Celsa |
+| 3961 | 5. Personajes incorporados o definidos en *Valerio* > 5.7. Celsa > Continuidad y conocimiento |
+| 3969 | 5. Personajes incorporados o definidos en *Valerio* > 5.8. Vibia |
+| 3979 | 5. Personajes incorporados o definidos en *Valerio* > 5.8. Vibia > Continuidad y conocimiento |
+| 3987 | 5. Personajes incorporados o definidos en *Valerio* > 5.9. Maro |
+| 3997 | 5. Personajes incorporados o definidos en *Valerio* > 5.9. Maro > Continuidad y conocimiento |
+| 4005 | 5. Personajes incorporados o definidos en *Valerio* > 5.10. Mirea |
+| 4018 | 5. Personajes incorporados o definidos en *Valerio* > 5.10. Mirea > Conocimiento de autor y continuidad histórica |
+| 4028 | Promoción de Adriano — Universidad Imperial de Invocadores |
+| 4035 | Promoción de Adriano — Universidad Imperial de Invocadores > Criterios generales de la promoción |
+| 4050 | 1. Celia Lousada |
+| 4060 | 1. Celia Lousada > Descripción física |
+| 4064 | 1. Celia Lousada > Motivación |
+| 4068 | 1. Celia Lousada > Psicología |
+| 4074 | 1. Celia Lousada > Al entrar en la Universidad |
+| 4079 | 1. Celia Lousada > Al entrar en la Universidad > Preparación principal |
+| 4086 | 1. Celia Lousada > Proyección previa de graduación — NO CANÓNICA |
+| 4091 | 1. Celia Lousada > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
+| 4102 | 2. Maelle Vaurin |
+| 4120 | 2. Maelle Vaurin > Descripción física |
+| 4126 | 2. Maelle Vaurin > Identidad de cobertura |
+| 4138 | 2. Maelle Vaurin > Vínculos y Preparación de ingreso (DEC-032) |
+| 4154 | 2. Maelle Vaurin > Vínculos y Preparación de ingreso (DEC-032) > Néspira de Maelle — ficha individual al ingreso |
+| 4174 | 2. Maelle Vaurin > Motivación |
+| 4188 | 2. Maelle Vaurin > Psicología |
+| 4198 | Familia real de Corona Azur |
+| 4200 | Familia real de Corona Azur > Casa Auvrelle |
+| 4208 | Familia real de Corona Azur > Geraud Auvrelle |
+| 4236 | Familia real de Corona Azur > Aveline Auvrelle |
+| 4258 | Familia real de Corona Azur > Bastien Auvrelle |
+| 4278 | Familia real de Corona Azur > El matrimonio con el Arconte |
+| 4296 | Familia real de Corona Azur > Planificación previa — NO CANÓNICA |
+| 4310 | Etienne de Versants — Arconte de Corona Azur |
+| 4326 | Etienne de Versants — Arconte de Corona Azur > Aspecto y vestimenta |
+| 4330 | Etienne de Versants — Arconte de Corona Azur > Personalidad y voz |
+| 4334 | Etienne de Versants — Arconte de Corona Azur > Historia y Casa Versants |
+| 4338 | Etienne de Versants — Arconte de Corona Azur > Preparación principal |
+| 4342 | Etienne de Versants — Arconte de Corona Azur > Preparación principal > Umbrafen — Oscuro / Mítico — NV 100 |
+| 4372 | Etienne de Versants — Arconte de Corona Azur > Preparación principal > Gelápagos — Agua / Luz — NV 100 |
+| 4403 | Etienne de Versants — Arconte de Corona Azur > Preparación principal > Tenguro — Aire / Oscuro — NV 100 |
+| 4427 | Etienne de Versants — Arconte de Corona Azur > Preparación principal > Gremorak — Oscuro / Tierra — NV 100 |
+| 4457 | Etienne de Versants — Arconte de Corona Azur > Preparación personal — Capacidades del Vínculo (DEC-029) |
+| 4461 | Etienne de Versants — Arconte de Corona Azur > Preparación personal — Capacidades del Vínculo (DEC-029) > Semilla estadística individual |
+| 4484 | Etienne de Versants — Arconte de Corona Azur > Preparación personal — Capacidades del Vínculo (DEC-029) > Equipamiento personal habitual — confirmado |
+| 4495 | Etienne de Versants — Arconte de Corona Azur > Preparación personal — Capacidades del Vínculo (DEC-029) > Repertorio completo desbloqueado |
+| 4506 | Etienne de Versants — Arconte de Corona Azur > Preparación personal — Capacidades del Vínculo (DEC-029) > Forma humana — magia preparada |
+| 4517 | Etienne de Versants — Arconte de Corona Azur > Preparación personal — Capacidades del Vínculo (DEC-029) > Ascensión de las sombras — forma completa equipada |
+| 4529 | Etienne de Versants — Arconte de Corona Azur > Preparación personal — Capacidades del Vínculo (DEC-029) > Caparazón de hielo — forma media equipada |
+| 4533 | Etienne de Versants — Arconte de Corona Azur > Preparación personal — Capacidades del Vínculo (DEC-029) > Capacidades no equipadas habitualmente |
+| 4539 | Etienne de Versants — Arconte de Corona Azur > Preparación personal — Capacidades del Vínculo (DEC-029) > Facultades narrativas poseídas — sin espacio de equipamiento |
+| 4545 | Etienne de Versants — Arconte de Corona Azur > Preparación personal — Capacidades del Vínculo (DEC-029) > Límites de uso y coherencia mecánica |
+| 4553 | Etienne de Versants — Arconte de Corona Azur > Lógica de combate |
+| 4557 | Etienne de Versants — Arconte de Corona Azur > Relaciones políticas y familiares |
+| 4563 | Etienne de Versants — Arconte de Corona Azur > Familia y relación con Versants |
+| 4567 | Etienne de Versants — Arconte de Corona Azur > Estado de conocimiento |
+| 4576 | Etienne de Versants — Arconte de Corona Azur > Estado de conocimiento > Capacidades personales — Preparación principal |
+| 4582 | Etienne de Versants — Arconte de Corona Azur > Estado de conocimiento > Capacidades personales — Preparación principal > Capacidades por fuente |
+| 4584 | Etienne de Versants — Arconte de Corona Azur > Estado de conocimiento > Capacidades personales — Preparación principal > Capacidades por fuente > Umbrafen — NV100 (CANON-CREATURES, ficha 24) |
+| 4596 | Etienne de Versants — Arconte de Corona Azur > Estado de conocimiento > Capacidades personales — Preparación principal > Capacidades por fuente > Gelápagos — NV100 (CANON-CREATURES, ficha 155) |
+| 4610 | Etienne de Versants — Arconte de Corona Azur > Estado de conocimiento > Capacidades personales — Preparación principal > Capacidades por fuente > Tenguro — NV100 (CANON-CREATURES, ficha 161) |
+| 4622 | Etienne de Versants — Arconte de Corona Azur > Estado de conocimiento > Capacidades personales — Preparación principal > Capacidades por fuente > Gremorak — NV100 (CANON-CREATURES, ficha 167) |
+| 4630 | Etienne de Versants — Arconte de Corona Azur > Estado de conocimiento > Capacidades personales — Preparación principal > Repertorio NV90 y facultades de liberación |
+| 4644 | 3. Prisca Eburia |
+| 4654 | 3. Prisca Eburia > Descripción física |
+| 4658 | 3. Prisca Eburia > Motivación |
+| 4662 | 3. Prisca Eburia > Psicología |
+| 4668 | 3. Prisca Eburia > Al entrar en la Universidad |
+| 4673 | 3. Prisca Eburia > Al entrar en la Universidad > Preparación principal |
+| 4681 | 3. Prisca Eburia > Proyección previa de graduación — NO CANÓNICA |
+| 4686 | 3. Prisca Eburia > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
+| 4699 | 4. Mara Fornia |
+| 4709 | 4. Mara Fornia > Descripción física |
+| 4713 | 4. Mara Fornia > Motivación |
+| 4717 | 4. Mara Fornia > Psicología |
+| 4723 | 4. Mara Fornia > Al entrar en la Universidad |
+| 4728 | 4. Mara Fornia > Al entrar en la Universidad > Preparación principal |
+| 4735 | 4. Mara Fornia > Proyección previa de graduación — NO CANÓNICA |
+| 4740 | 4. Mara Fornia > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
+| 4753 | 5. Silvia Vardana |
+| 4770 | 5. Silvia Vardana > Descripción física |
+| 4774 | 5. Silvia Vardana > Motivación |
+| 4782 | 5. Silvia Vardana > Psicología |
+| 4788 | 5. Silvia Vardana > Al entrar en la Universidad |
+| 4793 | 5. Silvia Vardana > Al entrar en la Universidad > Preparación principal |
+| 4800 | 5. Silvia Vardana > Vínculos previstos durante segundo curso — no narrados |
+| 4804 | 5. Silvia Vardana > Proyección previa de graduación — NO CANÓNICA |
+| 4809 | 5. Silvia Vardana > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
+| 4820 | 5. Silvia Vardana > Planificación previa — NO CANÓNICA |
+| 4827 | Familia Vardana — Ampliación de Silvia |
+| 4851 | Familia Vardana — Ampliación de Silvia > 1. El taller de sellos Vardana |
+| 4863 | Familia Vardana — Ampliación de Silvia > 1. El taller de sellos Vardana > Materiales y técnicas |
+| 4879 | Familia Vardana — Ampliación de Silvia > 1. El taller de sellos Vardana > Organización |
+| 4889 | Familia Vardana — Ampliación de Silvia > 2. Los padres de Silvia |
+| 4891 | Familia Vardana — Ampliación de Silvia > 2. Los padres de Silvia > Dacio Vardano — Padre |
+| 4935 | Familia Vardana — Ampliación de Silvia > 2. Los padres de Silvia > Sabina Vardana — Madre |
+| 4981 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores |
+| 4983 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Livia Vardana — Hermana mayor |
+| 4995 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Livia Vardana — Hermana mayor > Aspecto físico |
+| 5007 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Livia Vardana — Hermana mayor > Personalidad y ocupación |
+| 5023 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Livia Vardana — Hermana mayor > Matrimonio con Tiberio Varen |
+| 5039 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Livia Vardana — Hermana mayor > Hijos |
+| 5051 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Livia Vardana — Hermana mayor > Relación con Silvia |
+| 5069 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Claudia Vardana — Segunda hermana |
+| 5098 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Claudia Vardana — Segunda hermana > Darío Cerano — Esposo de Claudia |
+| 5121 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Emilia Vardana — Tercera hermana |
+| 5150 | Familia Vardana — Ampliación de Silvia > 3. Las tres hermanas mayores > Emilia Vardana — Tercera hermana > Néstor Arvenio — Esposo de Emilia |
+| 5175 | Familia Vardana — Ampliación de Silvia > 4. Las expectativas matrimoniales de los Vardana |
+| 5209 | Familia Vardana — Ampliación de Silvia > 5. El conflicto de Silvia |
+| 5257 | 6. Neria Tosca |
+| 5269 | 6. Neria Tosca > Descripción física |
+| 5273 | 6. Neria Tosca > Motivación |
+| 5277 | 6. Neria Tosca > Psicología |
+| 5283 | 6. Neria Tosca > Al entrar en la Universidad |
+| 5288 | 6. Neria Tosca > Al entrar en la Universidad > Preparación principal |
+| 5295 | 6. Neria Tosca > Proyección previa de graduación — NO CANÓNICA |
+| 5300 | 6. Neria Tosca > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
+| 5313 | 7. Marcia Bravia |
+| 5323 | 7. Marcia Bravia > Descripción física |
+| 5327 | 7. Marcia Bravia > Motivación |
+| 5331 | 7. Marcia Bravia > Psicología |
+| 5337 | 7. Marcia Bravia > Al entrar en la Universidad |
+| 5342 | 7. Marcia Bravia > Al entrar en la Universidad > Preparación principal |
+| 5349 | 7. Marcia Bravia > Proyección previa de graduación — NO CANÓNICA |
+| 5354 | 7. Marcia Bravia > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
+| 5365 | 8. Elvia Arven |
+| 5378 | 8. Elvia Arven > Descripción física |
+| 5382 | 8. Elvia Arven > Motivación |
+| 5386 | 8. Elvia Arven > Psicología |
+| 5392 | 8. Elvia Arven > Familia y relación con su padre |
+| 5400 | 8. Elvia Arven > Al entrar en la Universidad |
+| 5405 | 8. Elvia Arven > Al entrar en la Universidad > Preparación principal — ingreso, 28/09/349 EI (DEC-052) |
+| 5412 | 8. Elvia Arven > Proyección previa de graduación — NO CANÓNICA |
+| 5417 | 8. Elvia Arven > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
+| 5428 | 8. Elvia Arven > Elian Arven — Padre de Elvia |
+| 5445 | 9. Octavia Quintela |
+| 5455 | 9. Octavia Quintela > Descripción física |
+| 5459 | 9. Octavia Quintela > Motivación |
+| 5463 | 9. Octavia Quintela > Psicología |
+| 5469 | 9. Octavia Quintela > Al entrar en la Universidad |
+| 5474 | 9. Octavia Quintela > Al entrar en la Universidad > Preparación principal |
+| 5479 | 9. Octavia Quintela > Proyección previa de graduación — NO CANÓNICA |
+| 5484 | 9. Octavia Quintela > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
+| 5493 | 9. Octavia Quintela > Planificación previa — NO CANÓNICA |
+| 5498 | 10. Brenn Veyr |
+| 5523 | 10. Brenn Veyr > Descripción física |
+| 5529 | 10. Brenn Veyr > Familia |
+| 5553 | 10. Brenn Veyr > Familia > El silencio sobre su familia |
+| 5589 | 10. Brenn Veyr > Motivación |
+| 5609 | 10. Brenn Veyr > Psicología |
+| 5639 | 10. Brenn Veyr > Al entrar en la Universidad |
+| 5644 | 10. Brenn Veyr > Al entrar en la Universidad > Preparación principal |
+| 5658 | 10. Brenn Veyr > Proyección previa de graduación — NO CANÓNICA |
+| 5663 | 10. Brenn Veyr > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
+| 5679 | 10. Brenn Veyr > Planificación previa — NO CANÓNICA |
+| 5699 | Familia Veyr |
+| 5701 | Familia Veyr > Hagen Veyr |
+| 5718 | Familia Veyr > Hagen Veyr > Preparación y capacidades de autor — DEC-044 |
+| 5741 | Familia Veyr > Hagen Veyr > Descripción física |
+| 5751 | Familia Veyr > Hagen Veyr > Personalidad |
+| 5771 | Familia Veyr > Hagen Veyr > Sus hijos |
+| 5797 | Familia Veyr > Hagen Veyr > Brenn y su madre |
+| 5813 | Familia Veyr > Hagen Veyr > Paternidad |
+| 5841 | Familia Veyr > Brenn |
+| 5867 | Familia Veyr > Brenn > La Universidad |
+| 5885 | Familia Veyr > Brenn > Valdrakar |
+| 5909 | Familia Veyr > Los doce hijos |
+| 5913 | Familia Veyr > Los doce hijos > Primera madre |
+| 5927 | Familia Veyr > Los doce hijos > Segunda madre |
+| 5935 | Familia Veyr > Los doce hijos > Tercera madre |
+| 5943 | Familia Veyr > Los doce hijos > Rivalidad |
+| 5963 | Familia Veyr > Gerwin y Falk |
+| 5981 | Familia Veyr > Caelio de Solmer — conocimiento de autor |
+| 6017 | 11. Leandro Quirino |
+| 6027 | 11. Leandro Quirino > Descripción física |
+| 6031 | 11. Leandro Quirino > Motivación |
+| 6035 | 11. Leandro Quirino > Psicología |
+| 6041 | 11. Leandro Quirino > Al entrar en la Universidad |
+| 6046 | 11. Leandro Quirino > Al entrar en la Universidad > Preparación principal |
+| 6051 | 11. Leandro Quirino > Proyección previa de graduación — NO CANÓNICA |
+| 6056 | 11. Leandro Quirino > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
+| 6069 | 12. Crispo Servilio |
+| 6082 | 12. Crispo Servilio > Descripción física |
+| 6086 | 12. Crispo Servilio > Motivación |
+| 6090 | 12. Crispo Servilio > Psicología |
+| 6096 | 12. Crispo Servilio > Familia y relación con Trajano |
+| 6102 | 12. Crispo Servilio > Al entrar en la Universidad |
+| 6107 | 12. Crispo Servilio > Al entrar en la Universidad > Preparación principal |
+| 6113 | 12. Crispo Servilio > Proyección previa de graduación — NO CANÓNICA |
+| 6118 | 12. Crispo Servilio > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
+| 6133 | Trajano Servilio — Padre de Crispo |
+| 6145 | Trajano Servilio — Padre de Crispo > Descripción y carácter |
+| 6151 | Trajano Servilio — Padre de Crispo > Gobierno de Lurena |
+| 6157 | Trajano Servilio — Padre de Crispo > Relación con Crispo |
+| 6161 | Trajano Servilio — Padre de Crispo > Proyección en *El emperador de las cenizas* — Guion, no hecho narrado aceptado |
+| 6169 | 13. Fausto Merro |
+| 6179 | 13. Fausto Merro > Descripción física |
+| 6183 | 13. Fausto Merro > Motivación |
+| 6187 | 13. Fausto Merro > Psicología |
+| 6193 | 13. Fausto Merro > Al entrar en la Universidad |
+| 6198 | 13. Fausto Merro > Al entrar en la Universidad > Preparación principal — propuesta para la versión ampliada, 28/09/349 EI |
+| 6205 | 13. Fausto Merro > Proyección previa de graduación — NO CANÓNICA |
+| 6210 | 13. Fausto Merro > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
+| 6221 | 14. Aulo Bragano |
+| 6231 | 14. Aulo Bragano > Descripción física |
+| 6235 | 14. Aulo Bragano > Motivación |
+| 6239 | 14. Aulo Bragano > Psicología |
+| 6245 | 14. Aulo Bragano > Al entrar en la Universidad |
+| 6250 | 14. Aulo Bragano > Al entrar en la Universidad > Preparación principal |
+| 6255 | 14. Aulo Bragano > Proyección previa de graduación — NO CANÓNICA |
+| 6260 | 14. Aulo Bragano > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
+| 6273 | 15. Lucio Aredes |
+| 6286 | 15. Lucio Aredes > Descripción física |
+| 6290 | 15. Lucio Aredes > Motivación |
+| 6294 | 15. Lucio Aredes > Psicología |
+| 6300 | 15. Lucio Aredes > Al entrar en la Universidad |
+| 6305 | 15. Lucio Aredes > Al entrar en la Universidad > Preparación principal |
+| 6312 | 15. Lucio Aredes > Proyección previa de graduación — NO CANÓNICA |
+| 6317 | 15. Lucio Aredes > Proyección previa de graduación — NO CANÓNICA > Preparación principal |
+| 6326 | 15. Lucio Aredes > Planificación previa — NO CANÓNICA |
+| 6334 | Familia Aredes — Ampliación de Lucio |
+| 6353 | Familia Aredes — Ampliación de Lucio > 1. El antiguo linaje y el taller Aredes |
+| 6355 | Familia Aredes — Ampliación de Lucio > 1. El antiguo linaje y el taller Aredes > Origen del apellido |
+| 6361 | Familia Aredes — Ampliación de Lucio > 1. El antiguo linaje y el taller Aredes > El taller de grabados |
+| 6367 | Familia Aredes — Ampliación de Lucio > 1. El antiguo linaje y el taller Aredes > La pluma de Fényrax |
+| 6371 | Familia Aredes — Ampliación de Lucio > 1. El antiguo linaje y el taller Aredes > La sucesión |
+| 6379 | Familia Aredes — Ampliación de Lucio > 2. La posada de Villa Estora |
+| 6389 | Familia Aredes — Ampliación de Lucio > 3. Los padres de Lucio |
+| 6391 | Familia Aredes — Ampliación de Lucio > 3. Los padres de Lucio > Servio — Padre |
+| 6412 | Familia Aredes — Ampliación de Lucio > 3. Los padres de Lucio > Mariela Aredes — Madre |
+| 6434 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes |
+| 6451 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Lucio Aredes — Primogénito |
+| 6457 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Dacio Aredes — Segundo hijo |
+| 6472 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Tadeo Aredes — Tercer hijo |
+| 6485 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Elia Aredes — Cuarta hija |
+| 6498 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Bruno Aredes — Quinto hijo |
+| 6511 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Nora Aredes — Sexta hija |
+| 6524 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Nela Aredes — Séptima hija |
+| 6537 | Familia Aredes — Ampliación de Lucio > 4. Los ocho hermanos Aredes > Milo Aredes — Octavo hijo |
+| 6552 | Familia Aredes — Ampliación de Lucio > 5. Los abuelos maternos |
+| 6554 | Familia Aredes — Ampliación de Lucio > 5. Los abuelos maternos > Octavio Aredes — Abuelo materno |
+| 6575 | Familia Aredes — Ampliación de Lucio > 5. Los abuelos maternos > Teresa Aredes — Abuela materna |
+| 6595 | Familia Aredes — Ampliación de Lucio > 6. Los abuelos paternos |
+| 6601 | Familia Aredes — Ampliación de Lucio > 7. El despertar de Lucio y las expectativas familiares |
+| 6613 | Familia Aredes — Ampliación de Lucio > 8. La influencia familiar y la contradicción de Lucio |
+| 6623 | Familia Aredes — Ampliación de Lucio > 9. Síntesis familiar |
+| 6629 | Resumen canónico de la promoción al cierre de la novela III |
+| 6651 | Resumen canónico de la promoción al cierre de la novela III > Distribución al comenzar |
+| 6658 | Resumen canónico de la promoción al cierre de la novela III > Relaciones narrativas canónicas con Adriano |
+| 6669 | PARTE — PROFESORES DE LA UNIVERSIDAD |
+| 6671 | PROFESORES DE LA UNIVERSIDAD IMPERIAL DE INVOCADORES |
+| 6679 | PROFESORES DE LA UNIVERSIDAD IMPERIAL DE INVOCADORES > Organización docente |
+| 6708 | 1. Eulalia Cordeia |
+| 6722 | 1. Eulalia Cordeia > La cátedra |
+| 6740 | 1. Eulalia Cordeia > Personalidad |
+| 6750 | 1. Eulalia Cordeia > Su entendimiento del Vínculo |
+| 6770 | 1. Eulalia Cordeia > Aproximación a los problemas |
+| 6787 | 1. Eulalia Cordeia > Forma de enseñar |
+| 6799 | 1. Eulalia Cordeia > Preparación principal |
+| 6806 | 1. Eulalia Cordeia > Intervención canónica en *Universidad* |
+| 6826 | 2. Galo Almeira |
+| 6840 | 2. Galo Almeira > La cátedra |
+| 6858 | 2. Galo Almeira > Personalidad |
+| 6868 | 2. Galo Almeira > Su entendimiento del tema |
+| 6896 | 2. Galo Almeira > Aproximación a los problemas |
+| 6916 | 2. Galo Almeira > Forma de enseñar |
+| 6932 | 2. Galo Almeira > Preparación principal |
+| 6939 | 2. Galo Almeira > Intervención canónica en *Universidad* |
+| 6956 | 3. Silvano Moure |
+| 6968 | 3. Silvano Moure > La cátedra |
+| 6985 | 3. Silvano Moure > Personalidad |
+| 6999 | 3. Silvano Moure > Su entendimiento del tema |
+| 7019 | 3. Silvano Moure > Aproximación a los problemas |
+| 7037 | 3. Silvano Moure > Forma de enseñar |
+| 7059 | 3. Silvano Moure > Preparación principal |
+| 7066 | 3. Silvano Moure > Intervención canónica en *Universidad* |
+| 7081 | 4. Teodora Gouveia |
+| 7093 | 4. Teodora Gouveia > La cátedra |
+| 7118 | 4. Teodora Gouveia > Personalidad |
+| 7126 | 4. Teodora Gouveia > Su entendimiento del tema |
+| 7152 | 4. Teodora Gouveia > Aproximación a los problemas |
+| 7168 | 4. Teodora Gouveia > Forma de enseñar |
+| 7186 | 4. Teodora Gouveia > Preparación principal |
+| 7193 | 4. Teodora Gouveia > Estado canónico en *Universidad* |
+| 7204 | 5. Domitia Serpa |
+| 7216 | 5. Domitia Serpa > La cátedra |
+| 7235 | 5. Domitia Serpa > Personalidad |
+| 7247 | 5. Domitia Serpa > Su entendimiento del tema |
+| 7269 | 5. Domitia Serpa > Aproximación a los problemas |
+| 7281 | 5. Domitia Serpa > Forma de enseñar |
+| 7291 | 5. Domitia Serpa > Preparación principal |
+| 7298 | 5. Domitia Serpa > Estado canónico en *Universidad* |
+| 7311 | 6. Feliciano Borga |
+| 7323 | 6. Feliciano Borga > La cátedra |
+| 7348 | 6. Feliciano Borga > Personalidad |
+| 7364 | 6. Feliciano Borga > Su entendimiento del tema |
+| 7388 | 6. Feliciano Borga > Aproximación a los problemas |
+| 7414 | 6. Feliciano Borga > Forma de enseñar |
+| 7426 | 6. Feliciano Borga > Preparación principal |
+| 7433 | 6. Feliciano Borga > Intervención canónica en *Universidad* |
+| 7444 | 7. Emilia Cabral |
+| 7458 | 7. Emilia Cabral > La cátedra |
+| 7483 | 7. Emilia Cabral > Personalidad |
+| 7497 | 7. Emilia Cabral > Su entendimiento del tema |
+| 7517 | 7. Emilia Cabral > Aproximación a los problemas |
+| 7535 | 7. Emilia Cabral > Forma de enseñar |
+| 7551 | 7. Emilia Cabral > Preparación principal |
+| 7558 | 7. Emilia Cabral > Intervención canónica en *Universidad* |
+| 7571 | 8. Tiberio Falcao |
+| 7583 | 8. Tiberio Falcao > La cátedra |
+| 7610 | 8. Tiberio Falcao > Personalidad |
+| 7620 | 8. Tiberio Falcao > Su entendimiento del tema |
+| 7654 | 8. Tiberio Falcao > Aproximación a los problemas |
+| 7668 | 8. Tiberio Falcao > Forma de enseñar |
+| 7685 | 8. Tiberio Falcao > Preparación principal |
+| 7694 | 8. Tiberio Falcao > Estado canónico en *Universidad* |
+| 7705 | Diferencias doctrinales entre los ocho |
+| 7751 | PARTE — PROGRESIÓN DE ADRIANO |
+| 7753 | PROGRESIÓN DE ADRIANO POR NOVELA |
+| 7757 | PROGRESIÓN DE ADRIANO POR NOVELA > Autoridad canónica de esta revisión |
+| 7771 | 1. CRONOLOGÍA CANÓNICA DE ADRIANO |
+| 7779 | 1. CRONOLOGÍA CANÓNICA DE ADRIANO > Anclas narrativas |
+| 7787 | 2. NOVELA I — DESPERTAR |
+| 7789 | 2. NOVELA I — DESPERTAR > Estado al comenzar |
+| 7797 | 2. NOVELA I — DESPERTAR > Progresión canónica |
+| 7807 | 2. NOVELA I — DESPERTAR > Estado al cierre |
+| 7824 | 3. NOVELA II — VALERIO |
+| 7826 | 3. NOVELA II — VALERIO > Estado al comenzar |
+| 7836 | 3. NOVELA II — VALERIO > Progresión de edad |
+| 7840 | 3. NOVELA II — VALERIO > Incorporación de los otros tres Vínculos |
+| 7842 | 3. NOVELA II — VALERIO > Incorporación de los otros tres Vínculos > Mota |
+| 7855 | 3. NOVELA II — VALERIO > Incorporación de los otros tres Vínculos > Eosmis |
+| 7862 | 3. NOVELA II — VALERIO > Incorporación de los otros tres Vínculos > Gútula |
+| 7869 | 3. NOVELA II — VALERIO > Risco durante Valerio |
+| 7881 | 3. NOVELA II — VALERIO > Simultaneidad y Estamento |
+| 7896 | 3. NOVELA II — VALERIO > Simultaneidad y Estamento > Distinción necesaria |
+| 7905 | 3. NOVELA II — VALERIO > Materialización parcial |
+| 7911 | 3. NOVELA II — VALERIO > Estado al cierre de Valerio |
+| 7928 | 4. NOVELA III — UNIVERSIDAD |
+| 7930 | 4. NOVELA III — UNIVERSIDAD > Estado al comenzar |
+| 7943 | 4. NOVELA III — UNIVERSIDAD > Estamento al ingreso |
+| 7951 | 4. NOVELA III — UNIVERSIDAD > Lo que la Universidad cambia en Adriano |
+| 7970 | 4. NOVELA III — UNIVERSIDAD > Transfiguraciones de Universidad — planificación vigente y antecedente |
+| 7972 | 4. NOVELA III — UNIVERSIDAD > Transfiguraciones de Universidad — planificación vigente y antecedente > Eosmis → Brumarina |
+| 7978 | 4. NOVELA III — UNIVERSIDAD > Transfiguraciones de Universidad — planificación vigente y antecedente > Gútula → Náyara |
+| 7990 | 4. NOVELA III — UNIVERSIDAD > Transfiguraciones de Universidad — planificación vigente y antecedente > Risco y Mota |
+| 7999 | 5. LA PREPARACIÓN UNIVERSITARIA FINAL |
+| 8003 | 5. LA PREPARACIÓN UNIVERSITARIA FINAL > Risco — Dracendra |
+| 8016 | 5. LA PREPARACIÓN UNIVERSITARIA FINAL > Mota — Nimbaro |
+| 8040 | 5. LA PREPARACIÓN UNIVERSITARIA FINAL > Brumarina |
+| 8060 | 5. LA PREPARACIÓN UNIVERSITARIA FINAL > Náyara |
+| 8073 | 6. ARQUITECTURA TÁCTICA AL CIERRE DE UNIVERSIDAD |
+| 8090 | 7. ESTAMENTO AL CIERRE DE UNIVERSIDAD |
+| 8100 | 7. ESTAMENTO AL CIERRE DE UNIVERSIDAD > Estado final del manuscrito anterior de la novela III — antecedente |
+| 8120 | 8. CORRECCIONES RESPECTO DE LA VERSIÓN ANTERIOR |
+| 8134 | 9. PLANIFICACIÓN POSTERIOR A LA NOVELA III |
+| 8141 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES |
+| 8143 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Estado al comenzar |
+| 8152 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Transfiguración central |
+| 8154 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Transfiguración central > Risco → Valdrakar |
+| 8166 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Objetivo de cierre |
+| 8177 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Preparación final de Adriano — Novela IV |
+| 8194 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Preparación final de Adriano — Novela IV > Risco — Valdrakar NV53 |
+| 8198 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Preparación final de Adriano — Novela IV > Mota — Nimbaro NV51 |
+| 8202 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Preparación final de Adriano — Novela IV > Brumarina NV37 |
+| 8206 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Preparación final de Adriano — Novela IV > Náyara NV42 |
+| 8214 | 10. PLANIFICACIÓN — NOVELA IV — CONSPIRACIONES > Identidad del equipo al final de la novela IV |
+| 8227 | 5. NOVELA V |
+| 8229 | 5. NOVELA V > Estado al comenzar |
+| 8238 | 5. NOVELA V > Transfiguraciones |
+| 8240 | 5. NOVELA V > Transfiguraciones > Mota → Nimburai |
+| 8246 | 5. NOVELA V > Transfiguraciones > Brumarina → Tempestral |
+| 8252 | 5. NOVELA V > Objetivo de cierre |
+| 8261 | 5. NOVELA V > Preparación de cierre |
+| 8263 | 5. NOVELA V > Preparación de cierre > Risco — Valdrakar NV58 |
+| 8276 | 5. NOVELA V > Preparación de cierre > Mota — Nimburai NV56 |
+| 8284 | 5. NOVELA V > Preparación de cierre > Tempestral NV50 |
+| 8317 | 5. NOVELA V > Preparación de cierre > Náyara NV52 |
+| 8336 | 5. NOVELA V > Identidad del equipo al final de la novela V |
+| 8347 | 6. NOVELA VI |
+| 8349 | 6. NOVELA VI > Estado al comenzar |
+| 8358 | 6. NOVELA VI > Transfiguración central |
+| 8360 | 6. NOVELA VI > Transfiguración central > Náyara → Undaria |
+| 8370 | 6. NOVELA VI > Objetivo de cierre |
+| 8379 | 6. NOVELA VI > Preparación de cierre |
+| 8381 | 6. NOVELA VI > Preparación de cierre > Risco — Valdrakar NV78 |
+| 8389 | 6. NOVELA VI > Preparación de cierre > Mota — Nimburai NV69 |
+| 8397 | 6. NOVELA VI > Preparación de cierre > Tempestral NV63 |
+| 8408 | 6. NOVELA VI > Preparación de cierre > Undaria NV66 |
+| 8436 | 6. NOVELA VI > Identidad del equipo al final de la novela VI |
+| 8450 | 7. NOVELA VII |
+| 8452 | 7. NOVELA VII > Estado al comenzar |
+| 8461 | 7. NOVELA VII > Objetivo de cierre |
+| 8474 | 7. NOVELA VII > Preparación de cierre |
+| 8476 | 7. NOVELA VII > Preparación de cierre > Risco — Valdrakar NV100 |
+| 8482 | 7. NOVELA VII > Preparación de cierre > Mota — Nimburai NV94 |
+| 8487 | 7. NOVELA VII > Preparación de cierre > Tempestral NV87 |
+| 8493 | 7. NOVELA VII > Preparación de cierre > Undaria NV91 |
+| 8498 | 7. NOVELA VII > Función narrativa |
+| 8512 | 8. NOVELA VIII — ADRIANO ARCONTE |
+| 8514 | 8. NOVELA VIII — ADRIANO ARCONTE > Estado al comenzar |
+| 8523 | 8. NOVELA VIII — ADRIANO ARCONTE > Objetivo de cierre |
+| 8536 | 8. NOVELA VIII — ADRIANO ARCONTE > Preparación principal definitiva |
+| 8538 | 8. NOVELA VIII — ADRIANO ARCONTE > Preparación principal definitiva > 8.1. Risco — Valdrakar NV100 |
+| 8569 | 8. NOVELA VIII — ADRIANO ARCONTE > Preparación principal definitiva > 8.2. Mota — Nimburai NV100 |
+| 8604 | 8. NOVELA VIII — ADRIANO ARCONTE > Preparación principal definitiva > 8.3. Tempestral NV100 |
+| 8636 | 8. NOVELA VIII — ADRIANO ARCONTE > Preparación principal definitiva > 8.4. Undaria NV100 |
+| 8667 | 8. NOVELA VIII — ADRIANO ARCONTE > Lógica final de combate |
+| 8671 | 8. NOVELA VIII — ADRIANO ARCONTE > Lógica final de combate > Eje físico |
+| 8675 | 8. NOVELA VIII — ADRIANO ARCONTE > Lógica final de combate > Eje mágico |
+| 8679 | 8. NOVELA VIII — ADRIANO ARCONTE > Lógica final de combate > Eje de reconstrucción |
+| 8683 | 8. NOVELA VIII — ADRIANO ARCONTE > Lógica final de combate > Eje de tempo |
+| 8689 | 9. MANIFESTACIÓN DE ARCONTE PENDIENTE |
+| 8700 | 9. MANIFESTACIÓN DE ARCONTE PENDIENTE > Candidato canónico existente |
+| 8704 | 9. MANIFESTACIÓN DE ARCONTE PENDIENTE > Dirección de diseño si se crea una Manifestación temporal |
+| 8710 | 10. RESUMEN DE HITOS |
+| 8724 | 11. FUENTES DE LA PLANIFICACIÓN ANTERIOR — NO CANÓNICAS EN ESTA REVISIÓN |
+| 8735 | 11. FUENTES DE LA PLANIFICACIÓN ANTERIOR — NO CANÓNICAS EN ESTA REVISIÓN > Fuentes canónicas usadas para las novelas I–III |
+| 8748 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 349–350 EI |
+| 8756 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI |
+| 8765 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Clasificación mensual canónica de Amplitud — justificada por el equipamiento diseñado |
+| 8790 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Clasificación mensual canónica de Amplitud — justificada por el equipamiento diseñado > Primeros puestos por medición |
+| 8809 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes |
+| 8813 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Prisca Eburia |
+| 8837 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Brenn Veyr |
+| 8866 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Adriano Valerio |
+| 8898 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Fausto Merro |
+| 8926 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Crispo Servilio |
+| 8955 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Silvia Vardana |
+| 8982 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Maelle Vaurin |
+| 9014 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Octavia Quintela |
+| 9038 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Elvia Arven |
+| 9067 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Marcia Bravia |
+| 9092 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Lucio Aredes |
+| 9118 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Leandro Quirino |
+| 9142 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Aulo Bragano |
+| 9167 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Mara Fornia |
+| 9192 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Celia Lousada |
+| 9217 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Preparaciones de los 16 estudiantes > Neria Tosca |
+| 9241 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Anclajes temporales y límites |
+| 9251 | Preparaciones completas y clasificación por Amplitud — promoción de Adriano, 349–350 EI > Procedencia y revisión |
+| 9262 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI |
+| 9266 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-01 · Calendario universitario y nomenclatura |
+| 9273 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-02 · Evaluación universitaria a partir del segundo curso |
+| 9287 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04 · Anexo de Preparaciones y Amplitud del segundo curso |
+| 9314 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) |
+| 9322 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Adriano Valerio |
+| 9367 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Brenn Veyr |
+| 9406 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Silvia Vardana |
+| 9445 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Elvia Arven |
+| 9480 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Prisca Eburia |
+| 9515 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Crispo Servilio |
+| 9560 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Lucio Aredes |
+| 9598 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Maelle Vaurin |
+| 9637 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Marcia Bravia |
+| 9662 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Octavia Quintela |
+| 9687 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Fausto Merro |
+| 9722 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Leandro Quirino |
+| 9747 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Aulo Bragano |
+| 9772 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Mara Fornia |
+| 9797 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Celia Lousada |
+| 9822 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > CP-04A · Comprobación técnica de las mediciones de segundo (DEC-049, ISS-028) > Neria Tosca |
+| 9849 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 4. Preparaciones, Transfiguraciones y evolución técnica |
+| 9851 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 4. Preparaciones, Transfiguraciones y evolución técnica > CP-05 · Restaurar las Preparaciones previstas de los protagonistas |
+| 9866 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 4. Preparaciones, Transfiguraciones y evolución técnica > CP-06 · Néspira y reconciliación de la reescritura de primero |
+| 9870 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 4. Preparaciones, Transfiguraciones y evolución técnica > CP-07 · Orientación de Lucio y el motivo de la paciencia |
+| 9876 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 4. Preparaciones, Transfiguraciones y evolución técnica > CP-08 · Progresión de Adriano y el papel de Brumarina |
+| 9897 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 4. Preparaciones, Transfiguraciones y evolución técnica > CP-09 · Intercambios, Formación de Caza y nuevas aplicaciones |
+| 9907 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 4. Preparaciones, Transfiguraciones y evolución técnica > CP-10 · Puño preciso: corrección del anexo de primero |
+| 9913 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 5. Verdalrin y la historia antigua |
+| 9915 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 5. Verdalrin y la historia antigua > CP-11 · El bosque de Verdalrin y su gestión |
+| 9931 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 5. Verdalrin y la historia antigua > CP-12 · Mícora, Somícor y Holómicor: anatomía colonial y encuentro |
+| 9939 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 5. Verdalrin y la historia antigua > CP-13 · Moneda de Verdantis, círculo de Arcontes y profecía |
+| 9957 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 5. Verdalrin y la historia antigua > CP-14 · Valdrakar y el secreto de Brenn |
+| 9963 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado |
+| 9965 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-15 · Tulia, Gaio y Galo |
+| 9975 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-16 · Lucio y Elvia: relación casual, ruptura y amistad |
+| 9985 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-17 · Maelle y Brenn: vínculo desigual y cariño real |
+| 9995 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-18 · Silvia, Adriano y los compromisos de los Vardana |
+| 10005 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-20 · Visita privada de Aveline y el primer ministro |
+| 10013 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-21 · Nacimiento y propagación del rumor |
+| 10021 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-22 · Secundarios y alcance narrativo |
+| 10025 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23 · Segundo torneo estival |
+| 10045 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) |
+| 10049 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Adriano Valerio — equipo de torneo confirmado (DEC-054/070) |
+| 10060 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Adriano Valerio — equipo de torneo confirmado (DEC-054/070) > Dracendra · NV35 — 62,5 |
+| 10069 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Adriano Valerio — equipo de torneo confirmado (DEC-054/070) > Nimbaro · NV32 — 62,5 |
+| 10078 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Adriano Valerio — equipo de torneo confirmado (DEC-054/070) > Brumarina · NV30 — 62,5 |
+| 10087 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Adriano Valerio — equipo de torneo confirmado (DEC-054/070) > Gútula · NV18 — 62,5 |
+| 10098 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Darío Pelmar |
+| 10109 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Darío Pelmar > Noctargo · NV40 — 87,5 |
+| 10118 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Darío Pelmar > Litófis · NV40 — 75 |
+| 10127 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Darío Pelmar > Torvalán · NV36 — 50 |
+| 10136 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Darío Pelmar > Zanolah · NV32 — 37,5 |
+| 10148 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Lerio Saval |
+| 10159 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Lerio Saval > Brelatadire · NV45 — 62,5 |
+| 10168 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Lerio Saval > Dracendra · NV48 — 62,5 |
+| 10177 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Lerio Saval > Talassar · NV50 — 62,5 |
+| 10186 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Lerio Saval > Raigral · NV42 — 62,5 |
+| 10198 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Crispo Servilio |
+| 10209 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Crispo Servilio > Voltacerno · NV28 — 75 |
+| 10218 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Crispo Servilio > Bramentor · NV27 — 43,75 |
+| 10227 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Crispo Servilio > Zularem · NV26 — 50 |
+| 10236 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Crispo Servilio > Vetamur · NV19 — 50 |
+| 10248 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Silvia Vardana |
+| 10259 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Silvia Vardana > Lefaries · NV29 — 43,75 |
+| 10268 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Silvia Vardana > Raigral · NV28 — 75 |
+| 10277 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Silvia Vardana > Cinthera · NV19 — 56,25 |
+| 10286 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23A · Equipamientos de trabajo del torneo (delta v2.1) > Silvia Vardana > Cauzarzas · NV12 — 50 |
+| 10298 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23B · Verdalrin — Preparaciones al encuentro, no mediciones posteriores |
+| 10300 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23B · Verdalrin — Preparaciones al encuentro, no mediciones posteriores > Brenn Veyr — Verdalrin |
+| 10310 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23B · Verdalrin — Preparaciones al encuentro, no mediciones posteriores > Brenn Veyr — Verdalrin > Dracendra · NV28 — 93,75 |
+| 10319 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23B · Verdalrin — Preparaciones al encuentro, no mediciones posteriores > Brenn Veyr — Verdalrin > Litharra · NV25 — 62,5 |
+| 10328 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23B · Verdalrin — Preparaciones al encuentro, no mediciones posteriores > Brenn Veyr — Verdalrin > Cervolasto · NV23 — 81,25 |
+| 10339 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23B · Verdalrin — Preparaciones al encuentro, no mediciones posteriores > Maelle Vaurin — Verdalrin |
+| 10349 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23B · Verdalrin — Preparaciones al encuentro, no mediciones posteriores > Maelle Vaurin — Verdalrin > Noctargo · NV25 — 100 |
+| 10358 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23B · Verdalrin — Preparaciones al encuentro, no mediciones posteriores > Maelle Vaurin — Verdalrin > Curmin · NV14 — 37,5 |
+| 10367 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23B · Verdalrin — Preparaciones al encuentro, no mediciones posteriores > Maelle Vaurin — Verdalrin > Deinarach · NV22 — 50 |
+| 10378 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23B · Verdalrin — Preparaciones al encuentro, no mediciones posteriores > Silvia Vardana — Verdalrin |
+| 10388 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23B · Verdalrin — Preparaciones al encuentro, no mediciones posteriores > Silvia Vardana — Verdalrin > Lefaries · NV28 — 68,75 |
+| 10397 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23B · Verdalrin — Preparaciones al encuentro, no mediciones posteriores > Silvia Vardana — Verdalrin > Raigral · NV26 — 100 |
+| 10406 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23B · Verdalrin — Preparaciones al encuentro, no mediciones posteriores > Silvia Vardana — Verdalrin > Nilloh · NV13 — 31,25 |
+| 10417 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-23C · Somícor del encuentro — parámetros de trabajo |
+| 10440 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-24 · Clasificación individual, clasificación de promoción y acceso a biblioteca |
+| 10446 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-25 · Nilloh, Manticorax y presencia de Risco |
+| 10452 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-26 · Enseñanza, comprensión del Vínculo y primeras escenas |
+| 10464 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-27 · Consolidación del guion 1.0 y reconciliación de referencias |
+| 10473 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-28 · Permisos de vuelo y conversación de Verdalrin |
+| 10482 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-30 · Biblioteca de Invocadores y Tratado de los Arcontes |
+| 10489 | ANEXO DE PREPARACIONES DE LA PROMOCIÓN 350–351 EI > 6. Personajes, relaciones y conocimiento reservado > CP-31 · Viaje de verano, Banco de Tarsia y continuidad con tercero |
+| 10494 | ARCO FINAL DE ADRIANO — DEC-033, PLANIFICACIÓN NO NARRADA |
+| 10500 | ARCO FINAL DE ADRIANO — DEC-033, PLANIFICACIÓN NO NARRADA > 5.2. Hitos del arco final — no ocurridos todavía |
+| 10512 | ARCO FINAL DE ADRIANO — DEC-033, PLANIFICACIÓN NO NARRADA > 5.3. Encuentros con Primordiales — orientación actual del autor |
 
 INICIO_FUENTE: CANON-NOVELS
 
@@ -1849,6 +1853,8 @@ Las cuatro criaturas de la Preparación principal permanecen en NV100. Los seis 
 
 ## 1.2. Sarah Ordan
 
+**Repertorio conocido fuera de la Preparación:** Arsenal ligero, públicamente documentado en el estudio especializado consultado en Lurena (DEC-070). No se asigna a una criatura concreta ni se modifica su Preparación principal.
+
 **Conocimiento reservado:** mantiene relación cordial y epistolar con Etienne de Versants. El viaje discreto previsto de Aveline y el primer ministro por el Mundo de las Sombras es secreto de Estado; no se atribuye a otros por su proximidad institucional. Véase CP-20.
 
 **Nacimiento (calendario solmeriano):** 13/12/166 EI. **Certeza:** fecha propuesta; año calculado desde la edad de ficha y su referencia temporal.  
@@ -2309,6 +2315,8 @@ Su **Fényrax** es una de sus criaturas más queridas y lo acompaña en viajes y
 ---
 
 ## 1.4. Darian Nerio
+
+**Repertorio conocido fuera de la Preparación:** Relevo Protector, públicamente documentado en el estudio especializado consultado en Lurena (DEC-070). No se asigna a una criatura concreta ni se modifica su Preparación principal.
 
 **Conocimiento reservado de autor (DEC-033):** conoce la existencia real de Skoterion, sus nieblas y la defensa de Nerion. No consta que sepa que Typherion constituye físicamente la isla ni que conozca la cosmología o las monedas. La futura comunicación a Adriano debe distinguirse del conocimiento previo.
 
@@ -6506,7 +6514,7 @@ Batrioma puede quedarse quieto durante muchísimo tiempo y reaccionar con violen
 ---
 # 10. Brenn Veyr
 
-**Segundo curso — planificación:** Filsin será su cuarto Vínculo en Verdalrin. Su Dracendra tiene orientación Ataque mágico / Defensa; busca acreditar Invocador con ayuda excepcional de Galo, pero no supera 237,5. Véase anexo (CP-05, 15, 17).
+**Segundo curso — planificación:** Filsin será su cuarto Vínculo en el desenlace de Verdalrin (76.1), atraído por su decisión de acudir a ayudar a Maelle y Silvia; no combate. Su Dracendra tiene orientación Ataque mágico / Defensa; NV28 en abril y NV29 en julio; Llamarada disponible por especie desde NV24 y equipada para Verdalrin y los cortes de abril–julio; busca acreditar Invocador con ayuda excepcional de Galo, pero no supera 237,5. Véase anexo (CP-05, 15, 17).
 
 
 **Nacimiento (calendario solmeriano):** 04/11/329 EI. **Certeza:** fecha propuesta; año calculado desde la edad de ficha y su referencia temporal.  
@@ -10395,19 +10403,19 @@ Los patrones ya conocidos se conservan salvo el intercambio Mota/Brumarina. En l
 | Mar · **237,5** | Dracendra · NV28 | Combustión | Proyectil ígneo (6,25); Proyectiles ígneos (25); Martillo magmático (25); Bola de fuego (37,5) | 93,75 |
 |   | Litharra · NV24 | Piel de Piedra | Aleta cortante (0); Aletazo de pala (25); Salva de esquirlas (12,5); Granalla mineral (25) | 62,5 |
 |   | Cervolasto · NV22 | Alta Tensión | Chispa (6,25); Caparazón incandescente (25); Canalizar (12,5); Bola de fuego (37,5) | 81,25 |
-| Abr · **237,5** | Dracendra · NV28 | Combustión | Proyectil ígneo (6,25); Proyectiles ígneos (25); Martillo magmático (25); Bola de fuego (37,5) | 93,75 |
+| Abr · **237,5** | Dracendra · NV28 | Combustión | Proyectil ígneo (6,25); Llamarada (25); Martillo magmático (25); Bola de fuego (37,5) | 93,75 |
 |   | Litharra · NV25 | Piel de Piedra | Golpe de aleta (0); Aleta cortante (0); Aletazo de pala (25); Salva de esquirlas (12,5) | 37,5 |
 |   | Cervolasto · NV23 | Alta Tensión | Mordisco (0); Chispa (6,25); Canalizar (12,5); Bola de fuego (37,5) | 56,25 |
 |   | Filsin · NV1 | Sin equipar | Puño preciso (0); Acelerar (12,5); Desconcentrar (12,5); Onda sónica (25) | 50 |
-| May · **237,5** | Dracendra · NV28 | Combustión | Proyectil ígneo (6,25); Proyectiles ígneos (25); Martillo magmático (25); Bola de fuego (37,5) | 93,75 |
+| May · **237,5** | Dracendra · NV28 | Combustión | Proyectil ígneo (6,25); Llamarada (25); Martillo magmático (25); Bola de fuego (37,5) | 93,75 |
 |   | Litharra · NV26 | Piel de Piedra | Golpe de aleta (0); Aleta cortante (0); Aletazo de pala (25); Salva de esquirlas (12,5) | 37,5 |
 |   | Cervolasto · NV24 | Alta Tensión | Mordisco (0); Chispa (6,25); Canalizar (12,5); Bola de fuego (37,5) | 56,25 |
 |   | Filsin · NV4 | Sin equipar | Puño preciso (0); Acelerar (12,5); Desconcentrar (12,5); Onda sónica (25) | 50 |
-| Jun · **237,5** | Dracendra · NV28 | Combustión | Proyectil ígneo (6,25); Proyectiles ígneos (25); Martillo magmático (25); Bola de fuego (37,5) | 93,75 |
+| Jun · **237,5** | Dracendra · NV28 | Combustión | Proyectil ígneo (6,25); Llamarada (25); Martillo magmático (25); Bola de fuego (37,5) | 93,75 |
 |   | Litharra · NV27 | Piel de Piedra | Golpe de aleta (0); Aleta cortante (0); Aletazo de pala (25); Salva de esquirlas (12,5) | 37,5 |
 |   | Cervolasto · NV25 | Alta Tensión | Mordisco (0); Chispa (6,25); Canalizar (12,5); Bola de fuego (37,5) | 56,25 |
 |   | Filsin · NV8 | Sin equipar | Puño preciso (0); Acelerar (12,5); Desconcentrar (12,5); Onda sónica (25) | 50 |
-| Jul · **237,5** | Dracendra · NV29 | Combustión | Proyectil ígneo (6,25); Proyectiles ígneos (25); Martillo magmático (25); Bola de fuego (37,5) | 93,75 |
+| Jul · **237,5** | Dracendra · NV29 | Combustión | Proyectil ígneo (6,25); Llamarada (25); Martillo magmático (25); Bola de fuego (37,5) | 93,75 |
 |   | Litharra · NV28 | Piel de Piedra | Golpe de aleta (0); Aleta cortante (0); Aletazo de pala (25); Salva de esquirlas (12,5) | 37,5 |
 |    | Cervolasto · NV26 | Alta Tensión | Arrollar (0); Chispa (6,25); Canalizar (12,5); Bola de fuego (37,5) | 56,25 |
 |   | Filsin · NV12 | Sin equipar | Puño preciso (0); Acelerar (12,5); Desconcentrar (12,5); Onda sónica (25) | 50 |
@@ -10931,7 +10939,7 @@ Conservar **Bosque de Verdalrin**, grafía comprobada en CANON-SOLMER. Es un bos
 
 **Excursión prevista, abril de 351 EI:** establecer la finalidad general de las excursiones universitarias: preguntar a las poblaciones de alrededor dónde requieren invocadores y colaborar en la resolución de problemas reales. No es una visita de formación que se convierte casualmente en una investigación. Verdalrin solicita ayuda porque dos empleados han desaparecido durante las últimas dos semanas en zonas menos profundas de lo habitual; se espera encontrarlos vivos. Los guardabosques, incluidos los Adeptos e Invocadores, están ocupados en sus puestos de trabajo y no disponen de recursos humanos para explorar; enviar a gente sin criaturas es peligroso. Advierten que quienes se adentran demasiado suelen no volver, pero desconocen la causa secreta. No fijar un censo total de desaparecidos ni equiparar todas las muertes con los hongos. El punto de partida, retorno y búsqueda es un lago pequeño en el interior o cerca del interior del bosque, antes del núcleo. Tulia y Gaio organizan grupos, límites y retorno.
 
-**Adquisiciones y orden narrativo:** Lucio se vincula con Talíade tras hablar con Adriano (CP-07), y descubre la desaparición de su compañero. Maelle encuentra a Cornelín luchando contra varios cadáveres animados por un Somícor, reconoce al trabajador por el remiendo e interviene con Noctargo, acaba con los cuerpos que acosan al potro; Cornelín queda impresionado, se acerca y se vinculan voluntariamente. La colonia se repliega sin destruirse completamente; Silvia descubre otro Somícor sin adquirir criatura todavía. Cada una encuentra a uno de los dos empleados recientes, ya muertos. Brenn se vincula casualmente a Filsin durante el reconocimiento aéreo con Dracendra y localiza un tercer Somícor. Maelle y Brenn conservan la euforia del Vínculo cuando se reúnen, se besan y comparten la noticia; Silvia se sorprende. Sólo después de vencer juntos, Silvia conoce a Cauzarzas, que llega atraído por la carroña y el olor a quemado. Intenta convencerla de que, si se vincula, los restos serán suyos; ella le niega el alimento porque deben preservar los cadáveres identificables, y se vinculan inesperadamente por iniciativa de la criatura, con aceptación de Silvia. Se conserva la resonancia, aceptación y compatibilidad exigidas por CANON-MECHANICS §3.1; no generalizar Vínculos coercitivos. Silvia reconoce en el oportunismo una disposición aprendida de su madre. La euforia y la negativa humorística de Maelle y Brenn a besarla cierran la escena. El humor no recae en las víctimas. No atribuir técnicas aprendidas a las incorporaciones por haber presenciado un combate.
+**Adquisiciones y orden narrativo:** Lucio se vincula con Talíade tras hablar con Adriano (CP-07), y descubre la desaparición de su compañero. Maelle encuentra a Cornelín luchando contra dos Cornelín muertos y un cadáver humano animados por un Somícor, reconoce al trabajador por el remiendo e interviene con Noctargo, derriba los cuerpos sin destruirlos completamente; Cornelín queda impresionado, se acerca y se vinculan voluntariamente. La colonia se repliega sin destruirse completamente; Silvia descubre otro Somícor sin adquirir criatura todavía. Cada una encuentra a uno de los dos empleados recientes, ya muertos. Filsin salvaje acompaña a Brenn durante el reconocimiento aéreo con Dracendra sin establecer aún Vínculo. Maelle y Silvia se reúnen, siguen los rastros y se defienden de cinco colonias que las rodean. Brenn ve desde el aire la Oleada sagrada de Lefaries, oye el combate al acercarse y acude sin vacilar; desciende montado en Dracendra, que derrota a las cinco colonias con una Llamarada. Litharra permanece en el Intermedio durante todo el encuentro. A Filsin le entusiasma la conducta heroica de Brenn, busca el Vínculo y Brenn acepta durante el desenlace. Después del combate Maelle y Brenn conservan la euforia de sus nuevos Vínculos, se besan y comparten la noticia; Silvia se sorprende. Sólo después de vencer juntos, Silvia conoce a Cauzarzas, que llega atraído por la carroña y el olor a quemado. Intenta convencerla de que, si se vincula, los restos serán suyos; ella le niega el alimento porque deben preservar los cadáveres identificables, y se vinculan inesperadamente por iniciativa de la criatura, con aceptación de Silvia. Se conserva la resonancia, aceptación y compatibilidad exigidas por CANON-MECHANICS §3.1; no generalizar Vínculos coercitivos. Silvia reconoce en el oportunismo una disposición aprendida de su madre. La euforia y la negativa humorística de Maelle y Brenn a besarla cierran la escena. El humor no recae en las víctimas. No atribuir técnicas aprendidas a las incorporaciones por haber presenciado un combate.
 
 **Cauzarzas — ficha 29, CANON-CREATURES y espejo:** añadir conducta carroñera y atracción por el olor a quemado, conforme a la decisión del autor. Cauzarzas y Zarpiroza son Planta/Fuego desde la primera forma, con la misma anatomía y conducta carroñera ya aprobadas. La Transfiguración a NV17 no cambia el tipo. Cauzarzas equipa Raíces Invasoras desde su primera Preparación posterior a Verdalrin; Zarpiroza conserva el patrón. No lo posee la criatura salvaje por defecto. No establecer que se alimente exclusivamente de carroña, una técnica nueva o una motivación universal idéntica a la del individuo de Silvia.
 
@@ -10939,11 +10947,11 @@ Conservar **Bosque de Verdalrin**, grafía comprobada en CANON-SOLMER. Es un bos
 
 ### CP-12 · Mícora, Somícor y Holómicor: anatomía colonial y encuentro
 
-**Decisión de sustitución expresa:** las fichas actualmente disponibles describen a Mícora como hongo móvil sin control de cadáveres explícito y a Somícor como colonia de un único cadáver (fichas 168–169). El autor corrige ambas. Mícora puede utilizar un cadáver; Somícor puede controlar entre tres y cinco cadáveres a la vez, sin fijar una cantidad idéntica para todos los individuos; Holómicor puede controlar un número indeterminado, dependiente del desarrollo y tamaño de la colonia y de las circunstancias. Cada colonia es una entidad, no un Vínculo por cadáver. Los cuerpos pueden proceder de personas, animales o criaturas. No convertir la capacidad de utilizar cadáveres en una facultad de revivirlos o recuperar sus antiguos poderes.
+**Decisión de sustitución expresa:** las fichas anteriores describían a Mícora como hongo móvil sin control de cadáveres explícito y a Somícor como colonia de un único cadáver (fichas 168–169). El autor corrige ambas. Mícora puede utilizar un cadáver; Somícor puede controlar entre tres y cinco cadáveres a la vez, nunca más de cinco; no todos los individuos tienen necesariamente la misma cantidad; Holómicor puede controlar un número indeterminado, dependiente del desarrollo y tamaño de la colonia y de las circunstancias. Cada colonia es una entidad, no un Vínculo por cadáver. Los cuerpos pueden proceder de personas, animales o criaturas. No convertir la capacidad de utilizar cadáveres en una facultad de revivirlos o recuperar sus antiguos poderes.
 
-Actualizar las descripciones, tamaño, peso y referencias al huésped de Mícora y Somícor de modo coherente con su anatomía. Conservar requisitos, Esporas de Devoción y Apoteosis; las estadísticas base vigentes son las de CANON-CREATURES r25 (DEC-060). Orden de exclusivas vigente: Regeneración micelial de Mícora NV10 (12,5), Horda de Somícor al transfigurarse NV19 (25), Infección de Holómicor al transfigurarse por Apoteosis NV mínimo 35 (37,5). Corte de vínculo NV21 en Somícor y heredado en Holómicor. Infección no está disponible para los Somícor del encuentro. La multiplicidad de cuerpos es una propiedad anatómica de la colonia, distinta de Esporas de Devoción (que afecta seres vivos). Regeneración micelial recompone los cuerpos ocupados y recupera 50 % de Vitalidad máxima de la colonia, sin reconstruir cadáveres totalmente destruidos. Por DEC-068, Horda ejecuta un golpe por cuerpo utilizable materializado, hasta trece; no concede acciones gratuitas. La resolución es la fijada en CANON-MECHANICS §26.4 (DEC-047): una posición y Vitalidad por colonia; los cuerpos caídos pueden volver a levantarse por Regeneración micelial en función de la recuperación. El simulador calcula la distribución.
+Descripciones, tamaño, peso y referencias al huésped de Mícora y Somícor actualizados conforme a su anatomía (DEC-069 explicita el límite de cinco). Conservar requisitos, Esporas de Devoción y Apoteosis; las estadísticas base vigentes son las de CANON-CREATURES r29 (DEC-060/068/069). Orden de exclusivas vigente: Regeneración micelial de Mícora NV10 (12,5), Horda de Somícor al transfigurarse NV19 (25), Infección de Holómicor al transfigurarse por Apoteosis NV mínimo 35 (37,5). Corte de vínculo NV21 en Somícor y heredado en Holómicor. Infección no está disponible para los Somícor del encuentro. La multiplicidad de cuerpos es una propiedad anatómica de la colonia, distinta de Esporas de Devoción (que afecta seres vivos). Regeneración micelial recompone los cuerpos ocupados y recupera 50 % de Vitalidad máxima de la colonia, sin reconstruir cadáveres totalmente destruidos. Por DEC-068, Horda ejecuta un golpe por cuerpo utilizable materializado, hasta trece por acción como límite general, sin superar los cinco huéspedes de Somícor; no concede acciones gratuitas. La resolución es la fijada en CANON-MECHANICS §26.4 (DEC-047): una posición y Vitalidad por colonia; los cuerpos caídos pueden volver a levantarse por Regeneración micelial en función de la recuperación. El simulador calcula la distribución.
 
-**Encuentro de segundo:** Maelle, Silvia y Brenn localizan Somícor por separado antes de reunirse. Maelle ayuda a Cornelín con Noctargo contra los cadáveres de una colonia que se repliega; reconoce al trabajador por el remiendo y el potro se vincula voluntariamente; no hay una sexta colonia; Silvia encuentra otro sin ayuda de Cauzarzas; Brenn localiza otro desde el aire tras vincularse con Filsin. Los dos trabajadores buscados están entre los cadáveres descubiertos por Maelle y Silvia. Las colonias individuales pertenecen al conjunto posterior de cinco Somícor; se fija un mínimo de quince cuerpos entre las cinco colonias. Concreción de trabajo: dieciséis (3/3/3/3/4), sin fijar procedencia de todos ni equiparar el desarrollo equivalente de simulación con NV activo. No añadir las colonias iniciales como bajas independientes. Los estudiantes vencen con relativa facilidad; Dracendra de Brenn quema los últimos filamentos y las chicas contribuyen a contener las colonias y conservar restos identificables. Cauzarzas se vincula con Silvia después del combate. Los guardabosques recuperan los restos y explican la diferencia de escala con Holómicor. La crisis local queda resuelta sin una segunda catástrofe de Valdir, pero no explica los cadáveres del núcleo antiguo. Los combates se resuelven al redactar sus capítulos; no forman parte del mantenimiento de las fuentes.
+**Encuentro de segundo (planificación DEC-069):** Maelle ayuda con Noctargo al Cornelín vivo frente a dos Cornelín muertos y un trabajador humano de S1; derriba los tres cuerpos sin destruirlos por completo, la colonia se repliega y se recompone. Silvia reconoce al otro trabajador en S2. Maelle y Silvia se reúnen, siguen las pistas y quedan rodeadas por cinco Somícor. No hay sexta colonia: S1 reaparece con dos cadáveres humanos adicionales de origen no fijado. Las cinco colonias tienen cinco huéspedes cada una: 25 cadáveres (15 humanos, 4 Cornelín, 3 Darnalo, 2 Cervolasto y 1 Unisylva), según CP-23C. Maelle y Silvia contienen por sí solas a la horda; los cadáveres se regeneran, Raigral resulta muy castigado, Deinarach herido, Lefaries menos castigado y Noctargo indemne en la resolución de trabajo. Lefaries castiga a las colonias con Oleada sagrada. Brenn llega tarde tras ver el destello desde el aire, desciende montado en Dracendra y termina la lucha con una sola Llamarada; Litharra no se materializa ni participa en ningún momento. La intervención es heroica sin convertir a las chicas en indefensas; podrían vencer por sí solas según el criterio narrativo del autor, no una simulación independiente. Filsin salvaje lo acompaña y se vincula voluntariamente por admiración hacia su conducta; no combate. Cauzarzas se vincula con Silvia después. Los guardabosques recuperan restos identificables y explican la diferencia de escala con Holómicor. La crisis local no explica los cadáveres del núcleo antiguo. Resolución de referencia en guion 76.1 y LOG-02, con adaptación de ausencia de Brenn y exclusión total de Litharra; registro simulado a NV34, corte canónico NV28, desenlace aceptado por DEC-070 sin exigir nueva simulación. No son escenas de manuscrito aceptado.
 
 ### CP-13 · Moneda de Verdantis, círculo de Arcontes y profecía
 
@@ -11038,14 +11046,14 @@ El torneo se amplía respecto al original y se contempla desde la perspectiva de
 | Enfrentamiento | Resultado |
 |---|---|
 | Adriano vs. Crispo, primera ronda | Gana Adriano; se aprecia el progreso de Crispo desde primero. |
-| Adriano vs. Darío Pelmar, segunda ronda | Gana Adriano por margen muy estrecho gracias a sus rotaciones. |
-| Adriano vs. Lerio Saval, tercera ronda | Gana Lerio. Talassar abre el combate y recuerda a Adriano el saqueo, sin que Lerio conozca su trauma ni exista penalización mecánica adicional. |
-| Silvia vs. Lerio Saval, segunda ronda | Gana Lerio, con dificultades relevantes frente a una estudiante de segundo. |
+| Adriano vs. Darío Pelmar, segunda ronda | Gana Adriano de forma contundente, pierde a Risco pero conserva Mota, Brumarina y Gútula; los relevos funcionan sin Risco. |
+| Adriano vs. Lerio Saval, tercera ronda | Gana Lerio. Adriano derrota a Talassar y Dracendra; Raigral y Brelatadire sobreviven. Talassar abre y recuerda a Adriano el saqueo, sin que Lerio conozca su trauma ni exista penalización mecánica adicional. |
+| Silvia vs. Lerio Saval, segunda ronda | Gana Lerio sin perder criaturas. Silvia dificulta sus acciones con estados, pero no logra convertir esa presión en derrotas. |
 | Lucio vs. Elvia, primera ronda | Gana Elvia; se menciona o muestra brevemente. |
 | Elvia, segunda ronda | Pierde frente a otro participante. |
 | Brenn y Maelle | No participan. |
 
-Darío y Lerio cursan cuarto y disponen de 250 de Amplitud. Darío: Noctargo NV40, Litófis NV40, Torvalán NV36 y Zanolah NV32. Lerio: Brelatadire NV45, Dracendra NV48, Talassar NV50 y Raigral NV42. Se conservan las formas y orientaciones fijadas en el delta v2.1; véase CP-23A para equipos de trabajo. Darío estuvo cerca de ganar el primer torneo, sin fijar el vencedor. Lerio agradece a Adriano eliminar a su mayor rival; abre con Talassar sin saber qué recuerdos suscita. No se fija el ganador del segundo torneo. Los combates se resuelven al redactar sus capítulos.
+Darío y Lerio cursan cuarto y disponen de 250 de Amplitud. Darío: Noctargo NV40, Litófis NV40, Torvalán NV36 y Zanolah NV32. Lerio: Brelatadire NV45, Dracendra NV48, Talassar NV50 y Raigral NV42. Se conservan las formas y orientaciones fijadas en el delta v2.1; véase CP-23A para equipos de trabajo. Darío estuvo cerca de ganar el primer torneo, sin fijar el vencedor. Lerio agradece a Adriano eliminar a su mayor rival; abre con Talassar sin saber qué recuerdos suscita. No se fija el ganador del segundo torneo. Los cuatro registros del Coliseo ya se han integrado en el guion (83–85, LOG-03–06; LOG-04 y LOG-06 regenerados). Estos resultados son controles de planificación, no hechos de manuscrito aceptado; los logs completos se conservan fuera de las fuentes canónicas.
 
 El rumor continúa durante el torneo, Brenn defiende a Maelle, Adriano y Silvia hablan y terminan su relación después. La acreditación final de Adriano en 250 y el reconocimiento de que necesita perfeccionar la función defensiva de Gútula/Náyara cierran el curso. No adelantar a tercero la reconciliación amorosa ni convertir el torneo en un triunfo absoluto de Adriano.
 
@@ -11053,9 +11061,9 @@ El rumor continúa durante el torneo, Brenn defiende a Maelle, Adriano y Silvia 
 
 ### CP-23A · Equipamientos de trabajo del torneo (delta v2.1)
 
-**Estado:** planificación. Especies, NV, orientaciones expresamente indicadas, Amplitud de Darío y Lerio y especialización de Silvia son decisiones del autor. Las configuraciones de técnicas/patrones concretan el diseño y no prueban escenas aceptadas ni aprendizajes ya narrados. La variante Garra hendiente de Risco (coste 0) necesita ratificación explícita para sustituir DEC-054; su equipo vigente conserva Zarpazo. Se han cotejado las cargas y accesos de las tablas con las fichas y técnicas de la presente revisión. Los equipos no obligan a elaborar logs en las fuentes.
+**Estado:** planificación. Especies, NV, orientaciones expresamente indicadas, Amplitud de Darío y Lerio y especialización de Silvia son decisiones del autor. Las configuraciones de técnicas/patrones concretan el diseño y no prueban escenas aceptadas ni aprendizajes ya narrados. DEC-070 confirma Zarpazo en Risco durante segundo; no se instala la variante Garra hendiente. Se han cotejado las cargas y accesos de las tablas con las fichas y técnicas de la presente revisión. Los equipos no obligan a elaborar logs en las fuentes.
 
-#### Adriano Valerio — variante de torneo no ratificada
+#### Adriano Valerio — equipo de torneo confirmado (DEC-054/070)
 **Amplitud equipada: 250.** Invocador.
 
 | Criatura · NV | Tipo | Orientación | Manifestación | Coste |
@@ -11072,7 +11080,7 @@ El rumor continúa durante el torneo, Brenn defiende a Maelle, Adriano y Silvia 
 | Ariete dracónico | 95 | 100% | +0 | 37,5 |
 | Llamarada | 70 | 100% | +0 | 25 |
 | Barrido de cola | 75 | 100% | +0 | 0 |
-| Garra hendiente | 75 | 100% | +0 | 0 |
+| Zarpazo | 60 | 100% | +0 | 0 |
 
 
 ##### Nimbaro · NV32 — 62,5
@@ -11102,7 +11110,7 @@ El rumor continúa durante el torneo, Brenn defiende a Maelle, Adriano y Silvia 
 | Empapar | 20 | 100% | +0 | 0 |
 
 
-Base DEC-054: Risco, Mota, Brumarina y Gútula; los 250 están disponibles desde el torneo. Variante anatómica propuesta v2.1: Garra hendiente en lugar de Zarpazo en Risco, pendiente de ratificar expresamente. No adelantar Oportunista, Estela o Náyara.
+Base DEC-054: Risco, Mota, Brumarina y Gútula; los 250 están disponibles desde el torneo. Zarpazo se conserva en Risco por DEC-070; Garra hendiente no se equipa durante este curso. No adelantar Oportunista, Estela o Náyara.
 
 #### Darío Pelmar
 **Amplitud equipada: 250.** Invocador.
@@ -11320,7 +11328,7 @@ Base DEC-054: Risco, Mota, Brumarina y Gútula; los 250 están disponibles desde
 | Técnica | PB | Precisión | Prioridad | Coste |
 |---|---:|---:|---:|---:|
 | Proyectil ígneo | 30 | 100% | +0 | 6,25 |
-| Proyectiles ígneos | 20 × 1–5 | 100% | +0 | 25 |
+| Llamarada | 70 | 100% | +0 | 25 |
 | Martillo magmático | 70 | 100% | +0 | 25 |
 | Bola de fuego | 85 | 100% | +0 | 37,5 |
 
@@ -11343,7 +11351,7 @@ Base DEC-054: Risco, Mota, Brumarina y Gútula; los 250 están disponibles desde
 | Bola de fuego | 85 | 100% | +0 | 37,5 |
 
 
-Filsin NV1 recién vinculado queda sin preparar y no actúa en combate de Verdalrin. Se toma el equipo veterano de marzo (237,5) con NV de abril; no se anticipan técnicas entrenadas de Filsin de la medición posterior. Orientaciones conservadas de CANON-NOVELS, ficha de Brenn.
+Filsin está aún libre al empezar y se vincula durante el desenlace, sin combatir ni entrar en la Preparación. Litharra y Cervolasto están preparados pero permanecen en el Intermedio durante todo el combate. Se toma el equipo veterano de marzo (237,5) con NV de abril y Llamarada en lugar de Proyectiles ígneos (mismo coste); aprendizaje de Dracendra disponible desde NV24 por DEC-069. No se anticipan técnicas de Filsin de la medición posterior. Orientaciones conservadas. LOG-02 original a NV34 aceptado por el autor como resolución de referencia (DEC-070); el corte canónico se mantiene en NV28. No se requiere repetir la simulación ni se afirma que exista un cálculo ejecutado a NV28.
 
 #### Maelle Vaurin — Verdalrin
 **Amplitud equipada: 187,5.** Adepto; corte de planificación indicado.
@@ -11425,26 +11433,26 @@ Cauzarzas aún no está vinculada; el encuentro tiene lugar tras combate de Verd
 
 ### CP-23C · Somícor del encuentro — parámetros de trabajo
 
-Todos los individuos son Somícor (Oscuro/Planta, Rara). Base NV50: Ataque físico 85, Ataque mágico 120, Defensa 145, Defensa mágica 70, Velocidad 80, Vitalidad 405. Fuente: CANON-CREATURES 169. En libertad no tienen NV activo, Fortaleza, Manifestaciones ni Preparación con costes; los NV de la tabla son equivalencias internas de madurez para el simulador, no niveles diegéticos. La primera Transfiguración de Mícora a Somícor es NV19. Se proponen 16 cadáveres (3+3+3+3+4), uno por encima del mínimo de 15. Cinco colonias, cinco posiciones, cinco acciones principales por ronda y una única reserva de Vitalidad por colonia; nunca 16 turnos. Para la primera simulación se propone que sean cuerpos humanos ordinarios (entre ellos los dos trabajadores recientes), sin poderes mágicos de los huéspedes; no se identifica a los restantes ni se decide su origen. Si el simulador exige semillas anatómicas, usar su plantilla humana ordinaria con la adaptación de Horda, sin multiplicar Vitalidad. Las cifras humanas de referencia están en §38.6, no son estadísticas ya escaladas de los huéspedes.
+Todos los individuos son Somícor (Oscuridad/Planta, Rara). Base NV50: Ataque físico 85, Ataque mágico 120, Defensa 145, Defensa mágica 70, Velocidad 80, Vitalidad 405. Fuente: CANON-CREATURES 169. En libertad no tienen NV activo, Fortaleza, Manifestaciones ni Preparación con costes; los NV de la tabla son equivalencias internas de madurez para el simulador, no niveles diegéticos. Primera Transfiguración NV19. DEC-069 fija 25 cadáveres, cinco por colonia, sin superar el límite anatómico; una posición, acción y Vitalidad por colonia. Horda emplea un golpe por cadáver utilizable materializado (mínimo tres), según Ataque físico de su especie escalado al desarrollo equivalente colonial; no recupera magia ni Vínculos. Anatómicas de huésped: humanos Puñetazo (PB50, Ataque base 20); Cornelín Cornada (PB60, 50); Cervolasto Impacto de caparazón (PB60, 125); Darnalo Patada (PB55, 140); Unisylva Taladrar (PB70, 80). Semillas humanas de §38.6. S1 y S2 contienen respectivamente a los trabajadores reconocidos por Maelle y Silvia; otras identidades no fijadas.
 
 | Colonia | Equivalencia | Cadáveres | Repertorio de cuatro técnicas | Rol |
 |---|---:|---:|---|---|
-| S1 | 19 | 3 | Horda; Regeneración micelial; Ectoplasma corrosivo; Púa | Presión mágica |
-| S2 | 19 | 3 | Horda; Regeneración micelial; Ectoplasma corrosivo; Púa | Presión mágica |
-| S3 | 21 | 3 | Horda; Regeneración micelial; Corte de vínculo; Púa | Control |
-| S4 | 21 | 3 | Horda; Regeneración micelial; Corte de vínculo; Púa | Control |
-| S5 | 22 | 4 | Horda; Regeneración micelial; Absorber vida; Púa | Desgaste y recuperación |
+| S1 | 19 | 2 Cornelín, 3 humanos | Horda; Regeneración micelial; Ectoplasma corrosivo; Púa | Presión mágica |
+| S2 | 19 | 1 Cervolasto, 1 Darnalo, 3 humanos | Horda; Regeneración micelial; Ectoplasma corrosivo; Púa | Presión mágica |
+| S3 | 21 | 1 Cervolasto, 1 Cornelín, 3 humanos | Horda; Regeneración micelial; Corte de vínculo; Púa | Control |
+| S4 | 21 | 1 Cornelín, 1 Darnalo, 3 humanos | Horda; Regeneración micelial; Corte de vínculo; Púa | Control |
+| S5 | 22 | 1 Unisylva, 1 Darnalo, 3 humanos | Horda; Regeneración micelial; Absorber vida; Púa | Desgaste y recuperación |
 
 | Técnica | PB | Precisión | Coste para vinculados | Regla |
 |---|---:|---:|---:|---|
-| Horda | Variable × 3–13 | Según técnica | 25 | Un golpe anatómico por cuerpo utilizable materializado, máximo trece |
+| Horda | Variable × 3–5 | Según técnica | 25 | Un golpe anatómico por cuerpo utilizable materializado; máximo cinco en Somícor (límite general trece) |
 | Regeneración micelial | — | 100 % | 12,5 | Recupera 50 % de Vitalidad máxima de la colonia; no reconstruye cuerpos destruidos |
 | Ectoplasma corrosivo | 55 | 100 % | 25 | 10 % de Desvinculado |
 | Corte de vínculo | — | 100 % | 25 | Aplica Desvinculado |
 | Absorber vida | 45 | 100 % | 12,5 | Recupera 25 % del daño infligido |
 | Púa | 20 | 100 % | 0 | Ataque mágico menor de Planta |
 
-Coste de referencia actualizado: S1–S4, 62,5 cada una (25 + 12,5 + 25 + 0); S5, 50 (25 + 12,5 + 12,5 + 0). Son criaturas salvajes: estas sumas no son Amplitud ni limitan su repertorio (§6.3). El lector ve una horda de muertos que se mueve coordinadamente, con filamentos oscuros y cuerpos que caen o se levantan; la diferencia entre percepción y resolución mecánica no se verbaliza. La victoria relativamente fácil es planificación; la resolución concreta se realiza al redactar el capítulo.
+Coste de referencia actualizado: S1–S4, 62,5 cada una (25 + 12,5 + 25 + 0); S5, 50 (25 + 12,5 + 12,5 + 0). Son criaturas salvajes: estas sumas no son Amplitud ni limitan su repertorio (§6.3). El lector ve una horda de muertos que se mueve coordinadamente, con filamentos oscuros y cuerpos que caen o se levantan; la diferencia entre percepción y resolución mecánica no se verbaliza. La resolución de referencia de LOG-02 se conserva en guion 76.1: las chicas contienen la horda, Brenn llega después y concluye con Llamarada; Litharra no participa. LOG-02 original a NV34 aceptado por el autor como resolución de referencia (DEC-070); el corte canónico se mantiene en NV28. No se requiere repetir la simulación ni se afirma que exista un cálculo ejecutado a NV28.
 
 ### CP-24 · Clasificación individual, clasificación de promoción y acceso a biblioteca
 
@@ -11493,7 +11501,7 @@ Actualizar la psicología de Lucio: creció entre personas ordinarias y viajeros
 
 Crear la **Biblioteca de Invocadores de Lurena**, mayor fondo sobre invocación de Solmer. También alberga ingeniería civil, agronomía, minería, administración, derecho y otros saberes. Segundo piso completo reservado a invocación. Edificio monumental de piedra, vidrieras, galerías en torno a sucesivos patios de lectura; inspiración arquitectónica de Burgos sin uso religioso ni cúpula. Plaza del Emperador enfrente y posadas cercanas. Consultas en salas y patios interiores, conversación en voz baja; los lectores no retiran ejemplares. La Universidad Imperial obtiene libros periódicamente mediante préstamo/intercambio institucional, procedimiento compatible con esa prohibición individual. La consulta en 87.4, después de superar la media de 200, da acceso a un registro que remite al volumen de Lurena. El bibliotecario ofrece solicitarlo, con semanas de espera. Adriano decide viajar. El umbral colectivo no exige que todos individualmente lleguen a 200.
 
-La primera jornada Adriano consulta un estudio de las Manifestaciones raras del Vínculo que contiene Mundano; descubre la Proyección de patrón y estudia Oportunista, Oleaje Purificador, Relevo Protector, Arsenal ligero y Horno Blanco. No identifica usuarios de Mundano ni de Oportunista. Al día siguiente vuelve buscando conocedores: Orsen figura en Oleaje Purificador, Aster y Hagen en Horno Blanco. Las atribuciones propuestas de Relevo Protector a Darian y Arsenal ligero a Sarah quedan pendientes de aceptación, no se registran como conocimiento confirmado. Pregunta por Hagen al bibliotecario, quien le entrega el Tratado de los Arcontes. La entrada de Hagen revela Valdrakar; reconoce el apellido de Brenn y recuerda la profecía y su reacción en Verdalrin, sin confirmar parentesco. Lee también las breves biografías de Aster, Sarah, Orsen, Darian y Etienne en la edición de 330 EI, más de veinte años anterior. Sarah recibe el tratamiento más extenso. La crónica se limita a trayectorias públicas y criaturas emblemáticas; no incluye Manifestaciones, hechos posteriores a la edición, nombre individual del Umbrafen de Etienne, Morante, Cassaro como Arconte, poderes personales del Vínculo ni secretos. La noticia pública de la muerte de Lucerio III y sucesión de Lucerio IV puede constar. La participación previa de Aster en Arvensa y las noticias de Hagen al frente de los Jinetes de Dragón antes de 330 EI son concreciones editoriales; no fechar campañas ni divulgar recuerdos privados. Después busca la Transfiguración de Dracendra en un compendio: encuentra dimensiones y anatomía de Valdrakar, no el procedimiento. Regresa con notas y posibles maestros; no aprende patrones ni capacidades ni resuelve la profecía. Los textos de lectura de 90.1–90.2 (guion v3.4, volúmenes I–III) quedan como referencia de planificación; no se instala el registro histórico del Viajero de v2.4. Oleaje Purificador puede interesarle para una futura combinación con Marea Reparadora desde NV50, sin adquisición actual. El Tratado recoge los cuatro Arcontes conocidos y registrados de Solmer, Aster, Sarah, Orsen y Darian, y las figuras extranjeras documentadas Etienne y Hagen; no es un catálogo mundial exhaustivo. Darian conserva los aproximadamente 261 años y Hagen los 178 años de sus fichas al presente; no implica que la edición de 330 EI indique esas cifras. Hagen aparece como jefe de los Jinetes de Dragón y poseedor de Valdrakar. No divulga genealogía completa, asesinatos reservados, dominios ocultos, método de Apoteosis ni Preparación íntegra.
+La primera jornada Adriano consulta un estudio de las Manifestaciones raras del Vínculo que contiene Mundano; descubre la Proyección de patrón y estudia Oportunista, Oleaje Purificador, Relevo Protector, Arsenal ligero y Horno Blanco. No identifica usuarios de Mundano ni de Oportunista. Al día siguiente vuelve buscando conocedores: Orsen figura en Oleaje Purificador, Aster y Hagen en Horno Blanco. Darian Nerio figura en Relevo Protector y Sarah Ordan en Arsenal ligero, por DEC-070. Son conocedores públicamente documentados en el estudio especializado; no se les asigna una criatura ni se modifica su Preparación, y no consta que acepten enseñar a Adriano. Pregunta por Hagen al bibliotecario, quien le entrega el Tratado de los Arcontes. La entrada de Hagen revela Valdrakar; reconoce el apellido de Brenn y recuerda la profecía y su reacción en Verdalrin, sin confirmar parentesco. Lee también las breves biografías de Aster, Sarah, Orsen, Darian y Etienne en la edición de 330 EI, más de veinte años anterior. Sarah recibe el tratamiento más extenso. La crónica se limita a trayectorias públicas y criaturas emblemáticas; no incluye Manifestaciones, hechos posteriores a la edición, nombre individual del Umbrafen de Etienne, Morante, Cassaro como Arconte, poderes personales del Vínculo ni secretos. La noticia pública de la muerte de Lucerio III y sucesión de Lucerio IV puede constar. La participación previa de Aster en Arvensa y las noticias de Hagen al frente de los Jinetes de Dragón antes de 330 EI son concreciones editoriales; no fechar campañas ni divulgar recuerdos privados. Después busca la Transfiguración de Dracendra en un compendio: encuentra dimensiones y anatomía de Valdrakar, no el procedimiento. Regresa con notas y posibles maestros; no aprende patrones ni capacidades ni resuelve la profecía. Los textos literales de lectura de 90.1–90.2 (guion v4.3, volúmenes I–III), disponibles y revisados en esta entrega, quedan como referencia de planificación; no se instala el registro histórico del Viajero de v2.4. Oleaje Purificador puede interesarle para una futura combinación con Marea Reparadora desde NV50, sin adquisición actual. El Tratado recoge los cuatro Arcontes conocidos y registrados de Solmer, Aster, Sarah, Orsen y Darian, y las figuras extranjeras documentadas Etienne y Hagen; no es un catálogo mundial exhaustivo. Darian conserva los aproximadamente 261 años y Hagen los 178 años de sus fichas al presente; no implica que la edición de 330 EI indique esas cifras. Hagen aparece como jefe de los Jinetes de Dragón y poseedor de Valdrakar. No divulga genealogía completa, asesinatos reservados, dominios ocultos, método de Apoteosis ni Preparación íntegra.
 
 ### CP-31 · Viaje de verano, Banco de Tarsia y continuidad con tercero
 

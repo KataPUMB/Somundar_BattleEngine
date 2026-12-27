@@ -1,9 +1,9 @@
 # Guía completa de criaturas de Somundar
 
 SOURCE_ID: CANON-CREATURES
-REVISION_ACTIVA: r28
+REVISION_ACTIVA: r30
 FECHA_ACTUALIZACION: 2026-12-27
-TIPO: copia sincronizada de consulta; autoridad operativa en 04_CRIATURAS.md (DEC-068)
+TIPO: copia sincronizada de consulta; autoridad operativa en 04_CRIATURAS.md (DEC-070)
 
 Esta guía sirve como referencia completa sobre las criaturas extraordinarias conocidas en Somundar: su aspecto, capacidades, evolución, tamaño, poder y la forma general en que funcionan. Debe utilizarse para mantener consistencia cuando una criatura aparezca en la historia, cuando se describa una evolución o cuando sea necesario comprobar qué puede hacer una especie concreta.
 
@@ -280,9 +280,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 10: Proyectil ígneo
 - Nivel 18: Fauces en llamas
 - Nivel 22: Proyectiles ígneos
+- Nivel 24: Llamarada
 - Nivel 28: Ariete dracónico (exclusiva)
 - Nivel 29: Prender
-- Nivel 34: Llamarada
 - Nivel 39: Bomba de magma
 - Nivel 50: Incinerar
 - Nivel 55: Aliento de fuego
@@ -7571,7 +7571,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 **Montura:** No  
 **Transporte:** Sin soporte corporal adecuado para adulto; objetos sólo si anatomía lo permite  
 **Transfiguración:** Nivel 18.  
-**Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Dimensiones, niveles ordinarios y repertorio compartido propuestos. Factor de Profundización pendiente de aprobación.
+**Estado de integración:** identidad y anatomía incorporadas; estadísticas NV50 vigentes incorporadas por DEC-068 (DEC-070 confirma que no requieren instalación adicional); otros parámetros de técnicas sujetos a ISS-016. Dimensiones, niveles ordinarios y repertorio compartido propuestos. Factor de Profundización pendiente de aprobación.
 
 **Perfil estadístico:** Ataque físico y Velocidad altos, Vitalidad considerable, Ataque mágico secundario y defensas moderadas. Sin Apoteosis ni contraparte natural.
 
@@ -7626,7 +7626,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 **Montura:** Sí  
 **Transporte:** T; brazos/espalda  
 **Transfiguración:** Nivel 38.  
-**Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Dimensiones, niveles ordinarios y repertorio compartido propuestos. Factor de Profundización pendiente de aprobación.
+**Estado de integración:** identidad y anatomía incorporadas; estadísticas NV50 vigentes incorporadas por DEC-068 (DEC-070 confirma que no requieren instalación adicional); otros parámetros de técnicas sujetos a ISS-016. Dimensiones, niveles ordinarios y repertorio compartido propuestos. Factor de Profundización pendiente de aprobación.
 
 **Perfil estadístico:** Ataque físico y Velocidad altos, Vitalidad considerable, Ataque mágico secundario y defensas moderadas. Sin Apoteosis ni contraparte natural.
 
@@ -7692,7 +7692,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 **Montura:** Sí  
 **Transporte:** T; brazos/hombros  
 
-**Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Dimensiones, niveles ordinarios y repertorio compartido propuestos. Factor de Profundización pendiente de aprobación.
+**Estado de integración:** identidad y anatomía incorporadas; estadísticas NV50 vigentes incorporadas por DEC-068 (DEC-070 confirma que no requieren instalación adicional); otros parámetros de técnicas sujetos a ISS-016. Dimensiones, niveles ordinarios y repertorio compartido propuestos. Factor de Profundización pendiente de aprobación.
 
 **Perfil estadístico:** Ataque físico y Velocidad altos, Vitalidad considerable, Ataque mágico secundario y defensas moderadas. Sin Apoteosis ni contraparte natural.
 
@@ -10596,7 +10596,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 **Montura:** No  
 **Transporte:** Sin soporte corporal adecuado para adulto; objetos sólo si anatomía lo permite  
 **Transfiguración:** Nivel 18.  
-**Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
+**Estado de integración:** identidad y anatomía incorporadas; estadísticas NV50 vigentes incorporadas por DEC-068 (DEC-070 confirma que no requieren instalación adicional); otros parámetros de técnicas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
 
 | Stat | Valor a NV 50 |
 |---|---:|
@@ -10649,7 +10649,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 **Transporte:** Sin soporte corporal adecuado para adulto; objetos sólo si anatomía lo permite  
 **Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **La jaula invisible.** Karasén y su invocador deben conseguir que un individuo que dispone de una posibilidad real de marcharse decida permanecer bajo su dominio por miedo o dependencia deliberadamente provocados por ambos. La permanencia debe dejar de depender de una barrera física inmediata. Se opone al regreso libre de Nimbaro en la Apoteosis de Nimburai.  
 
-**Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
+**Estado de integración:** identidad y anatomía incorporadas; estadísticas NV50 vigentes incorporadas por DEC-068 (DEC-070 confirma que no requieren instalación adicional); otros parámetros de técnicas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
 
 | Stat | Valor a NV 50 |
 |---|---:|
@@ -10722,7 +10722,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 **Montura:** Sí  
 **Transporte:** V; lomo  
 
-**Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
+**Estado de integración:** identidad y anatomía incorporadas; estadísticas NV50 vigentes incorporadas por DEC-068 (DEC-070 confirma que no requieren instalación adicional); otros parámetros de técnicas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
 
 **Contraparte — Nimburai (15):** Gran zorro blanco de nueve colas que transfigura tras recuperar su libertad y elegir por sí mismo regresar junto a su invocador. Representa la libertad que Tenguro pretende restringir. Siente un odio natural hacia Nimburai por representar su antítesis; el odio es mutuo.
 
@@ -11302,7 +11302,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Tipo:** Oscuro / Planta  
 **Categoría de poder:** Rara  
-**Descripción:** Colonia de hongos oscuros que controla varios cadáveres a la vez, según el individuo. Los huéspedes pueden ser personas, animales o criaturas; conservan su anatomía original y se coordinan como una sola entidad. El micelio sustituye o refuerza músculos, atraviesa articulaciones y emerge en cuerpos fúngicos visibles. Los cuerpos continúan deteriorándose y la colonia los refuerza con tejido fúngico, corteza y raíces. Un invocador puede escoger cadáveres útiles por su anatomía. No revive a los huéspedes ni recupera sus antiguos poderes. La multiplicidad corporal no concede acciones o Vínculos adicionales.   Cada colonia ocupa una posición y tiene una única reserva de Vitalidad, repartida entre los cuerpos controlados a efectos de su estado. Los cuerpos inutilizados por pérdida de Vitalidad pueden volver a levantarse mediante Regeneración micelial cuando la recuperación sea suficiente; los totalmente destruidos no se reconstruyen. Véase CANON-MECHANICS §26.4; el simulador determina la distribución concreta.
+**Descripción:** Colonia de hongos oscuros que controla entre tres y cinco cadáveres a la vez, según el individuo, nunca más de cinco. Los huéspedes pueden ser personas, animales o criaturas; conservan su anatomía original y se coordinan como una sola entidad. El micelio sustituye o refuerza músculos, atraviesa articulaciones y emerge en cuerpos fúngicos visibles. Los cuerpos continúan deteriorándose y la colonia los refuerza con tejido fúngico, corteza y raíces. Un invocador puede escoger cadáveres útiles por su anatomía. No revive a los huéspedes ni recupera sus antiguos poderes. La multiplicidad corporal no concede acciones o Vínculos adicionales.   Cada colonia ocupa una posición y tiene una única reserva de Vitalidad, repartida entre los cuerpos controlados a efectos de su estado. Los cuerpos inutilizados por pérdida de Vitalidad pueden volver a levantarse mediante Regeneración micelial cuando la recuperación sea suficiente; los totalmente destruidos no se reconstruyen. Véase CANON-MECHANICS §26.4; el simulador determina la distribución concreta.
 **Tamaño:** Variable; depende del número, tamaño y disposición de los cuerpos que controla.  
 **Peso:** Variable; masa conjunta de los cuerpos ocupados y el micelio.  
 **Locomoción:** Variable según forma o huésped  
@@ -11575,7 +11575,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 **Montura:** Sí  
 **Transporte:** T; lomo, evitar aguijón  
 
-**Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
+**Estado de integración:** identidad y anatomía incorporadas; estadísticas NV50 vigentes incorporadas por DEC-068 (DEC-070 confirma que no requieren instalación adicional); otros parámetros de técnicas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
 
 **Función táctica:** atacante físico de Fuego y Oscuro con recuperación propia de Vitalidad.
 

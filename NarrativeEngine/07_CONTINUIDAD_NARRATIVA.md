@@ -1,8 +1,8 @@
 # Índice de continuidad narrativa de Somundar
 
 SOURCE_ID: CONTINUITY-INDEX
-REVISION: 31
-FECHA_ACTUALIZACION: 2026-12-26
+REVISION: 33
+FECHA_ACTUALIZACION: 2026-12-27
 TIPO: índice especializado derivado
 ESTADO: SIN_INDEXAR; no se han aportado manuscritos íntegros
 ESTANDAR: CONTINUITY-STANDARD, revisión 2
@@ -272,7 +272,7 @@ Las cifras y escenas de la reescritura sólo se incorporarán como registros de 
 
 ## 29. Controles de autor DEC-046–050
 
-Hagen: Preparación NV100/400 cerrada; no se retroproyecta a otros combates. Adriano: cierre de segundo 250; el equipamiento anterior de DEC-048/053 queda sustituido por DEC-054 (CP-08). Verdalrin: cinco Somícor con un mínimo de quince cuerpos (concreción de trabajo: 3/3/3/3/4); una Vitalidad por colonia. Las 160 cargas mensuales son compatibles con el diseño tras DEC-051; se preservan las 16 de julio. La biblioteca se abre tras la clasificación oficial de julio. Fusión futura: las veinte monedas del sello multipartito reunidas en el tesoro compartido y activadas por T8 a NV90. Ninguno de estos controles acredita una escena narrada.
+Hagen: Preparación NV100/400 cerrada; no se retroproyecta a otros combates. Adriano: cierre de segundo 250; el equipamiento anterior de DEC-048/053 queda sustituido por DEC-054 (CP-08). Verdalrin: cinco Somícor de cinco huéspedes cada uno (25 en total; DEC-069); una Vitalidad por colonia. Las 160 cargas mensuales son compatibles con el diseño tras DEC-051; se preservan las 16 de julio. La biblioteca se abre tras la clasificación oficial de julio. Fusión futura: las veinte monedas del sello multipartito reunidas en el tesoro compartido y activadas por T8 a NV90. Ninguno de estos controles acredita una escena narrada.
 
 ## 30. Controles de autor DEC-051–052
 
@@ -288,10 +288,10 @@ Cierre de segundo, julio 351 EI, planificación aprobada: Risco NV35 (Mundano), 
 
 ## 33. Controles de autor y diseño — DEC-055–058, delta v2.1
 
-- Abril: cinco Somícor, al menos quince cadáveres; diseño 16 (3/3/3/3/4). Ninguno tiene Infección. Cauzarzas Planta/Fuego establece su Vínculo después del combate; Raíces Invasoras sólo a partir de su primera Preparación posterior. No atribuir el patrón a la criatura libre. Véase CANON-NOVELS CP-12/23B/23C.
+- Abril: cinco Somícor, cinco huéspedes cada uno: 25 (15 humanos, 4 Cornelín, 3 Darnalo, 2 Cervolasto y 1 Unisylva). Ninguno tiene Infección. Cauzarzas Planta/Fuego establece su Vínculo después del combate; Raíces Invasoras sólo a partir de su primera Preparación posterior. No atribuir el patrón a la criatura libre. Véase CANON-NOVELS CP-12/23B/23C.
 - 65.2, 69.1, 78.2, 82.3: progresión de la rotación conforme a CP-09. El zorro de Lucio es Nimbaro NV27 en 82.3; no se anticipa Nimburai. Puño preciso se aprende tras Verdalrin y no se ejecuta en 82.3. Clase 63.1 sin cambios. No declarar estas escenas indexadas.
 - Julio: medición individual 250 antes del torneo, prueba de Invocador y publicación en 87. Adriano gana a Crispo y Darío, pierde ante Lerio en tercera; Silvia pierde ante Lerio en segunda. No se fija vencedor final. Talassar evoca el saqueo para Adriano, no implica conocimiento de Lerio ni efecto mecánico. Defensa de Maelle en 85.3 tras la recuperación de Adriano. Ruptura y verano sin cambio.
-- Las nuevas técnicas anatómicas y sus grados son disponibilidad de especie, no aprendizaje individual automático. Los equipos de trabajo CP-23A/B y CP-04A no constituyen narración aceptada. Zarpazo de DEC-054 conserva su vigencia hasta ratificación expresa de la variante Garra hendiente. No se añaden logs a las fuentes.
+- Las nuevas técnicas anatómicas y sus grados son disponibilidad de especie, no aprendizaje individual automático. Los equipos de trabajo CP-23A/B y CP-04A no constituyen narración aceptada. Zarpazo de DEC-054 confirmado para Risco durante segundo por DEC-070; no equipar la variante Garra hendiente. No se añaden logs a las fuentes.
 
 ## 34. Control de autor — DEC-059
 
@@ -303,4 +303,14 @@ Estadísticas base NV50 actualizadas en CANON-CREATURES r25; referencias individ
 
 ## Control de planificación v3.7 — DEC-061–067
 
-Abril: viaje escalonado a cabaña de guardabosques junto al lago; todos pernoctan, al día siguiente se forman partidas. La moneda vibra mientras Adriano espera a Lucio, antes de abandonar el sendero; Risco percibe la sensación. Maelle reconoce el remiendo, ayuda a Cornelín con Noctargo, la colonia se repliega y se establece Vínculo voluntario. Cinco colonias posteriores, no seis. Marzo: primera ejecución de Corrientes cambiantes con Brumarina NV26. Después de Verdalrin, compendio de Dracendra remite a Puño preciso; Adriano y Silvia enseñan a las tres criaturas esa tarde; Lefaries interrumpe al entrar y después golpea sin interrumpir. Lucio conoce la técnica por explicación previa a 82.3. Verano: estudio de Manifestaciones raras separado del Tratado de 330 EI; Orsen/Oleaje Purificador, Aster y Hagen/Horno Blanco públicos; Darian y Sarah pendientes de atribución. Adriano sospecha parentesco Hagen/Brenn, no aprende patrones ni método de Valdrakar. Sin registro histórico del Viajero. Sucesión pública Lucerio I–IV; secretos de Aster reservados. Llamarada PB70 sin Quemado; no cambian cargas ni resultados previstos. No son escenas indexadas.
+Abril: viaje escalonado a cabaña de guardabosques junto al lago; todos pernoctan, al día siguiente se forman partidas. La moneda vibra mientras Adriano espera a Lucio, antes de abandonar el sendero; Risco percibe la sensación. Maelle reconoce el remiendo, ayuda a Cornelín con Noctargo, la colonia se repliega y se establece Vínculo voluntario. Cinco colonias posteriores, no seis. Marzo: primera ejecución de Corrientes cambiantes con Brumarina NV26. Después de Verdalrin, compendio de Dracendra remite a Puño preciso; Adriano y Silvia enseñan a las tres criaturas esa tarde; Lefaries interrumpe al entrar y después golpea sin interrumpir. Lucio conoce la técnica por explicación previa a 82.3. Verano: estudio de Manifestaciones raras separado del Tratado de 330 EI; Orsen/Oleaje Purificador, Aster y Hagen/Horno Blanco públicos; Darian/Relevo Protector y Sarah/Arsenal ligero públicos en el estudio especializado, confirmados por DEC-070; no cambian sus Preparaciones. Adriano sospecha parentesco Hagen/Brenn, no aprende patrones ni método de Valdrakar. Sin registro histórico del Viajero. Sucesión pública Lucerio I–IV; secretos de Aster reservados. Llamarada PB70 sin Quemado; no cambian cargas ni resultados previstos. No son escenas indexadas.
+
+## Control de planificación DEC-069 — Verdalrin y resolución de trabajo del torneo
+
+74.2–76.1: Maelle ayuda al Cornelín vivo ante dos Cornelín muertos y un humano; S1 se recompone y reaparece con otros dos humanos. Maelle y Silvia siguen las pistas y contienen solas las cinco colonias que las rodean. Brenn está volando con Filsin salvaje, ve Oleada sagrada y acude; llega montado y Dracendra concluye con Llamarada. Litharra permanece en el Intermedio durante toda la escena. Filsin se vincula por admiración a su conducta durante el desenlace; Cauzarzas después. Dracendra aprende Llamarada a NV24, conserva NV28 en abril–junio y NV29 en julio; equipo CP-23B/04A, 237,5. LOG-02 original a NV34 aceptado por el autor como resolución de referencia (DEC-070); el corte canónico se mantiene en NV28. No se requiere repetir la simulación ni se afirma que exista un cálculo ejecutado a NV28. No indexar registros como escenas narradas.
+
+83–85: los cuatro logs del Coliseo están integrados en guion v4.3; Darío pierde de manera contundente, Adriano conserva tres criaturas pese a perder a Risco. Silvia no derrota ninguna criatura de Lerio; Adriano derrota a Talassar y Dracendra, sobreviven Raigral y Brelatadire. Las resoluciones regeneradas sustituyen las anteriores. Sin cambios en resultados globales ni en la acreditación, ruptura o verano. CP-21/23 y guion son planificación.
+
+## Control de planificación DEC-070 — cierre de pendientes de segundo
+
+Desenlace LOG-02 aceptado sin repetir; NV28 canónico, NV34 del registro original únicamente como dato de simulación. Darian conoce Relevo Protector y Sarah Arsenal ligero; Adriano lo descubre en 90.2, no aprende dichos patrones. Zarpazo en Risco durante segundo. Los cinco registros son resoluciones de trabajo aprobadas, no escenas indexadas.

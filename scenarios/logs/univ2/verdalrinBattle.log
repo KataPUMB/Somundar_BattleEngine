@@ -1,0 +1,1033 @@
+Combate (semilla 42, modo strict, constante de dano 0.9375). Supuestos activos: 76 (ver "cli gaps")
+  (empate exacto resuelto al azar: Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin) > Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin) > Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin))
+  (empate exacto resuelto al azar: Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin) > Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin))
+Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) se materializa en S1P2
+Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) se materializa en S1P5
+Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana) se materializa en S1P0
+Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana) se materializa en S1P1
+
+  Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin) entra en combate: 5 cadaveres disponibles (habitual: 5).
+  Cadaveres a materializar (1-5): 5
+Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin) se materializa en S0P4 con 5 / 5 cadaveres
+
+  Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin) entra en combate: 5 cadaveres disponibles (habitual: 5).
+  Cadaveres a materializar (1-5): 5
+Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin) se materializa en S0P2 con 5 / 5 cadaveres
+
+  Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin) entra en combate: 5 cadaveres disponibles (habitual: 5).
+  Cadaveres a materializar (1-5): 5
+Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin) se materializa en S0P3 con 5 / 5 cadaveres
+
+  Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin) entra en combate: 5 cadaveres disponibles (habitual: 5).
+  Cadaveres a materializar (1-5): 5
+Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin) se materializa en S0P0 con 5 / 5 cadaveres
+
+  Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin) entra en combate: 5 cadaveres disponibles (habitual: 5).
+  Cadaveres a materializar (1-5): 5
+Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin) se materializa en S0P1 con 5 / 5 cadaveres
+Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) se materializa en S1P4
+Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) se materializa en S1P3
+  Manifestacion descarga_paralizante de Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin) queda paralizado (descarga_paralizante)
+  Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin) queda paralizado (descarga_paralizante)
+  Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin) queda paralizado (descarga_paralizante)
+  Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin) queda paralizado (descarga_paralizante)
+  Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin) queda paralizado (descarga_paralizante)
+Despliegue inicial completo
+
+--- Cinco Somícor de Verdalrin: colonia al empezar la ronda 1 ---
+  S1P0 (rival): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 264/264
+  S1P1 (rival): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 304/304
+  S1P2 (rival): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 412/412
+  S1P3 (rival): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 529/529
+  S1P4 (rival): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 461/461
+  S1P5 (rival): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 374/374
+  S0P0 (tuya): Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin) 321/321 [paralizado(spe -50%; no puede subir: 5 turnos)] | NV 19 | Cadaveres: 5 / 5
+  S0P1 (tuya): Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin) 321/321 [paralizado(spe -50%; no puede subir: 5 turnos)] | NV 19 | Cadaveres: 5 / 5
+  S0P2 (tuya): Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin) 327/327 [paralizado(spe -50%; no puede subir: 5 turnos)] | NV 21 | Cadaveres: 5 / 5
+  S0P3 (tuya): Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin) 327/327 [paralizado(spe -50%; no puede subir: 5 turnos)] | NV 21 | Cadaveres: 5 / 5
+  S0P4 (tuya): Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin) 329/329 [paralizado(spe -50%; no puede subir: 5 turnos)] | NV 22 | Cadaveres: 5 / 5
+  Reservas viables del rival: 3
+  Sin efectos de campo activos
+
+  Somícor 1 (5 cuerpos) - 5 / 5 cadaveres materializados
+    (todos materializados)
+
+  Somícor 2 (5 cuerpos) - 5 / 5 cadaveres materializados
+    (todos materializados)
+
+  Somícor 3 (5 cuerpos) - 5 / 5 cadaveres materializados
+    (todos materializados)
+
+  Somícor 4 (5 cuerpos) - 5 / 5 cadaveres materializados
+    (todos materializados)
+
+  Somícor 5 (5 cuerpos) - 5 / 5 cadaveres materializados
+    (todos materializados)
+
+=== Ronda 1 ===
+
+--- Cinco Somícor de Verdalrin: ronda 1 ---
+  S1P0 (rival): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 264/264
+  S1P1 (rival): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 304/304
+  S1P2 (rival): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 412/412
+  S1P3 (rival): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 529/529
+  S1P4 (rival): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 461/461
+  S1P5 (rival): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 374/374
+  S0P0 (tuya): Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin) 321/321 [paralizado(spe -50%; no puede subir: 5 turnos)] | NV 19 | Cadaveres: 5 / 5
+  S0P1 (tuya): Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin) 321/321 [paralizado(spe -50%; no puede subir: 5 turnos)] | NV 19 | Cadaveres: 5 / 5
+  S0P2 (tuya): Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin) 327/327 [paralizado(spe -50%; no puede subir: 5 turnos)] | NV 21 | Cadaveres: 5 / 5
+  S0P3 (tuya): Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin) 327/327 [paralizado(spe -50%; no puede subir: 5 turnos)] | NV 21 | Cadaveres: 5 / 5
+  S0P4 (tuya): Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin) 329/329 [paralizado(spe -50%; no puede subir: 5 turnos)] | NV 22 | Cadaveres: 5 / 5
+  Reservas viables del rival: 3
+  Sin efectos de campo activos
+
+  S0P0: Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    1) Horda [physical, sin tipo, PB variable x3-13, prio 0, multi] (5 cadaveres utilizables: 5 impactos en total)
+    2) Regeneración micelial [status, planta, PB -, prio 0, single]
+    3) Ectoplasma corrosivo [magical, oscuridad, PB 55, prio 0, single]
+    4) Púa [magical, planta, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Reducir la materializacion de la colonia (5 / 5); consume la accion
+    7) Rendirse
+  Accion: 1
+    Requiere al menos tres cadáveres utilizables y realiza un golpe por cada cadáver utilizable materializado, hasta un máximo de 13 golpes totales por acción; cada golpe corresponde a un cadáver distinto. El límite es espacial, no una curva de progresión. Se aplica a Somícor y Holómicor. Cada golpe se resuelve por separado usando el Ataque físico y las capacidades anatómicas de la especie a la que pertenecía ese cadáver, escaladas al Nivel de Vínculo actual de la colonia que ejecuta la técnica; puede usar una técnica anatómica compatible con ese cuerpo. Los cadáveres no recuperan magia elemental, Manifestaciones ni propiedades de su antiguo Vínculo. Para el encuentro de criaturas libres, utilizar el desarrollo equivalente elegido para el simulador, no un NV diegético. Conservar una acción y una Vitalidad compartida por colonia.
+  Horda: 5 impactos repartidos por igual entre las criaturas que elijas (maximo 5).
+    1) S1P0 (rival): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    2) S1P1 (rival): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    3) S1P2 (rival): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    4) S1P3 (rival): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    5) S1P4 (rival): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    6) S1P5 (rival): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Objetivo 1: 3
+    1) S1P0 (rival): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    2) S1P1 (rival): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    3) S1P3 (rival): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    4) S1P4 (rival): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    5) S1P5 (rival): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Objetivo 2 (0 = terminar): 0
+  Reparto: 5
+
+  S0P1: Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    1) Horda [physical, sin tipo, PB variable x3-13, prio 0, multi] (5 cadaveres utilizables: 5 impactos en total)
+    2) Regeneración micelial [status, planta, PB -, prio 0, single]
+    3) Ectoplasma corrosivo [magical, oscuridad, PB 55, prio 0, single]
+    4) Púa [magical, planta, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Reducir la materializacion de la colonia (5 / 5); consume la accion
+    7) Rendirse
+  Accion: 1
+    Requiere al menos tres cadáveres utilizables y realiza un golpe por cada cadáver utilizable materializado, hasta un máximo de 13 golpes totales por acción; cada golpe corresponde a un cadáver distinto. El límite es espacial, no una curva de progresión. Se aplica a Somícor y Holómicor. Cada golpe se resuelve por separado usando el Ataque físico y las capacidades anatómicas de la especie a la que pertenecía ese cadáver, escaladas al Nivel de Vínculo actual de la colonia que ejecuta la técnica; puede usar una técnica anatómica compatible con ese cuerpo. Los cadáveres no recuperan magia elemental, Manifestaciones ni propiedades de su antiguo Vínculo. Para el encuentro de criaturas libres, utilizar el desarrollo equivalente elegido para el simulador, no un NV diegético. Conservar una acción y una Vitalidad compartida por colonia.
+  Horda: 5 impactos repartidos por igual entre las criaturas que elijas (maximo 5).
+    1) S1P0 (rival): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    2) S1P1 (rival): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    3) S1P2 (rival): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    4) S1P3 (rival): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    5) S1P4 (rival): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    6) S1P5 (rival): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Objetivo 1: 4
+    1) S1P0 (rival): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    2) S1P1 (rival): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    3) S1P2 (rival): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    4) S1P4 (rival): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    5) S1P5 (rival): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Objetivo 2 (0 = terminar): 0
+  Reparto: 5
+
+  S0P2: Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    1) Horda [physical, sin tipo, PB variable x3-13, prio 0, multi] (5 cadaveres utilizables: 5 impactos en total)
+    2) Regeneración micelial [status, planta, PB -, prio 0, single]
+    3) Corte de vínculo [status, oscuridad, PB -, prio 0, single]
+    4) Púa [magical, planta, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Reducir la materializacion de la colonia (5 / 5); consume la accion
+    7) Rendirse
+  Accion: 1
+    Requiere al menos tres cadáveres utilizables y realiza un golpe por cada cadáver utilizable materializado, hasta un máximo de 13 golpes totales por acción; cada golpe corresponde a un cadáver distinto. El límite es espacial, no una curva de progresión. Se aplica a Somícor y Holómicor. Cada golpe se resuelve por separado usando el Ataque físico y las capacidades anatómicas de la especie a la que pertenecía ese cadáver, escaladas al Nivel de Vínculo actual de la colonia que ejecuta la técnica; puede usar una técnica anatómica compatible con ese cuerpo. Los cadáveres no recuperan magia elemental, Manifestaciones ni propiedades de su antiguo Vínculo. Para el encuentro de criaturas libres, utilizar el desarrollo equivalente elegido para el simulador, no un NV diegético. Conservar una acción y una Vitalidad compartida por colonia.
+  Horda: 5 impactos repartidos por igual entre las criaturas que elijas (maximo 5).
+    1) S1P0 (rival): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    2) S1P1 (rival): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    3) S1P2 (rival): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    4) S1P3 (rival): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    5) S1P4 (rival): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    6) S1P5 (rival): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Objetivo 1: 5
+    1) S1P0 (rival): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    2) S1P1 (rival): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    3) S1P2 (rival): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    4) S1P3 (rival): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    5) S1P5 (rival): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Objetivo 2 (0 = terminar): 0
+  Reparto: 5
+
+  S0P3: Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    1) Horda [physical, sin tipo, PB variable x3-13, prio 0, multi] (5 cadaveres utilizables: 5 impactos en total)
+    2) Regeneración micelial [status, planta, PB -, prio 0, single]
+    3) Corte de vínculo [status, oscuridad, PB -, prio 0, single]
+    4) Púa [magical, planta, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Reducir la materializacion de la colonia (5 / 5); consume la accion
+    7) Rendirse
+  Accion: 1
+    Requiere al menos tres cadáveres utilizables y realiza un golpe por cada cadáver utilizable materializado, hasta un máximo de 13 golpes totales por acción; cada golpe corresponde a un cadáver distinto. El límite es espacial, no una curva de progresión. Se aplica a Somícor y Holómicor. Cada golpe se resuelve por separado usando el Ataque físico y las capacidades anatómicas de la especie a la que pertenecía ese cadáver, escaladas al Nivel de Vínculo actual de la colonia que ejecuta la técnica; puede usar una técnica anatómica compatible con ese cuerpo. Los cadáveres no recuperan magia elemental, Manifestaciones ni propiedades de su antiguo Vínculo. Para el encuentro de criaturas libres, utilizar el desarrollo equivalente elegido para el simulador, no un NV diegético. Conservar una acción y una Vitalidad compartida por colonia.
+  Horda: 5 impactos repartidos por igual entre las criaturas que elijas (maximo 5).
+    1) S1P0 (rival): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    2) S1P1 (rival): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    3) S1P2 (rival): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    4) S1P3 (rival): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    5) S1P4 (rival): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    6) S1P5 (rival): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Objetivo 1: 6
+    1) S1P0 (rival): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    2) S1P1 (rival): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    3) S1P2 (rival): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    4) S1P3 (rival): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    5) S1P4 (rival): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Objetivo 2 (0 = terminar): 0
+  Reparto: 5
+
+  S0P4: Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    1) Horda [physical, sin tipo, PB variable x3-13, prio 0, multi] (5 cadaveres utilizables: 5 impactos en total)
+    2) Regeneración micelial [status, planta, PB -, prio 0, single]
+    3) Absorber vida [magical, oscuridad, PB 45, prio 0, single]
+    4) Púa [magical, planta, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Reducir la materializacion de la colonia (5 / 5); consume la accion
+    7) Rendirse
+  Accion: 1
+    Requiere al menos tres cadáveres utilizables y realiza un golpe por cada cadáver utilizable materializado, hasta un máximo de 13 golpes totales por acción; cada golpe corresponde a un cadáver distinto. El límite es espacial, no una curva de progresión. Se aplica a Somícor y Holómicor. Cada golpe se resuelve por separado usando el Ataque físico y las capacidades anatómicas de la especie a la que pertenecía ese cadáver, escaladas al Nivel de Vínculo actual de la colonia que ejecuta la técnica; puede usar una técnica anatómica compatible con ese cuerpo. Los cadáveres no recuperan magia elemental, Manifestaciones ni propiedades de su antiguo Vínculo. Para el encuentro de criaturas libres, utilizar el desarrollo equivalente elegido para el simulador, no un NV diegético. Conservar una acción y una Vitalidad compartida por colonia.
+  Horda: 5 impactos repartidos por igual entre las criaturas que elijas (maximo 5).
+    1) S1P0 (rival): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    2) S1P1 (rival): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    3) S1P2 (rival): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    4) S1P3 (rival): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    5) S1P4 (rival): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    6) S1P5 (rival): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Objetivo 1: 6
+    1) S1P0 (rival): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    2) S1P1 (rival): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    3) S1P2 (rival): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    4) S1P3 (rival): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    5) S1P4 (rival): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Objetivo 2 (0 = terminar): 0
+  Reparto: 5
+
+--- Brenn Veyr + Maelle Vaurin + Silvia Vardana: ronda 1 ---
+  S0P0 (rival): Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin) 321/321 [paralizado(spe -50%; no puede subir: 5 turnos)] | NV 19 | Cadaveres: 5 / 5
+  S0P1 (rival): Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin) 321/321 [paralizado(spe -50%; no puede subir: 5 turnos)] | NV 19 | Cadaveres: 5 / 5
+  S0P2 (rival): Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin) 327/327 [paralizado(spe -50%; no puede subir: 5 turnos)] | NV 21 | Cadaveres: 5 / 5
+  S0P3 (rival): Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin) 327/327 [paralizado(spe -50%; no puede subir: 5 turnos)] | NV 21 | Cadaveres: 5 / 5
+  S0P4 (rival): Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin) 329/329 [paralizado(spe -50%; no puede subir: 5 turnos)] | NV 22 | Cadaveres: 5 / 5
+  S1P0 (tuya): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 264/264
+  S1P1 (tuya): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 304/304
+  S1P2 (tuya): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 412/412
+  S1P3 (tuya): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 529/529
+  S1P4 (tuya): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 461/461
+  S1P5 (tuya): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 374/374
+  Intermedio: Cervolasto de Brenn 377/377 | Curmin de Maelle 217/217 | Nilloh de Silvia 128/128
+  Reservas viables del rival: 0
+  Sin efectos de campo activos
+
+  S1P0: Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    1) Proyectil ígneo [magical, fuego, PB 30, prio 0, single]
+    2) Llamarada [magical, fuego, PB 70, prio 0, all]
+    3) Martillo magmático [magical, fuego, PB 70, prio 0, single]
+    4) Bola de fuego [magical, fuego, PB 85, prio 0, all]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Cervolasto de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    7) Intercambio -> Curmin de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    8) Intercambio -> Nilloh de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    9) Rendirse
+  Accion: 5
+
+  S1P1: Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    1) Aleta cortante [physical, sin tipo, PB 70, prio 0, all]
+    2) Aletazo de pala [physical, tierra, PB 65, prio 0, single]
+    3) Salva de esquirlas [magical, tierra, PB 20 x1-5, prio 0, multi]
+    4) Granalla mineral [magical, tierra, PB 55, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Cervolasto de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    7) Intercambio -> Curmin de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    8) Intercambio -> Nilloh de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    9) Rendirse
+  Accion: 5
+
+  S1P2: Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    1) Rastro [status, oscuridad, PB -, prio 0, single]
+    2) Desgarro maldito [physical, oscuridad, PB 60, prio 0, single]
+    3) Ectoplasma corrosivo [magical, oscuridad, PB 55, prio 0, single]
+    4) Pisar la sombra [magical, oscuridad, PB 70, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Cervolasto de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    7) Intercambio -> Curmin de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    8) Intercambio -> Nilloh de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    9) Rendirse
+  Accion: 2
+    Las garras se impregnan de una maldición. 20% de Desvinculado.
+    1) S0P0 (rival): Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    2) S0P1 (rival): Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    3) S0P2 (rival): Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    4) S0P3 (rival): Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    5) S0P4 (rival): Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    6) S1P0 (tuya): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    7) S1P1 (tuya): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    8) S1P2 (tuya): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    9) S1P3 (tuya): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    10) S1P4 (tuya): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    11) S1P5 (tuya): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Objetivo: 1
+
+  S1P3: Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    1) Desgarrar [physical, sin tipo, PB 60, prio 0, single]
+    2) Seda umbría [magical, oscuridad, PB 40, prio 0, single]
+    3) Ectoplasma corrosivo [magical, oscuridad, PB 55, prio 0, single]
+    4) Debilitar [status, sin tipo, PB -, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Cervolasto de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    7) Intercambio -> Curmin de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    8) Intercambio -> Nilloh de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    9) Rendirse
+  Accion: 2d[6~
+  Opcion no valida (1-9).
+  Accion: 
+  Opcion no valida (1-9).
+  Accion: 2
+    Proyecta una masa de seda oscura y adherente que envuelve parcialmente al objetivo y le causa daño. Sin efecto adicional.
+    1) S0P0 (rival): Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    2) S0P1 (rival): Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    3) S0P2 (rival): Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    4) S0P3 (rival): Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    5) S0P4 (rival): Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    6) S1P0 (tuya): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    7) S1P1 (tuya): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    8) S1P2 (tuya): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    9) S1P3 (tuya): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    10) S1P4 (tuya): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    11) S1P5 (tuya): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Objetivo: 4
+
+  S1P4: Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    1) Haz de luz [magical, luz, PB 30, prio 0, single]
+    2) Salva radiante [magical, luz, PB 20 x1-5, prio 0, multi]
+    3) Corte espiritual [status, luz, PB -, prio 0, single]
+    4) Oleada sagrada [magical, luz, PB 55, prio 0, all]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Cervolasto de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    7) Intercambio -> Curmin de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    8) Intercambio -> Nilloh de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    9) Rendirse
+  Accion: 4
+    Lanza una oleada de luz sagrada. 10% de Espíritu Cercenado.
+
+  S1P5: Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    1) Salto estático [physical, rayo, PB 60, prio 1, single]
+    2) Calambre [status, rayo, PB -, prio 0, single]
+    3) Arco eléctrico [magical, rayo, PB 55, prio 0, single]
+    4) Garra de tormenta [physical, rayo, PB 60, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Cervolasto de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    7) Intercambio -> Curmin de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    8) Intercambio -> Nilloh de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    9) Rendirse
+  Accion: 1
+    Golpea durante un salto acelerado por electricidad. 20% de Paralizado.
+    1) S0P0 (rival): Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    2) S0P1 (rival): Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    3) S0P2 (rival): Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    4) S0P3 (rival): Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    5) S0P4 (rival): Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    6) S1P0 (tuya): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    7) S1P1 (tuya): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    8) S1P2 (tuya): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    9) S1P3 (tuya): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    10) S1P4 (tuya): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    11) S1P5 (tuya): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Objetivo: 1
+Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana) esquiva (uso 1, 100%): exito
+Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana) esquiva (uso 1, 100%): exito
+  (empate exacto resuelto al azar: Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin) > Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin) > Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin))
+  (empate exacto resuelto al azar: Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin) > Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin))
+Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) usa Salto estático
+  -> Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin) pierde 18 (321 -> 303) x0.5
+Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) usa Desgarro maldito
+  -> Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin) pierde 74 (303 -> 229)
+Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) usa Oleada sagrada
+  -> Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin) pierde 111 (229 -> 118) [resplandor +25%]
+  -> Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin) pierde 111 (321 -> 210) [resplandor +25%]
+  -> Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin) pierde 111 (327 -> 216) [resplandor +25%]
+  -> Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin) pierde 111 (327 -> 216) [resplandor +25%]
+  -> Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin) pierde 110 (329 -> 219) [resplandor +25%]
+Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) usa Seda umbría
+  -> Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin) pierde 76 (216 -> 140)
+Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin) usa Horda
+  3 impactos de Horda (3 cadaveres; por objetivo: 3)
+  cadaver 1: cornelin usa Cornada (Ataque 40)
+  -> Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) pierde 22 (374 -> 352)
+  cadaver 2: darnalo usa Patada (Ataque 113)
+  -> Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) pierde 96 (352 -> 256)
+  cadaver 3: humano usa Puñetazo (Ataque 16)
+  -> Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) pierde 5 (256 -> 251)
+Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin) usa Horda
+  4 impactos de Horda (4 cadaveres; por objetivo: 4)
+  cadaver 1: cervolasto usa Impacto de caparazón (Ataque 101)
+  -> Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) pierde 71 (461 -> 390)
+  cadaver 2: cornelin usa Cornada (Ataque 40)
+  -> Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) pierde 18 (390 -> 372)
+  cadaver 3: humano usa Puñetazo (Ataque 16)
+  -> Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) pierde 4 (372 -> 368)
+  cadaver 4: humano usa Puñetazo (Ataque 16)
+  -> Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) pierde 4 (368 -> 364)
+Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin) usa Horda
+  4 impactos de Horda (4 cadaveres; por objetivo: 4)
+  cadaver 1: unisylva usa Taladrar (Ataque 65)
+  -> Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) pierde 53 (251 -> 198)
+  cadaver 2: darnalo usa Patada (Ataque 114)
+  -> Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) pierde 97 (198 -> 101)
+  cadaver 3: humano usa Puñetazo (Ataque 16)
+  -> Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) pierde 5 (101 -> 96)
+  cadaver 4: humano usa Puñetazo (Ataque 16)
+  -> Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) pierde 5 (96 -> 91)
+Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin): la accion falla (Horda requiere tres cuerpos utilizables)
+Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin) usa Horda
+  4 impactos de Horda (4 cadaveres; por objetivo: 4)
+  cadaver 1: cervolasto usa Impacto de caparazón (Ataque 99)
+  -> Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) pierde 62 (529 -> 467)
+  cadaver 2: darnalo usa Patada (Ataque 111)
+  -> Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) pierde 67 (467 -> 400)
+  cadaver 3: humano usa Puñetazo (Ataque 16)
+  -> Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) pierde 3 (400 -> 397)
+  cadaver 4: humano usa Puñetazo (Ataque 16)
+  -> Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) pierde 3 (397 -> 394)
+  (empate exacto resuelto al azar: Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin) > Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin) > Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin))
+  (empate exacto resuelto al azar: Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin) > Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin))
+  (empate exacto resuelto al azar: Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin) > Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin) > Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin))
+  (empate exacto resuelto al azar: Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin) > Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin))
+
+--- Cinco Somícor de Verdalrin: colonia al empezar la ronda 2 ---
+  S1P0 (rival): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 264/264
+  S1P1 (rival): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 304/304
+  S1P2 (rival): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 412/412
+  S1P3 (rival): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 394/529
+  S1P4 (rival): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 364/461
+  S1P5 (rival): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 91/374
+  S0P0 (tuya): Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin) 118/321 [paralizado(spe -50%; no puede subir: 4 turnos)] | NV 19 | Cadaveres: 5 / 5
+  S0P1 (tuya): Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin) 210/321 [paralizado(spe -50%; no puede subir: 4 turnos)] | NV 19 | Cadaveres: 5 / 5
+  S0P2 (tuya): Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin) 216/327 [paralizado(spe -50%; no puede subir: 4 turnos)] | NV 21 | Cadaveres: 5 / 5
+  S0P3 (tuya): Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin) 140/327 [paralizado(spe -50%; no puede subir: 4 turnos)] | NV 21 | Cadaveres: 5 / 5
+  S0P4 (tuya): Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin) 219/329 [paralizado(spe -50%; no puede subir: 4 turnos)] | NV 22 | Cadaveres: 5 / 5
+  Reservas viables del rival: 3
+  Sin efectos de campo activos
+
+  Somícor 1 (5 cuerpos) - 5 / 5 cadaveres materializados
+    (todos materializados)
+
+  Somícor 2 (5 cuerpos) - 5 / 5 cadaveres materializados
+    (todos materializados)
+
+  Somícor 3 (5 cuerpos) - 5 / 5 cadaveres materializados
+    (todos materializados)
+
+  Somícor 4 (5 cuerpos) - 5 / 5 cadaveres materializados
+    (todos materializados)
+
+  Somícor 5 (5 cuerpos) - 5 / 5 cadaveres materializados
+    (todos materializados)
+
+=== Ronda 2 ===
+
+--- Cinco Somícor de Verdalrin: ronda 2 ---
+  S1P0 (rival): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 264/264
+  S1P1 (rival): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 304/304
+  S1P2 (rival): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 412/412
+  S1P3 (rival): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 394/529
+  S1P4 (rival): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 364/461
+  S1P5 (rival): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 91/374
+  S0P0 (tuya): Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin) 118/321 [paralizado(spe -50%; no puede subir: 4 turnos)] | NV 19 | Cadaveres: 5 / 5
+  S0P1 (tuya): Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin) 210/321 [paralizado(spe -50%; no puede subir: 4 turnos)] | NV 19 | Cadaveres: 5 / 5
+  S0P2 (tuya): Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin) 216/327 [paralizado(spe -50%; no puede subir: 4 turnos)] | NV 21 | Cadaveres: 5 / 5
+  S0P3 (tuya): Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin) 140/327 [paralizado(spe -50%; no puede subir: 4 turnos)] | NV 21 | Cadaveres: 5 / 5
+  S0P4 (tuya): Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin) 219/329 [paralizado(spe -50%; no puede subir: 4 turnos)] | NV 22 | Cadaveres: 5 / 5
+  Reservas viables del rival: 3
+  Sin efectos de campo activos
+
+  S0P0: Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    1) Regeneración micelial [status, planta, PB -, prio 0, single]
+    2) Ectoplasma corrosivo [magical, oscuridad, PB 55, prio 0, single]
+    3) Púa [magical, planta, PB 20, prio 0, single]
+    4) Esquiva (100% de exito)
+    5) Reducir la materializacion de la colonia (5 / 5); consume la accion
+    6) Rendirse
+     -  Horda [physical, sin tipo, PB variable x3-13, prio 0, multi] (2 cadaveres utilizables: 0 impactos en total): no disponible (Horda requiere tres cuerpos utilizables; CANON-MECHANICS 14.3)
+  Accion: 1
+    El micelio recompone el tejido de los cadáveres ocupados por la colonia y recupera 50% de la Vitalidad máxima de la colonia, no un 50% por cada cuerpo. La recuperación recompone los cuerpos heridos y puede volver a levantar los inutilizados, en proporción a la Vitalidad recuperada. Los cadáveres totalmente destruidos no se reconstruyen; el simulador calcula el estado de cada cuerpo. No resucita al huésped.
+
+  S0P1: Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    1) Horda [physical, sin tipo, PB variable x3-13, prio 0, multi] (4 cadaveres utilizables: 4 impactos en total)
+    2) Regeneración micelial [status, planta, PB -, prio 0, single]
+    3) Ectoplasma corrosivo [magical, oscuridad, PB 55, prio 0, single]
+    4) Púa [magical, planta, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Reducir la materializacion de la colonia (5 / 5); consume la accion
+    7) Rendirse
+  Accion: 2
+    El micelio recompone el tejido de los cadáveres ocupados por la colonia y recupera 50% de la Vitalidad máxima de la colonia, no un 50% por cada cuerpo. La recuperación recompone los cuerpos heridos y puede volver a levantar los inutilizados, en proporción a la Vitalidad recuperada. Los cadáveres totalmente destruidos no se reconstruyen; el simulador calcula el estado de cada cuerpo. No resucita al huésped.
+
+  S0P2: Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    1) Horda [physical, sin tipo, PB variable x3-13, prio 0, multi] (4 cadaveres utilizables: 4 impactos en total)
+    2) Regeneración micelial [status, planta, PB -, prio 0, single]
+    3) Corte de vínculo [status, oscuridad, PB -, prio 0, single]
+    4) Púa [magical, planta, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Reducir la materializacion de la colonia (5 / 5); consume la accion
+    7) Rendirse
+  Accion: 3
+    Aplica Desvinculado.
+    1) S1P0 (rival): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    2) S1P1 (rival): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    3) S1P2 (rival): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    4) S1P3 (rival): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    5) S1P4 (rival): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    6) S1P5 (rival): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    7) S0P0 (tuya): Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    8) S0P1 (tuya): Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    9) S0P2 (tuya): Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    10) S0P3 (tuya): Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    11) S0P4 (tuya): Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin)
+  Objetivo: 5
+
+  S0P3: Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    1) Horda [physical, sin tipo, PB variable x3-13, prio 0, multi] (3 cadaveres utilizables: 3 impactos en total)
+    2) Regeneración micelial [status, planta, PB -, prio 0, single]
+    3) Corte de vínculo [status, oscuridad, PB -, prio 0, single]
+    4) Púa [magical, planta, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Reducir la materializacion de la colonia (5 / 5); consume la accion
+    7) Rendirse
+  Accion: 1
+    Requiere al menos tres cadáveres utilizables y realiza un golpe por cada cadáver utilizable materializado, hasta un máximo de 13 golpes totales por acción; cada golpe corresponde a un cadáver distinto. El límite es espacial, no una curva de progresión. Se aplica a Somícor y Holómicor. Cada golpe se resuelve por separado usando el Ataque físico y las capacidades anatómicas de la especie a la que pertenecía ese cadáver, escaladas al Nivel de Vínculo actual de la colonia que ejecuta la técnica; puede usar una técnica anatómica compatible con ese cuerpo. Los cadáveres no recuperan magia elemental, Manifestaciones ni propiedades de su antiguo Vínculo. Para el encuentro de criaturas libres, utilizar el desarrollo equivalente elegido para el simulador, no un NV diegético. Conservar una acción y una Vitalidad compartida por colonia.
+  Horda: 3 impactos repartidos por igual entre las criaturas que elijas (maximo 3).
+    1) S1P0 (rival): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    2) S1P1 (rival): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    3) S1P2 (rival): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    4) S1P3 (rival): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    5) S1P4 (rival): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    6) S1P5 (rival): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Objetivo 1: 4
+    1) S1P0 (rival): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    2) S1P1 (rival): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    3) S1P2 (rival): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    4) S1P4 (rival): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    5) S1P5 (rival): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Objetivo 2 (0 = terminar): 0
+  Reparto: 3
+
+  S0P4: Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    1) Horda [physical, sin tipo, PB variable x3-13, prio 0, multi] (4 cadaveres utilizables: 4 impactos en total)
+    2) Regeneración micelial [status, planta, PB -, prio 0, single]
+    3) Absorber vida [magical, oscuridad, PB 45, prio 0, single]
+    4) Púa [magical, planta, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Reducir la materializacion de la colonia (5 / 5); consume la accion
+    7) Rendirse
+  Accion: 1
+    Requiere al menos tres cadáveres utilizables y realiza un golpe por cada cadáver utilizable materializado, hasta un máximo de 13 golpes totales por acción; cada golpe corresponde a un cadáver distinto. El límite es espacial, no una curva de progresión. Se aplica a Somícor y Holómicor. Cada golpe se resuelve por separado usando el Ataque físico y las capacidades anatómicas de la especie a la que pertenecía ese cadáver, escaladas al Nivel de Vínculo actual de la colonia que ejecuta la técnica; puede usar una técnica anatómica compatible con ese cuerpo. Los cadáveres no recuperan magia elemental, Manifestaciones ni propiedades de su antiguo Vínculo. Para el encuentro de criaturas libres, utilizar el desarrollo equivalente elegido para el simulador, no un NV diegético. Conservar una acción y una Vitalidad compartida por colonia.
+  Horda: 4 impactos repartidos por igual entre las criaturas que elijas (maximo 4).
+    1) S1P0 (rival): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    2) S1P1 (rival): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    3) S1P2 (rival): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    4) S1P3 (rival): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    5) S1P4 (rival): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    6) S1P5 (rival): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Objetivo 1: 3
+    1) S1P0 (rival): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    2) S1P1 (rival): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    3) S1P3 (rival): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    4) S1P4 (rival): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    5) S1P5 (rival): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Objetivo 2 (0 = terminar): 0
+  Reparto: 4
+
+--- Brenn Veyr + Maelle Vaurin + Silvia Vardana: ronda 2 ---
+  S0P0 (rival): Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin) 118/321 [paralizado(spe -50%; no puede subir: 4 turnos)] | NV 19 | Cadaveres: 5 / 5
+  S0P1 (rival): Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin) 210/321 [paralizado(spe -50%; no puede subir: 4 turnos)] | NV 19 | Cadaveres: 5 / 5
+  S0P2 (rival): Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin) 216/327 [paralizado(spe -50%; no puede subir: 4 turnos)] | NV 21 | Cadaveres: 5 / 5
+  S0P3 (rival): Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin) 140/327 [paralizado(spe -50%; no puede subir: 4 turnos)] | NV 21 | Cadaveres: 5 / 5
+  S0P4 (rival): Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin) 219/329 [paralizado(spe -50%; no puede subir: 4 turnos)] | NV 22 | Cadaveres: 5 / 5
+  S1P0 (tuya): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 264/264
+  S1P1 (tuya): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 304/304
+  S1P2 (tuya): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 412/412
+  S1P3 (tuya): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 394/529
+  S1P4 (tuya): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 364/461
+  S1P5 (tuya): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 91/374
+  Intermedio: Cervolasto de Brenn 377/377 | Curmin de Maelle 217/217 | Nilloh de Silvia 128/128
+  Reservas viables del rival: 0
+  Sin efectos de campo activos
+
+  S1P0: Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    1) Proyectil ígneo [magical, fuego, PB 30, prio 0, single]
+    2) Llamarada [magical, fuego, PB 70, prio 0, all]
+    3) Martillo magmático [magical, fuego, PB 70, prio 0, single]
+    4) Bola de fuego [magical, fuego, PB 85, prio 0, all]
+    5) Esquiva (50% de exito)
+    6) Intercambio -> Cervolasto de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    7) Intercambio -> Curmin de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    8) Intercambio -> Nilloh de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    9) Rendirse
+  Accion: 5
+
+  S1P1: Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    1) Aleta cortante [physical, sin tipo, PB 70, prio 0, all]
+    2) Aletazo de pala [physical, tierra, PB 65, prio 0, single]
+    3) Salva de esquirlas [magical, tierra, PB 20 x1-5, prio 0, multi]
+    4) Granalla mineral [magical, tierra, PB 55, prio 0, single]
+    5) Esquiva (50% de exito)
+    6) Intercambio -> Cervolasto de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    7) Intercambio -> Curmin de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    8) Intercambio -> Nilloh de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    9) Rendirse
+  Accion: 5
+
+  S1P2: Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    1) Rastro [status, oscuridad, PB -, prio 0, single]
+    2) Desgarro maldito [physical, oscuridad, PB 60, prio 0, single]
+    3) Ectoplasma corrosivo [magical, oscuridad, PB 55, prio 0, single]
+    4) Pisar la sombra [magical, oscuridad, PB 70, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Cervolasto de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    7) Intercambio -> Curmin de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    8) Intercambio -> Nilloh de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    9) Rendirse
+  Accion: 5
+
+  S1P3: Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    1) Desgarrar [physical, sin tipo, PB 60, prio 0, single]
+    2) Seda umbría [magical, oscuridad, PB 40, prio 0, single]
+    3) Ectoplasma corrosivo [magical, oscuridad, PB 55, prio 0, single]
+    4) Debilitar [status, sin tipo, PB -, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Cervolasto de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    7) Intercambio -> Curmin de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    8) Intercambio -> Nilloh de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    9) Rendirse
+  Accion: 2
+    Proyecta una masa de seda oscura y adherente que envuelve parcialmente al objetivo y le causa daño. Sin efecto adicional.
+    1) S0P0 (rival): Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    2) S0P1 (rival): Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    3) S0P2 (rival): Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    4) S0P3 (rival): Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    5) S0P4 (rival): Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    6) S1P0 (tuya): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    7) S1P1 (tuya): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    8) S1P2 (tuya): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    9) S1P3 (tuya): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    10) S1P4 (tuya): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    11) S1P5 (tuya): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Objetivo: 1
+
+  S1P4: Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    1) Haz de luz [magical, luz, PB 30, prio 0, single]
+    2) Salva radiante [magical, luz, PB 20 x1-5, prio 0, multi]
+    3) Corte espiritual [status, luz, PB -, prio 0, single]
+    4) Oleada sagrada [magical, luz, PB 55, prio 0, all]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Cervolasto de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    7) Intercambio -> Curmin de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    8) Intercambio -> Nilloh de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    9) Rendirse
+  Accion: 5
+
+  S1P5: Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    1) Salto estático [physical, rayo, PB 60, prio 1, single]
+    2) Calambre [status, rayo, PB -, prio 0, single]
+    3) Arco eléctrico [magical, rayo, PB 55, prio 0, single]
+    4) Garra de tormenta [physical, rayo, PB 60, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Cervolasto de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    7) Intercambio -> Curmin de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    8) Intercambio -> Nilloh de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    9) Rendirse
+  Accion: 1
+    Golpea durante un salto acelerado por electricidad. 20% de Paralizado.
+    1) S0P0 (rival): Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    2) S0P1 (rival): Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    3) S0P2 (rival): Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    4) S0P3 (rival): Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    5) S0P4 (rival): Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    6) S1P0 (tuya): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    7) S1P1 (tuya): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    8) S1P2 (tuya): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    9) S1P3 (tuya): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    10) S1P4 (tuya): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    11) S1P5 (tuya): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Objetivo: 3
+Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana) esquiva (uso 2, 50%): exito
+Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana) intenta esquivar (uso 2, 50%): fallo
+Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) esquiva (uso 1, 100%): exito
+Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) esquiva (uso 1, 100%): exito
+  (empate exacto resuelto al azar: Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin) > Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin) > Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin))
+  (empate exacto resuelto al azar: Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin) > Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin))
+Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) usa Salto estático
+  -> Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin) pierde 18 (216 -> 198) x0.5
+Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) usa Seda umbría
+  -> Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin) pierde 76 (118 -> 42)
+Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin) usa Horda
+  4 impactos de Horda (4 cadaveres; por objetivo: 4)
+  cadaver 1: unisylva usa Taladrar (Ataque 65)
+  -> Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) lo esquiva
+  cadaver 2: darnalo usa Patada (Ataque 114)
+  -> Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) lo esquiva
+  cadaver 3: humano usa Puñetazo (Ataque 16)
+  -> Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) lo esquiva
+  cadaver 4: humano usa Puñetazo (Ataque 16)
+  -> Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) lo esquiva
+Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin) usa Horda
+  3 impactos de Horda (3 cadaveres; por objetivo: 3)
+  cadaver 1: cornelin usa Cornada (Ataque 40)
+  -> Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) pierde 16 (394 -> 378)
+  cadaver 2: darnalo usa Patada (Ataque 113)
+  -> Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) pierde 69 (378 -> 309)
+  cadaver 3: humano usa Puñetazo (Ataque 16)
+  -> Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) pierde 3 (309 -> 306)
+Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin) usa Corte de vínculo
+  -> Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) lo esquiva
+Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin) usa Regeneración micelial
+  -> impacta a Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin)
+  Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin) recupera 111 (210 -> 321)
+Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin) usa Regeneración micelial
+  -> impacta a Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin)
+  Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin) recupera 161 (42 -> 203)
+  (empate exacto resuelto al azar: Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin) > Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin) > Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin))
+  (empate exacto resuelto al azar: Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin) > Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin))
+  (empate exacto resuelto al azar: Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin) > Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin) > Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin))
+  (empate exacto resuelto al azar: Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin) > Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin))
+
+--- Cinco Somícor de Verdalrin: colonia al empezar la ronda 3 ---
+  S1P0 (rival): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 264/264
+  S1P1 (rival): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 304/304
+  S1P2 (rival): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 412/412
+  S1P3 (rival): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 306/529
+  S1P4 (rival): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 364/461
+  S1P5 (rival): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 91/374
+  S0P0 (tuya): Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin) 203/321 [paralizado(spe -50%; no puede subir: 3 turnos)] | NV 19 | Cadaveres: 5 / 5
+  S0P1 (tuya): Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin) 321/321 [paralizado(spe -50%; no puede subir: 3 turnos)] | NV 19 | Cadaveres: 5 / 5
+  S0P2 (tuya): Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin) 198/327 [paralizado(spe -50%; no puede subir: 3 turnos)] | NV 21 | Cadaveres: 5 / 5
+  S0P3 (tuya): Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin) 140/327 [paralizado(spe -50%; no puede subir: 3 turnos)] | NV 21 | Cadaveres: 5 / 5
+  S0P4 (tuya): Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin) 219/329 [paralizado(spe -50%; no puede subir: 3 turnos)] | NV 22 | Cadaveres: 5 / 5
+  Reservas viables del rival: 3
+  Sin efectos de campo activos
+
+  Somícor 1 (5 cuerpos) - 5 / 5 cadaveres materializados
+    (todos materializados)
+
+  Somícor 2 (5 cuerpos) - 5 / 5 cadaveres materializados
+    (todos materializados)
+
+  Somícor 3 (5 cuerpos) - 5 / 5 cadaveres materializados
+    (todos materializados)
+
+  Somícor 4 (5 cuerpos) - 5 / 5 cadaveres materializados
+    (todos materializados)
+
+  Somícor 5 (5 cuerpos) - 5 / 5 cadaveres materializados
+    (todos materializados)
+
+=== Ronda 3 ===
+
+--- Cinco Somícor de Verdalrin: ronda 3 ---
+  S1P0 (rival): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 264/264
+  S1P1 (rival): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 304/304
+  S1P2 (rival): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 412/412
+  S1P3 (rival): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 306/529
+  S1P4 (rival): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 364/461
+  S1P5 (rival): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 91/374
+  S0P0 (tuya): Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin) 203/321 [paralizado(spe -50%; no puede subir: 3 turnos)] | NV 19 | Cadaveres: 5 / 5
+  S0P1 (tuya): Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin) 321/321 [paralizado(spe -50%; no puede subir: 3 turnos)] | NV 19 | Cadaveres: 5 / 5
+  S0P2 (tuya): Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin) 198/327 [paralizado(spe -50%; no puede subir: 3 turnos)] | NV 21 | Cadaveres: 5 / 5
+  S0P3 (tuya): Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin) 140/327 [paralizado(spe -50%; no puede subir: 3 turnos)] | NV 21 | Cadaveres: 5 / 5
+  S0P4 (tuya): Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin) 219/329 [paralizado(spe -50%; no puede subir: 3 turnos)] | NV 22 | Cadaveres: 5 / 5
+  Reservas viables del rival: 3
+  Sin efectos de campo activos
+
+  S0P0: Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    1) Horda [physical, sin tipo, PB variable x3-13, prio 0, multi] (4 cadaveres utilizables: 4 impactos en total)
+    2) Regeneración micelial [status, planta, PB -, prio 0, single]
+    3) Ectoplasma corrosivo [magical, oscuridad, PB 55, prio 0, single]
+    4) Púa [magical, planta, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Reducir la materializacion de la colonia (5 / 5); consume la accion
+    7) Rendirse
+  Accion: 1
+    Requiere al menos tres cadáveres utilizables y realiza un golpe por cada cadáver utilizable materializado, hasta un máximo de 13 golpes totales por acción; cada golpe corresponde a un cadáver distinto. El límite es espacial, no una curva de progresión. Se aplica a Somícor y Holómicor. Cada golpe se resuelve por separado usando el Ataque físico y las capacidades anatómicas de la especie a la que pertenecía ese cadáver, escaladas al Nivel de Vínculo actual de la colonia que ejecuta la técnica; puede usar una técnica anatómica compatible con ese cuerpo. Los cadáveres no recuperan magia elemental, Manifestaciones ni propiedades de su antiguo Vínculo. Para el encuentro de criaturas libres, utilizar el desarrollo equivalente elegido para el simulador, no un NV diegético. Conservar una acción y una Vitalidad compartida por colonia.
+  Horda: 4 impactos repartidos por igual entre las criaturas que elijas (maximo 4).
+    1) S1P0 (rival): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    2) S1P1 (rival): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    3) S1P2 (rival): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    4) S1P3 (rival): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    5) S1P4 (rival): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    6) S1P5 (rival): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Objetivo 1: 3
+    1) S1P0 (rival): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    2) S1P1 (rival): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    3) S1P3 (rival): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    4) S1P4 (rival): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    5) S1P5 (rival): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Objetivo 2 (0 = terminar): 0
+  Reparto: 4
+
+  S0P1: Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    1) Horda [physical, sin tipo, PB variable x3-13, prio 0, multi] (5 cadaveres utilizables: 5 impactos en total)
+    2) Regeneración micelial [status, planta, PB -, prio 0, single]
+    3) Ectoplasma corrosivo [magical, oscuridad, PB 55, prio 0, single]
+    4) Púa [magical, planta, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Reducir la materializacion de la colonia (5 / 5); consume la accion
+    7) Rendirse
+  Accion: 2
+    El micelio recompone el tejido de los cadáveres ocupados por la colonia y recupera 50% de la Vitalidad máxima de la colonia, no un 50% por cada cuerpo. La recuperación recompone los cuerpos heridos y puede volver a levantar los inutilizados, en proporción a la Vitalidad recuperada. Los cadáveres totalmente destruidos no se reconstruyen; el simulador calcula el estado de cada cuerpo. No resucita al huésped.
+
+  S0P2: Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    1) Horda [physical, sin tipo, PB variable x3-13, prio 0, multi] (4 cadaveres utilizables: 4 impactos en total)
+    2) Regeneración micelial [status, planta, PB -, prio 0, single]
+    3) Corte de vínculo [status, oscuridad, PB -, prio 0, single]
+    4) Púa [magical, planta, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Reducir la materializacion de la colonia (5 / 5); consume la accion
+    7) Rendirse
+  Accion: 2
+    El micelio recompone el tejido de los cadáveres ocupados por la colonia y recupera 50% de la Vitalidad máxima de la colonia, no un 50% por cada cuerpo. La recuperación recompone los cuerpos heridos y puede volver a levantar los inutilizados, en proporción a la Vitalidad recuperada. Los cadáveres totalmente destruidos no se reconstruyen; el simulador calcula el estado de cada cuerpo. No resucita al huésped.
+
+  S0P3: Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    1) Horda [physical, sin tipo, PB variable x3-13, prio 0, multi] (3 cadaveres utilizables: 3 impactos en total)
+    2) Regeneración micelial [status, planta, PB -, prio 0, single]
+    3) Corte de vínculo [status, oscuridad, PB -, prio 0, single]
+    4) Púa [magical, planta, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Reducir la materializacion de la colonia (5 / 5); consume la accion
+    7) Rendirse
+  Accion: 1
+    Requiere al menos tres cadáveres utilizables y realiza un golpe por cada cadáver utilizable materializado, hasta un máximo de 13 golpes totales por acción; cada golpe corresponde a un cadáver distinto. El límite es espacial, no una curva de progresión. Se aplica a Somícor y Holómicor. Cada golpe se resuelve por separado usando el Ataque físico y las capacidades anatómicas de la especie a la que pertenecía ese cadáver, escaladas al Nivel de Vínculo actual de la colonia que ejecuta la técnica; puede usar una técnica anatómica compatible con ese cuerpo. Los cadáveres no recuperan magia elemental, Manifestaciones ni propiedades de su antiguo Vínculo. Para el encuentro de criaturas libres, utilizar el desarrollo equivalente elegido para el simulador, no un NV diegético. Conservar una acción y una Vitalidad compartida por colonia.
+  Horda: 3 impactos repartidos por igual entre las criaturas que elijas (maximo 3).
+    1) S1P0 (rival): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    2) S1P1 (rival): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    3) S1P2 (rival): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    4) S1P3 (rival): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    5) S1P4 (rival): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    6) S1P5 (rival): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Objetivo 1: 5
+    1) S1P0 (rival): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    2) S1P1 (rival): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    3) S1P2 (rival): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    4) S1P3 (rival): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    5) S1P5 (rival): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Objetivo 2 (0 = terminar): 6
+  Opcion no valida (0-5).
+  Objetivo 2 (0 = terminar): 0
+  Reparto: 3
+
+  S0P4: Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    1) Horda [physical, sin tipo, PB variable x3-13, prio 0, multi] (4 cadaveres utilizables: 4 impactos en total)
+    2) Regeneración micelial [status, planta, PB -, prio 0, single]
+    3) Absorber vida [magical, oscuridad, PB 45, prio 0, single]
+    4) Púa [magical, planta, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Reducir la materializacion de la colonia (5 / 5); consume la accion
+    7) Rendirse
+  Accion: 1
+    Requiere al menos tres cadáveres utilizables y realiza un golpe por cada cadáver utilizable materializado, hasta un máximo de 13 golpes totales por acción; cada golpe corresponde a un cadáver distinto. El límite es espacial, no una curva de progresión. Se aplica a Somícor y Holómicor. Cada golpe se resuelve por separado usando el Ataque físico y las capacidades anatómicas de la especie a la que pertenecía ese cadáver, escaladas al Nivel de Vínculo actual de la colonia que ejecuta la técnica; puede usar una técnica anatómica compatible con ese cuerpo. Los cadáveres no recuperan magia elemental, Manifestaciones ni propiedades de su antiguo Vínculo. Para el encuentro de criaturas libres, utilizar el desarrollo equivalente elegido para el simulador, no un NV diegético. Conservar una acción y una Vitalidad compartida por colonia.
+  Horda: 4 impactos repartidos por igual entre las criaturas que elijas (maximo 4).
+    1) S1P0 (rival): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    2) S1P1 (rival): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    3) S1P2 (rival): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    4) S1P3 (rival): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    5) S1P4 (rival): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    6) S1P5 (rival): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Objetivo 1: 1
+    1) S1P1 (rival): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    2) S1P2 (rival): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    3) S1P3 (rival): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    4) S1P4 (rival): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    5) S1P5 (rival): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Objetivo 2 (0 = terminar): 1
+    1) S1P2 (rival): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    2) S1P3 (rival): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    3) S1P4 (rival): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    4) S1P5 (rival): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Objetivo 3 (0 = terminar): 0
+  Reparto: 2 + 2
+
+--- Brenn Veyr + Maelle Vaurin + Silvia Vardana: ronda 3 ---
+  S0P0 (rival): Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin) 203/321 [paralizado(spe -50%; no puede subir: 3 turnos)] | NV 19 | Cadaveres: 5 / 5
+  S0P1 (rival): Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin) 321/321 [paralizado(spe -50%; no puede subir: 3 turnos)] | NV 19 | Cadaveres: 5 / 5
+  S0P2 (rival): Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin) 198/327 [paralizado(spe -50%; no puede subir: 3 turnos)] | NV 21 | Cadaveres: 5 / 5
+  S0P3 (rival): Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin) 140/327 [paralizado(spe -50%; no puede subir: 3 turnos)] | NV 21 | Cadaveres: 5 / 5
+  S0P4 (rival): Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin) 219/329 [paralizado(spe -50%; no puede subir: 3 turnos)] | NV 22 | Cadaveres: 5 / 5
+  S1P0 (tuya): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 264/264
+  S1P1 (tuya): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 304/304
+  S1P2 (tuya): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 412/412
+  S1P3 (tuya): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 306/529
+  S1P4 (tuya): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 364/461
+  S1P5 (tuya): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) 91/374
+  Intermedio: Cervolasto de Brenn 377/377 | Curmin de Maelle 217/217 | Nilloh de Silvia 128/128
+  Reservas viables del rival: 0
+  Sin efectos de campo activos
+
+  S1P0: Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    1) Proyectil ígneo [magical, fuego, PB 30, prio 0, single]
+    2) Llamarada [magical, fuego, PB 70, prio 0, all]
+    3) Martillo magmático [magical, fuego, PB 70, prio 0, single]
+    4) Bola de fuego [magical, fuego, PB 85, prio 0, all]
+    5) Esquiva (12.5% de exito)
+    6) Intercambio -> Cervolasto de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    7) Intercambio -> Curmin de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    8) Intercambio -> Nilloh de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    9) Rendirse
+  Accion: 2
+    Expulsa una llamarada amplia.
+
+  S1P1: Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    1) Aleta cortante [physical, sin tipo, PB 70, prio 0, all]
+    2) Aletazo de pala [physical, tierra, PB 65, prio 0, single]
+    3) Salva de esquirlas [magical, tierra, PB 20 x1-5, prio 0, multi]
+    4) Granalla mineral [magical, tierra, PB 55, prio 0, single]
+    5) Esquiva (12.5% de exito)
+    6) Intercambio -> Cervolasto de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    7) Intercambio -> Curmin de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    8) Intercambio -> Nilloh de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    9) Rendirse
+  Accion: 2
+    Golpea con una de sus grandes aletas excavadoras. 20% de Agrietado.
+    1) S0P0 (rival): Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    2) S0P1 (rival): Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    3) S0P2 (rival): Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    4) S0P3 (rival): Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    5) S0P4 (rival): Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    6) S1P0 (tuya): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    7) S1P1 (tuya): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    8) S1P2 (tuya): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    9) S1P3 (tuya): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    10) S1P4 (tuya): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    11) S1P5 (tuya): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Objetivo: 4
+
+  S1P2: Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    1) Rastro [status, oscuridad, PB -, prio 0, single]
+    2) Desgarro maldito [physical, oscuridad, PB 60, prio 0, single]
+    3) Ectoplasma corrosivo [magical, oscuridad, PB 55, prio 0, single]
+    4) Pisar la sombra [magical, oscuridad, PB 70, prio 0, single]
+    5) Esquiva (50% de exito)
+    6) Intercambio -> Cervolasto de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    7) Intercambio -> Curmin de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    8) Intercambio -> Nilloh de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    9) Rendirse
+  Accion: 2
+    Las garras se impregnan de una maldición. 20% de Desvinculado.
+    1) S0P0 (rival): Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    2) S0P1 (rival): Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    3) S0P2 (rival): Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    4) S0P3 (rival): Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    5) S0P4 (rival): Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    6) S1P0 (tuya): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    7) S1P1 (tuya): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    8) S1P2 (tuya): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    9) S1P3 (tuya): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    10) S1P4 (tuya): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    11) S1P5 (tuya): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Objetivo: 1
+
+  S1P3: Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    1) Desgarrar [physical, sin tipo, PB 60, prio 0, single]
+    2) Seda umbría [magical, oscuridad, PB 40, prio 0, single]
+    3) Ectoplasma corrosivo [magical, oscuridad, PB 55, prio 0, single]
+    4) Debilitar [status, sin tipo, PB -, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Cervolasto de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    7) Intercambio -> Curmin de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    8) Intercambio -> Nilloh de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    9) Rendirse
+  Accion: 2
+    Proyecta una masa de seda oscura y adherente que envuelve parcialmente al objetivo y le causa daño. Sin efecto adicional.
+    1) S0P0 (rival): Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    2) S0P1 (rival): Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    3) S0P2 (rival): Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    4) S0P3 (rival): Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    5) S0P4 (rival): Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    6) S1P0 (tuya): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    7) S1P1 (tuya): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    8) S1P2 (tuya): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    9) S1P3 (tuya): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    10) S1P4 (tuya): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    11) S1P5 (tuya): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Objetivo: 5
+
+  S1P4: Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    1) Haz de luz [magical, luz, PB 30, prio 0, single]
+    2) Salva radiante [magical, luz, PB 20 x1-5, prio 0, multi]
+    3) Corte espiritual [status, luz, PB -, prio 0, single]
+    4) Oleada sagrada [magical, luz, PB 55, prio 0, all]
+    5) Esquiva (50% de exito)
+    6) Intercambio -> Cervolasto de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    7) Intercambio -> Curmin de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    8) Intercambio -> Nilloh de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    9) Rendirse
+  Accion: 4
+    Lanza una oleada de luz sagrada. 10% de Espíritu Cercenado.
+
+  S1P5: Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    1) Salto estático [physical, rayo, PB 60, prio 1, single]
+    2) Calambre [status, rayo, PB -, prio 0, single]
+    3) Arco eléctrico [magical, rayo, PB 55, prio 0, single]
+    4) Garra de tormenta [physical, rayo, PB 60, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Cervolasto de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    7) Intercambio -> Curmin de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    8) Intercambio -> Nilloh de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    9) Rendirse
+  Accion: 1
+    Golpea durante un salto acelerado por electricidad. 20% de Paralizado.
+    1) S0P0 (rival): Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    2) S0P1 (rival): Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    3) S0P2 (rival): Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    4) S0P3 (rival): Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    5) S0P4 (rival): Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin)
+    6) S1P0 (tuya): Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    7) S1P1 (tuya): Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    8) S1P2 (tuya): Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    9) S1P3 (tuya): Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    10) S1P4 (tuya): Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+    11) S1P5 (tuya): Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana)
+  Objetivo: 3
+  (empate exacto resuelto al azar: Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin) > Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin) > Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin))
+  (empate exacto resuelto al azar: Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin) > Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin))
+Raigral de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) usa Salto estático
+  -> Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin) pierde 18 (198 -> 180) x0.5
+Noctargo de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) usa Desgarro maldito
+  -> Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin) pierde 74 (203 -> 129)
+Dracendra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana) usa Llamarada
+  -> Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin) pierde 129 (129 -> 0) x4 [combustion +25%]
+  Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin) es derrotado
+  -> Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin) pierde 321 (321 -> 0) x4 [combustion +25%]
+  Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin) es derrotado
+  -> Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin) pierde 180 (180 -> 0) x4 [combustion +25%]
+  Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin) es derrotado
+  -> Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin) pierde 140 (140 -> 0) x4 [combustion +25%]
+  Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin) es derrotado
+  -> Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin) pierde 219 (219 -> 0) x4 [combustion +25%]
+  Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin) es derrotado
+Litharra de Brenn (Brenn Veyr + Maelle Vaurin + Silvia Vardana) usa Aletazo de pala
+  -> S0P3 esta vacia: el impacto se pierde
+Lefaries de Silvia (Brenn Veyr + Maelle Vaurin + Silvia Vardana) usa Oleada sagrada
+Deinarach de Maelle (Brenn Veyr + Maelle Vaurin + Silvia Vardana) usa Seda umbría
+  -> S0P4 esta vacia: el impacto se pierde
+Somícor 4 (5 cuerpos) (Cinco Somícor de Verdalrin): la accion falla (el usuario ya no esta activo; la accion se pierde)
+Somícor 3 (5 cuerpos) (Cinco Somícor de Verdalrin): la accion falla (el usuario ya no esta activo; la accion se pierde)
+Somícor 5 (5 cuerpos) (Cinco Somícor de Verdalrin): la accion falla (el usuario ya no esta activo; la accion se pierde)
+Somícor 1 (5 cuerpos) (Cinco Somícor de Verdalrin): la accion falla (el usuario ya no esta activo; la accion se pierde)
+Somícor 2 (5 cuerpos) (Cinco Somícor de Verdalrin): la accion falla (el usuario ya no esta activo; la accion se pierde)
+  S0P0 queda vacia: no hay reservas
+  S0P1 queda vacia: no hay reservas
+  S0P2 queda vacia: no hay reservas
+  S0P3 queda vacia: no hay reservas
+  S0P4 queda vacia: no hay reservas
+
+Fin: {"kind":"victory","winner":1,"reason":"todas las criaturas de la Preparacion derrotadas (26.2)"}
+Resultado: {"kind":"victory","winner":1,"reason":"todas las criaturas de la Preparacion derrotadas (26.2)"}

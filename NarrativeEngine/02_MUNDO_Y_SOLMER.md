@@ -1,7 +1,7 @@
 # Mundo y Solmer
 
 SOURCE_ID: WORLD-CORPUS
-REVISION: 18
+REVISION: 19
 FECHA_ACTUALIZACION: 2026-12-26
 TIPO: contenedor de fuentes completas con revisiones aceptadas del autor
 FUENTES: CANON-WORLD, CANON-SOLMER
@@ -5490,7 +5490,7 @@ FIN_FUENTE: CANON-WORLD
 
 SOURCE_ID: CANON-SOLMER
 REVISION_IMPORTACION: r1
-REVISION_ACTIVA: r6
+REVISION_ACTIVA: r7
 CAMBIO_R2: Corrección explícita del nombre de Ciro: Lurigan es su criatura, no su apellido (DEC-009).
 NOMBRE_FISICO_OBSERVADO: Imperio_de_Solmer(2).md
 TIPO: Canon especializado territorial
@@ -5506,11 +5506,13 @@ CAMBIO_R5: DEC-046–050 según alcance, localizadores regenerados.
 
 CAMBIO_R6: DEC-061–064: Postas, cabaña, consulta de Lurena y sucesión. (26/12/2026). Localizadores regenerados.
 
+CAMBIO_R7: DEC-070; atribuciones confirmadas de Relevo Protector y Arsenal ligero en el estudio especializado de Lurena.
+
 ### Navegación local de CANON-SOLMER
 
-Índice de encabezados del cuerpo íntegro en **revisión activa r6**. Línea 1 = primera línea de contenido del cuerpo tras INICIO_FUENTE (sin las líneas en blanco iniciales). No son líneas del contenedor. Los encabezados sólo localizan; consultar el pasaje original.
+Índice de encabezados del cuerpo íntegro en **revisión activa r7**. Línea 1 = primera línea de contenido del cuerpo tras INICIO_FUENTE (sin las líneas en blanco iniciales). No son líneas del contenedor. Los encabezados sólo localizan; consultar el pasaje original.
 
-| Línea de la fuente r6 | Ruta / encabezado literal |
+| Línea de la fuente r7 | Ruta / encabezado literal |
 |---:|---|
 | 1 | Imperio de Solmer |
 | 3 | Imperio de Solmer > Propósito y estado temporal |
@@ -5765,7 +5767,7 @@ Un alumno de segundo que reúna umbral y capacidades de Invocador es excepcional
 
 La **Biblioteca de Invocadores de Lurena** es el mayor fondo sobre invocación de Solmer. En consecuencia, la Universidad Imperial posee una biblioteca extraordinaria, pero no el mayor fondo de invocación del país. También alberga ingeniería civil, agronomía, minería, administración, derecho y otros saberes. Segundo piso completo reservado a invocación. Edificio monumental de piedra, vidrieras, galerías en torno a sucesivos patios de lectura; inspiración arquitectónica de Burgos sin uso religioso ni cúpula. Plaza del Emperador enfrente y posadas cercanas. Consultas en salas y patios interiores, conversación en voz baja; los lectores no retiran ejemplares. La Universidad Imperial obtiene libros periódicamente mediante préstamo/intercambio institucional, procedimiento compatible con esa prohibición individual. 
 
-La primera jornada Adriano consulta un estudio de las Manifestaciones raras del Vínculo que contiene Mundano; descubre la Proyección de patrón y estudia Oportunista, Oleaje Purificador, Relevo Protector, Arsenal ligero y Horno Blanco. No identifica usuarios de Mundano ni de Oportunista. Al día siguiente vuelve buscando conocedores: Orsen figura en Oleaje Purificador, Aster y Hagen en Horno Blanco. Las atribuciones propuestas de Relevo Protector a Darian y Arsenal ligero a Sarah quedan pendientes de aceptación, no se registran como conocimiento confirmado. Pregunta por Hagen al bibliotecario, quien le entrega el Tratado de los Arcontes. La entrada de Hagen revela Valdrakar; reconoce el apellido de Brenn y recuerda la profecía y su reacción en Verdalrin, sin confirmar parentesco. Lee también las breves biografías de Aster, Sarah, Orsen, Darian y Etienne en la edición de 330 EI, más de veinte años anterior. Sarah recibe el tratamiento más extenso. La crónica se limita a trayectorias públicas y criaturas emblemáticas; no incluye Manifestaciones, hechos posteriores a la edición, nombre individual del Umbrafen de Etienne, Morante, Cassaro como Arconte, poderes personales del Vínculo ni secretos. La noticia pública de la muerte de Lucerio III y sucesión de Lucerio IV puede constar. La participación previa de Aster en Arvensa y las noticias de Hagen al frente de los Jinetes de Dragón antes de 330 EI son concreciones editoriales; no fechar campañas ni divulgar recuerdos privados. Después busca la Transfiguración de Dracendra en un compendio: encuentra dimensiones y anatomía de Valdrakar, no el procedimiento. Regresa con notas y posibles maestros; no aprende patrones ni capacidades ni resuelve la profecía. Los textos de lectura de 90.1–90.2 (guion v3.4, volúmenes I–III) quedan como referencia de planificación; no se instala el registro histórico del Viajero de v2.4. Oleaje Purificador puede interesarle para una futura combinación con Marea Reparadora desde NV50, sin adquisición actual. El Tratado recoge los cuatro Arcontes conocidos y registrados de Solmer, Aster, Sarah, Orsen y Darian, y las figuras extranjeras documentadas Etienne y Hagen; no es un catálogo mundial exhaustivo. Darian conserva los aproximadamente 261 años y Hagen los 178 años de sus fichas al presente; no implica que la edición de 330 EI indique esas cifras. Hagen aparece como jefe de los Jinetes de Dragón y poseedor de Valdrakar. No divulga genealogía completa, asesinatos reservados, dominios ocultos, método de Apoteosis ni Preparación íntegra.
+La primera jornada Adriano consulta un estudio de las Manifestaciones raras del Vínculo que contiene Mundano; descubre la Proyección de patrón y estudia Oportunista, Oleaje Purificador, Relevo Protector, Arsenal ligero y Horno Blanco. No identifica usuarios de Mundano ni de Oportunista. Al día siguiente vuelve buscando conocedores: Orsen figura en Oleaje Purificador, Aster y Hagen en Horno Blanco. Darian Nerio figura en Relevo Protector y Sarah Ordan en Arsenal ligero, por DEC-070. Son conocedores públicamente documentados en el estudio especializado; no se les asigna una criatura ni se modifica su Preparación, y no consta que acepten enseñar a Adriano. Pregunta por Hagen al bibliotecario, quien le entrega el Tratado de los Arcontes. La entrada de Hagen revela Valdrakar; reconoce el apellido de Brenn y recuerda la profecía y su reacción en Verdalrin, sin confirmar parentesco. Lee también las breves biografías de Aster, Sarah, Orsen, Darian y Etienne en la edición de 330 EI, más de veinte años anterior. Sarah recibe el tratamiento más extenso. La crónica se limita a trayectorias públicas y criaturas emblemáticas; no incluye Manifestaciones, hechos posteriores a la edición, nombre individual del Umbrafen de Etienne, Morante, Cassaro como Arconte, poderes personales del Vínculo ni secretos. La noticia pública de la muerte de Lucerio III y sucesión de Lucerio IV puede constar. La participación previa de Aster en Arvensa y las noticias de Hagen al frente de los Jinetes de Dragón antes de 330 EI son concreciones editoriales; no fechar campañas ni divulgar recuerdos privados. Después busca la Transfiguración de Dracendra en un compendio: encuentra dimensiones y anatomía de Valdrakar, no el procedimiento. Regresa con notas y posibles maestros; no aprende patrones ni capacidades ni resuelve la profecía. Los textos de lectura de 90.1–90.2 (guion v3.4, volúmenes I–III) quedan como referencia de planificación; no se instala el registro histórico del Viajero de v2.4. Oleaje Purificador puede interesarle para una futura combinación con Marea Reparadora desde NV50, sin adquisición actual. El Tratado recoge los cuatro Arcontes conocidos y registrados de Solmer, Aster, Sarah, Orsen y Darian, y las figuras extranjeras documentadas Etienne y Hagen; no es un catálogo mundial exhaustivo. Darian conserva los aproximadamente 261 años y Hagen los 178 años de sus fichas al presente; no implica que la edición de 330 EI indique esas cifras. Hagen aparece como jefe de los Jinetes de Dragón y poseedor de Valdrakar. No divulga genealogía completa, asesinatos reservados, dominios ocultos, método de Apoteosis ni Preparación íntegra.
 
 ### Cultura material universitaria
 

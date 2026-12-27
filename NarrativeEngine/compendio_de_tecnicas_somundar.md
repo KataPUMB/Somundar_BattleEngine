@@ -1,9 +1,9 @@
-# Compendio de técnicas Somundar — revisión 27
+# Compendio de técnicas Somundar — revisión 28
 
 SOURCE_ID: CANON-TECHNIQUES
-REVISION_ACTIVA: r27
+REVISION_ACTIVA: r28
 FECHA_ACTUALIZACION: 2026-12-27
-TIPO: copia sincronizada de consulta; autoridad operativa en 05_SISTEMA_DE_INVOCACION.md (DEC-068)
+TIPO: copia sincronizada de consulta; autoridad operativa en 05_SISTEMA_DE_INVOCACION.md (DEC-070)
 
 Este documento reorganiza el sistema de técnicas de Somundar sin convertir los tipos en repertorios automáticos. Una criatura sólo puede aprender las técnicas que su especie, anatomía, afinidad y desarrollo permitan. El objetivo del catálogo es que las técnicas compartidas proporcionen un lenguaje común al sistema mientras las técnicas especiales definan funciones de combate propias para cada especie.
 
@@ -3507,7 +3507,7 @@ No aplica Paralizado, no elimina etapas, no reduce Velocidad, no altera gravedad
 |---:|---:|---:|---:|---|---|
 | Variable × 3–13 | Según técnica | 25 | +0 | Multiobjetivo | T2 |
 
-**Descripción de efectos:** Requiere al menos tres cadáveres utilizables y realiza un golpe por cada cadáver utilizable materializado, hasta un máximo de 13 golpes totales por acción; cada golpe corresponde a un cadáver distinto. El límite es espacial, no una curva de progresión. Se aplica a Somícor y Holómicor. Cada golpe se resuelve por separado usando el Ataque físico y las capacidades anatómicas de la especie a la que pertenecía ese cadáver, escaladas al Nivel de Vínculo actual de la colonia que ejecuta la técnica; puede usar una técnica anatómica compatible con ese cuerpo. Los cadáveres no recuperan magia elemental, Manifestaciones ni propiedades de su antiguo Vínculo. Para el encuentro de criaturas libres, utilizar el desarrollo equivalente elegido para el simulador, no un NV diegético. Conservar una acción y una Vitalidad compartida por colonia.
+**Descripción de efectos:** Requiere al menos tres cadáveres utilizables y realiza un golpe por cada cadáver utilizable materializado, hasta un máximo de 13 golpes totales por acción; cada golpe corresponde a un cadáver distinto. El límite es espacial, no una curva de progresión, y no amplía la capacidad anatómica de la especie. Somícor admite como máximo cinco huéspedes y, por tanto, un máximo efectivo de cinco golpes; Holómicor conserva su capacidad anatómica propia y el límite de trece golpes por acción. Cada golpe se resuelve por separado usando el Ataque físico y las capacidades anatómicas de la especie a la que pertenecía ese cadáver, escaladas al Nivel de Vínculo actual de la colonia que ejecuta la técnica; puede usar una técnica anatómica compatible con ese cuerpo. Los cadáveres no recuperan magia elemental, Manifestaciones ni propiedades de su antiguo Vínculo. Para el encuentro de criaturas libres, utilizar el desarrollo equivalente elegido para el simulador, no un NV diegético. Conservar una acción y una Vitalidad compartida por colonia.
 
 ### 170. Holómicor — Infección
 **Tipo:** Planta · **Clase:** Estado
