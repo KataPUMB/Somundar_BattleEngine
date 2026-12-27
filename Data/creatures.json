@@ -16029,7 +16029,14 @@
       "nextForm": "rajan",
       "transfigurationLine": "anji",
       "depthFactor": null,
-      "baseStatsNV50": null,
+      "baseStatsNV50": {
+        "atk": 90,
+        "matk": 60,
+        "def": 55,
+        "mdef": 40,
+        "spe": 80,
+        "hp": 330
+      },
       "learnset": [
         {
           "level": 1,
@@ -16132,7 +16139,14 @@
       "nextForm": "bajrang",
       "transfigurationLine": "anji",
       "depthFactor": null,
-      "baseStatsNV50": null,
+      "baseStatsNV50": {
+        "atk": 155,
+        "matk": 95,
+        "def": 90,
+        "mdef": 65,
+        "spe": 135,
+        "hp": 550
+      },
       "learnset": [
         {
           "level": 1,
@@ -16271,7 +16285,14 @@
       "nextForm": null,
       "transfigurationLine": "anji",
       "depthFactor": null,
-      "baseStatsNV50": null,
+      "baseStatsNV50": {
+        "atk": 230,
+        "matk": 130,
+        "def": 140,
+        "mdef": 95,
+        "spe": 195,
+        "hp": 900
+      },
       "learnset": [
         {
           "level": 1,
@@ -22055,7 +22076,14 @@
       "nextForm": "karasen",
       "transfigurationLine": "karun",
       "depthFactor": null,
-      "baseStatsNV50": null,
+      "baseStatsNV50": {
+        "atk": 35,
+        "matk": 90,
+        "def": 55,
+        "mdef": 80,
+        "spe": 80,
+        "hp": 270
+      },
       "learnset": [
         {
           "level": 1,
@@ -22159,7 +22187,14 @@
       "nextForm": "tenguro",
       "transfigurationLine": "karun",
       "depthFactor": null,
-      "baseStatsNV50": null,
+      "baseStatsNV50": {
+        "atk": 55,
+        "matk": 155,
+        "def": 90,
+        "mdef": 130,
+        "spe": 145,
+        "hp": 470
+      },
       "learnset": [
         {
           "level": 1,
@@ -22332,7 +22367,14 @@
       "nextForm": null,
       "transfigurationLine": "karun",
       "depthFactor": null,
-      "baseStatsNV50": null,
+      "baseStatsNV50": {
+        "atk": 85,
+        "matk": 250,
+        "def": 135,
+        "mdef": 190,
+        "spe": 205,
+        "hp": 690
+      },
       "learnset": [
         {
           "level": 1,
@@ -24126,7 +24168,14 @@
       "nextForm": null,
       "transfigurationLine": "nilloh",
       "depthFactor": null,
-      "baseStatsNV50": null,
+      "baseStatsNV50": {
+        "atk": 230,
+        "matk": 100,
+        "def": 145,
+        "mdef": 115,
+        "spe": 180,
+        "hp": 780
+      },
       "learnset": [
         {
           "level": 1,

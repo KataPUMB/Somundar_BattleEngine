@@ -47,6 +47,7 @@ export function evalCondition(ctx: EngineCtx, c: Condition | undefined, s: EvalS
   const t = s.technique;
   const tg = s.target;
   const u = s.user ?? s.subject;
+  if (c.userForm && u.creature.form !== c.userForm) return false;
   if (c.techniqueType && !(t?.type && c.techniqueType.includes(t.type))) return false;
   if (c.techniqueClass && !(t && c.techniqueClass.includes(t.class))) return false;
   if (c.techniqueCategory && !(t && c.techniqueCategory.includes(t.category))) return false;
@@ -75,6 +76,7 @@ export function evalCondition(ctx: EngineCtx, c: Condition | undefined, s: EvalS
     const declaredStatus = !!a && (a.kind === 'technique' || a.kind === 'partial') && ctx.data.techniques.get(a.techniqueId)?.class === 'status';
     if (declaredStatus !== c.targetDeclaredStatusTechnique) return false;
   }
+  if (c.targetLacksMark && (!tg || tg.marks.some(m => m.source === c.targetLacksMark || m.params.tag === c.targetLacksMark))) return false;
   if (c.targetHasMark && !(tg && tg.marks.some((m) => m.source === c.targetHasMark || m.params.tag === c.targetHasMark))) return false;
   if (c.userHasMark && !u.marks.some((m) => m.source === c.userHasMark || m.params.tag === c.userHasMark)) return false;
   if (c.userFirstTurnSinceEntry !== undefined) {

@@ -1,8 +1,8 @@
 # Índice global de Somundar
 
 SOURCE_ID: GLOBAL-INDEX
-REVISION: 35
-FECHA_ACTUALIZACION: 2026-12-26
+REVISION: 36
+FECHA_ACTUALIZACION: 2026-12-27
 FECHA: 2026-12-25
 RESPONSABILIDAD: único mapa global de recuperación
 AUTORIDAD: índice derivado; no sustituye fuentes
@@ -17,8 +17,8 @@ SOURCE_ID identifica una responsabilidad estable. Un contenedor puede reunir var
 
 | Recurso | Estado vigente | Qué permite y qué no |
 |---|---|---|
-| Ocho fuentes de contenido vigentes | Cuerpos disponibles; CANON-NOVELS r29, CANON-WORLD r17, CANON-CREATURES r27 y CANON-TECHNIQUES r26; CANON-SOLMER r6, CANON-MECHANICS r20 y CANON-MANIFESTATIONS r7; STYLE-GUIDE r2 | Consultar normas, fichas, hitos documentados y estilo, con periodo y estado de cada sección. |
-| CANON-NOVELS | Dossier unificado presente, revisión activa r29 | Consultar su reconstrucción y conocimiento de autor; no reemplaza la evidencia narrativa ni acredita que hayamos leído los manuscritos. |
+| Ocho fuentes de contenido vigentes | Cuerpos disponibles; CANON-NOVELS r30, CANON-WORLD r17, CANON-CREATURES r28 y CANON-TECHNIQUES r27; CANON-SOLMER r6, CANON-MECHANICS r21 y CANON-MANIFESTATIONS r7; STYLE-GUIDE r2 | Consultar normas, fichas, hitos documentados y estilo, con periodo y estado de cada sección. |
+| CANON-NOVELS | Dossier unificado presente, revisión activa r30 | Consultar su reconstrucción y conocimiento de autor; no reemplaza la evidencia narrativa ni acredita que hayamos leído los manuscritos. |
 | NOVEL-DESPERTAR / NOVEL-VALERIO / NOVEL-UNIVERSIDAD | Referenciados por el dossier, cuerpos ausentes | No hay pasajes íntegros que puedan recuperarse de ellos en esta entrega. |
 | CONTINUITY-INDEX | SIN_INDEXAR en narrativa; controles de autor incorporados | No contiene escenas verificadas. Sí localiza el secreto de filiación, la planificación aprobada de IV y los controles de Etienne y Chronoboros, con su procedencia explícita. |
 | Mapas y guía de novelas separada | No adjuntos | No inventar lectura visual ni rellenar su contenido. Sí hay planificación dentro de CANON-NOVELS. |
@@ -35,15 +35,15 @@ Si una consulta se resuelve con el dossier, responde atribuyendo «según CANON-
 | EDITORIAL-PROCEDURES | Modos de tarea, alcance y mantenimiento | EDITORIAL-HANDBOOK | Usar sólo el procedimiento pertinente. |
 | SOURCE-MANIFEST | Identidad, revisión, procedencia y relaciones | EDITORIAL-HANDBOOK | Registro de fuentes, incluidas ausencias e históricos. |
 | SOURCE-ISSUES | Conflictos, límites y sustituciones detectadas | EDITORIAL-HANDBOOK | Registro inicial, ampliable; no auditoría exhaustiva. |
-| CANON-DECISIONS | Decisiones explícitas, alcance y aplicación | EDITORIAL-HANDBOOK | DEC-001 a DEC-067 documentadas; incluye promoción, Etienne, Corona Azur, Chronoboros, Gelápagos, Valdrakar y Néspira de Maelle. |
+| CANON-DECISIONS | Decisiones explícitas, alcance y aplicación | EDITORIAL-HANDBOOK | DEC-001 a DEC-068 documentadas; incluye promoción, Etienne, Corona Azur, Chronoboros, Gelápagos, Valdrakar y Néspira de Maelle. |
 | CONTINUITY-STANDARD | Estructura y evidencia de índices narrativos | EDITORIAL-HANDBOOK | Para indexar, interpretar o reparar registros. |
 | INDEXING-PROMPT | Encargo reutilizable de indexación | EDITORIAL-HANDBOOK | Ejecutar por petición; no es una tarea automática al leerlo. |
 | CANON-WORLD | Mundo, culturas, metafísica, materiales y relaciones regionales | WORLD-CORPUS; «Somundar» | Marco general; restricciones y vacíos explícitos. |
 | CANON-SOLMER | Geografía, instituciones, política, economía y cultura imperial | WORLD-CORPUS; «Imperio de Solmer» | Presente declarado de novela II. |
 | CANON-NOVELS | Personajes, profesores, secretos e hitos reconstruidos | CHARACTER-CORPUS; tres partes originales | I–III; estados históricos y cierre III; planes IV–VIII separados por rótulos. |
-| CANON-CREATURES | Especies, anatomía, estadísticas, formas y aprendizaje | CREATURE-CORPUS; 188 fichas numeradas (r27) | No demuestra aprendizaje o estado de cada individuo. |
+| CANON-CREATURES | Especies, anatomía, estadísticas, formas y aprendizaje | CREATURE-CORPUS; 188 fichas numeradas (r28) | No demuestra aprendizaje o estado de cada individuo. |
 | CANON-MECHANICS | Regla general de invocación, progresión y resolución | SYSTEM-CORPUS; «Mecánicas de invocación de Somundar» | Prevalencia mecánica declarada. |
-| CANON-TECHNIQUES | Parámetros, efectos, condiciones y excepciones de técnicas | SYSTEM-CORPUS; «Compendio de técnicas Somundar — revisión 26» | Repertorio; no acceso universal por compartir elemento. |
+| CANON-TECHNIQUES | Parámetros, efectos, condiciones y excepciones de técnicas | SYSTEM-CORPUS; «Compendio de técnicas Somundar — revisión 27» | Repertorio; no acceso universal por compartir elemento. |
 | CANON-MANIFESTATIONS | Repertorio, efectos, acceso, equipamiento y transmisión | SYSTEM-CORPUS; «Manifestaciones del Vínculo…» | Existencia no implica conocimiento humano. |
 | NOVEL-* | Texto íntegro aceptado y hechos narrados | NARRATIVE-CORPUS | Inicialmente ausente; consulta su registro antes de atribuirle un pasaje. |
 | CONTINUITY-INDEX | Localización de escenas, estados y dependencias | CONTINUITY-INDEX | Cobertura narrativa SIN_INDEXAR; controles de autor separados en 4.1, 5.1, 9.1, 11 y 12. |
@@ -427,3 +427,8 @@ GLOBAL-INDEX r35; EDITORIAL-HANDBOOK r34; SOURCE-ISSUES r26; CANON-DECISIONS r33
 | Puño preciso y Llamarada | CANON-TECHNIQUES r26; DEC-066/067; CANON-NOVELS CP-08/09/27 |
 
 Pendientes: atribuciones Darian/Sarah y pasajes literales del guion no aportado (ISS-034). Sin nuevos logs ni manuscritos aceptados.
+
+
+## Actualización DEC-068 — 27/12/2026
+
+Horda lineal: CANON-MECHANICS r21 §26.4; CANON-TECHNIQUES r27 > Horda; CANON-CREATURES r28 fichas Somícor/Holómicor; CANON-NOVELS r30, referencias derivadas. Perfiles NV50: CANON-CREATURES r28, fichas Anjí, Raján, Bajrang, Karún, Karasén, Tenguro y Manticorax. CANON-DECISIONS r34 y SOURCE-MANIFEST r36. Cifras de balance revisables; ningún cambio de manuscritos.

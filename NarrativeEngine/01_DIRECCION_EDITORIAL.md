@@ -1,8 +1,8 @@
 # Dirección editorial de Somundar
 
 SOURCE_ID: EDITORIAL-HANDBOOK
-REVISION: 34
-FECHA_ACTUALIZACION: 2026-12-26
+REVISION: 35
+FECHA_ACTUALIZACION: 2026-12-27
 TIPO: contenedor de normativa editorial y protocolos
 
 ## Acceso por responsabilidad
@@ -1902,7 +1902,7 @@ INICIO_BLOQUE: SOURCE-ISSUES
 # Incidencias y criterios de autoridad
 
 SOURCE_ID: SOURCE-ISSUES
-REVISION: 26
+REVISION: 27
 ESTADO: registro inicial; no auditoría exhaustiva de canon
 
 ## ISS-001 · Manuscritos íntegros ausentes
@@ -2009,6 +2009,8 @@ CANON-NOVELS r10 > Facultad oculta de Gremorak y CANON-WORLD r3 > Castillo de Me
 **Fuente:** `nuevas_criaturas.md`, §§2–7, 9–12. Identidades, contrapartes, anatomías y Apoteosis expresamente aprobadas se incorporan. No se inventan cifras para Manticorax, Karún, Karasén, Tenguro, Anjí, Raján y Bajrang (sin tablas NV50 en la especificación); las cifras de Estapel, Raflegor, Vhal, Vhalok y Vhalgrim se conservan como propuestas, al igual que los Factores de Profundización pendientes (Normal ×1,00 para Estapel/Raflegor; Difícil ×1,50 para Vhalgrim y su línea como propuesta de integración). Se preserva la tabla vigente de Vetamur, con el nuevo perfil y sus cifras propuestas aparte hasta validación; no se recalculan individuos. Los parámetros de las quince exclusivas, nombres provisionales Placaje eléctrico y Martillazo en picado, niveles y repertorios pendientes de confirmación se conservan como diseño, no como resolución definitiva. Campo Magnético tiene efecto aprobado Rayo +50% / Tierra −50% sin gravedad ni vuelo; Prisión de hielo establece Campo Helado por decisión expresa. Propiedades de la prisión de Apoteosis Conservar para siempre, destino físico del cautivo y origen/conocedores de la condición preprimordial no definidos. No se añaden facultades mecánicas. El compendio y las mecánicas vigentes sí contienen Campo Helado (25.4), Corazón Glacial e Hielo; la advertencia del adjunto sobre su ausencia pertenece a una rama anterior y no requiere recuperar datos de otra fuente.
 
 **Cierre parcial DEC-047:** Mukiri, Mukarón y Omukade ya disponen de estadísticas NV50, FP, aprendizaje y exclusivas definitivas en las fuentes especializadas; Pulso magnético PB100, Cañón de inducción PB95 y Campo Magnético de cuatro rondas. Se conserva Atracción magnética PB55 como criterio editorial. No se cierran las restantes líneas por analogía.
+
+**Actualización DEC-068:** las siete tablas NV50 ausentes ya tienen cifras operativas en CANON-CREATURES r28 según perfiles expresos; pendientes de revisión numérica del autor. Los demás asuntos de ISS-016 no se cierran por ello.
 
 ## ISS-017 · Capacidades del Vínculo (RESUELTA — DEC-022)
 
@@ -2120,7 +2122,7 @@ INICIO_BLOQUE: CANON-DECISIONS
 # Decisiones explícitas del autor
 
 SOURCE_ID: CANON-DECISIONS
-REVISION: 33
+REVISION: 34
 FECHA_APLICACION: 2026-12-24
 RESPONSABILIDAD: conservar cambios inequívocos y su alcance; no sustituir las fuentes
 
@@ -2877,6 +2879,12 @@ T1 PB15 precisión 100%, coste 0, prioridad +3. Daño siempre conforme a resoluc
 
 PB55 pasa a PB70, sin probabilidad de Quemado ni efectos secundarios. Conserva Fuego, Mágica, precisión 100%, coste 25, prioridad +0 y A todos. Mundano aplica bonificación de daño sin efectos adicionales. No se cambian Preparaciones ni costes.
 
+## DEC-068 · Horda lineal y perfiles estadísticos pendientes
+
+**Fecha y autoridad:** 27/12/2026, instrucción expresa del autor. Horda de Somícor y Holómicor ejecuta un golpe por cadáver utilizable materializado, máximo trece en total por acción, por espacio físico y equilibrio. Sin curva de congestión ni crecimiento sublineal; sustituye los tres impactos fijos de DEC-037/047/055 según alcance. Se conserva el mínimo previo de tres, Vitalidad compartida, una acción por colonia y técnica anatómica por cuerpo. Los cadáveres humanos ordinarios usan CANON-MECHANICS §38.6 como referencia.
+
+Perfiles solicitados para Anjí/Raján/Bajrang: Ataque S+, Vitalidad A, Defensa B, Defensa mágica C, Ataque mágico B, Velocidad A. Para Karún/Karasén/Tenguro: Ataque C, Vitalidad B, Defensa B, Defensa mágica A, Ataque mágico S+, Velocidad A. Manticorax: prioridad Ataque físico y Vitalidad, coherente con su línea. Las tablas NV50 incorporadas son concreciones editoriales operativas del simulador, no cifras ratificadas individualmente por el autor. No se altera aprendizaje, FP ni Preparaciones.
+
 FIN_BLOQUE: CANON-DECISIONS
 
 INICIO_BLOQUE: SOURCE-MANIFEST
@@ -2884,7 +2892,7 @@ INICIO_BLOQUE: SOURCE-MANIFEST
 # Manifiesto de fuentes de Somundar
 
 SOURCE_ID: SOURCE-MANIFEST
-REVISION: 35
+REVISION: 36
 FECHA: 2026-12-24
 RESPONSABILIDAD: identidad, procedencia, autoridad, versión y destino
 UBICACION_OPERATIVA: bloque SOURCE-MANIFEST de EDITORIAL-HANDBOOK
@@ -2918,15 +2926,15 @@ Los nombres siguientes identifican los documentos de origen. Las copias operativ
 | SOURCE_ID | Versión / relación comprobable | Rango o responsabilidad |
 |---|---|---|
 | CORE-LEGACY | Sin revisión interna declarada; el nuevo encargo sustituye su alcance de una única novela. Conservado íntegro. | Coordinación y pautas previas |
-| CANON-TECHNIQUES | Activa r26 (DEC-066/067); 188 posiciones, doce exclusivas primordiales y Coste de Vínculo 0 para usuarios Primordiales. | Repertorio completo del documento |
+| CANON-TECHNIQUES | Activa r27 (DEC-068); Horda lineal, máximo 13; 188 posiciones, doce exclusivas primordiales y Coste de Vínculo 0 para usuarios Primordiales. | Repertorio completo del documento |
 | CANON-MANIFESTATIONS | Activa r7 (vigente tras DEC-046–050); Distinción de capacidades y Manifestaciones; Corazón Glacial intacto. | Existencia de autor; conocimiento distribuido |
-| CANON-CREATURES | Activa r27 (DEC-061/062); 188 fichas, 27 grados NV90, 179 vinculables y nueve Primordiales. | 188 fichas de especie y criterios generales |
+| CANON-CREATURES | Activa r28 (DEC-068); perfiles NV50 incorporados; 188 fichas, 27 grados NV90, 179 vinculables y nueve Primordiales. | 188 fichas de especie y criterios generales |
 | STYLE-GUIDE | Activa r2 (DEC-065); criterio narrativo cualitativo consolidado. | Criterios locales y estructurales |
 | CANON-SOLMER | Activa r6 (DEC-061–064); geografía de Nerion y estados de autor del Consejo, periodo original preservado. | Presente narrativo de novela II y antecedentes indicados |
-| CANON-MECHANICS | Activa r20 (DEC-061/065); §§25.6, 38.12–38.15, Coste 0 y Desvinculado preservado. | Reglas generales; aplicación según estado narrativo |
+| CANON-MECHANICS | Activa r21 (DEC-068); Horda lineal §26.4; §§25.6, 38.12–38.15, Coste 0 y Desvinculado preservado. | Reglas generales; aplicación según estado narrativo |
 | CANON-TEACHERS-LEGACY | Sustituido expresamente por CANON-NOVELS > PROFESORES; comparación de los ocho bloques confirma la relación. Ver ISS-003. | Antecedente íntegro; propuestas no canónicas |
 | CANON-WORLD | Activa r17 (DEC-064); cosmología circular y localizaciones; decisiones anteriores independientes preservadas. | Marco de mundo y regiones; periodos señalados en el contenido |
-| CANON-NOVELS | Activa r29 (DEC-062–064/066/067); Néspira de Maelle al ingreso, Preparación y medición diferenciadas; cambios previos conservados; conocimiento de autor separado. | Partes PERSONAJES / PROFESORES / PROGRESIÓN; estados I–III y planes IV–VIII; anexos 349–350 EI (histórico) y 350–351 EI (planificación) |
+| CANON-NOVELS | Activa r30 (DEC-068); referencias derivadas de Horda actualizadas; Néspira de Maelle al ingreso, Preparación y medición diferenciadas; cambios previos conservados; conocimiento de autor separado. | Partes PERSONAJES / PROFESORES / PROGRESIÓN; estados I–III y planes IV–VIII; anexos 349–350 EI (histórico) y 350–351 EI (planificación) |
 | BRIEF-ARCHITECTURE | Aportado como prompt base de la petición actual. No se ejecuta de nuevo al consultarlo. | Arquitectura editorial general y presupuesto de archivos |
 
 La sustitución de profesores se acredita por el propio texto y por sus diferencias, no por similitud de nombres. La identidad del dossier unificado no convierte en hechos narrados sus planes. Los originales históricos se preservan fuera del conjunto permanente para evitar competencia de instrucciones y versiones.
@@ -2936,18 +2944,18 @@ La sustitución de profesores se acredita por el propio texto y por sus diferenc
 | SOURCE_ID | Tipo / autoridad | Versión | Destino operativo |
 |---|---|---|---|
 | CORE-PROJECT | Coordinador editorial, derivado del encargo y garantías de fuentes | 1 | Campo de Instrucciones; copia en INSTRUCCIONES_PROYECTO.md |
-| GLOBAL-INDEX | Índice único; localización, no canon | 35 | 00_INDICE_GLOBAL.md |
-| EDITORIAL-HANDBOOK | Contenedor; autoridad de cada bloque | 34 | 01_DIRECCION_EDITORIAL.md |
+| GLOBAL-INDEX | Índice único; localización, no canon | 36 | 00_INDICE_GLOBAL.md |
+| EDITORIAL-HANDBOOK | Contenedor; autoridad de cada bloque | 35 | 01_DIRECCION_EDITORIAL.md |
 | EDITORIAL-PROCEDURES | Coordinación por tarea/escala y mantenimiento | 3 | Bloque en EDITORIAL-HANDBOOK |
-| SOURCE-MANIFEST | Registro de procedencia y versiones | 35 | Bloque en EDITORIAL-HANDBOOK; copia externa de instalación |
-| SOURCE-ISSUES | Incidencias y límites de verificación | 26 | Bloque en EDITORIAL-HANDBOOK |
-| CANON-DECISIONS | DEC-001 a DEC-067 documentadas; alcance y trazabilidad | 33 | Bloque en EDITORIAL-HANDBOOK |
+| SOURCE-MANIFEST | Registro de procedencia y versiones | 36 | Bloque en EDITORIAL-HANDBOOK; copia externa de instalación |
+| SOURCE-ISSUES | Incidencias y límites de verificación | 27 | Bloque en EDITORIAL-HANDBOOK |
+| CANON-DECISIONS | DEC-001 a DEC-068 documentadas; alcance y trazabilidad | 34 | Bloque en EDITORIAL-HANDBOOK |
 | CONTINUITY-STANDARD | Protocolo estable de evidencia y referencias | 2 | Bloque en EDITORIAL-HANDBOOK; copia externa de instalación |
 | INDEXING-PROMPT | Encargo reutilizable; no se ejecuta por mera lectura | 1 | Bloque en EDITORIAL-HANDBOOK; copia externa |
 | WORLD-CORPUS | Contenedor, no una nueva síntesis del mundo | 18 | 02_MUNDO_Y_SOLMER.md |
-| CHARACTER-CORPUS | Contenedor del dossier íntegro, incluido anexo de Preparaciones 349–350 | 29 | 03_PERSONAJES_Y_TRAYECTORIAS.md |
-| CREATURE-CORPUS | Contenedor de fichas de especie | 27 | 04_CRIATURAS.md |
-| SYSTEM-CORPUS | Contenedor de los tres especialistas mecánicos | 26 | 05_SISTEMA_DE_INVOCACION.md |
+| CHARACTER-CORPUS | Contenedor del dossier íntegro, incluido anexo de Preparaciones 349–350 | 30 | 03_PERSONAJES_Y_TRAYECTORIAS.md |
+| CREATURE-CORPUS | Contenedor de fichas de especie | 28 | 04_CRIATURAS.md |
+| SYSTEM-CORPUS | Contenedor de los tres especialistas mecánicos | 27 | 05_SISTEMA_DE_INVOCACION.md |
 | NARRATIVE-CORPUS | Contenedor preparado; sin cuerpos narrativos iniciales | 2 | 06_MANUSCRITOS_ACEPTADOS.md |
 | CONTINUITY-INDEX | Índice especializado; cobertura SIN_INDEXAR | 31 | 07_CONTINUIDAD_NARRATIVA.md |
 | PROJECT-ARCHITECTURE | Documentación de instalación; no ocupa plaza permanente | 1 | ARQUITECTURA_PROYECTO.md, fuera de la carga habitual |
@@ -3191,6 +3199,10 @@ GLOBAL-INDEX r34; EDITORIAL-HANDBOOK r33; SOURCE-ISSUES r25; SOURCE-MANIFEST r34
 ## Actualización v3.7 (26/12/2026)
 
 GLOBAL-INDEX r35; EDITORIAL-HANDBOOK r34; SOURCE-ISSUES r26; CANON-DECISIONS r33; SOURCE-MANIFEST r35; WORLD-CORPUS r18; CANON-WORLD r17; CANON-SOLMER r6; CHARACTER-CORPUS r29; CANON-NOVELS r29; CREATURE-CORPUS r27; CANON-CREATURES r27; SYSTEM-CORPUS r26; CANON-MECHANICS r20; CANON-TECHNIQUES r26; CONTINUITY-INDEX r31; STYLE-GUIDE r2; CANON-MANIFESTATIONS r7; NARRATIVE-CORPUS r2. DEC-061–067. Espejos sincronizados; manuscritos intactos; las referencias de versiones anteriores son históricas.
+
+## Actualización DEC-068 (27/12/2026)
+
+GLOBAL-INDEX r36; EDITORIAL-HANDBOOK r35; SOURCE-ISSUES r27; CANON-DECISIONS r34; SOURCE-MANIFEST r36; CHARACTER-CORPUS/CANON-NOVELS r30; CREATURE-CORPUS/CANON-CREATURES r28; SYSTEM-CORPUS r27, CANON-MECHANICS r21, CANON-TECHNIQUES r27; espejos sincronizados. Las restantes fuentes conservan sus revisiones.
 
 FIN_BLOQUE: SOURCE-MANIFEST
 

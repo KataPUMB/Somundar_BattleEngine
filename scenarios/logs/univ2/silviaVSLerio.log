@@ -1,0 +1,734 @@
+Combate (semilla 1, modo strict, constante de dano 0.9375). Supuestos activos: 76 (ver "cli gaps")
+Brelatadire (Lerio Saval) se materializa en S1P0
+Raigral (Silvia Vardana) se materializa en S0P0
+Dracendra (Lerio Saval) se materializa en S1P1
+  Manifestacion descarga_paralizante de Raigral (Silvia Vardana)
+  Brelatadire (Lerio Saval) queda paralizado (descarga_paralizante)
+  Dracendra (Lerio Saval) queda paralizado (descarga_paralizante)
+Despliegue inicial completo
+
+--- Silvia Vardana: establecimiento de posiciones de la ronda 1 ---
+  S1P0 (rival): Brelatadire (Lerio Saval) 648/648 [paralizado(spe -50%; no puede subir: 5 turnos)]
+  S1P1 (rival): Dracendra (Lerio Saval) 291/291 [paralizado(spe -50%; no puede subir: 5 turnos)]
+  S0P0 (tuya): Raigral (Silvia Vardana) 380/380
+  Intermedio: Lefaries 464/464 | Cinthera 234/234 | Cauzarzas 258/258
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+  Puedes abrir una segunda posicion temporal materializando una criatura completa:
+    1) Lefaries 464/464
+    2) Cinthera 234/234
+    3) Cauzarzas 258/258
+  Criatura (0 = no): 3
+
+=== Ronda 1 ===
+Se abre la posicion temporal S0P1
+Cauzarzas (Silvia Vardana) se materializa en S0P1
+  Manifestacion raices_invasoras de Cauzarzas (Silvia Vardana)
+  Brelatadire (Lerio Saval) queda enraizado (raices_invasoras)
+  Dracendra (Lerio Saval) queda enraizado (raices_invasoras)
+
+--- Silvia Vardana: ronda 1 ---
+  S1P0 (rival): Brelatadire (Lerio Saval) 648/648 [paralizado(spe -50%; no puede subir: 5 turnos) enraizado(spe -25%; no puede retirarse: 2 turnos)]
+  S1P1 (rival): Dracendra (Lerio Saval) 291/291 [paralizado(spe -50%; no puede subir: 5 turnos) enraizado(spe -25%; no puede retirarse: 2 turnos)]
+  S0P0 (tuya): Raigral (Silvia Vardana) 380/380
+  S0P1* (tuya): Cauzarzas (Silvia Vardana) 258/258
+  Intermedio: Lefaries 464/464 | Cinthera 234/234
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+
+  S0P0: Raigral (Silvia Vardana)
+    1) Salto estático [physical, rayo, PB 60, prio 1, single]
+    2) Calambre [status, rayo, PB -, prio 0, single]
+    3) Arco eléctrico [magical, rayo, PB 55, prio 0, single]
+    4) Estática [magical, rayo, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Lefaries (Silvia Vardana)
+    7) Intercambio -> Cinthera (Silvia Vardana)
+    8) Rendirse
+  Accion: 1
+    Golpea durante un salto acelerado por electricidad. 20% de Paralizado.
+    1) S1P0 (rival): Brelatadire (Lerio Saval)
+    2) S1P1 (rival): Dracendra (Lerio Saval)
+    3) S0P0 (tuya): Raigral (Silvia Vardana)
+    4) S0P1 (tuya): Cauzarzas (Silvia Vardana)
+  Objetivo: 1
+
+  S0P1: Cauzarzas (Silvia Vardana)
+    1) Espinas candentes [physical, fuego, PB 20 x1-5, prio 0, multi]
+    2) Resguardo [status, sin tipo, PB -, prio 0, single]
+    3) Romper guardia [status, sin tipo, PB -, prio 0, single]
+    4) Llama [magical, fuego, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Retirada voluntaria: dejar la posicion temporal vacia
+    7) Intercambio -> Lefaries (Silvia Vardana)
+    8) Intercambio -> Cinthera (Silvia Vardana)
+    9) Rendirse
+  Accion: 3
+    Baja la Defensa del objetivo.
+    1) S1P0 (rival): Brelatadire (Lerio Saval)
+    2) S1P1 (rival): Dracendra (Lerio Saval)
+    3) S0P0 (tuya): Raigral (Silvia Vardana)
+    4) S0P1 (tuya): Cauzarzas (Silvia Vardana)
+  Objetivo: 1
+
+--- Lerio Saval: ronda 1 ---
+  S0P0 (rival): Raigral (Silvia Vardana) 380/380
+  S0P1* (rival): Cauzarzas (Silvia Vardana) 258/258
+  S1P0 (tuya): Brelatadire (Lerio Saval) 648/648 [paralizado(spe -50%; no puede subir: 5 turnos) enraizado(spe -25%; no puede retirarse: 2 turnos)]
+  S1P1 (tuya): Dracendra (Lerio Saval) 291/291 [paralizado(spe -50%; no puede subir: 5 turnos) enraizado(spe -25%; no puede retirarse: 2 turnos)]
+  Intermedio: Talassar 435/435 | Raigral 421/421
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+
+  S1P0: Brelatadire (Lerio Saval)
+    1) Quiebro aéreo [physical, aire, PB 90, prio 2, single]
+    2) Hoja de viento [magical, aire, PB 75, prio 0, single]
+    3) Pedrada [magical, tierra, PB 20, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Rendirse
+     -  Intercambio -> Talassar (Lerio Saval): no disponible (enraizado: no puede retirarse voluntariamente; CANON-MECHANICS 24.5)
+     -  Intercambio -> Raigral (Lerio Saval): no disponible (enraizado: no puede retirarse voluntariamente; CANON-MECHANICS 24.5)
+  Accion: 1
+    Corrige el salto a mitad del movimiento. Después de golpear, la Precisión del siguiente ataque dirigido contra él se reduce 25%.
+    1) S0P0 (rival): Raigral (Silvia Vardana)
+    2) S0P1 (rival): Cauzarzas (Silvia Vardana)
+    3) S1P0 (tuya): Brelatadire (Lerio Saval)
+    4) S1P1 (tuya): Dracendra (Lerio Saval)
+  Objetivo: 2
+
+  S1P1: Dracendra (Lerio Saval)
+    1) Ariete dracónico [physical, fuego, PB 95, prio 0, single]
+    2) Fauces en llamas [physical, fuego, PB 60, prio 0, single]
+    3) Barrido de cola [physical, sin tipo, PB 75, prio 0, all]
+    4) Garra hendiente [physical, sin tipo, PB 75, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Rendirse
+     -  Intercambio -> Talassar (Lerio Saval): no disponible (enraizado: no puede retirarse voluntariamente; CANON-MECHANICS 24.5)
+     -  Intercambio -> Raigral (Lerio Saval): no disponible (enraizado: no puede retirarse voluntariamente; CANON-MECHANICS 24.5)
+  Accion: 1
+    Dracendra concentra su fuego alrededor del torso y lo libera hacia atrás en el momento de atacar, impulsando todo su cuerpo contra el adversario como un ariete. La combustión aumenta enormemente la velocidad y la fuerza de la embestida. Sin efecto adicional.
+    1) S0P0 (rival): Raigral (Silvia Vardana)
+    2) S0P1 (rival): Cauzarzas (Silvia Vardana)
+    3) S1P0 (tuya): Brelatadire (Lerio Saval)
+    4) S1P1 (tuya): Dracendra (Lerio Saval)
+  Objetivo: 1
+Brelatadire (Lerio Saval) usa Quiebro aéreo
+  -> Cauzarzas (Silvia Vardana) pierde 258 (258 -> 0) [filo_del_viento +25%]
+  Cauzarzas (Silvia Vardana) es derrotado
+  Brelatadire (Lerio Saval): quiebro_aereo (incoming_accuracy)
+Raigral (Silvia Vardana) usa Salto estático
+  -> Brelatadire (Lerio Saval) pierde 18 (648 -> 630) x0.5
+  Brelatadire (Lerio Saval) ya estaba paralizado
+Dracendra (Lerio Saval) usa Ariete dracónico
+  -> Raigral (Silvia Vardana) pierde 363 (380 -> 17) [combustion +25%]
+Cauzarzas (Silvia Vardana): la accion falla (el usuario ya no esta activo; la accion se pierde)
+
+  Reemplazo forzado en S0P1:
+    1) Lefaries (Silvia Vardana)
+    2) Cinthera (Silvia Vardana)
+  Criatura: 2
+  Cinthera (Silvia Vardana) entra en S0P1 (Reemplazo forzado)
+Cinthera (Silvia Vardana) se materializa en S0P1
+  Manifestacion ruptura_del_vinculo de Cinthera (Silvia Vardana)
+  Brelatadire (Lerio Saval) queda desvinculado (ruptura_del_vinculo)
+  Dracendra (Lerio Saval) queda desvinculado (ruptura_del_vinculo)
+La posicion temporal S0P1 se sostiene
+
+=== Ronda 2 ===
+
+--- Silvia Vardana: ronda 2 ---
+  S1P0 (rival): Brelatadire (Lerio Saval) 630/648 [paralizado(spe -50%; no puede subir: 4 turnos) enraizado(spe -25%; no puede retirarse: 1 turno) desvinculado(healingReceived -25%; Manifestaciones desactivadas: 4 turnos; comunicacion cortada: 4 turnos)]
+  S1P1 (rival): Dracendra (Lerio Saval) 291/291 [paralizado(spe -50%; no puede subir: 4 turnos) enraizado(spe -25%; no puede retirarse: 1 turno) desvinculado(healingReceived -25%; Manifestaciones desactivadas: 4 turnos; comunicacion cortada: 4 turnos)]
+  S0P0 (tuya): Raigral (Silvia Vardana) 17/380
+  S0P1* (tuya): Cinthera (Silvia Vardana) 234/234
+  Intermedio: Lefaries 464/464 | Cauzarzas (derrotada)
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+
+  S0P0: Raigral (Silvia Vardana)
+    1) Salto estático [physical, rayo, PB 60, prio 1, single]
+    2) Calambre [status, rayo, PB -, prio 0, single]
+    3) Arco eléctrico [magical, rayo, PB 55, prio 0, single]
+    4) Estática [magical, rayo, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Lefaries (Silvia Vardana)
+    7) Rendirse
+     -  Intercambio -> Cauzarzas (Silvia Vardana): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 6
+
+  S0P1: Cinthera (Silvia Vardana)
+    1) Salto de hollín [physical, oscuridad, PB 65, prio 0, single]
+    2) Prender [status, fuego, PB -, prio 0, single]
+    3) Saeta umbría [magical, oscuridad, PB 30, prio 0, single]
+    4) Garra hendiente [physical, sin tipo, PB 75, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Retirada voluntaria: dejar la posicion temporal vacia
+    7) Intercambio -> Lefaries (Silvia Vardana)
+    8) Rendirse
+     -  Intercambio -> Cauzarzas (Silvia Vardana): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Golpea desde una silueta casi invisible. Después, el próximo ataque dirigido contra el usuario pierde 25% de Precisión.
+    1) S1P0 (rival): Brelatadire (Lerio Saval)
+    2) S1P1 (rival): Dracendra (Lerio Saval)
+    3) S0P0 (tuya): Raigral (Silvia Vardana)
+    4) S0P1 (tuya): Cinthera (Silvia Vardana)
+  Objetivo: 1
+
+--- Lerio Saval: ronda 2 ---
+  S0P0 (rival): Raigral (Silvia Vardana) 17/380
+  S0P1* (rival): Cinthera (Silvia Vardana) 234/234
+  S1P0 (tuya): Brelatadire (Lerio Saval) 630/648 [paralizado(spe -50%; no puede subir: 4 turnos) enraizado(spe -25%; no puede retirarse: 1 turno) desvinculado(healingReceived -25%; Manifestaciones desactivadas: 4 turnos; comunicacion cortada: 4 turnos)]
+  S1P1 (tuya): Dracendra (Lerio Saval) 291/291 [paralizado(spe -50%; no puede subir: 4 turnos) enraizado(spe -25%; no puede retirarse: 1 turno) desvinculado(healingReceived -25%; Manifestaciones desactivadas: 4 turnos; comunicacion cortada: 4 turnos)]
+  Intermedio: Talassar 435/435 | Raigral 421/421
+  Reservas viables del rival: 1
+  Sin efectos de campo activos
+
+  S1P0: Brelatadire (Lerio Saval)
+    1) Quiebro aéreo [physical, aire, PB 90, prio 2, single]
+    2) Hoja de viento [magical, aire, PB 75, prio 0, single]
+    3) Pedrada [magical, tierra, PB 20, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Rendirse
+     -  Intercambio -> Talassar (Lerio Saval): no disponible (enraizado: no puede retirarse voluntariamente; CANON-MECHANICS 24.5)
+     -  Intercambio -> Raigral (Lerio Saval): no disponible (enraizado: no puede retirarse voluntariamente; CANON-MECHANICS 24.5)
+  Accion: 1
+    Corrige el salto a mitad del movimiento. Después de golpear, la Precisión del siguiente ataque dirigido contra él se reduce 25%.
+    1) S0P0 (rival): Raigral (Silvia Vardana)
+    2) S0P1 (rival): Cinthera (Silvia Vardana)
+    3) S1P0 (tuya): Brelatadire (Lerio Saval)
+    4) S1P1 (tuya): Dracendra (Lerio Saval)
+  Objetivo: 2
+
+  S1P1: Dracendra (Lerio Saval)
+    1) Ariete dracónico [physical, fuego, PB 95, prio 0, single]
+    2) Fauces en llamas [physical, fuego, PB 60, prio 0, single]
+    3) Barrido de cola [physical, sin tipo, PB 75, prio 0, all]
+    4) Garra hendiente [physical, sin tipo, PB 75, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Rendirse
+     -  Intercambio -> Talassar (Lerio Saval): no disponible (enraizado: no puede retirarse voluntariamente; CANON-MECHANICS 24.5)
+     -  Intercambio -> Raigral (Lerio Saval): no disponible (enraizado: no puede retirarse voluntariamente; CANON-MECHANICS 24.5)
+  Accion: 1
+    Dracendra concentra su fuego alrededor del torso y lo libera hacia atrás en el momento de atacar, impulsando todo su cuerpo contra el adversario como un ariete. La combustión aumenta enormemente la velocidad y la fuerza de la embestida. Sin efecto adicional.
+    1) S0P0 (rival): Raigral (Silvia Vardana)
+    2) S0P1 (rival): Cinthera (Silvia Vardana)
+    3) S1P0 (tuya): Brelatadire (Lerio Saval)
+    4) S1P1 (tuya): Dracendra (Lerio Saval)
+  Objetivo: 2
+Raigral (Silvia Vardana) se retira; entra Lefaries (Silvia Vardana)
+Lefaries (Silvia Vardana) se materializa en S0P0
+Brelatadire (Lerio Saval) usa Quiebro aéreo
+  -> Cinthera (Silvia Vardana) pierde 98 (234 -> 136) x0.5
+  Brelatadire (Lerio Saval): quiebro_aereo (incoming_accuracy)
+Cinthera (Silvia Vardana) usa Salto de hollín
+  -> Brelatadire (Lerio Saval) pierde 41 (630 -> 589) x0.5
+  Cinthera (Silvia Vardana): salto_de_hollin (incoming_accuracy)
+Dracendra (Lerio Saval) usa Ariete dracónico
+  -> falla contra Cinthera (Silvia Vardana) (precision 75.0%)
+La posicion temporal S0P1 se sostiene
+
+=== Ronda 3 ===
+
+--- Silvia Vardana: ronda 3 ---
+  S1P0 (rival): Brelatadire (Lerio Saval) 589/648 [paralizado(spe -50%; no puede subir: 3 turnos) enraizado(spe -25%) desvinculado(healingReceived -25%; Manifestaciones desactivadas: 3 turnos; comunicacion cortada: 3 turnos)]
+  S1P1 (rival): Dracendra (Lerio Saval) 291/291 [paralizado(spe -50%; no puede subir: 3 turnos) enraizado(spe -25%) desvinculado(healingReceived -25%; Manifestaciones desactivadas: 3 turnos; comunicacion cortada: 3 turnos)]
+  S0P0 (tuya): Lefaries (Silvia Vardana) 464/464
+  S0P1* (tuya): Cinthera (Silvia Vardana) 136/234
+  Intermedio: Raigral 17/380 | Cauzarzas (derrotada)
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+
+  S0P0: Lefaries (Silvia Vardana)
+    1) Haz de luz [magical, luz, PB 30, prio 0, single]
+    2) Salva radiante [magical, luz, PB 20 x1-5, prio 0, multi]
+    3) Corte espiritual [status, luz, PB -, prio 0, single]
+    4) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Raigral (Silvia Vardana)
+    7) Rendirse
+     -  Intercambio -> Cauzarzas (Silvia Vardana): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 4
+    La criatura lanza un puñetazo rápido contra un punto vulnerable del oponente. Si impacta, causa daño. Si se ejecuta en el primer turno en que la criatura puede actuar tras cada materialización y el objetivo todavía no ha actuado, lo hace retroceder y le impide actuar durante ese turno. En los turnos posteriores la técnica conserva su daño y prioridad, pero no interrumpe al objetivo, aunque no se haya utilizado durante el primer turno. La posibilidad de interrumpir se recupera al retirar a la criatura al Intermedio y materializarla de nuevo.
+    1) S1P0 (rival): Brelatadire (Lerio Saval)
+    2) S1P1 (rival): Dracendra (Lerio Saval)
+    3) S0P0 (tuya): Lefaries (Silvia Vardana)
+    4) S0P1 (tuya): Cinthera (Silvia Vardana)
+  Objetivo: 1
+
+  S0P1: Cinthera (Silvia Vardana)
+    1) Salto de hollín [physical, oscuridad, PB 65, prio 0, single]
+    2) Prender [status, fuego, PB -, prio 0, single]
+    3) Saeta umbría [magical, oscuridad, PB 30, prio 0, single]
+    4) Garra hendiente [physical, sin tipo, PB 75, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Retirada voluntaria: dejar la posicion temporal vacia
+    7) Intercambio -> Raigral (Silvia Vardana)
+    8) Rendirse
+     -  Intercambio -> Cauzarzas (Silvia Vardana): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Golpea desde una silueta casi invisible. Después, el próximo ataque dirigido contra el usuario pierde 25% de Precisión.
+    1) S1P0 (rival): Brelatadire (Lerio Saval)
+    2) S1P1 (rival): Dracendra (Lerio Saval)
+    3) S0P0 (tuya): Lefaries (Silvia Vardana)
+    4) S0P1 (tuya): Cinthera (Silvia Vardana)
+  Objetivo: 1
+
+--- Lerio Saval: ronda 3 ---
+  S0P0 (rival): Lefaries (Silvia Vardana) 464/464
+  S0P1* (rival): Cinthera (Silvia Vardana) 136/234
+  S1P0 (tuya): Brelatadire (Lerio Saval) 589/648 [paralizado(spe -50%; no puede subir: 3 turnos) enraizado(spe -25%) desvinculado(healingReceived -25%; Manifestaciones desactivadas: 3 turnos; comunicacion cortada: 3 turnos)]
+  S1P1 (tuya): Dracendra (Lerio Saval) 291/291 [paralizado(spe -50%; no puede subir: 3 turnos) enraizado(spe -25%) desvinculado(healingReceived -25%; Manifestaciones desactivadas: 3 turnos; comunicacion cortada: 3 turnos)]
+  Intermedio: Talassar 435/435 | Raigral 421/421
+  Reservas viables del rival: 1
+  Sin efectos de campo activos
+
+  S1P0: Brelatadire (Lerio Saval)
+    1) Quiebro aéreo [physical, aire, PB 90, prio 2, single]
+    2) Hoja de viento [magical, aire, PB 75, prio 0, single]
+    3) Pedrada [magical, tierra, PB 20, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Talassar (Lerio Saval)
+    7) Intercambio -> Raigral (Lerio Saval)
+    8) Rendirse
+  Accion: 1
+    Corrige el salto a mitad del movimiento. Después de golpear, la Precisión del siguiente ataque dirigido contra él se reduce 25%.
+    1) S0P0 (rival): Lefaries (Silvia Vardana)
+    2) S0P1 (rival): Cinthera (Silvia Vardana)
+    3) S1P0 (tuya): Brelatadire (Lerio Saval)
+    4) S1P1 (tuya): Dracendra (Lerio Saval)
+  Objetivo: 1
+
+  S1P1: Dracendra (Lerio Saval)
+    1) Ariete dracónico [physical, fuego, PB 95, prio 0, single]
+    2) Fauces en llamas [physical, fuego, PB 60, prio 0, single]
+    3) Barrido de cola [physical, sin tipo, PB 75, prio 0, all]
+    4) Garra hendiente [physical, sin tipo, PB 75, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Talassar (Lerio Saval)
+    7) Intercambio -> Raigral (Lerio Saval)
+    8) Rendirse
+  Accion: 1
+    Dracendra concentra su fuego alrededor del torso y lo libera hacia atrás en el momento de atacar, impulsando todo su cuerpo contra el adversario como un ariete. La combustión aumenta enormemente la velocidad y la fuerza de la embestida. Sin efecto adicional.
+    1) S0P0 (rival): Lefaries (Silvia Vardana)
+    2) S0P1 (rival): Cinthera (Silvia Vardana)
+    3) S1P0 (tuya): Brelatadire (Lerio Saval)
+    4) S1P1 (tuya): Dracendra (Lerio Saval)
+  Objetivo: 2
+Lefaries (Silvia Vardana) usa Puño preciso
+  -> Brelatadire (Lerio Saval) pierde 3 (589 -> 586)
+  Brelatadire (Lerio Saval) retrocede: no podra actuar este turno
+Brelatadire (Lerio Saval): la accion falla (retrocede y no puede actuar este turno)
+Cinthera (Silvia Vardana) usa Salto de hollín
+  -> Brelatadire (Lerio Saval) pierde 41 (586 -> 545) x0.5
+  Cinthera (Silvia Vardana): salto_de_hollin (incoming_accuracy)
+Dracendra (Lerio Saval) usa Ariete dracónico
+  -> falla contra Cinthera (Silvia Vardana) (precision 75.0%)
+La posicion temporal S0P1 se sostiene
+
+=== Ronda 4 ===
+
+--- Silvia Vardana: ronda 4 ---
+  S1P0 (rival): Brelatadire (Lerio Saval) 545/648 [paralizado(spe -50%; no puede subir: 2 turnos) enraizado(spe -25%) desvinculado(healingReceived -25%; Manifestaciones desactivadas: 2 turnos; comunicacion cortada: 2 turnos)]
+  S1P1 (rival): Dracendra (Lerio Saval) 291/291 [paralizado(spe -50%; no puede subir: 2 turnos) enraizado(spe -25%) desvinculado(healingReceived -25%; Manifestaciones desactivadas: 2 turnos; comunicacion cortada: 2 turnos)]
+  S0P0 (tuya): Lefaries (Silvia Vardana) 464/464
+  S0P1* (tuya): Cinthera (Silvia Vardana) 136/234
+  Intermedio: Raigral 17/380 | Cauzarzas (derrotada)
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+
+  S0P0: Lefaries (Silvia Vardana)
+    1) Haz de luz [magical, luz, PB 30, prio 0, single]
+    2) Salva radiante [magical, luz, PB 20 x1-5, prio 0, multi]
+    3) Corte espiritual [status, luz, PB -, prio 0, single]
+    4) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Raigral (Silvia Vardana)
+    7) Rendirse
+     -  Intercambio -> Cauzarzas (Silvia Vardana): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 2
+    Dispara entre 1 y 5 proyectiles de luz. Cada impacto tiene 10% de aplicar Espíritu Cercenado.
+  Hasta 2 objetivos (uno por impacto como maximo), en orden.
+    1) S1P0 (rival): Brelatadire (Lerio Saval)
+    2) S1P1 (rival): Dracendra (Lerio Saval)
+  Objetivo 1: 1
+    1) S1P1 (rival): Dracendra (Lerio Saval)
+  Objetivo 2 (0 = terminar): 1
+
+  S0P1: Cinthera (Silvia Vardana)
+    1) Salto de hollín [physical, oscuridad, PB 65, prio 0, single]
+    2) Prender [status, fuego, PB -, prio 0, single]
+    3) Saeta umbría [magical, oscuridad, PB 30, prio 0, single]
+    4) Garra hendiente [physical, sin tipo, PB 75, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Retirada voluntaria: dejar la posicion temporal vacia
+    7) Intercambio -> Raigral (Silvia Vardana)
+    8) Rendirse
+     -  Intercambio -> Cauzarzas (Silvia Vardana): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Golpea desde una silueta casi invisible. Después, el próximo ataque dirigido contra el usuario pierde 25% de Precisión.
+    1) S1P0 (rival): Brelatadire (Lerio Saval)
+    2) S1P1 (rival): Dracendra (Lerio Saval)
+    3) S0P0 (tuya): Lefaries (Silvia Vardana)
+    4) S0P1 (tuya): Cinthera (Silvia Vardana)
+  Objetivo: 1
+
+--- Lerio Saval: ronda 4 ---
+  S0P0 (rival): Lefaries (Silvia Vardana) 464/464
+  S0P1* (rival): Cinthera (Silvia Vardana) 136/234
+  S1P0 (tuya): Brelatadire (Lerio Saval) 545/648 [paralizado(spe -50%; no puede subir: 2 turnos) enraizado(spe -25%) desvinculado(healingReceived -25%; Manifestaciones desactivadas: 2 turnos; comunicacion cortada: 2 turnos)]
+  S1P1 (tuya): Dracendra (Lerio Saval) 291/291 [paralizado(spe -50%; no puede subir: 2 turnos) enraizado(spe -25%) desvinculado(healingReceived -25%; Manifestaciones desactivadas: 2 turnos; comunicacion cortada: 2 turnos)]
+  Intermedio: Talassar 435/435 | Raigral 421/421
+  Reservas viables del rival: 1
+  Sin efectos de campo activos
+
+  S1P0: Brelatadire (Lerio Saval)
+    1) Quiebro aéreo [physical, aire, PB 90, prio 2, single]
+    2) Hoja de viento [magical, aire, PB 75, prio 0, single]
+    3) Pedrada [magical, tierra, PB 20, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Talassar (Lerio Saval)
+    7) Intercambio -> Raigral (Lerio Saval)
+    8) Rendirse
+  Accion: 5
+
+  S1P1: Dracendra (Lerio Saval)
+    1) Ariete dracónico [physical, fuego, PB 95, prio 0, single]
+    2) Fauces en llamas [physical, fuego, PB 60, prio 0, single]
+    3) Barrido de cola [physical, sin tipo, PB 75, prio 0, all]
+    4) Garra hendiente [physical, sin tipo, PB 75, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Talassar (Lerio Saval)
+    7) Intercambio -> Raigral (Lerio Saval)
+    8) Rendirse
+  Accion: 6
+Dracendra (Lerio Saval) se retira; entra Talassar (Lerio Saval)
+Talassar (Lerio Saval) se materializa en S1P1
+  Manifestacion saturacion de Talassar (Lerio Saval)
+  Lefaries (Silvia Vardana) queda saturado (saturacion)
+  Cinthera (Silvia Vardana) queda saturado (saturacion)
+  Manifestacion marea_reparadora de Talassar (Lerio Saval)
+  Brelatadire (Lerio Saval) recupera 103 (545 -> 648) x0.75
+  Talassar (Lerio Saval) recupera 0 (435 -> 435)
+Brelatadire (Lerio Saval) esquiva (uso 1, 100%): exito
+Cinthera (Silvia Vardana) usa Salto de hollín
+  -> Brelatadire (Lerio Saval) lo esquiva
+  Cinthera (Silvia Vardana): salto_de_hollin (incoming_accuracy)
+Lefaries (Silvia Vardana) usa Salva radiante
+  1 impactos
+  -> Brelatadire (Lerio Saval) lo esquiva
+La posicion temporal S0P1 se sostiene
+
+=== Ronda 5 ===
+
+--- Silvia Vardana: ronda 5 ---
+  S1P0 (rival): Brelatadire (Lerio Saval) 648/648 [paralizado(spe -50%; no puede subir: 1 turno) enraizado(spe -25%) desvinculado(healingReceived -25%; Manifestaciones desactivadas: 1 turno; comunicacion cortada: 1 turno)]
+  S1P1 (rival): Talassar (Lerio Saval) 435/435
+  S0P0 (tuya): Lefaries (Silvia Vardana) 464/464 [saturado(matk -50%; no puede subir: 4 turnos)]
+  S0P1* (tuya): Cinthera (Silvia Vardana) 136/234 [saturado(matk -50%; no puede subir: 4 turnos)]
+  Intermedio: Raigral 17/380 | Cauzarzas (derrotada)
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+
+  S0P0: Lefaries (Silvia Vardana)
+    1) Haz de luz [magical, luz, PB 30, prio 0, single]
+    2) Salva radiante [magical, luz, PB 20 x1-5, prio 0, multi]
+    3) Corte espiritual [status, luz, PB -, prio 0, single]
+    4) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Raigral (Silvia Vardana)
+    7) Rendirse
+     -  Intercambio -> Cauzarzas (Silvia Vardana): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 2
+    Dispara entre 1 y 5 proyectiles de luz. Cada impacto tiene 10% de aplicar Espíritu Cercenado.
+  Hasta 2 objetivos (uno por impacto como maximo), en orden.
+    1) S1P0 (rival): Brelatadire (Lerio Saval)
+    2) S1P1 (rival): Talassar (Lerio Saval)
+  Objetivo 1: 1
+    1) S1P1 (rival): Talassar (Lerio Saval)
+  Objetivo 2 (0 = terminar): 1
+
+  S0P1: Cinthera (Silvia Vardana)
+    1) Salto de hollín [physical, oscuridad, PB 65, prio 0, single]
+    2) Prender [status, fuego, PB -, prio 0, single]
+    3) Saeta umbría [magical, oscuridad, PB 30, prio 0, single]
+    4) Garra hendiente [physical, sin tipo, PB 75, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Retirada voluntaria: dejar la posicion temporal vacia
+    7) Intercambio -> Raigral (Silvia Vardana)
+    8) Rendirse
+     -  Intercambio -> Cauzarzas (Silvia Vardana): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 5
+
+--- Lerio Saval: ronda 5 ---
+  S0P0 (rival): Lefaries (Silvia Vardana) 464/464 [saturado(matk -50%; no puede subir: 4 turnos)]
+  S0P1* (rival): Cinthera (Silvia Vardana) 136/234 [saturado(matk -50%; no puede subir: 4 turnos)]
+  S1P0 (tuya): Brelatadire (Lerio Saval) 648/648 [paralizado(spe -50%; no puede subir: 1 turno) enraizado(spe -25%) desvinculado(healingReceived -25%; Manifestaciones desactivadas: 1 turno; comunicacion cortada: 1 turno)]
+  S1P1 (tuya): Talassar (Lerio Saval) 435/435
+  Intermedio: Dracendra 291/291 [paralizado(spe -50%; no puede subir: 2 turnos) enraizado(spe -25%) desvinculado(healingReceived -25%; Manifestaciones desactivadas: 2 turnos; comunicacion cortada: 2 turnos)] | Raigral 421/421
+  Reservas viables del rival: 1
+  Sin efectos de campo activos
+
+  S1P0: Brelatadire (Lerio Saval)
+    1) Quiebro aéreo [physical, aire, PB 90, prio 2, single]
+    2) Hoja de viento [magical, aire, PB 75, prio 0, single]
+    3) Pedrada [magical, tierra, PB 20, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (50% de exito)
+    6) Intercambio -> Dracendra (Lerio Saval)
+    7) Intercambio -> Raigral (Lerio Saval)
+    8) Rendirse
+  Accion: 1
+    Corrige el salto a mitad del movimiento. Después de golpear, la Precisión del siguiente ataque dirigido contra él se reduce 25%.
+    1) S0P0 (rival): Lefaries (Silvia Vardana)
+    2) S0P1 (rival): Cinthera (Silvia Vardana)
+    3) S1P0 (tuya): Brelatadire (Lerio Saval)
+    4) S1P1 (tuya): Talassar (Lerio Saval)
+  Objetivo: 1
+
+  S1P1: Talassar (Lerio Saval)
+    1) Chorro a reacción [magical, agua, PB 70, prio 1, single]
+    2) Gelifracción [magical, hielo, PB 75, prio 0, single]
+    3) Empapar [magical, agua, PB 20, prio 0, single]
+    4) Barrido de cola [physical, sin tipo, PB 75, prio 0, all]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Dracendra (Lerio Saval)
+    7) Intercambio -> Raigral (Lerio Saval)
+    8) Rendirse
+  Accion: 1
+    Talassar comprime agua frente a las mandíbulas y la expulsa en un chorro extremadamente estrecho y veloz. Si impacta, aplica Saturado con 100% de probabilidad.
+    1) S0P0 (rival): Lefaries (Silvia Vardana)
+    2) S0P1 (rival): Cinthera (Silvia Vardana)
+    3) S1P0 (tuya): Brelatadire (Lerio Saval)
+    4) S1P1 (tuya): Talassar (Lerio Saval)
+  Objetivo: 2
+Cinthera (Silvia Vardana) esquiva (uso 1, 100%): exito
+Brelatadire (Lerio Saval) usa Quiebro aéreo
+  -> Lefaries (Silvia Vardana) pierde 205 (464 -> 259)
+  Brelatadire (Lerio Saval): quiebro_aereo (incoming_accuracy)
+Talassar (Lerio Saval) usa Chorro a reacción
+  -> Cinthera (Silvia Vardana) lo esquiva
+Lefaries (Silvia Vardana) usa Salva radiante
+  3 impactos
+  -> Brelatadire (Lerio Saval) pierde 10 (648 -> 638) [resplandor +25%] {usa Ataque magico: saturado -50%}
+  -> Brelatadire (Lerio Saval) pierde 10 (638 -> 628) [resplandor +25%] {usa Ataque magico: saturado -50%}
+  -> falla contra Brelatadire (Lerio Saval) (precision 75.0%)
+La posicion temporal S0P1 se sostiene
+
+=== Ronda 6 ===
+
+--- Silvia Vardana: ronda 6 ---
+  S1P0 (rival): Brelatadire (Lerio Saval) 628/648 [paralizado(spe -50%) enraizado(spe -25%) desvinculado(healingReceived -25%)]
+  S1P1 (rival): Talassar (Lerio Saval) 435/435
+  S0P0 (tuya): Lefaries (Silvia Vardana) 259/464 [saturado(matk -50%; no puede subir: 3 turnos)]
+  S0P1* (tuya): Cinthera (Silvia Vardana) 136/234 [saturado(matk -50%; no puede subir: 3 turnos)]
+  Intermedio: Raigral 17/380 | Cauzarzas (derrotada)
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+
+  S0P0: Lefaries (Silvia Vardana)
+    1) Haz de luz [magical, luz, PB 30, prio 0, single]
+    2) Salva radiante [magical, luz, PB 20 x1-5, prio 0, multi]
+    3) Corte espiritual [status, luz, PB -, prio 0, single]
+    4) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Raigral (Silvia Vardana)
+    7) Rendirse
+     -  Intercambio -> Cauzarzas (Silvia Vardana): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 3
+    Aplica Espíritu Cercenado.
+    1) S1P0 (rival): Brelatadire (Lerio Saval)
+    2) S1P1 (rival): Talassar (Lerio Saval)
+    3) S0P0 (tuya): Lefaries (Silvia Vardana)
+    4) S0P1 (tuya): Cinthera (Silvia Vardana)
+  Objetivo: w
+  Opcion no valida (1-4).
+  Objetivo: 2
+
+  S0P1: Cinthera (Silvia Vardana)
+    1) Salto de hollín [physical, oscuridad, PB 65, prio 0, single]
+    2) Prender [status, fuego, PB -, prio 0, single]
+    3) Saeta umbría [magical, oscuridad, PB 30, prio 0, single]
+    4) Garra hendiente [physical, sin tipo, PB 75, prio 0, single]
+    5) Esquiva (50% de exito)
+    6) Retirada voluntaria: dejar la posicion temporal vacia
+    7) Intercambio -> Raigral (Silvia Vardana)
+    8) Rendirse
+     -  Intercambio -> Cauzarzas (Silvia Vardana): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 7
+
+--- Lerio Saval: ronda 6 ---
+  S0P0 (rival): Lefaries (Silvia Vardana) 259/464 [saturado(matk -50%; no puede subir: 3 turnos)]
+  S0P1* (rival): Cinthera (Silvia Vardana) 136/234 [saturado(matk -50%; no puede subir: 3 turnos)]
+  S1P0 (tuya): Brelatadire (Lerio Saval) 628/648 [paralizado(spe -50%) enraizado(spe -25%) desvinculado(healingReceived -25%)]
+  S1P1 (tuya): Talassar (Lerio Saval) 435/435
+  Intermedio: Dracendra 291/291 [paralizado(spe -50%; no puede subir: 2 turnos) enraizado(spe -25%) desvinculado(healingReceived -25%; Manifestaciones desactivadas: 2 turnos; comunicacion cortada: 2 turnos)] | Raigral 421/421
+  Reservas viables del rival: 1
+  Sin efectos de campo activos
+
+  S1P0: Brelatadire (Lerio Saval)
+    1) Quiebro aéreo [physical, aire, PB 90, prio 2, single]
+    2) Hoja de viento [magical, aire, PB 75, prio 0, single]
+    3) Pedrada [magical, tierra, PB 20, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Dracendra (Lerio Saval)
+    7) Intercambio -> Raigral (Lerio Saval)
+    8) Rendirse
+  Accion: 1
+    Corrige el salto a mitad del movimiento. Después de golpear, la Precisión del siguiente ataque dirigido contra él se reduce 25%.
+    1) S0P0 (rival): Lefaries (Silvia Vardana)
+    2) S0P1 (rival): Cinthera (Silvia Vardana)
+    3) S1P0 (tuya): Brelatadire (Lerio Saval)
+    4) S1P1 (tuya): Talassar (Lerio Saval)
+  Objetivo: 2
+
+  S1P1: Talassar (Lerio Saval)
+    1) Chorro a reacción [magical, agua, PB 70, prio 1, single]
+    2) Gelifracción [magical, hielo, PB 75, prio 0, single]
+    3) Empapar [magical, agua, PB 20, prio 0, single]
+    4) Barrido de cola [physical, sin tipo, PB 75, prio 0, all]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Dracendra (Lerio Saval)
+    7) Intercambio -> Raigral (Lerio Saval)
+    8) Rendirse
+  Accion: 1
+    Talassar comprime agua frente a las mandíbulas y la expulsa en un chorro extremadamente estrecho y veloz. Si impacta, aplica Saturado con 100% de probabilidad.
+    1) S0P0 (rival): Lefaries (Silvia Vardana)
+    2) S0P1 (rival): Cinthera (Silvia Vardana)
+    3) S1P0 (tuya): Brelatadire (Lerio Saval)
+    4) S1P1 (tuya): Talassar (Lerio Saval)
+  Objetivo: 2
+Cinthera (Silvia Vardana) se retira; entra Raigral (Silvia Vardana)
+Raigral (Silvia Vardana) se materializa en S0P1
+  Manifestacion descarga_paralizante de Raigral (Silvia Vardana)
+  Brelatadire (Lerio Saval) ya estaba paralizado
+  Talassar (Lerio Saval) queda paralizado (descarga_paralizante)
+Brelatadire (Lerio Saval) usa Quiebro aéreo
+  -> Raigral (Silvia Vardana) pierde 17 (17 -> 0) [filo_del_viento +25%]
+  Raigral (Silvia Vardana) es derrotado
+  Brelatadire (Lerio Saval): quiebro_aereo (incoming_accuracy)
+Talassar (Lerio Saval) usa Chorro a reacción
+  -> S0P1 esta vacia: el ataque va contra Lefaries (Silvia Vardana)
+  -> Lefaries (Silvia Vardana) pierde 124 (259 -> 135)
+  Lefaries (Silvia Vardana) ya estaba saturado
+Lefaries (Silvia Vardana) usa Corte espiritual
+  -> impacta a Talassar (Lerio Saval)
+  Talassar (Lerio Saval) queda espiritu_cercenado (corte_espiritual)
+
+  Reemplazo forzado en S0P1:
+    1) Cinthera (Silvia Vardana)
+  Criatura: 1
+  Cinthera (Silvia Vardana) entra en S0P1 (Reemplazo forzado)
+Cinthera (Silvia Vardana) se materializa en S0P1
+  Manifestacion ruptura_del_vinculo de Cinthera (Silvia Vardana)
+  Brelatadire (Lerio Saval) ya estaba desvinculado
+  Talassar (Lerio Saval) queda desvinculado (ruptura_del_vinculo)
+La posicion temporal S0P1 se sostiene
+
+=== Ronda 7 ===
+
+--- Silvia Vardana: ronda 7 ---
+  S1P0 (rival): Brelatadire (Lerio Saval) 628/648 [paralizado(spe -50%) enraizado(spe -25%) desvinculado(healingReceived -25%)]
+  S1P1 (rival): Talassar (Lerio Saval) 435/435 [paralizado(spe -50%; no puede subir: 4 turnos) espiritu_cercenado(atk -25%; matk -25%; beneficios duales a la mitad: 4 turnos) desvinculado(healingReceived -25%; Manifestaciones desactivadas: 4 turnos; comunicacion cortada: 4 turnos)]
+  S0P0 (tuya): Lefaries (Silvia Vardana) 135/464 [saturado(matk -50%; no puede subir: 2 turnos)]
+  S0P1* (tuya): Cinthera (Silvia Vardana) 136/234 [saturado(matk -50%; no puede subir: 2 turnos)]
+  Intermedio: Raigral (derrotada) | Cauzarzas (derrotada)
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+
+  S0P0: Lefaries (Silvia Vardana)
+    1) Haz de luz [magical, luz, PB 30, prio 0, single]
+    2) Salva radiante [magical, luz, PB 20 x1-5, prio 0, multi]
+    3) Corte espiritual [status, luz, PB -, prio 0, single]
+    4) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    5) Esquiva (100% de exito)
+    6) Rendirse
+     -  Intercambio -> Raigral (Silvia Vardana): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+     -  Intercambio -> Cauzarzas (Silvia Vardana): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 3
+    Aplica Espíritu Cercenado.
+    1) S1P0 (rival): Brelatadire (Lerio Saval)
+    2) S1P1 (rival): Talassar (Lerio Saval)
+    3) S0P0 (tuya): Lefaries (Silvia Vardana)
+    4) S0P1 (tuya): Cinthera (Silvia Vardana)
+  Objetivo: 1
+
+  S0P1: Cinthera (Silvia Vardana)
+    1) Salto de hollín [physical, oscuridad, PB 65, prio 0, single]
+    2) Prender [status, fuego, PB -, prio 0, single]
+    3) Saeta umbría [magical, oscuridad, PB 30, prio 0, single]
+    4) Garra hendiente [physical, sin tipo, PB 75, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Retirada voluntaria: dejar la posicion temporal vacia
+    7) Rendirse
+     -  Intercambio -> Raigral (Silvia Vardana): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+     -  Intercambio -> Cauzarzas (Silvia Vardana): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 4
+    Golpe con una garra desarrollada, apoyando el peso del miembro. Sin efecto adicional.
+    1) S1P0 (rival): Brelatadire (Lerio Saval)
+    2) S1P1 (rival): Talassar (Lerio Saval)
+    3) S0P0 (tuya): Lefaries (Silvia Vardana)
+    4) S0P1 (tuya): Cinthera (Silvia Vardana)
+  Objetivo: 2
+
+--- Lerio Saval: ronda 7 ---
+  S0P0 (rival): Lefaries (Silvia Vardana) 135/464 [saturado(matk -50%; no puede subir: 2 turnos)]
+  S0P1* (rival): Cinthera (Silvia Vardana) 136/234 [saturado(matk -50%; no puede subir: 2 turnos)]
+  S1P0 (tuya): Brelatadire (Lerio Saval) 628/648 [paralizado(spe -50%) enraizado(spe -25%) desvinculado(healingReceived -25%)]
+  S1P1 (tuya): Talassar (Lerio Saval) 435/435 [paralizado(spe -50%; no puede subir: 4 turnos) espiritu_cercenado(atk -25%; matk -25%; beneficios duales a la mitad: 4 turnos) desvinculado(healingReceived -25%; Manifestaciones desactivadas: 4 turnos; comunicacion cortada: 4 turnos)]
+  Intermedio: Dracendra 291/291 [paralizado(spe -50%; no puede subir: 2 turnos) enraizado(spe -25%) desvinculado(healingReceived -25%; Manifestaciones desactivadas: 2 turnos; comunicacion cortada: 2 turnos)] | Raigral 421/421
+  Reservas viables del rival: 0
+  Sin efectos de campo activos
+
+  S1P0: Brelatadire (Lerio Saval)
+    1) Quiebro aéreo [physical, aire, PB 90, prio 2, single]
+    2) Hoja de viento [magical, aire, PB 75, prio 0, single]
+    3) Pedrada [magical, tierra, PB 20, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Dracendra (Lerio Saval)
+    7) Intercambio -> Raigral (Lerio Saval)
+    8) Rendirse
+  Accion: 1
+    Corrige el salto a mitad del movimiento. Después de golpear, la Precisión del siguiente ataque dirigido contra él se reduce 25%.
+    1) S0P0 (rival): Lefaries (Silvia Vardana)
+    2) S0P1 (rival): Cinthera (Silvia Vardana)
+    3) S1P0 (tuya): Brelatadire (Lerio Saval)
+    4) S1P1 (tuya): Talassar (Lerio Saval)
+  Objetivo: 1
+
+  S1P1: Talassar (Lerio Saval)
+    1) Chorro a reacción [magical, agua, PB 70, prio 1, single]
+    2) Gelifracción [magical, hielo, PB 75, prio 0, single]
+    3) Empapar [magical, agua, PB 20, prio 0, single]
+    4) Barrido de cola [physical, sin tipo, PB 75, prio 0, all]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Dracendra (Lerio Saval)
+    7) Intercambio -> Raigral (Lerio Saval)
+    8) Rendirse
+  Accion: 1
+    Talassar comprime agua frente a las mandíbulas y la expulsa en un chorro extremadamente estrecho y veloz. Si impacta, aplica Saturado con 100% de probabilidad.
+    1) S0P0 (rival): Lefaries (Silvia Vardana)
+    2) S0P1 (rival): Cinthera (Silvia Vardana)
+    3) S1P0 (tuya): Brelatadire (Lerio Saval)
+    4) S1P1 (tuya): Talassar (Lerio Saval)
+  Objetivo: 2
+Brelatadire (Lerio Saval) usa Quiebro aéreo
+  -> Lefaries (Silvia Vardana) pierde 135 (135 -> 0) [filo_del_viento +25%]
+  Lefaries (Silvia Vardana) es derrotado
+  Brelatadire (Lerio Saval): quiebro_aereo (incoming_accuracy)
+Talassar (Lerio Saval) usa Chorro a reacción
+  -> Cinthera (Silvia Vardana) pierde 136 (136 -> 0) x2 {usa Ataque magico: espiritu_cercenado -25%}
+  Cinthera (Silvia Vardana) es derrotado
+Cinthera (Silvia Vardana): la accion falla (el usuario ya no esta activo; la accion se pierde)
+Lefaries (Silvia Vardana): la accion falla (el usuario ya no esta activo; la accion se pierde)
+  S0P0 queda vacia: no hay reservas
+  S0P1 queda vacia: no hay reservas
+La posicion temporal S0P1 se sostiene
+
+Fin: {"kind":"victory","winner":1,"reason":"todas las criaturas de la Preparacion derrotadas (26.2)"}
+Resultado: {"kind":"victory","winner":1,"reason":"todas las criaturas de la Preparacion derrotadas (26.2)"}

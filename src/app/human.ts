@@ -6,7 +6,7 @@ import type { ActionOption } from '../engine/legality/actions.js';
 import type { Policy } from '../engine/ai/random.js';
 import type { RoundStartChoice, ColonyChoice, RoundStartDecision } from '../engine/pipeline/battle.js';
 import { dodgeChance } from '../engine/rules/accuracy.js';
-import { availableCorpses, hordeHitPlan, hordeHits, presentCorpses } from '../engine/rules/horde.js';
+import { availableCorpses, hordeHitPlan, hordeHits, presentCorpses, usableCorpses } from '../engine/rules/horde.js';
 import { recordInput } from './transcript.js';
 import { activeEffectLines, creatureName, statusLine, techName } from './format.js';
 
@@ -67,7 +67,7 @@ function describe(data: GameData, st: BattleState, positionId: string, o: Action
   switch (a.kind) {
     case 'technique': {
       const t = data.techniques.get(a.techniqueId);
-      const horde = t?.override?.handler === 'horda' && user ? ` (${presentCorpses(user.colony, user.creature, false)} cadaveres: ${hordeHits(presentCorpses(user.colony, user.creature, false))} impactos en total)` : '';
+      const horde = t?.override?.handler === 'horda' && user ? ` (${usableCorpses(presentCorpses(user.colony, user.creature, false), user.hp, user.maxHp, user.colony ? availableCorpses(user.colony) : 3)} cadaveres utilizables: ${hordeHits(usableCorpses(presentCorpses(user.colony, user.creature, false), user.hp, user.maxHp, user.colony ? availableCorpses(user.colony) : 3))} impactos en total)` : '';
       return `${techName(data, a.techniqueId)} [${t?.class}, ${t?.type ?? 'sin tipo'}, PB ${t?.power?.perHit ?? '-'}${t?.power?.hits && t.power.hits.max > 1 ? ` x${t.power.hits.min}-${t.power.hits.max}` : ''}, prio ${t?.priority}, ${t?.targeting}]${horde}${o.reason === 'ejecucion de la carga' ? ' (ejecutar carga)' : ''}`;
     }
     case 'corpses': return `Reducir la materializacion de la colonia (${user?.colony?.materialized ?? '?'} / ${user?.colony ? availableCorpses(user.colony) : '?'}); consume la accion`;
@@ -81,6 +81,8 @@ function describe(data: GameData, st: BattleState, positionId: string, o: Action
     case 'withdraw': return 'Retirada voluntaria: dejar la posicion temporal vacia';
     case 'protect': return 'Protegerse con la criatura de ' + a.positionId;
     case 'wait': return 'Esperar';
+    case 'dissipate_rain': return 'Disipar Llovizna (consume la acción)';
+    case 'break_web': return 'Romper la telaraña (consume la acción)';
     case 'surrender': return 'Rendirse';
   }
 }
@@ -107,8 +109,19 @@ function chooseTarget(data: GameData, st: BattleState, side: SideIndex, o: Actio
     ? st.sides[side].combatants.find((c) => c.creature.id === a.creatureId)
     : st.sides[side].combatants.find((c) => c.uid === st.sides[side].positions.find((p) => p.id === positionId)?.occupantUid);
   const horde = t?.override?.handler === 'horda' && user !== undefined;
-  const corpses = horde ? presentCorpses(user.colony, user.creature, a.kind === 'partial') : 0;
-  const hits = horde ? hordeHits(corpses) : t?.power?.hits?.max ?? 1;
+  const corpses = horde ? usableCorpses(presentCorpses(user.colony, user.creature, a.kind === 'partial'), user.hp, user.maxHp, user.colony ? availableCorpses(user.colony) : 3) : 0;
+  const hits = horde ? hordeHits(corpses) : t?.override?.distinctTargets ?? t?.power?.hits?.max ?? 1;
+  if (t?.id === 'doble_impacto' || t?.id === 'azote_tentacular') {
+    console.log('  1) Reparto fijo de dos impactos (puedes repetir objetivo)\n  2) Secuencia condicional (continuar tras derrotar al primero)');
+    if (ask('  Reparto:', 2) === 1) {
+      const ids: string[] = [];
+      for (let i = 0; i < 2; i++) {
+        pool.forEach((p, j) => console.log(`    ${j + 1}) ${label(p.id)}`));
+        ids.push(pool[ask(`  Impacto ${i + 1}:`, pool.length) - 1]!.id);
+      }
+      return { kind: 'perHit', positionIds: ids };
+    }
+  }
   const max = Math.min(hits, pool.length);
   console.log(horde ? `  Horda: ${hits} impactos repartidos por igual entre las criaturas que elijas (maximo ${max}).` : `  Hasta ${max} objetivo${max === 1 ? '' : 's'} (uno por impacto como maximo), en orden.`);
   const seq: string[] = [];

@@ -1,0 +1,615 @@
+Combate (semilla 1, modo strict, constante de dano 0.9375). Supuestos activos: 76 (ver "cli gaps")
+Mota (Adriano Valerio) se materializa en S0P1
+Noctargo (Darío Pelmar) se materializa en S1P1
+Risco (Adriano Valerio) se materializa en S0P0
+Litófis (Darío Pelmar) se materializa en S1P0
+  Manifestacion fractura_sismica de Litófis (Darío Pelmar)
+  Risco (Adriano Valerio) queda agrietado (fractura_sismica)
+  Mota (Adriano Valerio) queda agrietado (fractura_sismica)
+Despliegue inicial completo
+
+=== Ronda 1 ===
+
+--- Adriano Valerio: ronda 1 ---
+  S1P0 (rival): Litófis (Darío Pelmar) 574/574
+  S1P1 (rival): Noctargo (Darío Pelmar) 462/462
+  S0P0 (tuya): Risco (Adriano Valerio) 266/266 [agrietado(atk -50%; no puede subir: 5 turnos)]
+  S0P1 (tuya): Mota (Adriano Valerio) 453/453 [agrietado(atk -50%; no puede subir: 5 turnos)]
+  Intermedio: Brumarina 563/563 | Gútula 370/370
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+
+  S0P0: Risco (Adriano Valerio)
+    1) Ariete dracónico [physical, fuego, PB 95, prio 0, single]
+    2) Llamarada [magical, fuego, PB 70, prio 0, all]
+    3) Barrido de cola [physical, sin tipo, PB 75, prio 0, all]
+    4) Zarpazo [physical, sin tipo, PB 60, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brumarina (Adriano Valerio)
+    7) Intercambio -> Gútula (Adriano Valerio)
+    8) Rendirse
+  Accion: 2
+    Expulsa una llamarada amplia.
+
+  S0P1: Mota (Adriano Valerio)
+    1) Rebufo [magical, aire, PB 55, prio 1, single]
+    2) Cortes de viento [magical, aire, PB 20 x1-5, prio 0, multi]
+    3) Desorientar [status, aire, PB -, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brumarina (Adriano Valerio)
+    7) Intercambio -> Gútula (Adriano Valerio)
+    8) Rendirse
+  Accion: 1
+    Golpea con una corriente generada por sus dos colas. Después de resolver el ataque puede retirarse voluntariamente y ser sustituido.
+    1) S1P0 (rival): Litófis (Darío Pelmar)
+    2) S1P1 (rival): Noctargo (Darío Pelmar)
+    3) S0P0 (tuya): Risco (Adriano Valerio)
+    4) S0P1 (tuya): Mota (Adriano Valerio)
+  Objetivo: 2
+
+--- Darío Pelmar: ronda 1 ---
+  S0P0 (rival): Risco (Adriano Valerio) 266/266 [agrietado(atk -50%; no puede subir: 5 turnos)]
+  S0P1 (rival): Mota (Adriano Valerio) 453/453 [agrietado(atk -50%; no puede subir: 5 turnos)]
+  S1P0 (tuya): Litófis (Darío Pelmar) 574/574
+  S1P1 (tuya): Noctargo (Darío Pelmar) 462/462
+  Intermedio: Torvalán 267/267 | Zanolah 365/365
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+
+  S1P0: Litófis (Darío Pelmar)
+    1) Muralla quebrada [physical, tierra, PB 105, prio 0, single]
+    2) Corte de vínculo [status, oscuridad, PB -, prio 0, single]
+    3) Endurecer [status, sin tipo, PB -, prio 0, single]
+    4) Barrido de cola [physical, sin tipo, PB 75, prio 0, all]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Torvalán (Darío Pelmar)
+    7) Intercambio -> Zanolah (Darío Pelmar)
+    8) Rendirse
+  Accion: 1
+    Se pliega y se despliega contra el objetivo como una sección de muralla en movimiento. Con 75% o más de Vitalidad causa +50% de daño.
+    1) S0P0 (rival): Risco (Adriano Valerio)
+    2) S0P1 (rival): Mota (Adriano Valerio)
+    3) S1P0 (tuya): Litófis (Darío Pelmar)
+    4) S1P1 (tuya): Noctargo (Darío Pelmar)
+  Objetivo: 1
+
+  S1P1: Noctargo (Darío Pelmar)
+    1) Rastro [status, oscuridad, PB -, prio 0, single]
+    2) Caza de sombra [physical, oscuridad, PB 80, prio 1, single]
+    3) Desgarro maldito [physical, oscuridad, PB 60, prio 0, single]
+    4) Garra hendiente [physical, sin tipo, PB 75, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Torvalán (Darío Pelmar)
+    7) Intercambio -> Zanolah (Darío Pelmar)
+    8) Rendirse
+  Accion: 4
+    Golpe con una garra desarrollada, apoyando el peso del miembro. Sin efecto adicional.
+    1) S0P0 (rival): Risco (Adriano Valerio)
+    2) S0P1 (rival): Mota (Adriano Valerio)
+    3) S1P0 (tuya): Litófis (Darío Pelmar)
+    4) S1P1 (tuya): Noctargo (Darío Pelmar)
+  Objetivo: 2
+Mota (Adriano Valerio) usa Rebufo
+  -> Noctargo (Darío Pelmar) pierde 81 (462 -> 381)
+
+  Mota (Adriano Valerio) puede retirarse voluntariamente y ser sustituida:
+    1) Brumarina (Adriano Valerio)
+    2) Gútula (Adriano Valerio)
+  Criatura (0 = quedarse): 1
+  Mota (Adriano Valerio) es sustituido por Brumarina (Adriano Valerio) (rebufo)
+Brumarina (Adriano Valerio) se materializa en S0P1
+Noctargo (Darío Pelmar) usa Garra hendiente
+  -> Brumarina (Adriano Valerio) pierde 88 (563 -> 475)
+Risco (Adriano Valerio) usa Llamarada
+  -> Litófis (Darío Pelmar) pierde 446 (574 -> 128) x2 [mundano +100%] {usa Ataque magico: formacion_de_caza +25%}
+  -> Noctargo (Darío Pelmar) pierde 381 (381 -> 0) x2 [mundano +100%] {usa Ataque magico: formacion_de_caza +25%}
+  Noctargo (Darío Pelmar) es derrotado
+Litófis (Darío Pelmar) usa Muralla quebrada
+  -> Risco (Adriano Valerio) pierde 266 (266 -> 0) x2
+  Risco (Adriano Valerio) es derrotado
+
+  Reemplazo forzado en S1P1:
+    1) Torvalán (Darío Pelmar)
+    2) Zanolah (Darío Pelmar)
+  Criatura: 2
+  Zanolah (Darío Pelmar) entra en S1P1 (Reemplazo forzado)
+Zanolah (Darío Pelmar) se materializa en S1P1
+
+  Reemplazo forzado en S0P0:
+    1) Mota (Adriano Valerio)
+    2) Gútula (Adriano Valerio)
+  Criatura: 1
+  Mota (Adriano Valerio) entra en S0P0 (Reemplazo forzado)
+Mota (Adriano Valerio) se materializa en S0P0
+
+=== Ronda 2 ===
+
+--- Adriano Valerio: ronda 2 ---
+  S1P0 (rival): Litófis (Darío Pelmar) 128/574
+  S1P1 (rival): Zanolah (Darío Pelmar) 365/365
+  S0P0 (tuya): Mota (Adriano Valerio) 453/453 [agrietado(atk -50%; no puede subir: 5 turnos)]
+  S0P1 (tuya): Brumarina (Adriano Valerio) 475/563
+  Intermedio: Risco (derrotada) | Gútula 370/370
+  Reservas viables del rival: 1
+  Sin efectos de campo activos
+
+  S0P0: Mota (Adriano Valerio)
+    1) Rebufo [magical, aire, PB 55, prio 1, single]
+    2) Cortes de viento [magical, aire, PB 20 x1-5, prio 0, multi]
+    3) Desorientar [status, aire, PB -, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Gútula (Adriano Valerio)
+    7) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Golpea con una corriente generada por sus dos colas. Después de resolver el ataque puede retirarse voluntariamente y ser sustituido.
+    1) S1P0 (rival): Litófis (Darío Pelmar)
+    2) S1P1 (rival): Zanolah (Darío Pelmar)
+    3) S0P0 (tuya): Mota (Adriano Valerio)
+    4) S0P1 (tuya): Brumarina (Adriano Valerio)
+  Objetivo: 1
+
+  S0P1: Brumarina (Adriano Valerio)
+    1) Corrientes cambiantes [magical, aire, PB 70, prio 0, single]
+    2) Lluvia propia [magical, agua, PB 105, prio 0, all]
+    3) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Gútula (Adriano Valerio)
+    7) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 3
+    La criatura lanza un puñetazo rápido contra un punto vulnerable del oponente. Si impacta, causa daño. Si se ejecuta en el primer turno en que la criatura puede actuar tras cada materialización y el objetivo todavía no ha actuado, lo hace retroceder y le impide actuar durante ese turno. En los turnos posteriores la técnica conserva su daño y prioridad, pero no interrumpe al objetivo, aunque no se haya utilizado durante el primer turno. La posibilidad de interrumpir se recupera al retirar a la criatura al Intermedio y materializarla de nuevo.
+    1) S1P0 (rival): Litófis (Darío Pelmar)
+    2) S1P1 (rival): Zanolah (Darío Pelmar)
+    3) S0P0 (tuya): Mota (Adriano Valerio)
+    4) S0P1 (tuya): Brumarina (Adriano Valerio)
+  Objetivo: 2
+
+--- Darío Pelmar: ronda 2 ---
+  S0P0 (rival): Mota (Adriano Valerio) 453/453 [agrietado(atk -50%; no puede subir: 5 turnos)]
+  S0P1 (rival): Brumarina (Adriano Valerio) 475/563
+  S1P0 (tuya): Litófis (Darío Pelmar) 128/574
+  S1P1 (tuya): Zanolah (Darío Pelmar) 365/365
+  Intermedio: Noctargo (derrotada) | Torvalán 267/267
+  Reservas viables del rival: 1
+  Sin efectos de campo activos
+
+  S1P0: Litófis (Darío Pelmar)
+    1) Muralla quebrada [physical, tierra, PB 105, prio 0, single]
+    2) Corte de vínculo [status, oscuridad, PB -, prio 0, single]
+    3) Endurecer [status, sin tipo, PB -, prio 0, single]
+    4) Barrido de cola [physical, sin tipo, PB 75, prio 0, all]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Torvalán (Darío Pelmar)
+    7) Rendirse
+     -  Intercambio -> Noctargo (Darío Pelmar): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Se pliega y se despliega contra el objetivo como una sección de muralla en movimiento. Con 75% o más de Vitalidad causa +50% de daño.
+    1) S0P0 (rival): Mota (Adriano Valerio)
+    2) S0P1 (rival): Brumarina (Adriano Valerio)
+    3) S1P0 (tuya): Litófis (Darío Pelmar)
+    4) S1P1 (tuya): Zanolah (Darío Pelmar)
+  Objetivo: 2
+
+  S1P1: Zanolah (Darío Pelmar)
+    1) Corrientes cambiantes [magical, aire, PB 70, prio 0, single]
+    2) Salva radiante [magical, luz, PB 20 x1-5, prio 0, multi]
+    3) Resplandor [magical, luz, PB 20, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Torvalán (Darío Pelmar)
+    7) Rendirse
+     -  Intercambio -> Noctargo (Darío Pelmar): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Tras causar daño, el usuario es sustituido. Ignora restricciones de retirada.
+    1) S0P0 (rival): Mota (Adriano Valerio)
+    2) S0P1 (rival): Brumarina (Adriano Valerio)
+    3) S1P0 (tuya): Litófis (Darío Pelmar)
+    4) S1P1 (tuya): Zanolah (Darío Pelmar)
+  Objetivo: 1
+Brumarina (Adriano Valerio) usa Puño preciso
+  -> Zanolah (Darío Pelmar) pierde 7 (365 -> 358) {usa Ataque: formacion_de_caza +25%}
+  Zanolah (Darío Pelmar) retrocede: no podra actuar este turno
+Mota (Adriano Valerio) usa Rebufo
+  -> Litófis (Darío Pelmar) pierde 128 (128 -> 0) x2 {usa Ataque magico: formacion_de_caza +25%}
+  Litófis (Darío Pelmar) es derrotado
+
+  Mota (Adriano Valerio) puede retirarse voluntariamente y ser sustituida:
+    1) Gútula (Adriano Valerio)
+  Criatura (0 = quedarse): 1
+  Mota (Adriano Valerio) es sustituido por Gútula (Adriano Valerio) (rebufo)
+Gútula (Adriano Valerio) se materializa en S0P0
+  Manifestacion marea_reparadora de Gútula (Adriano Valerio)
+  Brumarina (Adriano Valerio) recupera 88 (475 -> 563)
+  Gútula (Adriano Valerio) recupera 0 (370 -> 370)
+Zanolah (Darío Pelmar): la accion falla (retrocede y no puede actuar este turno)
+Litófis (Darío Pelmar): la accion falla (el usuario ya no esta activo; la accion se pierde)
+
+  Reemplazo forzado en S1P0:
+    1) Torvalán (Darío Pelmar)
+  Criatura: 1
+  Torvalán (Darío Pelmar) entra en S1P0 (Reemplazo forzado)
+Torvalán (Darío Pelmar) se materializa en S1P0
+
+=== Ronda 3 ===
+
+--- Adriano Valerio: ronda 3 ---
+  S1P0 (rival): Torvalán (Darío Pelmar) 267/267
+  S1P1 (rival): Zanolah (Darío Pelmar) 358/365
+  S0P0 (tuya): Gútula (Adriano Valerio) 370/370
+  S0P1 (tuya): Brumarina (Adriano Valerio) 563/563
+  Intermedio: Risco (derrotada) | Mota 453/453 [agrietado(atk -50%; no puede subir: 5 turnos)]
+  Reservas viables del rival: 0
+  Sin efectos de campo activos
+
+  S0P0: Gútula (Adriano Valerio)
+    1) Descarga de presión [magical, agua, PB 70, prio 0, single]
+    2) Depurar [status, agua, PB -, prio 0, single]
+    3) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    4) Empapar [magical, agua, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Mota (Adriano Valerio)
+    7) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 3
+    La criatura lanza un puñetazo rápido contra un punto vulnerable del oponente. Si impacta, causa daño. Si se ejecuta en el primer turno en que la criatura puede actuar tras cada materialización y el objetivo todavía no ha actuado, lo hace retroceder y le impide actuar durante ese turno. En los turnos posteriores la técnica conserva su daño y prioridad, pero no interrumpe al objetivo, aunque no se haya utilizado durante el primer turno. La posibilidad de interrumpir se recupera al retirar a la criatura al Intermedio y materializarla de nuevo.
+    1) S1P0 (rival): Torvalán (Darío Pelmar)
+    2) S1P1 (rival): Zanolah (Darío Pelmar)
+    3) S0P0 (tuya): Gútula (Adriano Valerio)
+    4) S0P1 (tuya): Brumarina (Adriano Valerio)
+  Objetivo: 1
+
+  S0P1: Brumarina (Adriano Valerio)
+    1) Corrientes cambiantes [magical, aire, PB 70, prio 0, single]
+    2) Lluvia propia [magical, agua, PB 105, prio 0, all]
+    3) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Mota (Adriano Valerio)
+    7) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 2
+    Condensa parte de su propio cuerpo nuboso. Golpea a todos los enemigos y cura 12,5% de la Vitalidad máxima del aliado con menos Vitalidad.
+
+--- Darío Pelmar: ronda 3 ---
+  S0P0 (rival): Gútula (Adriano Valerio) 370/370
+  S0P1 (rival): Brumarina (Adriano Valerio) 563/563
+  S1P0 (tuya): Torvalán (Darío Pelmar) 267/267
+  S1P1 (tuya): Zanolah (Darío Pelmar) 358/365
+  Intermedio: Noctargo (derrotada) | Litófis (derrotada)
+  Reservas viables del rival: 1
+  Sin efectos de campo activos
+
+  S1P0: Torvalán (Darío Pelmar)
+    1) Arco eléctrico [magical, rayo, PB 55, prio 0, single]
+    2) Onda sónica [magical, aire, PB 55, prio 0, all]
+    3) Estática [magical, rayo, PB 20, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Rendirse
+     -  Intercambio -> Noctargo (Darío Pelmar): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+     -  Intercambio -> Litófis (Darío Pelmar): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 2
+    10% de Desorientado.
+
+  S1P1: Zanolah (Darío Pelmar)
+    1) Corrientes cambiantes [magical, aire, PB 70, prio 0, single]
+    2) Salva radiante [magical, luz, PB 20 x1-5, prio 0, multi]
+    3) Resplandor [magical, luz, PB 20, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Rendirse
+     -  Intercambio -> Noctargo (Darío Pelmar): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+     -  Intercambio -> Litófis (Darío Pelmar): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Tras causar daño, el usuario es sustituido. Ignora restricciones de retirada.
+    1) S0P0 (rival): Gútula (Adriano Valerio)
+    2) S0P1 (rival): Brumarina (Adriano Valerio)
+    3) S1P0 (tuya): Torvalán (Darío Pelmar)
+    4) S1P1 (tuya): Zanolah (Darío Pelmar)
+  Objetivo: 2
+Gútula (Adriano Valerio) usa Puño preciso
+  -> Torvalán (Darío Pelmar) pierde 3 (267 -> 264) {usa Ataque: formacion_de_caza +25%}
+  Torvalán (Darío Pelmar) retrocede: no podra actuar este turno
+Torvalán (Darío Pelmar): la accion falla (retrocede y no puede actuar este turno)
+Zanolah (Darío Pelmar) usa Corrientes cambiantes
+  -> Brumarina (Adriano Valerio) pierde 71 (563 -> 492)
+  Zanolah (Darío Pelmar) no puede ser sustituido (no hay reservas viables)
+Brumarina (Adriano Valerio) usa Lluvia propia
+  -> Torvalán (Darío Pelmar) pierde 168 (264 -> 96) x0.5 {usa Ataque magico: formacion_de_caza +25%}
+  -> Zanolah (Darío Pelmar) pierde 142 (358 -> 216) x0.5 {usa Ataque magico: formacion_de_caza +25%}
+  Brumarina (Adriano Valerio) recupera 70 (492 -> 562)
+
+=== Ronda 4 ===
+
+--- Adriano Valerio: ronda 4 ---
+  S1P0 (rival): Torvalán (Darío Pelmar) 96/267
+  S1P1 (rival): Zanolah (Darío Pelmar) 216/365
+  S0P0 (tuya): Gútula (Adriano Valerio) 370/370
+  S0P1 (tuya): Brumarina (Adriano Valerio) 562/563
+  Intermedio: Risco (derrotada) | Mota 453/453 [agrietado(atk -50%; no puede subir: 5 turnos)]
+  Reservas viables del rival: 0
+  Sin efectos de campo activos
+
+  S0P0: Gútula (Adriano Valerio)
+    1) Descarga de presión [magical, agua, PB 70, prio 0, single]
+    2) Depurar [status, agua, PB -, prio 0, single]
+    3) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    4) Empapar [magical, agua, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Mota (Adriano Valerio)
+    7) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Dispara agua comprimida; el retroceso impulsa al usuario fuera del campo después de causar daño. Ignora restricciones de retirada.
+    1) S1P0 (rival): Torvalán (Darío Pelmar)
+    2) S1P1 (rival): Zanolah (Darío Pelmar)
+    3) S0P0 (tuya): Gútula (Adriano Valerio)
+    4) S0P1 (tuya): Brumarina (Adriano Valerio)
+  Objetivo: 1
+
+  S0P1: Brumarina (Adriano Valerio)
+    1) Corrientes cambiantes [magical, aire, PB 70, prio 0, single]
+    2) Lluvia propia [magical, agua, PB 105, prio 0, all]
+    3) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Mota (Adriano Valerio)
+    7) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Tras causar daño, el usuario es sustituido. Ignora restricciones de retirada.
+    1) S1P0 (rival): Torvalán (Darío Pelmar)
+    2) S1P1 (rival): Zanolah (Darío Pelmar)
+    3) S0P0 (tuya): Gútula (Adriano Valerio)
+    4) S0P1 (tuya): Brumarina (Adriano Valerio)
+  Objetivo: 1
+
+--- Darío Pelmar: ronda 4 ---
+  S0P0 (rival): Gútula (Adriano Valerio) 370/370
+  S0P1 (rival): Brumarina (Adriano Valerio) 562/563
+  S1P0 (tuya): Torvalán (Darío Pelmar) 96/267
+  S1P1 (tuya): Zanolah (Darío Pelmar) 216/365
+  Intermedio: Noctargo (derrotada) | Litófis (derrotada)
+  Reservas viables del rival: 1
+  Sin efectos de campo activos
+
+  S1P0: Torvalán (Darío Pelmar)
+    1) Arco eléctrico [magical, rayo, PB 55, prio 0, single]
+    2) Onda sónica [magical, aire, PB 55, prio 0, all]
+    3) Estática [magical, rayo, PB 20, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Rendirse
+     -  Intercambio -> Noctargo (Darío Pelmar): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+     -  Intercambio -> Litófis (Darío Pelmar): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    10% de Paralizado.
+    1) S0P0 (rival): Gútula (Adriano Valerio)
+    2) S0P1 (rival): Brumarina (Adriano Valerio)
+    3) S1P0 (tuya): Torvalán (Darío Pelmar)
+    4) S1P1 (tuya): Zanolah (Darío Pelmar)
+  Objetivo: 2
+
+  S1P1: Zanolah (Darío Pelmar)
+    1) Corrientes cambiantes [magical, aire, PB 70, prio 0, single]
+    2) Salva radiante [magical, luz, PB 20 x1-5, prio 0, multi]
+    3) Resplandor [magical, luz, PB 20, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Rendirse
+     -  Intercambio -> Noctargo (Darío Pelmar): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+     -  Intercambio -> Litófis (Darío Pelmar): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Tras causar daño, el usuario es sustituido. Ignora restricciones de retirada.
+    1) S0P0 (rival): Gútula (Adriano Valerio)
+    2) S0P1 (rival): Brumarina (Adriano Valerio)
+    3) S1P0 (tuya): Torvalán (Darío Pelmar)
+    4) S1P1 (tuya): Zanolah (Darío Pelmar)
+  Objetivo: 2
+Torvalán (Darío Pelmar) usa Arco eléctrico
+  -> Brumarina (Adriano Valerio) pierde 54 (562 -> 508) x2
+Zanolah (Darío Pelmar) usa Corrientes cambiantes
+  -> Brumarina (Adriano Valerio) pierde 71 (508 -> 437)
+  Zanolah (Darío Pelmar) no puede ser sustituido (no hay reservas viables)
+Brumarina (Adriano Valerio) usa Corrientes cambiantes
+  -> Torvalán (Darío Pelmar) pierde 96 (96 -> 0) {usa Ataque magico: formacion_de_caza +25%}
+  Torvalán (Darío Pelmar) es derrotado
+
+  Reemplazo forzado en S0P1:
+    1) Mota (Adriano Valerio)
+  Criatura: 1
+  Brumarina (Adriano Valerio) es sustituido por Mota (Adriano Valerio) (corrientes_cambiantes)
+Mota (Adriano Valerio) se materializa en S0P1
+Gútula (Adriano Valerio) usa Descarga de presión
+  -> S1P0 esta vacia: el ataque va contra Zanolah (Darío Pelmar)
+  -> Zanolah (Darío Pelmar) pierde 31 (216 -> 185) x0.5
+
+  Reemplazo forzado en S0P0:
+    1) Brumarina (Adriano Valerio)
+  Criatura: 1
+  Gútula (Adriano Valerio) es sustituido por Brumarina (Adriano Valerio) (descarga_de_presion)
+Brumarina (Adriano Valerio) se materializa en S0P0
+  S1P0 queda vacia: no hay reservas
+
+=== Ronda 5 ===
+
+--- Adriano Valerio: ronda 5 ---
+  S1P0 (rival): vacia
+  S1P1 (rival): Zanolah (Darío Pelmar) 185/365
+  S0P0 (tuya): Brumarina (Adriano Valerio) 437/563
+  S0P1 (tuya): Mota (Adriano Valerio) 453/453 [agrietado(atk -50%; no puede subir: 5 turnos)]
+  Intermedio: Risco (derrotada) | Gútula 370/370
+  Reservas viables del rival: 0
+  Sin efectos de campo activos
+
+  S0P0: Brumarina (Adriano Valerio)
+    1) Corrientes cambiantes [magical, aire, PB 70, prio 0, single]
+    2) Lluvia propia [magical, agua, PB 105, prio 0, all]
+    3) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Gútula (Adriano Valerio)
+    7) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 3
+    La criatura lanza un puñetazo rápido contra un punto vulnerable del oponente. Si impacta, causa daño. Si se ejecuta en el primer turno en que la criatura puede actuar tras cada materialización y el objetivo todavía no ha actuado, lo hace retroceder y le impide actuar durante ese turno. En los turnos posteriores la técnica conserva su daño y prioridad, pero no interrumpe al objetivo, aunque no se haya utilizado durante el primer turno. La posibilidad de interrumpir se recupera al retirar a la criatura al Intermedio y materializarla de nuevo.
+    1) S1P0 (rival): vacia
+    2) S1P1 (rival): Zanolah (Darío Pelmar)
+    3) S0P0 (tuya): Brumarina (Adriano Valerio)
+    4) S0P1 (tuya): Mota (Adriano Valerio)
+  Objetivo: 2
+
+  S0P1: Mota (Adriano Valerio)
+    1) Rebufo [magical, aire, PB 55, prio 1, single]
+    2) Cortes de viento [magical, aire, PB 20 x1-5, prio 0, multi]
+    3) Desorientar [status, aire, PB -, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Gútula (Adriano Valerio)
+    7) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 2
+    Lanza entre 1 y 5 cuchillas de aire. Si al menos una impacta, la curación que reciba el objetivo se reduce un 25% hasta que se retire.
+  Hasta 1 objetivo (uno por impacto como maximo), en orden.
+    1) S1P1 (rival): Zanolah (Darío Pelmar)
+  Objetivo 1: 1
+
+--- Darío Pelmar: ronda 5 ---
+  S0P0 (rival): Brumarina (Adriano Valerio) 437/563
+  S0P1 (rival): Mota (Adriano Valerio) 453/453 [agrietado(atk -50%; no puede subir: 5 turnos)]
+  S1P0 (tuya): vacia
+  S1P1 (tuya): Zanolah (Darío Pelmar) 185/365
+  Intermedio: Noctargo (derrotada) | Litófis (derrotada) | Torvalán (derrotada)
+  Reservas viables del rival: 1
+  Sin efectos de campo activos
+
+  S1P1: Zanolah (Darío Pelmar)
+    1) Corrientes cambiantes [magical, aire, PB 70, prio 0, single]
+    2) Salva radiante [magical, luz, PB 20 x1-5, prio 0, multi]
+    3) Resplandor [magical, luz, PB 20, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Rendirse
+     -  Intercambio -> Noctargo (Darío Pelmar): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+     -  Intercambio -> Litófis (Darío Pelmar): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+     -  Intercambio -> Torvalán (Darío Pelmar): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Tras causar daño, el usuario es sustituido. Ignora restricciones de retirada.
+    1) S0P0 (rival): Brumarina (Adriano Valerio)
+    2) S0P1 (rival): Mota (Adriano Valerio)
+    3) S1P0 (tuya): vacia
+    4) S1P1 (tuya): Zanolah (Darío Pelmar)
+  Objetivo: 2
+Brumarina (Adriano Valerio) usa Puño preciso
+  -> Zanolah (Darío Pelmar) pierde 7 (185 -> 178) {usa Ataque: formacion_de_caza +25%}
+  Zanolah (Darío Pelmar) retrocede: no podra actuar este turno
+Mota (Adriano Valerio) usa Cortes de viento
+  1 impactos
+  -> Zanolah (Darío Pelmar) pierde 38 (178 -> 140) {usa Ataque magico: formacion_de_caza +25%}
+  Zanolah (Darío Pelmar): cortes_de_viento (healing_mod)
+Zanolah (Darío Pelmar): la accion falla (retrocede y no puede actuar este turno)
+
+=== Ronda 6 ===
+
+--- Adriano Valerio: ronda 6 ---
+  S1P0 (rival): vacia
+  S1P1 (rival): Zanolah (Darío Pelmar) 140/365
+  S0P0 (tuya): Brumarina (Adriano Valerio) 437/563
+  S0P1 (tuya): Mota (Adriano Valerio) 453/453 [agrietado(atk -50%; no puede subir: 4 turnos)]
+  Intermedio: Risco (derrotada) | Gútula 370/370
+  Reservas viables del rival: 0
+  Sin efectos de campo activos
+
+  S0P0: Brumarina (Adriano Valerio)
+    1) Corrientes cambiantes [magical, aire, PB 70, prio 0, single]
+    2) Lluvia propia [magical, agua, PB 105, prio 0, all]
+    3) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Gútula (Adriano Valerio)
+    7) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Tras causar daño, el usuario es sustituido. Ignora restricciones de retirada.
+    1) S1P0 (rival): vacia
+    2) S1P1 (rival): Zanolah (Darío Pelmar)
+    3) S0P0 (tuya): Brumarina (Adriano Valerio)
+    4) S0P1 (tuya): Mota (Adriano Valerio)
+  Objetivo: 2
+
+  S0P1: Mota (Adriano Valerio)
+    1) Rebufo [magical, aire, PB 55, prio 1, single]
+    2) Cortes de viento [magical, aire, PB 20 x1-5, prio 0, multi]
+    3) Desorientar [status, aire, PB -, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Gútula (Adriano Valerio)
+    7) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Golpea con una corriente generada por sus dos colas. Después de resolver el ataque puede retirarse voluntariamente y ser sustituido.
+    1) S1P0 (rival): vacia
+    2) S1P1 (rival): Zanolah (Darío Pelmar)
+    3) S0P0 (tuya): Brumarina (Adriano Valerio)
+    4) S0P1 (tuya): Mota (Adriano Valerio)
+  Objetivo: 2
+
+--- Darío Pelmar: ronda 6 ---
+  S0P0 (rival): Brumarina (Adriano Valerio) 437/563
+  S0P1 (rival): Mota (Adriano Valerio) 453/453 [agrietado(atk -50%; no puede subir: 4 turnos)]
+  S1P0 (tuya): vacia
+  S1P1 (tuya): Zanolah (Darío Pelmar) 140/365
+  Intermedio: Noctargo (derrotada) | Litófis (derrotada) | Torvalán (derrotada)
+  Reservas viables del rival: 1
+  Sin efectos de campo activos
+
+  S1P1: Zanolah (Darío Pelmar)
+    1) Corrientes cambiantes [magical, aire, PB 70, prio 0, single]
+    2) Salva radiante [magical, luz, PB 20 x1-5, prio 0, multi]
+    3) Resplandor [magical, luz, PB 20, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Rendirse
+     -  Intercambio -> Noctargo (Darío Pelmar): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+     -  Intercambio -> Litófis (Darío Pelmar): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+     -  Intercambio -> Torvalán (Darío Pelmar): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 2
+    Dispara entre 1 y 5 proyectiles de luz. Cada impacto tiene 10% de aplicar Espíritu Cercenado.
+  Hasta 2 objetivos (uno por impacto como maximo), en orden.
+    1) S0P0 (rival): Brumarina (Adriano Valerio)
+    2) S0P1 (rival): Mota (Adriano Valerio)
+  Objetivo 1: 1
+    1) S0P1 (rival): Mota (Adriano Valerio)
+  Objetivo 2 (0 = terminar): 1
+Mota (Adriano Valerio) usa Rebufo
+  -> Zanolah (Darío Pelmar) pierde 105 (140 -> 35) {usa Ataque magico: formacion_de_caza +25%}
+
+  Mota (Adriano Valerio) puede retirarse voluntariamente y ser sustituida:
+    1) Gútula (Adriano Valerio)
+  Criatura (0 = quedarse): 1
+  Mota (Adriano Valerio) es sustituido por Gútula (Adriano Valerio) (rebufo)
+Gútula (Adriano Valerio) se materializa en S0P1
+  Manifestacion marea_reparadora de Gútula (Adriano Valerio)
+  Brumarina (Adriano Valerio) recupera 126 (437 -> 563)
+  Gútula (Adriano Valerio) recupera 0 (370 -> 370)
+Zanolah (Darío Pelmar) usa Salva radiante
+  2 impactos
+  -> Brumarina (Adriano Valerio) pierde 20 (563 -> 543)
+  -> Brumarina (Adriano Valerio) pierde 20 (543 -> 523)
+Brumarina (Adriano Valerio) usa Corrientes cambiantes
+  -> Zanolah (Darío Pelmar) pierde 35 (35 -> 0) {usa Ataque magico: formacion_de_caza +25%}
+  Zanolah (Darío Pelmar) es derrotado
+
+  Reemplazo forzado en S0P0:
+    1) Mota (Adriano Valerio)
+  Criatura: 1
+  Brumarina (Adriano Valerio) es sustituido por Mota (Adriano Valerio) (corrientes_cambiantes)
+Mota (Adriano Valerio) se materializa en S0P0
+  S1P1 queda vacia: no hay reservas
+
+Fin: {"kind":"victory","winner":0,"reason":"todas las criaturas de la Preparacion derrotadas (26.2)"}
+Resultado: {"kind":"victory","winner":0,"reason":"todas las criaturas de la Preparacion derrotadas (26.2)"}

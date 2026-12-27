@@ -26,29 +26,27 @@ const holo = (over: Partial<BondedCreature> = {}) =>
 const maxHp = (c: BondedCreature) => combatant(start(data, setup(summoner('a'), [c]), setup(summoner('b'), [wall('w')])), uid(0, c.id)).maxHp;
 const S = (id: string) => summoner(id, 'invocador', { amplitude: null });
 
-test('Vitalidad de la colonia: x1 con 1 cadaver, estrictamente creciente y sublineal', () => {
+test('Vitalidad colonial: no se multiplica por cuerpos', () => {
   const mult = COUNTS.map((n) => holomicorHpMultiplier(n));
   assert.equal(mult[0], 1);
   assert.equal(holomicorHpMultiplier(), 1);
-  for (let i = 1; i < mult.length; i++) assert.ok(mult[i]! > mult[i - 1]!, `${COUNTS[i]}`);
-  assert.ok(mult[4]! < 15 && mult[4]! > 8, 'raid boss sin destruir la escala');
-  assert.ok(mult[4]! < COUNTS[4]! / 5);
+  assert.deepEqual(mult, [1, 1, 1, 1, 1]);
 });
 
 test('Vitalidad maxima del combatiente con totalCorpseCount 1, 3, 10, 30 y 100', () => {
   const base = maxHp(holo());
   assert.equal(maxHp(holo({ totalCorpseCount: 1 })), base);
   const hp = COUNTS.map((n) => maxHp(holo({ totalCorpseCount: n })));
-  for (let i = 1; i < hp.length; i++) assert.ok(hp[i]! > hp[i - 1]!);
+  assert.ok(hp.every(x => x === base));
   assert.equal(hp[4], Math.round(base * holomicorHpMultiplier(100)));
   const half = creature('h', { ...holo({ totalCorpseCount: 100 }), hpCurrent: 1e9 });
   assert.equal(combatant(start(data, setup(summoner('a'), [half]), setup(summoner('b'), [wall('w')])), uid(0, 'h')).hp, hp[4]);
 });
 
-test('Horda contra un objetivo: 1 y 3 cadaveres golpean todos; 100 sufren fuerte congestion', () => {
+test('Horda contra un objetivo: menos de 3 no pueden atacar; 3 golpean todos; maximo 13 sin progresion', () => {
   const hits = COUNTS.map((n) => hordeHits(n));
-  assert.deepEqual(hits.slice(0, 2), [1, 3]);
-  for (let i = 1; i < hits.length; i++) assert.ok(hits[i]! > hits[i - 1]!);
+  assert.deepEqual(hits.slice(0, 2), [0, 3]);
+  assert.deepEqual(hits, [0, 3, 10, 13, 13]);
   assert.ok(hits[4]! <= HORDE_MAX_HITS && hits[4]! < 100 / 5);
   assert.ok(hits[3]! < 30 / 2);
 });
@@ -58,20 +56,22 @@ test('Horda contra varios objetivos: el total no aumenta y se reparte por igual 
   for (const m of [1, 2, 3, 10, 30, 100]) for (const t of [1, 2, 3, 4, 8]) assert.equal(total(m, t), hordeHits(m), `${m}/${t}`);
   assert.deepEqual(hordeHitPlan(100, 2), [7, 6]);
   assert.deepEqual(hordeHitPlan(100, 1), [13]);
-  assert.deepEqual(hordeHitPlan(30, 2), [4, 4]);
+  assert.deepEqual(hordeHitPlan(30, 2), [7, 6]);
   assert.deepEqual(hordeHitPlan(100, 3), [5, 4, 4]);
   assert.deepEqual(hordeHitPlan(3, 1), [3]);
-  assert.deepEqual(hordeHitPlan(1, 2), [1, 0]);
+  assert.deepEqual(hordeHitPlan(1, 2), []);
 });
 
-test('Limites: sin NaN, negativos ni infinitos; al menos 1 impacto con 1 cadaver', () => {
+test('Limites: sin NaN, negativos ni infinitos; minimo 3 cadaveres', () => {
   for (const n of [0, -5, Number.NaN, Number.POSITIVE_INFINITY, 1.5, 1e9]) {
     for (const v of [holomicorHpMultiplier(n), hordeHits(n), ...hordeHitPlan(n, 2)]) {
       assert.ok(Number.isFinite(v) && v >= 0, `${n}: ${v}`);
     }
     assert.ok(holomicorHpMultiplier(n) >= 1);
   }
-  assert.ok(hordeHits(1) >= 1);
+  assert.equal(hordeHits(1), 0);
+  assert.equal(hordeHits(2), 0);
+  assert.equal(hordeHits(10000), 13);
   assert.equal(hordeHits(1e9), HORDE_MAX_HITS);
   assert.equal(hordeHitPlan(5, 0).length, 0);
 });
@@ -88,7 +88,7 @@ test('Horda con 100 cadaveres contra un enemigo: impactos limitados y descriptor
   assert.deepEqual(hits.map((e) => e.data!.attack), hits.map((_, i) => stableStat(corpses[i % 3]!.atkNV50, 40)));
 });
 
-test('Horda contra dos enemigos reparte los impactos 7 + 6 y cada golpe de cadaver hace un 50% menos de dano', () => {
+test('Horda contra dos enemigos reparte los impactos 7 + 6 sin la antigua reduccion de dano', () => {
   const h = holo({ totalCorpseCount: 100, nv: 40 });
   const foes = setup(S('b'), [wall('w'), wall('v')], ['w', 'v']);
   const st = round(data, start(data, setup(S('a'), [h]), foes), {
@@ -102,17 +102,17 @@ test('Horda contra dos enemigos reparte los impactos 7 + 6 y cada golpe de cadav
   const hits = eventsOf(st, 'damage').filter((e) => e.actor === uid(0, 'h'));
   assert.equal(hits.length, hordeHits(100));
   assert.deepEqual([0, 1].map((i) => hits.filter((e) => e.targets![0] === uid(1, i === 0 ? 'w' : 'v')).length), plan);
-  for (const e of hits) assert.ok((e.data!.modifiers as { source: string; pct: number }[]).some((m) => m.source === 'horda' && m.pct === HORDE_CORPSE_DAMAGE_PCT));
+  for (const e of hits) assert.ok(!(e.data!.modifiers as { source: string; pct: number }[]).some((m) => m.source === 'horda'));
 });
 
-test('Los golpes de cadaver de Horda hacen la mitad de dano que el mismo golpe sin la reduccion', () => {
+test('Los golpes de cadaver de Horda conservan el dano anatomico', () => {
   const hit = (user: BondedCreature, tech: string) => {
     const st = round(data, start(data, setup(S('a'), [user]), setup(S('b'), [wall('w')])), { S0P0: at(tech, 'S1P0'), S1P0: self('enfado') });
     return eventsOf(st, 'damage').filter((e) => e.actor === uid(0, user.id)).map((e) => e.data!.raw as number);
   };
-  const horda = hit(holo({ nv: 40, horde: [{ speciesId: 'lobo', atkNV50: 150, techniqueId: 'aranazo' }], totalCorpseCount: 1 }), 'horda')[0]!;
+  const horda = hit(holo({ nv: 40, horde: [{ speciesId: 'lobo', atkNV50: 150, techniqueId: 'aranazo', count: 3 }], totalCorpseCount: 3 }), 'horda')[0]!;
   const normal = hit(creature('h', { speciesId: 'prueba', nv: 40, baseStatsNV50: { ...FLAT_STATS, atk: 150 }, equippedTechniques: ['aranazo'] }), 'aranazo')[0]!;
-  assert.ok(Math.abs(horda / normal - 0.5) < 0.02, `${horda} / ${normal}`);
+  assert.ok(Math.abs(horda / normal - 1) < 0.02, `${horda} / ${normal}`);
 });
 
 test('Solo cuentan los cadaveres materializados', () => {
@@ -139,8 +139,7 @@ test('Validacion de totalCorpseCount e initialMaterializedCorpseCount', () => {
   assert.throws(() => createBattle(data, [setup(S('a'), [holo({ totalCorpseCount: -1 })]), setup(S('b'), [wall('w')])], { seed: 1 }));
 });
 
-test('Con 1 cadaver Horda sigue siendo legal y golpea una vez', () => {
+test('Con 1 cadaver Horda no es legal', () => {
   const h = holo({ totalCorpseCount: 1, horde: corpses.slice(0, 1), nv: 40 });
-  const st = round(data, start(data, setup(S('a'), [h]), setup(S('b'), [wall('w')])), { S0P0: at('horda', 'S1P0'), S1P0: self('enfado') });
-  assert.equal(eventsOf(st, 'damage').filter((e) => e.actor === uid(0, 'h')).length, 1);
+  assert.throws(() => round(data, start(data, setup(S('a'), [h]), setup(S('b'), [wall('w')])), { S0P0: at('horda', 'S1P0'), S1P0: self('enfado') }));
 });

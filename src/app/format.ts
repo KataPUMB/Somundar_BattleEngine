@@ -43,6 +43,7 @@ export function statusLine(c: Combatant, data?: GameData): string {
   });
   const stages = Object.entries(c.stages).filter(([, v]) => v !== 0).map(([k, v]) => `${k}${v > 0 ? '+' : ''}${v}`);
   const extra = [...sts, ...stages];
+  if (c.spatialPoint) extra.push('punto ' + c.spatialPoint);
   return `${c.hp}/${c.maxHp}${extra.length ? ` [${extra.join(' ')}]` : ''}${c.charging ? ' (cargando)' : ''}${c.colony ? ` | NV ${c.creature.nv} | ${colonyLine(c)}` : ''}`;
 }
 
@@ -59,6 +60,7 @@ function roundsLeft(n: number): string {
 
 export function activeEffectLines(data: GameData, st: BattleState, side: 0 | 1): string[] {
   const lines: string[] = [];
+  if (st.pyroclasts) lines.push('Lluvia de piroclastos (' + roundsLeft(st.pyroclasts.expiresAfterRound-st.round+1) + ')');
   const env = st.environment;
   if (env) lines.push(`${ENVIRONMENT_LABELS[env.kind] ?? env.kind}: ${effectName(data, env.id)}${env.sourceUid ? ` (de ${creatureName(st, env.sourceUid)})` : ''}`);
   for (const s of [side === 0 ? 1 : 0, side] as const) {
@@ -117,10 +119,18 @@ export function formatEvent(data: GameData, st: BattleState, e: BattleEvent): st
     case 'status_immune': return `  ${tgt} es inmune a ${String(d.status)}`;
     case 'status_already_present': return `  ${tgt} ya estaba ${String(d.status)}`;
     case 'status_not_applied': return `  ${String(d.status)} no se aplica a ${tgt} (${String(d.chance)}%)`;
+    case 'spatial_move': return `  ${who} se desplaza a ${String(d.to)}`;
+    case 'weapon_disarmed': return `  ${tgt} pierde el arma ${String(d.weapon)}`;
+    case 'web_broken': return `  ${who} rompe la telaraña`;
+    case 'phenomenon_set': return '  Se establece Lluvia de piroclastos durante tres rondas';
+    case 'phenomenon_expired': return '  Termina Lluvia de piroclastos';
+    case 'environment_cleared': return `  Se disipa ${String(d.environment)}`;
+    case 'illusion_target': return `  ${who} apunta ${d.original ? 'al original' : 'a la ilusión'}`;
+    case 'trajectory_started': return `  ${who} inicia el desplazamiento subterráneo`;
     case 'environment_set': return `  ${String(d.environment)} se impone${d.replaced ? ` y sustituye a ${String(d.replaced)}` : ''}`;
     case 'flinch': return `  ${tgt} retrocede: no podra actuar este turno`;
     case 'flinch_no_effect': return `  ${tgt} no retrocede (${String(d.reason)})`;
-    case 'technique_failed': return `  la tecnica falla: no se cumple su condicion de uso (${String(d.source)})`;
+    case 'technique_failed': return `  la tecnica falla: no se cumple su condicion de uso (${String(d.reason ?? d.source)})`;
     case 'bond_boost_consumed': return '  ' + techName(data, d.source) + ' potencia ' + techName(data, d.technique) + ': daño ×' + String(d.multiplier).replace('.', ',') + ' (bonificación consumida)';
     case 'bonus_consumed': return `  ${String(d.manifestation)} potencia esta tecnica (+${String(d.pct)}%)`;
     case 'impact': return `  -> impacta a ${tgt}`;

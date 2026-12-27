@@ -1,0 +1,80 @@
+{
+  "_meta": {
+    "source": "CANON-TECHNIQUES r26; CANON-MECHANICS r20 §19.4"
+  },
+  "techniques": {
+    "barrido_de_cola": {
+      "effects": []
+    },
+    "garra_hendiente": {
+      "effects": []
+    },
+    "mordisco_profundo": {
+      "effects": []
+    },
+    "puno_cruzado": {
+      "effects": []
+    },
+    "golpe_circular": {
+      "effects": []
+    },
+    "barrido_de_ala": {
+      "effects": []
+    },
+    "doble_impacto": {
+      "effects": []
+    },
+    "azote_tentacular": {
+      "effects": []
+    },
+    "empapar": {
+      "effects": []
+    },
+    "pua": {
+      "effects": []
+    },
+    "pedrada": {
+      "effects": []
+    },
+    "corte_viento": {
+      "effects": []
+    },
+    "estatica": {
+      "effects": []
+    },
+    "resplandor": {
+      "effects": []
+    },
+    "tinieblas": {
+      "effects": []
+    },
+    "bala_arcana": {
+      "effects": []
+    },
+    "arrollar": {
+      "effects": [],
+      "distinctTargets": 2,
+      "note": "CANON-MECHANICS 19.4: hasta dos posiciones distintas, un impacto por posición."
+    },
+    "barrido_de_cornamenta": {
+      "effects": [],
+      "distinctTargets": 2,
+      "note": "CANON-MECHANICS 19.4: hasta dos posiciones distintas, un impacto por posición."
+    },
+    "choque_acorazado": {
+      "effects": [
+        {
+          "trigger": "passive",
+          "target": "self",
+          "ops": [
+            {
+              "op": "attackStat",
+              "from": "user",
+              "stat": "def"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

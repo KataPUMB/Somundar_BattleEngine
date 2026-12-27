@@ -113,7 +113,7 @@ function runOp(ctx: EngineCtx, o: Op, e: Effect, target: Combatant, s: RunScope)
       return false;
     }
     case 'setEnvironment': {
-      const m = ctx.data.manifestations.get(s.source);
+      const m = ctx.data.manifestations.get(typeof o.id === 'string' ? o.id : s.source);
       if (o.id === 'campo_magnetico' || o.id === 'campo_helado') {
         const previous = ctx.st.environment?.id ?? null;
         ctx.st.environment = { kind: 'field', id: o.id, sourceUid: s.subject.uid, sinceRound: ctx.st.round,
@@ -125,6 +125,19 @@ function runOp(ctx: EngineCtx, o: Op, e: Effect, target: Combatant, s: RunScope)
       const previous = ctx.st.environment?.id ?? null;
       ctx.st.environment = { kind: m.environmentKind, id: m.id, sourceUid: s.subject.uid, sinceRound: ctx.st.round };
       emit(ctx.st, { ...base, targets: [], type: 'environment_set', data: { environment: m.id, kind: m.environmentKind, replaced: previous }, ruleRef: 'CANON-MECHANICS 25.1' });
+      return false;
+    }
+    case 'setPyroclasts': {
+      ctx.st.pyroclasts = { sourceUid: s.subject.uid, expiresAfterRound: ctx.st.round + 2 };
+      emit(ctx.st, { ...base, type: 'phenomenon_set', data: { phenomenon: 'lluvia_de_piroclastos', expiresAfterRound: ctx.st.round + 2 }, ruleRef: 'CANON-MECHANICS 25.6' });
+      return false;
+    }
+    case 'disarm': {
+      const weapon = target.externalWeapon;
+      if (weapon?.ferromagnetic && !weapon.integrated) {
+        delete target.externalWeapon;
+        emit(ctx.st, { ...base, type: 'weapon_disarmed', data: { weapon: weapon.id, source: s.source }, ruleRef: 'CANON-TECHNIQUES Pulso magnético' });
+      }
       return false;
     }
     case 'clearEnvironment': {
@@ -252,6 +265,7 @@ function runOp(ctx: EngineCtx, o: Op, e: Effect, target: Combatant, s: RunScope)
         evasion: o.evasion === true,
         params,
       };
+      if (mark.expires.kind === 'turns' && o.nextTurns && target.actedThisRound) mark.expires.left++;
       if (mark.barrier && mark.expires.kind === 'rounds') mark.expires.left += barrierBonus(ctx, s.subject);
       if (mark.kind === 'temp_stage') {
         const applied = changeStage(ctx, target, params.stat as StageKey, Number(params.delta), s.source, s.cause);

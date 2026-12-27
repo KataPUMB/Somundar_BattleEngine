@@ -139,7 +139,8 @@ function validateColony(c: BondedCreature, path: string, e: Report): void {
     if (initial !== undefined || destroyed !== undefined) err('initialMaterializedCorpseCount y destroyedCorpseCount requieren totalCorpseCount');
     return;
   }
-  if (c.speciesId !== 'holomicor') err('solo Holomicor controla una colonia de cadaveres');
+  if (!['micora', 'somicor', 'holomicor'].includes(c.speciesId)) err('solo Micora, Somicor y Holomicor controlan una colonia de cadaveres');
+  if (c.speciesId === 'micora' && total !== 1) err('Micora controla un cadaver');
   const available = total - (destroyed ?? 0);
   if (available < 1) err('destroyedCorpseCount deja la colonia sin cadaveres disponibles');
   else if (initial !== undefined && initial > available) err(`initialMaterializedCorpseCount (${initial}) supera los cadaveres disponibles (${available})`);

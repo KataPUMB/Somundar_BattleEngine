@@ -1,0 +1,419 @@
+Combate (semilla 1, modo strict, constante de dano 0.9375). Supuestos activos: 76 (ver "cli gaps")
+Mota (Adriano Valerio) se materializa en S0P1
+Risco (Adriano Valerio) se materializa en S0P0
+Voltacerno (Crispo Servilio) se materializa en S1P0
+Despliegue inicial completo
+
+--- Crispo Servilio: establecimiento de posiciones de la ronda 1 ---
+  S0P0 (rival): Risco (Adriano Valerio) 266/266
+  S0P1 (rival): Mota (Adriano Valerio) 453/453
+  S1P0 (tuya): Voltacerno (Crispo Servilio) 393/393
+  Intermedio: Bramentor 419/419 | Zularem 546/546 | Vetamur 567/567
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+  Puedes abrir una segunda posicion temporal materializando una criatura completa:
+    1) Bramentor 419/419
+    2) Zularem 546/546
+    3) Vetamur 567/567
+  Criatura (0 = no): 3
+
+=== Ronda 1 ===
+Se abre la posicion temporal S1P1
+Vetamur (Crispo Servilio) se materializa en S1P1
+
+--- Adriano Valerio: ronda 1 ---
+  S1P0 (rival): Voltacerno (Crispo Servilio) 393/393
+  S1P1* (rival): Vetamur (Crispo Servilio) 567/567
+  S0P0 (tuya): Risco (Adriano Valerio) 266/266
+  S0P1 (tuya): Mota (Adriano Valerio) 453/453
+  Intermedio: Brumarina 563/563 | Gútula 370/370
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+
+  S0P0: Risco (Adriano Valerio)
+    1) Ariete dracónico [physical, fuego, PB 95, prio 0, single]
+    2) Llamarada [magical, fuego, PB 70, prio 0, all]
+    3) Barrido de cola [physical, sin tipo, PB 75, prio 0, all]
+    4) Zarpazo [physical, sin tipo, PB 60, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brumarina (Adriano Valerio)
+    7) Intercambio -> Gútula (Adriano Valerio)
+    8) Rendirse
+  Accion: 1
+    Dracendra concentra su fuego alrededor del torso y lo libera hacia atrás en el momento de atacar, impulsando todo su cuerpo contra el adversario como un ariete. La combustión aumenta enormemente la velocidad y la fuerza de la embestida. Sin efecto adicional.
+    1) S1P0 (rival): Voltacerno (Crispo Servilio)
+    2) S1P1 (rival): Vetamur (Crispo Servilio)
+    3) S0P0 (tuya): Risco (Adriano Valerio)
+    4) S0P1 (tuya): Mota (Adriano Valerio)
+  Objetivo: 1
+
+  S0P1: Mota (Adriano Valerio)
+    1) Rebufo [magical, aire, PB 55, prio 1, single]
+    2) Cortes de viento [magical, aire, PB 20 x1-5, prio 0, multi]
+    3) Desorientar [status, aire, PB -, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brumarina (Adriano Valerio)
+    7) Intercambio -> Gútula (Adriano Valerio)
+    8) Rendirse
+  Accion: 1
+    Golpea con una corriente generada por sus dos colas. Después de resolver el ataque puede retirarse voluntariamente y ser sustituido.
+    1) S1P0 (rival): Voltacerno (Crispo Servilio)
+    2) S1P1 (rival): Vetamur (Crispo Servilio)
+    3) S0P0 (tuya): Risco (Adriano Valerio)
+    4) S0P1 (tuya): Mota (Adriano Valerio)
+  Objetivo: 2
+
+--- Crispo Servilio: ronda 1 ---
+  S0P0 (rival): Risco (Adriano Valerio) 266/266
+  S0P1 (rival): Mota (Adriano Valerio) 453/453
+  S1P0 (tuya): Voltacerno (Crispo Servilio) 393/393
+  S1P1* (tuya): Vetamur (Crispo Servilio) 567/567
+  Intermedio: Bramentor 419/419 | Zularem 546/546
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+
+  S1P0: Voltacerno (Crispo Servilio)
+    1) Embestida de chispa [physical, rayo, PB 65, prio 0, single]
+    2) Arco eléctrico [magical, rayo, PB 55, prio 0, single]
+    3) Canalizar [status, sin tipo, PB -, prio 0, single]
+    4) Enfado [status, sin tipo, PB -, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Bramentor (Crispo Servilio)
+    7) Intercambio -> Zularem (Crispo Servilio)
+    8) Rendirse
+  Accion: 2
+    10% de Paralizado.
+    1) S0P0 (rival): Risco (Adriano Valerio)
+    2) S0P1 (rival): Mota (Adriano Valerio)
+    3) S1P0 (tuya): Voltacerno (Crispo Servilio)
+    4) S1P1 (tuya): Vetamur (Crispo Servilio)
+  Objetivo: 1
+
+  S1P1: Vetamur (Crispo Servilio)
+    1) Arrollar [physical, sin tipo, PB 65, prio 0, multi]
+    2) Mordisco profundo [physical, sin tipo, PB 75, prio 0, single]
+    3) Hollín ardiente [magical, fuego, PB 45, prio 0, single]
+    4) Granalla mineral [magical, tierra, PB 55, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Retirada voluntaria: dejar la posicion temporal vacia
+    7) Intercambio -> Bramentor (Crispo Servilio)
+    8) Intercambio -> Zularem (Crispo Servilio)
+    9) Rendirse
+  Accion: 1
+    Carga ancha con la masa corporal. Un impacto por posición, no dos golpes sobre la misma.
+  Hasta 2 objetivos (uno por impacto como maximo), en orden.
+    1) S0P0 (rival): Risco (Adriano Valerio)
+    2) S0P1 (rival): Mota (Adriano Valerio)
+  Objetivo 1: 1
+    1) S0P1 (rival): Mota (Adriano Valerio)
+  Objetivo 2 (0 = terminar): 1
+Mota (Adriano Valerio) usa Rebufo
+  -> Vetamur (Crispo Servilio) pierde 77 (567 -> 490)
+
+  Mota (Adriano Valerio) puede retirarse voluntariamente y ser sustituida:
+    1) Brumarina (Adriano Valerio)
+    2) Gútula (Adriano Valerio)
+  Criatura (0 = quedarse): 1
+  Mota (Adriano Valerio) es sustituido por Brumarina (Adriano Valerio) (rebufo)
+Brumarina (Adriano Valerio) se materializa en S0P1
+Risco (Adriano Valerio) usa Ariete dracónico
+  -> Voltacerno (Crispo Servilio) pierde 393 (393 -> 0) [mundano +100%] {usa Ataque: formacion_de_caza +25%}
+  Voltacerno (Crispo Servilio) es derrotado
+Voltacerno (Crispo Servilio): la accion falla (el usuario ya no esta activo; la accion se pierde)
+Vetamur (Crispo Servilio) usa Arrollar
+  -> Risco (Adriano Valerio) pierde 75 (266 -> 191)
+  -> Brumarina (Adriano Valerio) pierde 67 (563 -> 496)
+
+  Reemplazo forzado en S1P0:
+    1) Bramentor (Crispo Servilio)
+    2) Zularem (Crispo Servilio)
+  Criatura: 1
+  Bramentor (Crispo Servilio) entra en S1P0 (Reemplazo forzado)
+Bramentor (Crispo Servilio) se materializa en S1P0
+La posicion temporal S1P1 se sostiene
+
+=== Ronda 2 ===
+
+--- Adriano Valerio: ronda 2 ---
+  S1P0 (rival): Bramentor (Crispo Servilio) 419/419
+  S1P1* (rival): Vetamur (Crispo Servilio) 490/567
+  S0P0 (tuya): Risco (Adriano Valerio) 191/266
+  S0P1 (tuya): Brumarina (Adriano Valerio) 496/563
+  Intermedio: Mota 453/453 | Gútula 370/370
+  Reservas viables del rival: 1
+  Sin efectos de campo activos
+
+  S0P0: Risco (Adriano Valerio)
+    1) Ariete dracónico [physical, fuego, PB 95, prio 0, single]
+    2) Llamarada [magical, fuego, PB 70, prio 0, all]
+    3) Barrido de cola [physical, sin tipo, PB 75, prio 0, all]
+    4) Zarpazo [physical, sin tipo, PB 60, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Mota (Adriano Valerio)
+    7) Intercambio -> Gútula (Adriano Valerio)
+    8) Rendirse
+  Accion: 1
+    Dracendra concentra su fuego alrededor del torso y lo libera hacia atrás en el momento de atacar, impulsando todo su cuerpo contra el adversario como un ariete. La combustión aumenta enormemente la velocidad y la fuerza de la embestida. Sin efecto adicional.
+    1) S1P0 (rival): Bramentor (Crispo Servilio)
+    2) S1P1 (rival): Vetamur (Crispo Servilio)
+    3) S0P0 (tuya): Risco (Adriano Valerio)
+    4) S0P1 (tuya): Brumarina (Adriano Valerio)
+  Objetivo: 1
+
+  S0P1: Brumarina (Adriano Valerio)
+    1) Corrientes cambiantes [magical, aire, PB 70, prio 0, single]
+    2) Lluvia propia [magical, agua, PB 105, prio 0, all]
+    3) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Mota (Adriano Valerio)
+    7) Intercambio -> Gútula (Adriano Valerio)
+    8) Rendirse
+  Accion: 3
+    La criatura lanza un puñetazo rápido contra un punto vulnerable del oponente. Si impacta, causa daño. Si se ejecuta en el primer turno en que la criatura puede actuar tras cada materialización y el objetivo todavía no ha actuado, lo hace retroceder y le impide actuar durante ese turno. En los turnos posteriores la técnica conserva su daño y prioridad, pero no interrumpe al objetivo, aunque no se haya utilizado durante el primer turno. La posibilidad de interrumpir se recupera al retirar a la criatura al Intermedio y materializarla de nuevo.
+    1) S1P0 (rival): Bramentor (Crispo Servilio)
+    2) S1P1 (rival): Vetamur (Crispo Servilio)
+    3) S0P0 (tuya): Risco (Adriano Valerio)
+    4) S0P1 (tuya): Brumarina (Adriano Valerio)
+  Objetivo: 2
+
+--- Crispo Servilio: ronda 2 ---
+  S0P0 (rival): Risco (Adriano Valerio) 191/266
+  S0P1 (rival): Brumarina (Adriano Valerio) 496/563
+  S1P0 (tuya): Bramentor (Crispo Servilio) 419/419
+  S1P1* (tuya): Vetamur (Crispo Servilio) 490/567
+  Intermedio: Voltacerno (derrotada) | Zularem 546/546
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+
+  S1P0: Bramentor (Crispo Servilio)
+    1) Mordisco profundo [physical, sin tipo, PB 75, prio 0, single]
+    2) Chispa [magical, rayo, PB 30, prio 0, single]
+    3) Reflejo galvánico [status, rayo, PB -, prio 1, single]
+    4) Cadena de chispas [magical, rayo, PB 20 x1-5, prio 0, multi]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Zularem (Crispo Servilio)
+    7) Rendirse
+     -  Intercambio -> Voltacerno (Crispo Servilio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 3
+    Hasta su siguiente acción, si recibe una técnica Física reduce ese daño 25% y sube la Velocidad.
+
+  S1P1: Vetamur (Crispo Servilio)
+    1) Arrollar [physical, sin tipo, PB 65, prio 0, multi]
+    2) Mordisco profundo [physical, sin tipo, PB 75, prio 0, single]
+    3) Hollín ardiente [magical, fuego, PB 45, prio 0, single]
+    4) Granalla mineral [magical, tierra, PB 55, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Retirada voluntaria: dejar la posicion temporal vacia
+    7) Intercambio -> Zularem (Crispo Servilio)
+    8) Rendirse
+     -  Intercambio -> Voltacerno (Crispo Servilio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 2
+    Cierra las mandíbulas con fuerza en un solo impacto. Sin retención ni penetración de Defensa.
+    1) S0P0 (rival): Risco (Adriano Valerio)
+    2) S0P1 (rival): Brumarina (Adriano Valerio)
+    3) S1P0 (tuya): Bramentor (Crispo Servilio)
+    4) S1P1 (tuya): Vetamur (Crispo Servilio)
+  Objetivo: 1
+Brumarina (Adriano Valerio) usa Puño preciso
+  -> Vetamur (Crispo Servilio) pierde 6 (490 -> 484) {usa Ataque: formacion_de_caza +25%}
+  Vetamur (Crispo Servilio) retrocede: no podra actuar este turno
+Bramentor (Crispo Servilio) usa Reflejo galvánico
+  -> impacta a Bramentor (Crispo Servilio)
+  Bramentor (Crispo Servilio): reflejo_galvanico (damage_taken)
+Risco (Adriano Valerio) usa Ariete dracónico
+  -> Bramentor (Crispo Servilio) pierde 419 (419 -> 0) x2 [mundano +100%, reflejo_galvanico -25%] {usa Ataque: formacion_de_caza +25%}
+  Bramentor (Crispo Servilio): spe 0 -> 1
+  Bramentor (Crispo Servilio) es derrotado
+Vetamur (Crispo Servilio): la accion falla (retrocede y no puede actuar este turno)
+
+  Reemplazo forzado en S1P0:
+    1) Zularem (Crispo Servilio)
+  Criatura: 1
+  Zularem (Crispo Servilio) entra en S1P0 (Reemplazo forzado)
+Zularem (Crispo Servilio) se materializa en S1P0
+La posicion temporal S1P1 se sostiene
+
+=== Ronda 3 ===
+
+--- Adriano Valerio: ronda 3 ---
+  S1P0 (rival): Zularem (Crispo Servilio) 546/546
+  S1P1* (rival): Vetamur (Crispo Servilio) 484/567
+  S0P0 (tuya): Risco (Adriano Valerio) 191/266
+  S0P1 (tuya): Brumarina (Adriano Valerio) 496/563
+  Intermedio: Mota 453/453 | Gútula 370/370
+  Reservas viables del rival: 0
+  Sin efectos de campo activos
+
+  S0P0: Risco (Adriano Valerio)
+    1) Ariete dracónico [physical, fuego, PB 95, prio 0, single]
+    2) Llamarada [magical, fuego, PB 70, prio 0, all]
+    3) Barrido de cola [physical, sin tipo, PB 75, prio 0, all]
+    4) Zarpazo [physical, sin tipo, PB 60, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Mota (Adriano Valerio)
+    7) Intercambio -> Gútula (Adriano Valerio)
+    8) Rendirse
+  Accion: 1
+    Dracendra concentra su fuego alrededor del torso y lo libera hacia atrás en el momento de atacar, impulsando todo su cuerpo contra el adversario como un ariete. La combustión aumenta enormemente la velocidad y la fuerza de la embestida. Sin efecto adicional.
+    1) S1P0 (rival): Zularem (Crispo Servilio)
+    2) S1P1 (rival): Vetamur (Crispo Servilio)
+    3) S0P0 (tuya): Risco (Adriano Valerio)
+    4) S0P1 (tuya): Brumarina (Adriano Valerio)
+  Objetivo: 1
+
+  S0P1: Brumarina (Adriano Valerio)
+    1) Corrientes cambiantes [magical, aire, PB 70, prio 0, single]
+    2) Lluvia propia [magical, agua, PB 105, prio 0, all]
+    3) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Mota (Adriano Valerio)
+    7) Intercambio -> Gútula (Adriano Valerio)
+    8) Rendirse
+  Accion: 2
+    Condensa parte de su propio cuerpo nuboso. Golpea a todos los enemigos y cura 12,5% de la Vitalidad máxima del aliado con menos Vitalidad.
+
+--- Crispo Servilio: ronda 3 ---
+  S0P0 (rival): Risco (Adriano Valerio) 191/266
+  S0P1 (rival): Brumarina (Adriano Valerio) 496/563
+  S1P0 (tuya): Zularem (Crispo Servilio) 546/546
+  S1P1* (tuya): Vetamur (Crispo Servilio) 484/567
+  Intermedio: Voltacerno (derrotada) | Bramentor (derrotada)
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+
+  S1P0: Zularem (Crispo Servilio)
+    1) Barrido de cola [physical, sin tipo, PB 75, prio 0, all]
+    2) Señal de banco [status, luz, PB -, prio 1, single]
+    3) Saturar [status, agua, PB -, prio 0, single]
+    4) Empapar [magical, agua, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Rendirse
+     -  Intercambio -> Voltacerno (Crispo Servilio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+     -  Intercambio -> Bramentor (Crispo Servilio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 2
+    Marca al objetivo con pulsos luminosos. La siguiente técnica de una criatura aliada contra él no puede fallar por Precisión o Esquiva.
+    1) S0P0 (rival): Risco (Adriano Valerio)
+    2) S0P1 (rival): Brumarina (Adriano Valerio)
+    3) S1P0 (tuya): Zularem (Crispo Servilio)
+    4) S1P1 (tuya): Vetamur (Crispo Servilio)
+  Objetivo: 1
+
+  S1P1: Vetamur (Crispo Servilio)
+    1) Arrollar [physical, sin tipo, PB 65, prio 0, multi]
+    2) Mordisco profundo [physical, sin tipo, PB 75, prio 0, single]
+    3) Hollín ardiente [magical, fuego, PB 45, prio 0, single]
+    4) Granalla mineral [magical, tierra, PB 55, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Retirada voluntaria: dejar la posicion temporal vacia
+    7) Rendirse
+     -  Intercambio -> Voltacerno (Crispo Servilio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+     -  Intercambio -> Bramentor (Crispo Servilio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Carga ancha con la masa corporal. Un impacto por posición, no dos golpes sobre la misma.
+  Hasta 2 objetivos (uno por impacto como maximo), en orden.
+    1) S0P0 (rival): Risco (Adriano Valerio)
+    2) S0P1 (rival): Brumarina (Adriano Valerio)
+  Objetivo 1: 1
+    1) S0P1 (rival): Brumarina (Adriano Valerio)
+  Objetivo 2 (0 = terminar): 1
+Zularem (Crispo Servilio) usa Señal de banco
+  -> impacta a Risco (Adriano Valerio)
+  Risco (Adriano Valerio): senal_de_banco (sure_hit)
+Risco (Adriano Valerio) usa Ariete dracónico
+  -> Zularem (Crispo Servilio) pierde 127 (546 -> 419) x0.25 [mundano +100%] {usa Ataque: formacion_de_caza +25%}
+Brumarina (Adriano Valerio) usa Lluvia propia
+  -> Zularem (Crispo Servilio) pierde 238 (419 -> 181) {usa Ataque magico: formacion_de_caza +25%}
+  -> Vetamur (Crispo Servilio) pierde 484 (484 -> 0) x4 {usa Ataque magico: formacion_de_caza +25%}
+  Vetamur (Crispo Servilio) es derrotado
+  Risco (Adriano Valerio) recupera 33 (191 -> 224)
+Vetamur (Crispo Servilio): la accion falla (el usuario ya no esta activo; la accion se pierde)
+  S1P1 queda vacia: no hay reservas
+La posicion temporal S1P1 se sostiene
+
+=== Ronda 4 ===
+
+--- Adriano Valerio: ronda 4 ---
+  S1P0 (rival): Zularem (Crispo Servilio) 181/546
+  S1P1* (rival): vacia
+  S0P0 (tuya): Risco (Adriano Valerio) 224/266
+  S0P1 (tuya): Brumarina (Adriano Valerio) 496/563
+  Intermedio: Mota 453/453 | Gútula 370/370
+  Reservas viables del rival: 0
+  Sin efectos de campo activos
+
+  S0P0: Risco (Adriano Valerio)
+    1) Ariete dracónico [physical, fuego, PB 95, prio 0, single]
+    2) Llamarada [magical, fuego, PB 70, prio 0, all]
+    3) Barrido de cola [physical, sin tipo, PB 75, prio 0, all]
+    4) Zarpazo [physical, sin tipo, PB 60, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Mota (Adriano Valerio)
+    7) Intercambio -> Gútula (Adriano Valerio)
+    8) Rendirse
+  Accion: 1
+    Dracendra concentra su fuego alrededor del torso y lo libera hacia atrás en el momento de atacar, impulsando todo su cuerpo contra el adversario como un ariete. La combustión aumenta enormemente la velocidad y la fuerza de la embestida. Sin efecto adicional.
+    1) S1P0 (rival): Zularem (Crispo Servilio)
+    2) S1P1 (rival): vacia
+    3) S0P0 (tuya): Risco (Adriano Valerio)
+    4) S0P1 (tuya): Brumarina (Adriano Valerio)
+  Objetivo: 1
+
+  S0P1: Brumarina (Adriano Valerio)
+    1) Corrientes cambiantes [magical, aire, PB 70, prio 0, single]
+    2) Lluvia propia [magical, agua, PB 105, prio 0, all]
+    3) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Mota (Adriano Valerio)
+    7) Intercambio -> Gútula (Adriano Valerio)
+    8) Rendirse
+  Accion: 1
+    Tras causar daño, el usuario es sustituido. Ignora restricciones de retirada.
+    1) S1P0 (rival): Zularem (Crispo Servilio)
+    2) S1P1 (rival): vacia
+    3) S0P0 (tuya): Risco (Adriano Valerio)
+    4) S0P1 (tuya): Brumarina (Adriano Valerio)
+  Objetivo: 1
+
+--- Crispo Servilio: ronda 4 ---
+  S0P0 (rival): Risco (Adriano Valerio) 224/266
+  S0P1 (rival): Brumarina (Adriano Valerio) 496/563
+  S1P0 (tuya): Zularem (Crispo Servilio) 181/546
+  S1P1* (tuya): vacia
+  Intermedio: Voltacerno (derrotada) | Bramentor (derrotada) | Vetamur (derrotada)
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+
+  S1P0: Zularem (Crispo Servilio)
+    1) Barrido de cola [physical, sin tipo, PB 75, prio 0, all]
+    2) Señal de banco [status, luz, PB -, prio 1, single]
+    3) Saturar [status, agua, PB -, prio 0, single]
+    4) Empapar [magical, agua, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Rendirse
+     -  Intercambio -> Voltacerno (Crispo Servilio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+     -  Intercambio -> Bramentor (Crispo Servilio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+     -  Intercambio -> Vetamur (Crispo Servilio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Barre con la cola y golpea a todos los rivales presentes. Requiere una cola capaz de realizar ese movimiento. Ocupa un espacio de técnica, sin consumir Coste de Vínculo.
+Risco (Adriano Valerio) usa Ariete dracónico
+  -> Zularem (Crispo Servilio) pierde 127 (181 -> 54) x0.25 [mundano +100%] {usa Ataque: formacion_de_caza +25%}
+Brumarina (Adriano Valerio) usa Corrientes cambiantes
+  -> Zularem (Crispo Servilio) pierde 54 (54 -> 0) {usa Ataque magico: formacion_de_caza +25%}
+  Zularem (Crispo Servilio) es derrotado
+
+  Reemplazo forzado en S0P1:
+    1) Mota (Adriano Valerio)
+    2) Gútula (Adriano Valerio)
+  Criatura: 1
+  Brumarina (Adriano Valerio) es sustituido por Mota (Adriano Valerio) (corrientes_cambiantes)
+Mota (Adriano Valerio) se materializa en S0P1
+Zularem (Crispo Servilio): la accion falla (el usuario ya no esta activo; la accion se pierde)
+  S1P0 queda vacia: no hay reservas
+La posicion temporal S1P1 se sostiene
+
+Fin: {"kind":"victory","winner":0,"reason":"todas las criaturas de la Preparacion derrotadas (26.2)"}
+Resultado: {"kind":"victory","winner":0,"reason":"todas las criaturas de la Preparacion derrotadas (26.2)"}

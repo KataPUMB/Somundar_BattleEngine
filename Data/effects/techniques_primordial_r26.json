@@ -1,0 +1,58 @@
+{
+  "_meta": {
+    "purpose": "CANON-TECHNIQUES r26, tecnicas primordiales verificadas"
+  },
+  "techniques": {
+    "ola_primordial": {
+      "effects": []
+    },
+    "hipercan": {
+      "effects": []
+    },
+    "carga_de_las_valquirias": {
+      "effects": []
+    },
+    "a_la_vida_lo_que_es_de_la_vida": {
+      "effects": [
+        {
+          "trigger": "after_damage",
+          "target": "self",
+          "ops": [
+            {
+              "op": "drain",
+              "pct": 50
+            }
+          ]
+        }
+      ]
+    },
+    "mazazo_primordial": {
+      "effects": [
+        {
+          "trigger": "passive",
+          "target": "self",
+          "ops": [
+            {
+              "op": "attackStat",
+              "stat": "highest_defense"
+            }
+          ]
+        }
+      ]
+    },
+    "lluvia_de_piroclastos": {
+      "effects": [
+        {
+          "trigger": "on_use",
+          "target": "self",
+          "ops": [
+            {
+              "op": "setPyroclasts"
+            }
+          ]
+        }
+      ],
+      "targetSide": "side"
+    }
+  }
+}

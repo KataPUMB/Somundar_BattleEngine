@@ -1,3 +1,6 @@
+import { refreshBondRain } from '../rules/bond-special.js';
+import { arenaFailure, freePointAt, moveToPoint, techniqueArenaFailure } from '../rules/arena.js';
+import { LIGHTNING_FORM, silenced } from '../rules/bond-special.js';
 import { STAT_KEYS } from '../model/types.js';
 import { availableForms, setPersonalForm } from './summoner.js';
 import type { Technique } from '../../data/schema.js';
@@ -14,7 +17,7 @@ import { applyStatus } from './combatant.js';
 import { exitField, forcedReplacement, performSelfSwitch } from './lifecycle.js';
 import { computeAccuracy, computeHit, isContact, oncePerEntryBonuses, type DamageModifier, type HitScope } from './damage.js';
 import { stableStat } from '../rules/stats.js';
-import { hordeBodies, hordeHitPlan, HORDE_CORPSE_DAMAGE_PCT, presentCorpses } from '../rules/horde.js';
+import { hordeBodies, hordeHitPlan, presentCorpses, usableCorpses, availableCorpses } from '../rules/horde.js';
 
 export function rollHits(ctx: Pick<EngineCtx, 'st'>, min: number, max: number): number {
   if (min === max) return min;
@@ -64,6 +67,8 @@ interface TechRun {
   primaryCalculated: number | null;
   consumed: Set<Mark>;
   anyImpact: boolean;
+  illusionDecisions: Map<string,boolean>;
+  travelDecisions: Map<string,boolean>;
 }
 
 // Punto unico para registrar Derrotas; los Reemplazos esperan a terminar la tecnica (19.4)
@@ -92,6 +97,7 @@ export function defeatIfZero(ctx: EngineCtx, c: Combatant, cause?: number): void
     c.location = 'defeated';
     emit(ctx.st, { type: 'defeat', actor: c.uid, data: { kind: 'defeat', partial: true }, cause, ruleRef: 'CANON-MECHANICS 26.1' });
   }
+  refreshBondRain(ctx);
   const side = sideOf(ctx.st, c.side);
   const human = side.combatants.find(x => x.personal && x.location === 'field');
   if (human && side.combatants.every(x => x.personal || x.location === 'defeated')) {
@@ -164,9 +170,28 @@ function resolveHit(ctx: EngineCtx, run: TechRun, pos: Position, hitIndex: numbe
 
 function resolveHitOn(ctx: EngineCtx, run: TechRun, target: Combatant, hitIndex: number, primary: boolean, redirectPct?: number, perHitOverride?: number): boolean {
   const { t, user, cause } = run;
+  const arena = arenaFailure(ctx.st,target,t.override?.arena?.target);
+  if (arena) { emit(ctx.st,{type:'hit_no_target',actor:user.uid,targets:[target.uid],data:{technique:t.id,reason:arena},cause}); return false; }
+  const isLightningTravel = t.id === 'vinculo_kerauli_embestida_relampago' && user.creature.form === LIGHTNING_FORM;
+  const destination = isLightningTravel ? freePointAt(ctx.st,target,user) : null;
+  if (isLightningTravel && !destination) { emit(ctx.st,{type:'technique_failed',actor:user.uid,targets:[target.uid],data:{technique:t.id,reason:'no hay punto libre acreditado junto al objetivo'},cause}); return false; }
+  if (destination) moveToPoint(ctx,user,destination,t.id,cause);
   target = protectedTarget(ctx, run, target);
   const h: HitScope = { subject: user, user, target, technique: t, partial: run.partial, choice: run.choice, phase: run.phase, charged: run.charged, attackOverride: run.attackOverride, bonuses: run.bonuses, bondBoost: run.bondBoost, consumed: run.consumed, redirectPct };
   const acc = computeAccuracy(ctx, h);
+  if (target.side !== user.side && t.targeting !== 'all' && target.marks.some(m => m.params.tag === 'illusion_double')) {
+    let original = run.illusionDecisions.get(target.uid);
+    if (original === undefined) {
+      const r = roll(ctx,`illusion:${t.id}`,50); original = r.result; run.illusionDecisions.set(target.uid,original);
+      emit(ctx.st,{type:'illusion_target',actor:user.uid,targets:[target.uid],data:{technique:t.id,original},rolls:[r],cause});
+    }
+    if (!original) return false;
+  }
+  if (target.side !== user.side && !acc.bypassDodge && target.marks.some(m => m.params.tag === 'travel_dodge')) {
+    let dodged = run.travelDecisions.get(target.uid);
+    if (dodged === undefined) { const r = roll(ctx,`travel_dodge:${t.id}`,25); dodged=r.result; run.travelDecisions.set(target.uid,dodged); emit(ctx.st,{type:'travel_dodge_roll',actor:user.uid,targets:[target.uid],data:{technique:t.id,dodged},rolls:[r],cause}); }
+    if (dodged) { emit(ctx.st,{type:'dodged',actor:user.uid,targets:[target.uid],data:{technique:t.id,hitIndex,source:'deslizamiento_terrestre'},cause}); return false; }
+  }
   const crystal = target.marks.find(m => m.source === 'cristal_del_tiempo' || m.params.tag === 'dodge_one');
   if (crystal && target.side !== user.side && !acc.bypassDodge &&
       (crystal.params.techniqueEvent === undefined || crystal.params.techniqueEvent === run.cause)) {
@@ -299,13 +324,18 @@ export function executeTechnique(ctx: EngineCtx, t: Technique, user: Combatant, 
   const charged = !!ov?.charge;
   const scope: RunScope = { subject: user, user, technique: t, partial, choice, phase, charged, source: t.id, sourceKind: 'technique', cause };
 
+  const spatialFailure = techniqueArenaFailure(ctx.st,user,t);
+  if (spatialFailure || silenced(user,t)) { emit(ctx.st,{type:'technique_failed',actor:user.uid,data:{technique:t.id,reason:spatialFailure ?? 'Velo de silencio'},cause}); return finish(ctx,t,user,cause,null); }
+  if (t.id === 'vinculo_mairahda_impulso_de_raices') {
+    const dest = freePointAt(ctx.st,user,user); if (dest) moveToPoint(ctx,user,dest,t.id,cause);
+  }
   if (runEffects(ctx, effects, 'on_use', scope).failed) return finish(ctx, t, user, cause, null);
 
   for (const b of bonuses) {
     user.entryBonusesUsed.push(b.source);
     emit(ctx.st, { type: 'bonus_consumed', actor: user.uid, data: { manifestation: b.source, technique: t.id, pct: b.pct }, cause, ruleRef: 'CANON-MANIFESTATIONS' });
   }
-  const run: TechRun = { t, user, partial, choice, phase, charged, cause, bonuses, impacted: [], damageDealt: 0, primaryCalculated: null, consumed: new Set(), anyImpact: false };
+  const run: TechRun = { t, user, partial, choice, phase, charged, cause, bonuses, impacted: [], damageDealt: 0, primaryCalculated: null, consumed: new Set(), anyImpact: false, illusionDecisions: new Map(), travelDecisions: new Map() };
   const boost = user.marks.find(m => m.params.tag === 'bond_boost' && (!m.params.element ||
     (t.class === 'magical' && t.type === m.params.element)));
   if (boost && t.class !== 'status') {
@@ -331,6 +361,17 @@ export function executeTechnique(ctx: EngineCtx, t: Technique, user: Combatant, 
     emit(ctx.st, { type: 'impact', actor: user.uid, targets: [user.uid], data: { technique: t.id, self: true }, cause });
   } else if (targeting === 'all') {
     for (let i = 0; i < n && active(); i++) for (const p of autoTargets(ctx, t, user)) if (active()) resolveHit(ctx, run, p, i, false, false);
+  } else if (ov?.distinctTargets !== undefined) {
+    // 19.4: un impacto por posición declarada. Una posición vacía no puede
+    // redirigir a otra ya declarada y provocar un segundo impacto sobre ella.
+    const used = new Set<string>();
+    for (const [i, p] of declared.slice(0, ov.distinctTargets).entries()) {
+      if (!active()) break;
+      const dest = occupantOf(ctx.st, p.id) ? p : sideOf(ctx.st, p.side).positions.find(q => q.occupantUid !== null && !used.has(q.id) && !declared.some(d => d.id === q.id));
+      if (!dest || used.has(dest.id)) continue;
+      used.add(dest.id);
+      resolveHit(ctx, run, dest, i, false, i === 0);
+    }
   } else if (target.kind === 'perHit') {
     for (let i = 0; i < n && active(); i++) {
       const p = declared[Math.min(i, declared.length - 1)];
@@ -464,10 +505,10 @@ function hordeHits(ctx: EngineCtx, run: TechRun, declared: Position[]): void {
   const unique = declared.filter((p, i) => declared.findIndex((q) => q.id === p.id) === i);
   const occupied = unique.filter((p) => !!occupantOf(ctx.st, p.id));
   const positions = occupied.length > 0 ? occupied : unique.slice(0, 1);
-  const corpses = presentCorpses(run.user.colony, run.user.creature, run.partial);
+  const corpses = usableCorpses(presentCorpses(run.user.colony, run.user.creature, run.partial), run.user.hp, run.user.maxHp, run.user.colony ? availableCorpses(run.user.colony) : 3);
   const plan = hordeHitPlan(corpses, positions.length);
   const total = plan.reduce((a, b) => a + b, 0);
-  if (horde.length === 0 || total === 0) return;
+  if (horde.length < 3 || total === 0) return;
   emit(ctx.st, { type: 'hit_count', actor: run.user.uid, data: { technique: run.t.id, hits: total, corpses, perTarget: plan, total: run.user.colony?.total, gap: 'GAP-HOLOMICOR-COLONY' }, cause: run.cause, ruleRef: 'CANON-TECHNIQUES Horda' });
   let k = 0;
   for (let ti = 0; ti < positions.length; ti++) {
@@ -479,7 +520,7 @@ function hordeHits(ctx: EngineCtx, run: TechRun, declared: Position[]): void {
       const ev = emit(ctx.st, { type: 'horde_corpse', actor: run.user.uid, data: { hitIndex: k, species: corpse.speciesId, technique: ct.id, attack, gap: 'GAP-HORDA' }, cause: run.cause, ruleRef: 'CANON-TECHNIQUES Horda' });
       const target = targetAt(ctx, positions[ti]!, ct.id, run.user, k, ev);
       if (!target) return;
-      const sub: TechRun = { ...run, t: ct, cause: ev, attackOverride: attack, bonuses: [...run.bonuses, { pct: HORDE_CORPSE_DAMAGE_PCT, source: 'horda' }] };
+      const sub: TechRun = { ...run, t: ct, cause: ev, attackOverride: attack };
       resolveHitOn(ctx, sub, target, k, k === 0, undefined, ct.power?.perHit as number);
       run.damageDealt = sub.damageDealt;
       run.anyImpact = sub.anyImpact;

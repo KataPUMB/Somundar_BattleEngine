@@ -1,0 +1,1358 @@
+Combate (semilla 1, modo strict, constante de dano 0.9375). Supuestos activos: 76 (ver "cli gaps")
+Mota (Adriano Valerio) se materializa en S0P1
+Raigral (Lerio Saval) se materializa en S1P1
+Talassar (Lerio Saval) se materializa en S1P0
+Risco (Adriano Valerio) se materializa en S0P0
+  (empate exacto resuelto al azar: Talassar (Lerio Saval) > Talassar (Lerio Saval))
+  Manifestacion descarga_paralizante de Raigral (Lerio Saval)
+  Risco (Adriano Valerio) queda paralizado (descarga_paralizante)
+  Mota (Adriano Valerio) queda paralizado (descarga_paralizante)
+  Manifestacion saturacion de Talassar (Lerio Saval)
+  Risco (Adriano Valerio) queda saturado (saturacion)
+  Mota (Adriano Valerio) queda saturado (saturacion)
+  Manifestacion marea_reparadora de Talassar (Lerio Saval)
+  Talassar (Lerio Saval) recupera 0 (435 -> 435)
+  Raigral (Lerio Saval) recupera 0 (421 -> 421)
+Despliegue inicial completo
+
+=== Ronda 1 ===
+
+--- Adriano Valerio: ronda 1 ---
+  S1P0 (rival): Talassar (Lerio Saval) 435/435
+  S1P1 (rival): Raigral (Lerio Saval) 421/421
+  S0P0 (tuya): Risco (Adriano Valerio) 266/266 [paralizado(spe -50%; no puede subir: 5 turnos) saturado(matk -50%; no puede subir: 5 turnos)]
+  S0P1 (tuya): Mota (Adriano Valerio) 453/453 [paralizado(spe -50%; no puede subir: 5 turnos) saturado(matk -50%; no puede subir: 5 turnos)]
+  Intermedio: Brumarina 563/563 | Gútula 370/370
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+
+  S0P0: Risco (Adriano Valerio)
+    1) Ariete dracónico [physical, fuego, PB 95, prio 0, single]
+    2) Llamarada [magical, fuego, PB 70, prio 0, all]
+    3) Barrido de cola [physical, sin tipo, PB 75, prio 0, all]
+    4) Zarpazo [physical, sin tipo, PB 60, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brumarina (Adriano Valerio)
+    7) Intercambio -> Gútula (Adriano Valerio)
+    8) Rendirse
+  Accion: 3
+    Barre con la cola y golpea a todos los rivales presentes. Requiere una cola capaz de realizar ese movimiento. Ocupa un espacio de técnica, sin consumir Coste de Vínculo.
+
+  S0P1: Mota (Adriano Valerio)
+    1) Rebufo [magical, aire, PB 55, prio 1, single]
+    2) Cortes de viento [magical, aire, PB 20 x1-5, prio 0, multi]
+    3) Desorientar [status, aire, PB -, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brumarina (Adriano Valerio)
+    7) Intercambio -> Gútula (Adriano Valerio)
+    8) Rendirse
+  Accion: 1
+    Golpea con una corriente generada por sus dos colas. Después de resolver el ataque puede retirarse voluntariamente y ser sustituido.
+    1) S1P0 (rival): Talassar (Lerio Saval)
+    2) S1P1 (rival): Raigral (Lerio Saval)
+    3) S0P0 (tuya): Risco (Adriano Valerio)
+    4) S0P1 (tuya): Mota (Adriano Valerio)
+  Objetivo: 1
+
+--- Lerio Saval: ronda 1 ---
+  S0P0 (rival): Risco (Adriano Valerio) 266/266 [paralizado(spe -50%; no puede subir: 5 turnos) saturado(matk -50%; no puede subir: 5 turnos)]
+  S0P1 (rival): Mota (Adriano Valerio) 453/453 [paralizado(spe -50%; no puede subir: 5 turnos) saturado(matk -50%; no puede subir: 5 turnos)]
+  S1P0 (tuya): Talassar (Lerio Saval) 435/435
+  S1P1 (tuya): Raigral (Lerio Saval) 421/421
+  Intermedio: Brelatadire 648/648 | Dracendra 291/291
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+
+  S1P0: Talassar (Lerio Saval)
+    1) Chorro a reacción [magical, agua, PB 70, prio 1, single]
+    2) Gelifracción [magical, hielo, PB 75, prio 0, single]
+    3) Empapar [magical, agua, PB 20, prio 0, single]
+    4) Barrido de cola [physical, sin tipo, PB 75, prio 0, all]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brelatadire (Lerio Saval)
+    7) Intercambio -> Dracendra (Lerio Saval)
+    8) Rendirse
+  Accion: 5
+
+  S1P1: Raigral (Lerio Saval)
+    1) Púas cargadas [status, rayo, PB -, prio 2, single]
+    2) Salto estático [physical, rayo, PB 60, prio 1, single]
+    3) Estática [magical, rayo, PB 20, prio 0, single]
+    4) Garra hendiente [physical, sin tipo, PB 75, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brelatadire (Lerio Saval)
+    7) Intercambio -> Dracendra (Lerio Saval)
+    8) Rendirse
+  Accion: 4
+    Golpe con una garra desarrollada, apoyando el peso del miembro. Sin efecto adicional.
+    1) S0P0 (rival): Risco (Adriano Valerio)
+    2) S0P1 (rival): Mota (Adriano Valerio)
+    3) S1P0 (tuya): Talassar (Lerio Saval)
+    4) S1P1 (tuya): Raigral (Lerio Saval)
+  Objetivo: q
+  Opcion no valida (1-4).
+  Objetivo: 1
+Talassar (Lerio Saval) esquiva (uso 1, 100%): exito
+Mota (Adriano Valerio) usa Rebufo
+  -> Talassar (Lerio Saval) lo esquiva
+
+  Mota (Adriano Valerio) puede retirarse voluntariamente y ser sustituida:
+    1) Brumarina (Adriano Valerio)
+    2) Gútula (Adriano Valerio)
+  Criatura (0 = quedarse): 2
+  Mota (Adriano Valerio) es sustituido por Gútula (Adriano Valerio) (rebufo)
+Gútula (Adriano Valerio) se materializa en S0P1
+  Manifestacion marea_reparadora de Gútula (Adriano Valerio)
+  Risco (Adriano Valerio) recupera 0 (266 -> 266)
+  Gútula (Adriano Valerio) recupera 0 (370 -> 370)
+Raigral (Lerio Saval) usa Garra hendiente
+  -> Risco (Adriano Valerio) pierde 49 (266 -> 217)
+Risco (Adriano Valerio) usa Barrido de cola
+  -> Talassar (Lerio Saval) lo esquiva
+  -> Raigral (Lerio Saval) pierde 308 (421 -> 113) [mundano +100%]
+
+=== Ronda 2 ===
+
+--- Adriano Valerio: ronda 2 ---
+  S1P0 (rival): Talassar (Lerio Saval) 435/435
+  S1P1 (rival): Raigral (Lerio Saval) 113/421
+  S0P0 (tuya): Risco (Adriano Valerio) 217/266 [paralizado(spe -50%; no puede subir: 4 turnos) saturado(matk -50%; no puede subir: 4 turnos)]
+  S0P1 (tuya): Gútula (Adriano Valerio) 370/370
+  Intermedio: Mota 453/453 [paralizado(spe -50%; no puede subir: 5 turnos) saturado(matk -50%; no puede subir: 5 turnos)] | Brumarina 563/563
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+
+  S0P0: Risco (Adriano Valerio)
+    1) Ariete dracónico [physical, fuego, PB 95, prio 0, single]
+    2) Llamarada [magical, fuego, PB 70, prio 0, all]
+    3) Barrido de cola [physical, sin tipo, PB 75, prio 0, all]
+    4) Zarpazo [physical, sin tipo, PB 60, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Mota (Adriano Valerio)
+    7) Intercambio -> Brumarina (Adriano Valerio)
+    8) Rendirse
+  Accion: 1
+    Dracendra concentra su fuego alrededor del torso y lo libera hacia atrás en el momento de atacar, impulsando todo su cuerpo contra el adversario como un ariete. La combustión aumenta enormemente la velocidad y la fuerza de la embestida. Sin efecto adicional.
+    1) S1P0 (rival): Talassar (Lerio Saval)
+    2) S1P1 (rival): Raigral (Lerio Saval)
+    3) S0P0 (tuya): Risco (Adriano Valerio)
+    4) S0P1 (tuya): Gútula (Adriano Valerio)
+  Objetivo: 1
+
+  S0P1: Gútula (Adriano Valerio)
+    1) Descarga de presión [magical, agua, PB 70, prio 0, single]
+    2) Depurar [status, agua, PB -, prio 0, single]
+    3) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    4) Empapar [magical, agua, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Mota (Adriano Valerio)
+    7) Intercambio -> Brumarina (Adriano Valerio)
+    8) Rendirse
+  Accion: 2
+    Elimina todos los problemas de estado de una criatura aliada.
+    1) S0P0 (tuya): Risco (Adriano Valerio)
+    2) S0P1 (tuya): Gútula (Adriano Valerio)
+  Objetivo: 1
+
+--- Lerio Saval: ronda 2 ---
+  S0P0 (rival): Risco (Adriano Valerio) 217/266 [paralizado(spe -50%; no puede subir: 4 turnos) saturado(matk -50%; no puede subir: 4 turnos)]
+  S0P1 (rival): Gútula (Adriano Valerio) 370/370
+  S1P0 (tuya): Talassar (Lerio Saval) 435/435
+  S1P1 (tuya): Raigral (Lerio Saval) 113/421
+  Intermedio: Brelatadire 648/648 | Dracendra 291/291
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+
+  S1P0: Talassar (Lerio Saval)
+    1) Chorro a reacción [magical, agua, PB 70, prio 1, single]
+    2) Gelifracción [magical, hielo, PB 75, prio 0, single]
+    3) Empapar [magical, agua, PB 20, prio 0, single]
+    4) Barrido de cola [physical, sin tipo, PB 75, prio 0, all]
+    5) Esquiva (50% de exito)
+    6) Intercambio -> Brelatadire (Lerio Saval)
+    7) Intercambio -> Dracendra (Lerio Saval)
+    8) Rendirse
+  Accion: 1
+    Talassar comprime agua frente a las mandíbulas y la expulsa en un chorro extremadamente estrecho y veloz. Si impacta, aplica Saturado con 100% de probabilidad.
+    1) S0P0 (rival): Risco (Adriano Valerio)
+    2) S0P1 (rival): Gútula (Adriano Valerio)
+    3) S1P0 (tuya): Talassar (Lerio Saval)
+    4) S1P1 (tuya): Raigral (Lerio Saval)
+  Objetivo: 1
+
+  S1P1: Raigral (Lerio Saval)
+    1) Púas cargadas [status, rayo, PB -, prio 2, single]
+    2) Salto estático [physical, rayo, PB 60, prio 1, single]
+    3) Estática [magical, rayo, PB 20, prio 0, single]
+    4) Garra hendiente [physical, sin tipo, PB 75, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brelatadire (Lerio Saval)
+    7) Intercambio -> Dracendra (Lerio Saval)
+    8) Rendirse
+  Accion: 2
+    Golpea durante un salto acelerado por electricidad. 20% de Paralizado.
+    1) S0P0 (rival): Risco (Adriano Valerio)
+    2) S0P1 (rival): Gútula (Adriano Valerio)
+    3) S1P0 (tuya): Talassar (Lerio Saval)
+    4) S1P1 (tuya): Raigral (Lerio Saval)
+  Objetivo: 2
+Raigral (Lerio Saval) usa Salto estático
+  -> Gútula (Adriano Valerio) pierde 114 (370 -> 256) x2
+  Gútula (Adriano Valerio) queda paralizado (salto_estatico)
+  (cambia el orden: Talassar (Lerio Saval) > Risco (Adriano Valerio) > Gútula (Adriano Valerio))
+Talassar (Lerio Saval) usa Chorro a reacción
+  -> Risco (Adriano Valerio) pierde 217 (217 -> 0) x2
+  Risco (Adriano Valerio) es derrotado
+Risco (Adriano Valerio): la accion falla (el usuario ya no esta activo; la accion se pierde)
+Gútula (Adriano Valerio) usa Depurar
+  -> S0P0 esta vacia: el ataque va contra Gútula (Adriano Valerio)
+  -> impacta a Gútula (Adriano Valerio)
+  Gútula (Adriano Valerio) se libra de paralizado
+
+  Reemplazo forzado en S0P0:
+    1) Mota (Adriano Valerio)
+    2) Brumarina (Adriano Valerio)
+  Criatura: 2
+  Brumarina (Adriano Valerio) entra en S0P0 (Reemplazo forzado)
+Brumarina (Adriano Valerio) se materializa en S0P0
+
+=== Ronda 3 ===
+
+--- Adriano Valerio: ronda 3 ---
+  S1P0 (rival): Talassar (Lerio Saval) 435/435
+  S1P1 (rival): Raigral (Lerio Saval) 113/421
+  S0P0 (tuya): Brumarina (Adriano Valerio) 563/563
+  S0P1 (tuya): Gútula (Adriano Valerio) 256/370
+  Intermedio: Risco (derrotada) | Mota 453/453 [paralizado(spe -50%; no puede subir: 5 turnos) saturado(matk -50%; no puede subir: 5 turnos)]
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+
+  S0P0: Brumarina (Adriano Valerio)
+    1) Corrientes cambiantes [magical, aire, PB 70, prio 0, single]
+    2) Lluvia propia [magical, agua, PB 105, prio 0, all]
+    3) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Mota (Adriano Valerio)
+    7) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 3
+    La criatura lanza un puñetazo rápido contra un punto vulnerable del oponente. Si impacta, causa daño. Si se ejecuta en el primer turno en que la criatura puede actuar tras cada materialización y el objetivo todavía no ha actuado, lo hace retroceder y le impide actuar durante ese turno. En los turnos posteriores la técnica conserva su daño y prioridad, pero no interrumpe al objetivo, aunque no se haya utilizado durante el primer turno. La posibilidad de interrumpir se recupera al retirar a la criatura al Intermedio y materializarla de nuevo.
+    1) S1P0 (rival): Talassar (Lerio Saval)
+    2) S1P1 (rival): Raigral (Lerio Saval)
+    3) S0P0 (tuya): Brumarina (Adriano Valerio)
+    4) S0P1 (tuya): Gútula (Adriano Valerio)
+  Objetivo: 1
+
+  S0P1: Gútula (Adriano Valerio)
+    1) Descarga de presión [magical, agua, PB 70, prio 0, single]
+    2) Depurar [status, agua, PB -, prio 0, single]
+    3) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    4) Empapar [magical, agua, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Mota (Adriano Valerio)
+    7) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Dispara agua comprimida; el retroceso impulsa al usuario fuera del campo después de causar daño. Ignora restricciones de retirada.
+    1) S1P0 (rival): Talassar (Lerio Saval)
+    2) S1P1 (rival): Raigral (Lerio Saval)
+    3) S0P0 (tuya): Brumarina (Adriano Valerio)
+    4) S0P1 (tuya): Gútula (Adriano Valerio)
+  Objetivo: 1
+
+--- Lerio Saval: ronda 3 ---
+  S0P0 (rival): Brumarina (Adriano Valerio) 563/563
+  S0P1 (rival): Gútula (Adriano Valerio) 256/370
+  S1P0 (tuya): Talassar (Lerio Saval) 435/435
+  S1P1 (tuya): Raigral (Lerio Saval) 113/421
+  Intermedio: Brelatadire 648/648 | Dracendra 291/291
+  Reservas viables del rival: 1
+  Sin efectos de campo activos
+
+  S1P0: Talassar (Lerio Saval)
+    1) Chorro a reacción [magical, agua, PB 70, prio 1, single]
+    2) Gelifracción [magical, hielo, PB 75, prio 0, single]
+    3) Empapar [magical, agua, PB 20, prio 0, single]
+    4) Barrido de cola [physical, sin tipo, PB 75, prio 0, all]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brelatadire (Lerio Saval)
+    7) Intercambio -> Dracendra (Lerio Saval)
+    8) Rendirse
+  Accion: 2
+    Proyecta agua superenfriada que se congela al contacto y fractura la estructura mágica. Destruye Zona antimagia antes de calcular el daño. Se considera una técnica glacial y utiliza el tipo Hielo con independencia del tipo del usuario y de sus Manifestaciones.
+    1) S0P0 (rival): Brumarina (Adriano Valerio)
+    2) S0P1 (rival): Gútula (Adriano Valerio)
+    3) S1P0 (tuya): Talassar (Lerio Saval)
+    4) S1P1 (tuya): Raigral (Lerio Saval)
+  Objetivo: 1
+
+  S1P1: Raigral (Lerio Saval)
+    1) Púas cargadas [status, rayo, PB -, prio 2, single]
+    2) Salto estático [physical, rayo, PB 60, prio 1, single]
+    3) Estática [magical, rayo, PB 20, prio 0, single]
+    4) Garra hendiente [physical, sin tipo, PB 75, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brelatadire (Lerio Saval)
+    7) Intercambio -> Dracendra (Lerio Saval)
+    8) Rendirse
+  Accion: 1
+    Hasta su siguiente acción, cada técnica de contacto que lo alcance hace perder al atacante 12,5% de Vitalidad máxima y tiene 25% de Paralizarlo.
+Brumarina (Adriano Valerio) usa Puño preciso
+  -> Talassar (Lerio Saval) pierde 7 (435 -> 428) {usa Ataque: formacion_de_caza +25%}
+  Talassar (Lerio Saval) retrocede: no podra actuar este turno
+Raigral (Lerio Saval) usa Púas cargadas
+  -> impacta a Raigral (Lerio Saval)
+  Raigral (Lerio Saval): puas_cargadas (retaliate_contact)
+Talassar (Lerio Saval): la accion falla (retrocede y no puede actuar este turno)
+Gútula (Adriano Valerio) usa Descarga de presión
+  -> Talassar (Lerio Saval) pierde 72 (428 -> 356) {usa Ataque magico: formacion_de_caza +25%}
+
+  Reemplazo forzado en S0P1:
+    1) Mota (Adriano Valerio)
+  Criatura: 1
+  Gútula (Adriano Valerio) es sustituido por Mota (Adriano Valerio) (descarga_de_presion)
+Mota (Adriano Valerio) se materializa en S0P1
+
+=== Ronda 4 ===
+
+--- Adriano Valerio: ronda 4 ---
+  S1P0 (rival): Talassar (Lerio Saval) 356/435
+  S1P1 (rival): Raigral (Lerio Saval) 113/421
+  S0P0 (tuya): Brumarina (Adriano Valerio) 563/563
+  S0P1 (tuya): Mota (Adriano Valerio) 453/453 [paralizado(spe -50%; no puede subir: 5 turnos) saturado(matk -50%; no puede subir: 5 turnos)]
+  Intermedio: Risco (derrotada) | Gútula 256/370
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+
+  S0P0: Brumarina (Adriano Valerio)
+    1) Corrientes cambiantes [magical, aire, PB 70, prio 0, single]
+    2) Lluvia propia [magical, agua, PB 105, prio 0, all]
+    3) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Gútula (Adriano Valerio)
+    7) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Tras causar daño, el usuario es sustituido. Ignora restricciones de retirada.
+    1) S1P0 (rival): Talassar (Lerio Saval)
+    2) S1P1 (rival): Raigral (Lerio Saval)
+    3) S0P0 (tuya): Brumarina (Adriano Valerio)
+    4) S0P1 (tuya): Mota (Adriano Valerio)
+  Objetivo: 1
+
+  S0P1: Mota (Adriano Valerio)
+    1) Rebufo [magical, aire, PB 55, prio 1, single]
+    2) Cortes de viento [magical, aire, PB 20 x1-5, prio 0, multi]
+    3) Desorientar [status, aire, PB -, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Gútula (Adriano Valerio)
+    7) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Golpea con una corriente generada por sus dos colas. Después de resolver el ataque puede retirarse voluntariamente y ser sustituido.
+    1) S1P0 (rival): Talassar (Lerio Saval)
+    2) S1P1 (rival): Raigral (Lerio Saval)
+    3) S0P0 (tuya): Brumarina (Adriano Valerio)
+    4) S0P1 (tuya): Mota (Adriano Valerio)
+  Objetivo: 1
+
+--- Lerio Saval: ronda 4 ---
+  S0P0 (rival): Brumarina (Adriano Valerio) 563/563
+  S0P1 (rival): Mota (Adriano Valerio) 453/453 [paralizado(spe -50%; no puede subir: 5 turnos) saturado(matk -50%; no puede subir: 5 turnos)]
+  S1P0 (tuya): Talassar (Lerio Saval) 356/435
+  S1P1 (tuya): Raigral (Lerio Saval) 113/421
+  Intermedio: Brelatadire 648/648 | Dracendra 291/291
+  Reservas viables del rival: 1
+  Sin efectos de campo activos
+
+  S1P0: Talassar (Lerio Saval)
+    1) Chorro a reacción [magical, agua, PB 70, prio 1, single]
+    2) Gelifracción [magical, hielo, PB 75, prio 0, single]
+    3) Empapar [magical, agua, PB 20, prio 0, single]
+    4) Barrido de cola [physical, sin tipo, PB 75, prio 0, all]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brelatadire (Lerio Saval)
+    7) Intercambio -> Dracendra (Lerio Saval)
+    8) Rendirse
+  Accion: 2
+    Proyecta agua superenfriada que se congela al contacto y fractura la estructura mágica. Destruye Zona antimagia antes de calcular el daño. Se considera una técnica glacial y utiliza el tipo Hielo con independencia del tipo del usuario y de sus Manifestaciones.
+    1) S0P0 (rival): Brumarina (Adriano Valerio)
+    2) S0P1 (rival): Mota (Adriano Valerio)
+    3) S1P0 (tuya): Talassar (Lerio Saval)
+    4) S1P1 (tuya): Raigral (Lerio Saval)
+  Objetivo: 1
+
+  S1P1: Raigral (Lerio Saval)
+    1) Púas cargadas [status, rayo, PB -, prio 2, single]
+    2) Salto estático [physical, rayo, PB 60, prio 1, single]
+    3) Estática [magical, rayo, PB 20, prio 0, single]
+    4) Garra hendiente [physical, sin tipo, PB 75, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brelatadire (Lerio Saval)
+    7) Intercambio -> Dracendra (Lerio Saval)
+    8) Rendirse
+  Accion: 2
+    Golpea durante un salto acelerado por electricidad. 20% de Paralizado.
+    1) S0P0 (rival): Brumarina (Adriano Valerio)
+    2) S0P1 (rival): Mota (Adriano Valerio)
+    3) S1P0 (tuya): Talassar (Lerio Saval)
+    4) S1P1 (tuya): Raigral (Lerio Saval)
+  Objetivo: 2
+Raigral (Lerio Saval) usa Salto estático
+  -> Mota (Adriano Valerio) pierde 62 (453 -> 391)
+Mota (Adriano Valerio) usa Rebufo
+  -> Talassar (Lerio Saval) pierde 41 (356 -> 315) {usa Ataque magico: saturado -50%, formacion_de_caza +25%}
+
+  Mota (Adriano Valerio) puede retirarse voluntariamente y ser sustituida:
+    1) Gútula (Adriano Valerio)
+  Criatura (0 = quedarse): 1
+  Mota (Adriano Valerio) es sustituido por Gútula (Adriano Valerio) (rebufo)
+Gútula (Adriano Valerio) se materializa en S0P1
+  Manifestacion marea_reparadora de Gútula (Adriano Valerio)
+  Brumarina (Adriano Valerio) recupera 0 (563 -> 563)
+  Gútula (Adriano Valerio) recupera 93 (256 -> 349)
+Talassar (Lerio Saval) usa Gelifracción
+  -> Brumarina (Adriano Valerio) pierde 206 (563 -> 357) x2
+Brumarina (Adriano Valerio) usa Corrientes cambiantes
+  -> Talassar (Lerio Saval) pierde 159 (315 -> 156) {usa Ataque magico: formacion_de_caza +25%}
+
+  Reemplazo forzado en S0P0:
+    1) Mota (Adriano Valerio)
+  Criatura: 1
+  Brumarina (Adriano Valerio) es sustituido por Mota (Adriano Valerio) (corrientes_cambiantes)
+Mota (Adriano Valerio) se materializa en S0P0
+
+=== Ronda 5 ===
+
+--- Adriano Valerio: ronda 5 ---
+  S1P0 (rival): Talassar (Lerio Saval) 156/435
+  S1P1 (rival): Raigral (Lerio Saval) 113/421
+  S0P0 (tuya): Mota (Adriano Valerio) 391/453 [paralizado(spe -50%; no puede subir: 5 turnos) saturado(matk -50%; no puede subir: 5 turnos)]
+  S0P1 (tuya): Gútula (Adriano Valerio) 349/370
+  Intermedio: Risco (derrotada) | Brumarina 357/563
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+
+  S0P0: Mota (Adriano Valerio)
+    1) Rebufo [magical, aire, PB 55, prio 1, single]
+    2) Cortes de viento [magical, aire, PB 20 x1-5, prio 0, multi]
+    3) Desorientar [status, aire, PB -, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brumarina (Adriano Valerio)
+    7) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Golpea con una corriente generada por sus dos colas. Después de resolver el ataque puede retirarse voluntariamente y ser sustituido.
+    1) S1P0 (rival): Talassar (Lerio Saval)
+    2) S1P1 (rival): Raigral (Lerio Saval)
+    3) S0P0 (tuya): Mota (Adriano Valerio)
+    4) S0P1 (tuya): Gútula (Adriano Valerio)
+  Objetivo: 1
+
+  S0P1: Gútula (Adriano Valerio)
+    1) Descarga de presión [magical, agua, PB 70, prio 0, single]
+    2) Depurar [status, agua, PB -, prio 0, single]
+    3) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    4) Empapar [magical, agua, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brumarina (Adriano Valerio)
+    7) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 3
+    La criatura lanza un puñetazo rápido contra un punto vulnerable del oponente. Si impacta, causa daño. Si se ejecuta en el primer turno en que la criatura puede actuar tras cada materialización y el objetivo todavía no ha actuado, lo hace retroceder y le impide actuar durante ese turno. En los turnos posteriores la técnica conserva su daño y prioridad, pero no interrumpe al objetivo, aunque no se haya utilizado durante el primer turno. La posibilidad de interrumpir se recupera al retirar a la criatura al Intermedio y materializarla de nuevo.
+    1) S1P0 (rival): Talassar (Lerio Saval)
+    2) S1P1 (rival): Raigral (Lerio Saval)
+    3) S0P0 (tuya): Mota (Adriano Valerio)
+    4) S0P1 (tuya): Gútula (Adriano Valerio)
+  Objetivo: 1
+
+--- Lerio Saval: ronda 5 ---
+  S0P0 (rival): Mota (Adriano Valerio) 391/453 [paralizado(spe -50%; no puede subir: 5 turnos) saturado(matk -50%; no puede subir: 5 turnos)]
+  S0P1 (rival): Gútula (Adriano Valerio) 349/370
+  S1P0 (tuya): Talassar (Lerio Saval) 156/435
+  S1P1 (tuya): Raigral (Lerio Saval) 113/421
+  Intermedio: Brelatadire 648/648 | Dracendra 291/291
+  Reservas viables del rival: 1
+  Sin efectos de campo activos
+
+  S1P0: Talassar (Lerio Saval)
+    1) Chorro a reacción [magical, agua, PB 70, prio 1, single]
+    2) Gelifracción [magical, hielo, PB 75, prio 0, single]
+    3) Empapar [magical, agua, PB 20, prio 0, single]
+    4) Barrido de cola [physical, sin tipo, PB 75, prio 0, all]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brelatadire (Lerio Saval)
+    7) Intercambio -> Dracendra (Lerio Saval)
+    8) Rendirse
+  Accion: 1
+    Talassar comprime agua frente a las mandíbulas y la expulsa en un chorro extremadamente estrecho y veloz. Si impacta, aplica Saturado con 100% de probabilidad.
+    1) S0P0 (rival): Mota (Adriano Valerio)
+    2) S0P1 (rival): Gútula (Adriano Valerio)
+    3) S1P0 (tuya): Talassar (Lerio Saval)
+    4) S1P1 (tuya): Raigral (Lerio Saval)
+  Objetivo: 1
+
+  S1P1: Raigral (Lerio Saval)
+    1) Púas cargadas [status, rayo, PB -, prio 2, single]
+    2) Salto estático [physical, rayo, PB 60, prio 1, single]
+    3) Estática [magical, rayo, PB 20, prio 0, single]
+    4) Garra hendiente [physical, sin tipo, PB 75, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brelatadire (Lerio Saval)
+    7) Intercambio -> Dracendra (Lerio Saval)
+    8) Rendirse
+  Accion: 2
+    Golpea durante un salto acelerado por electricidad. 20% de Paralizado.
+    1) S0P0 (rival): Mota (Adriano Valerio)
+    2) S0P1 (rival): Gútula (Adriano Valerio)
+    3) S1P0 (tuya): Talassar (Lerio Saval)
+    4) S1P1 (tuya): Raigral (Lerio Saval)
+  Objetivo: 2
+Gútula (Adriano Valerio) usa Puño preciso
+  -> Talassar (Lerio Saval) pierde 2 (156 -> 154)
+  Talassar (Lerio Saval) retrocede: no podra actuar este turno
+Raigral (Lerio Saval) usa Salto estático
+  -> Gútula (Adriano Valerio) pierde 114 (349 -> 235) x2
+Talassar (Lerio Saval): la accion falla (retrocede y no puede actuar este turno)
+Mota (Adriano Valerio) usa Rebufo
+  -> Talassar (Lerio Saval) pierde 22 (154 -> 132) {usa Ataque magico: saturado -50%}
+
+  Mota (Adriano Valerio) puede retirarse voluntariamente y ser sustituida:
+    1) Brumarina (Adriano Valerio)
+  Criatura (0 = quedarse): 1
+  Mota (Adriano Valerio) es sustituido por Brumarina (Adriano Valerio) (rebufo)
+Brumarina (Adriano Valerio) se materializa en S0P0
+
+=== Ronda 6 ===
+
+--- Adriano Valerio: ronda 6 ---
+  S1P0 (rival): Talassar (Lerio Saval) 132/435
+  S1P1 (rival): Raigral (Lerio Saval) 113/421
+  S0P0 (tuya): Brumarina (Adriano Valerio) 357/563
+  S0P1 (tuya): Gútula (Adriano Valerio) 235/370
+  Intermedio: Risco (derrotada) | Mota 391/453 [paralizado(spe -50%; no puede subir: 5 turnos) saturado(matk -50%; no puede subir: 5 turnos)]
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+
+  S0P0: Brumarina (Adriano Valerio)
+    1) Corrientes cambiantes [magical, aire, PB 70, prio 0, single]
+    2) Lluvia propia [magical, agua, PB 105, prio 0, all]
+    3) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Mota (Adriano Valerio)
+    7) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 3
+    La criatura lanza un puñetazo rápido contra un punto vulnerable del oponente. Si impacta, causa daño. Si se ejecuta en el primer turno en que la criatura puede actuar tras cada materialización y el objetivo todavía no ha actuado, lo hace retroceder y le impide actuar durante ese turno. En los turnos posteriores la técnica conserva su daño y prioridad, pero no interrumpe al objetivo, aunque no se haya utilizado durante el primer turno. La posibilidad de interrumpir se recupera al retirar a la criatura al Intermedio y materializarla de nuevo.
+    1) S1P0 (rival): Talassar (Lerio Saval)
+    2) S1P1 (rival): Raigral (Lerio Saval)
+    3) S0P0 (tuya): Brumarina (Adriano Valerio)
+    4) S0P1 (tuya): Gútula (Adriano Valerio)
+  Objetivo: 1
+
+  S0P1: Gútula (Adriano Valerio)
+    1) Descarga de presión [magical, agua, PB 70, prio 0, single]
+    2) Depurar [status, agua, PB -, prio 0, single]
+    3) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    4) Empapar [magical, agua, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Mota (Adriano Valerio)
+    7) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Dispara agua comprimida; el retroceso impulsa al usuario fuera del campo después de causar daño. Ignora restricciones de retirada.
+    1) S1P0 (rival): Talassar (Lerio Saval)
+    2) S1P1 (rival): Raigral (Lerio Saval)
+    3) S0P0 (tuya): Brumarina (Adriano Valerio)
+    4) S0P1 (tuya): Gútula (Adriano Valerio)
+  Objetivo: 1
+
+--- Lerio Saval: ronda 6 ---
+  S0P0 (rival): Brumarina (Adriano Valerio) 357/563
+  S0P1 (rival): Gútula (Adriano Valerio) 235/370
+  S1P0 (tuya): Talassar (Lerio Saval) 132/435
+  S1P1 (tuya): Raigral (Lerio Saval) 113/421
+  Intermedio: Brelatadire 648/648 | Dracendra 291/291
+  Reservas viables del rival: 1
+  Sin efectos de campo activos
+
+  S1P0: Talassar (Lerio Saval)
+    1) Chorro a reacción [magical, agua, PB 70, prio 1, single]
+    2) Gelifracción [magical, hielo, PB 75, prio 0, single]
+    3) Empapar [magical, agua, PB 20, prio 0, single]
+    4) Barrido de cola [physical, sin tipo, PB 75, prio 0, all]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brelatadire (Lerio Saval)
+    7) Intercambio -> Dracendra (Lerio Saval)
+    8) Rendirse
+  Accion: 1
+    Talassar comprime agua frente a las mandíbulas y la expulsa en un chorro extremadamente estrecho y veloz. Si impacta, aplica Saturado con 100% de probabilidad.
+    1) S0P0 (rival): Brumarina (Adriano Valerio)
+    2) S0P1 (rival): Gútula (Adriano Valerio)
+    3) S1P0 (tuya): Talassar (Lerio Saval)
+    4) S1P1 (tuya): Raigral (Lerio Saval)
+  Objetivo: 1
+
+  S1P1: Raigral (Lerio Saval)
+    1) Púas cargadas [status, rayo, PB -, prio 2, single]
+    2) Salto estático [physical, rayo, PB 60, prio 1, single]
+    3) Estática [magical, rayo, PB 20, prio 0, single]
+    4) Garra hendiente [physical, sin tipo, PB 75, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brelatadire (Lerio Saval)
+    7) Intercambio -> Dracendra (Lerio Saval)
+    8) Rendirse
+  Accion: 2
+    Golpea durante un salto acelerado por electricidad. 20% de Paralizado.
+    1) S0P0 (rival): Brumarina (Adriano Valerio)
+    2) S0P1 (rival): Gútula (Adriano Valerio)
+    3) S1P0 (tuya): Talassar (Lerio Saval)
+    4) S1P1 (tuya): Raigral (Lerio Saval)
+  Objetivo: 1
+Brumarina (Adriano Valerio) usa Puño preciso
+  -> Talassar (Lerio Saval) pierde 7 (132 -> 125) {usa Ataque: formacion_de_caza +25%}
+  Talassar (Lerio Saval) retrocede: no podra actuar este turno
+Raigral (Lerio Saval) usa Salto estático
+  -> Brumarina (Adriano Valerio) pierde 88 (357 -> 269) x2
+Talassar (Lerio Saval): la accion falla (retrocede y no puede actuar este turno)
+Gútula (Adriano Valerio) usa Descarga de presión
+  -> Talassar (Lerio Saval) pierde 72 (125 -> 53) {usa Ataque magico: formacion_de_caza +25%}
+
+  Reemplazo forzado en S0P1:
+    1) Mota (Adriano Valerio)
+  Criatura: 1
+  Gútula (Adriano Valerio) es sustituido por Mota (Adriano Valerio) (descarga_de_presion)
+Mota (Adriano Valerio) se materializa en S0P1
+
+=== Ronda 7 ===
+
+--- Adriano Valerio: ronda 7 ---
+  S1P0 (rival): Talassar (Lerio Saval) 53/435
+  S1P1 (rival): Raigral (Lerio Saval) 113/421
+  S0P0 (tuya): Brumarina (Adriano Valerio) 269/563
+  S0P1 (tuya): Mota (Adriano Valerio) 391/453 [paralizado(spe -50%; no puede subir: 5 turnos) saturado(matk -50%; no puede subir: 5 turnos)]
+  Intermedio: Risco (derrotada) | Gútula 235/370
+  Reservas viables del rival: 2
+  Sin efectos de campo activos
+
+  S0P0: Brumarina (Adriano Valerio)
+    1) Corrientes cambiantes [magical, aire, PB 70, prio 0, single]
+    2) Lluvia propia [magical, agua, PB 105, prio 0, all]
+    3) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Gútula (Adriano Valerio)
+    7) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Tras causar daño, el usuario es sustituido. Ignora restricciones de retirada.
+    1) S1P0 (rival): Talassar (Lerio Saval)
+    2) S1P1 (rival): Raigral (Lerio Saval)
+    3) S0P0 (tuya): Brumarina (Adriano Valerio)
+    4) S0P1 (tuya): Mota (Adriano Valerio)
+  Objetivo: 1
+
+  S0P1: Mota (Adriano Valerio)
+    1) Rebufo [magical, aire, PB 55, prio 1, single]
+    2) Cortes de viento [magical, aire, PB 20 x1-5, prio 0, multi]
+    3) Desorientar [status, aire, PB -, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Gútula (Adriano Valerio)
+    7) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Golpea con una corriente generada por sus dos colas. Después de resolver el ataque puede retirarse voluntariamente y ser sustituido.
+    1) S1P0 (rival): Talassar (Lerio Saval)
+    2) S1P1 (rival): Raigral (Lerio Saval)
+    3) S0P0 (tuya): Brumarina (Adriano Valerio)
+    4) S0P1 (tuya): Mota (Adriano Valerio)
+  Objetivo: 1
+
+--- Lerio Saval: ronda 7 ---
+  S0P0 (rival): Brumarina (Adriano Valerio) 269/563
+  S0P1 (rival): Mota (Adriano Valerio) 391/453 [paralizado(spe -50%; no puede subir: 5 turnos) saturado(matk -50%; no puede subir: 5 turnos)]
+  S1P0 (tuya): Talassar (Lerio Saval) 53/435
+  S1P1 (tuya): Raigral (Lerio Saval) 113/421
+  Intermedio: Brelatadire 648/648 | Dracendra 291/291
+  Reservas viables del rival: 1
+  Sin efectos de campo activos
+
+  S1P0: Talassar (Lerio Saval)
+    1) Chorro a reacción [magical, agua, PB 70, prio 1, single]
+    2) Gelifracción [magical, hielo, PB 75, prio 0, single]
+    3) Empapar [magical, agua, PB 20, prio 0, single]
+    4) Barrido de cola [physical, sin tipo, PB 75, prio 0, all]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brelatadire (Lerio Saval)
+    7) Intercambio -> Dracendra (Lerio Saval)
+    8) Rendirse
+  Accion: 2
+    Proyecta agua superenfriada que se congela al contacto y fractura la estructura mágica. Destruye Zona antimagia antes de calcular el daño. Se considera una técnica glacial y utiliza el tipo Hielo con independencia del tipo del usuario y de sus Manifestaciones.
+    1) S0P0 (rival): Brumarina (Adriano Valerio)
+    2) S0P1 (rival): Mota (Adriano Valerio)
+    3) S1P0 (tuya): Talassar (Lerio Saval)
+    4) S1P1 (tuya): Raigral (Lerio Saval)
+  Objetivo: 1
+
+  S1P1: Raigral (Lerio Saval)
+    1) Púas cargadas [status, rayo, PB -, prio 2, single]
+    2) Salto estático [physical, rayo, PB 60, prio 1, single]
+    3) Estática [magical, rayo, PB 20, prio 0, single]
+    4) Garra hendiente [physical, sin tipo, PB 75, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brelatadire (Lerio Saval)
+    7) Intercambio -> Dracendra (Lerio Saval)
+    8) Rendirse
+  Accion: 2
+    Golpea durante un salto acelerado por electricidad. 20% de Paralizado.
+    1) S0P0 (rival): Brumarina (Adriano Valerio)
+    2) S0P1 (rival): Mota (Adriano Valerio)
+    3) S1P0 (tuya): Talassar (Lerio Saval)
+    4) S1P1 (tuya): Raigral (Lerio Saval)
+  Objetivo: 1
+Raigral (Lerio Saval) usa Salto estático
+  -> Brumarina (Adriano Valerio) pierde 88 (269 -> 181) x2
+Mota (Adriano Valerio) usa Rebufo
+  -> Talassar (Lerio Saval) pierde 41 (53 -> 12) {usa Ataque magico: saturado -50%, formacion_de_caza +25%}
+
+  Mota (Adriano Valerio) puede retirarse voluntariamente y ser sustituida:
+    1) Gútula (Adriano Valerio)
+  Criatura (0 = quedarse): 1
+  Mota (Adriano Valerio) es sustituido por Gútula (Adriano Valerio) (rebufo)
+Gútula (Adriano Valerio) se materializa en S0P1
+  Manifestacion marea_reparadora de Gútula (Adriano Valerio)
+  Brumarina (Adriano Valerio) recupera 141 (181 -> 322)
+  Gútula (Adriano Valerio) recupera 93 (235 -> 328)
+Talassar (Lerio Saval) usa Gelifracción
+  -> Brumarina (Adriano Valerio) pierde 206 (322 -> 116) x2
+Brumarina (Adriano Valerio) usa Corrientes cambiantes
+  -> Talassar (Lerio Saval) pierde 12 (12 -> 0) {usa Ataque magico: formacion_de_caza +25%}
+  Talassar (Lerio Saval) es derrotado
+
+  Reemplazo forzado en S0P0:
+    1) Mota (Adriano Valerio)
+  Criatura: 1
+  Brumarina (Adriano Valerio) es sustituido por Mota (Adriano Valerio) (corrientes_cambiantes)
+Mota (Adriano Valerio) se materializa en S0P0
+
+  Reemplazo forzado en S1P0:
+    1) Brelatadire (Lerio Saval)
+    2) Dracendra (Lerio Saval)
+  Criatura: 2
+  Dracendra (Lerio Saval) entra en S1P0 (Reemplazo forzado)
+Dracendra (Lerio Saval) se materializa en S1P0
+
+=== Ronda 8 ===
+
+--- Adriano Valerio: ronda 8 ---
+  S1P0 (rival): Dracendra (Lerio Saval) 291/291
+  S1P1 (rival): Raigral (Lerio Saval) 113/421
+  S0P0 (tuya): Mota (Adriano Valerio) 391/453 [paralizado(spe -50%; no puede subir: 5 turnos) saturado(matk -50%; no puede subir: 5 turnos)]
+  S0P1 (tuya): Gútula (Adriano Valerio) 328/370
+  Intermedio: Risco (derrotada) | Brumarina 116/563
+  Reservas viables del rival: 1
+  Sin efectos de campo activos
+
+  S0P0: Mota (Adriano Valerio)
+    1) Rebufo [magical, aire, PB 55, prio 1, single]
+    2) Cortes de viento [magical, aire, PB 20 x1-5, prio 0, multi]
+    3) Desorientar [status, aire, PB -, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brumarina (Adriano Valerio)
+    7) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 3
+    Aplica Desorientado.
+    1) S1P0 (rival): Dracendra (Lerio Saval)
+    2) S1P1 (rival): Raigral (Lerio Saval)
+    3) S0P0 (tuya): Mota (Adriano Valerio)
+    4) S0P1 (tuya): Gútula (Adriano Valerio)
+  Objetivo: 1
+
+  S0P1: Gútula (Adriano Valerio)
+    1) Descarga de presión [magical, agua, PB 70, prio 0, single]
+    2) Depurar [status, agua, PB -, prio 0, single]
+    3) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    4) Empapar [magical, agua, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brumarina (Adriano Valerio)
+    7) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 3
+    La criatura lanza un puñetazo rápido contra un punto vulnerable del oponente. Si impacta, causa daño. Si se ejecuta en el primer turno en que la criatura puede actuar tras cada materialización y el objetivo todavía no ha actuado, lo hace retroceder y le impide actuar durante ese turno. En los turnos posteriores la técnica conserva su daño y prioridad, pero no interrumpe al objetivo, aunque no se haya utilizado durante el primer turno. La posibilidad de interrumpir se recupera al retirar a la criatura al Intermedio y materializarla de nuevo.
+    1) S1P0 (rival): Dracendra (Lerio Saval)
+    2) S1P1 (rival): Raigral (Lerio Saval)
+    3) S0P0 (tuya): Mota (Adriano Valerio)
+    4) S0P1 (tuya): Gútula (Adriano Valerio)
+  Objetivo: 1
+
+--- Lerio Saval: ronda 8 ---
+  S0P0 (rival): Mota (Adriano Valerio) 391/453 [paralizado(spe -50%; no puede subir: 5 turnos) saturado(matk -50%; no puede subir: 5 turnos)]
+  S0P1 (rival): Gútula (Adriano Valerio) 328/370
+  S1P0 (tuya): Dracendra (Lerio Saval) 291/291
+  S1P1 (tuya): Raigral (Lerio Saval) 113/421
+  Intermedio: Brelatadire 648/648 | Talassar (derrotada)
+  Reservas viables del rival: 1
+  Sin efectos de campo activos
+
+  S1P0: Dracendra (Lerio Saval)
+    1) Ariete dracónico [physical, fuego, PB 95, prio 0, single]
+    2) Fauces en llamas [physical, fuego, PB 60, prio 0, single]
+    3) Barrido de cola [physical, sin tipo, PB 75, prio 0, all]
+    4) Garra hendiente [physical, sin tipo, PB 75, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brelatadire (Lerio Saval)
+    7) Rendirse
+     -  Intercambio -> Talassar (Lerio Saval): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Dracendra concentra su fuego alrededor del torso y lo libera hacia atrás en el momento de atacar, impulsando todo su cuerpo contra el adversario como un ariete. La combustión aumenta enormemente la velocidad y la fuerza de la embestida. Sin efecto adicional.
+    1) S0P0 (rival): Mota (Adriano Valerio)
+    2) S0P1 (rival): Gútula (Adriano Valerio)
+    3) S1P0 (tuya): Dracendra (Lerio Saval)
+    4) S1P1 (tuya): Raigral (Lerio Saval)
+  Objetivo: 1
+
+  S1P1: Raigral (Lerio Saval)
+    1) Púas cargadas [status, rayo, PB -, prio 2, single]
+    2) Salto estático [physical, rayo, PB 60, prio 1, single]
+    3) Estática [magical, rayo, PB 20, prio 0, single]
+    4) Garra hendiente [physical, sin tipo, PB 75, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brelatadire (Lerio Saval)
+    7) Rendirse
+     -  Intercambio -> Talassar (Lerio Saval): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 2
+    Golpea durante un salto acelerado por electricidad. 20% de Paralizado.
+    1) S0P0 (rival): Mota (Adriano Valerio)
+    2) S0P1 (rival): Gútula (Adriano Valerio)
+    3) S1P0 (tuya): Dracendra (Lerio Saval)
+    4) S1P1 (tuya): Raigral (Lerio Saval)
+  Objetivo: 1
+Gútula (Adriano Valerio) usa Puño preciso
+  -> Dracendra (Lerio Saval) pierde 2 (291 -> 289)
+  Dracendra (Lerio Saval) retrocede: no podra actuar este turno
+Raigral (Lerio Saval) usa Salto estático
+  -> Mota (Adriano Valerio) pierde 62 (391 -> 329)
+Dracendra (Lerio Saval): la accion falla (retrocede y no puede actuar este turno)
+Mota (Adriano Valerio) usa Desorientar
+  -> impacta a Dracendra (Lerio Saval)
+  Dracendra (Lerio Saval) queda desorientado (desorientar)
+
+=== Ronda 9 ===
+
+--- Adriano Valerio: ronda 9 ---
+  S1P0 (rival): Dracendra (Lerio Saval) 289/291 [desorientado(accuracy -25%; no puede repetir tecnica: 4 turnos)]
+  S1P1 (rival): Raigral (Lerio Saval) 113/421
+  S0P0 (tuya): Mota (Adriano Valerio) 329/453 [paralizado(spe -50%; no puede subir: 4 turnos) saturado(matk -50%; no puede subir: 4 turnos)]
+  S0P1 (tuya): Gútula (Adriano Valerio) 328/370
+  Intermedio: Risco (derrotada) | Brumarina 116/563
+  Reservas viables del rival: 1
+  Sin efectos de campo activos
+
+  S0P0: Mota (Adriano Valerio)
+    1) Rebufo [magical, aire, PB 55, prio 1, single]
+    2) Cortes de viento [magical, aire, PB 20 x1-5, prio 0, multi]
+    3) Desorientar [status, aire, PB -, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brumarina (Adriano Valerio)
+    7) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Golpea con una corriente generada por sus dos colas. Después de resolver el ataque puede retirarse voluntariamente y ser sustituido.
+    1) S1P0 (rival): Dracendra (Lerio Saval)
+    2) S1P1 (rival): Raigral (Lerio Saval)
+    3) S0P0 (tuya): Mota (Adriano Valerio)
+    4) S0P1 (tuya): Gútula (Adriano Valerio)
+  Objetivo: 1
+
+  S0P1: Gútula (Adriano Valerio)
+    1) Descarga de presión [magical, agua, PB 70, prio 0, single]
+    2) Depurar [status, agua, PB -, prio 0, single]
+    3) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    4) Empapar [magical, agua, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brumarina (Adriano Valerio)
+    7) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Dispara agua comprimida; el retroceso impulsa al usuario fuera del campo después de causar daño. Ignora restricciones de retirada.
+    1) S1P0 (rival): Dracendra (Lerio Saval)
+    2) S1P1 (rival): Raigral (Lerio Saval)
+    3) S0P0 (tuya): Mota (Adriano Valerio)
+    4) S0P1 (tuya): Gútula (Adriano Valerio)
+  Objetivo: 1
+
+--- Lerio Saval: ronda 9 ---
+  S0P0 (rival): Mota (Adriano Valerio) 329/453 [paralizado(spe -50%; no puede subir: 4 turnos) saturado(matk -50%; no puede subir: 4 turnos)]
+  S0P1 (rival): Gútula (Adriano Valerio) 328/370
+  S1P0 (tuya): Dracendra (Lerio Saval) 289/291 [desorientado(accuracy -25%; no puede repetir tecnica: 4 turnos)]
+  S1P1 (tuya): Raigral (Lerio Saval) 113/421
+  Intermedio: Brelatadire 648/648 | Talassar (derrotada)
+  Reservas viables del rival: 1
+  Sin efectos de campo activos
+
+  S1P0: Dracendra (Lerio Saval)
+    1) Ariete dracónico [physical, fuego, PB 95, prio 0, single]
+    2) Fauces en llamas [physical, fuego, PB 60, prio 0, single]
+    3) Barrido de cola [physical, sin tipo, PB 75, prio 0, all]
+    4) Garra hendiente [physical, sin tipo, PB 75, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brelatadire (Lerio Saval)
+    7) Rendirse
+     -  Intercambio -> Talassar (Lerio Saval): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Dracendra concentra su fuego alrededor del torso y lo libera hacia atrás en el momento de atacar, impulsando todo su cuerpo contra el adversario como un ariete. La combustión aumenta enormemente la velocidad y la fuerza de la embestida. Sin efecto adicional.
+    1) S0P0 (rival): Mota (Adriano Valerio)
+    2) S0P1 (rival): Gútula (Adriano Valerio)
+    3) S1P0 (tuya): Dracendra (Lerio Saval)
+    4) S1P1 (tuya): Raigral (Lerio Saval)
+  Objetivo: 1
+
+  S1P1: Raigral (Lerio Saval)
+    1) Púas cargadas [status, rayo, PB -, prio 2, single]
+    2) Salto estático [physical, rayo, PB 60, prio 1, single]
+    3) Estática [magical, rayo, PB 20, prio 0, single]
+    4) Garra hendiente [physical, sin tipo, PB 75, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brelatadire (Lerio Saval)
+    7) Rendirse
+     -  Intercambio -> Talassar (Lerio Saval): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 2
+    Golpea durante un salto acelerado por electricidad. 20% de Paralizado.
+    1) S0P0 (rival): Mota (Adriano Valerio)
+    2) S0P1 (rival): Gútula (Adriano Valerio)
+    3) S1P0 (tuya): Dracendra (Lerio Saval)
+    4) S1P1 (tuya): Raigral (Lerio Saval)
+  Objetivo: 1
+Raigral (Lerio Saval) usa Salto estático
+  -> Mota (Adriano Valerio) pierde 62 (329 -> 267)
+Mota (Adriano Valerio) usa Rebufo
+  -> Dracendra (Lerio Saval) pierde 15 (289 -> 274) x0.5 {usa Ataque magico: saturado -50%}
+
+  Mota (Adriano Valerio) puede retirarse voluntariamente y ser sustituida:
+    1) Brumarina (Adriano Valerio)
+  Criatura (0 = quedarse): 1
+  Mota (Adriano Valerio) es sustituido por Brumarina (Adriano Valerio) (rebufo)
+Brumarina (Adriano Valerio) se materializa en S0P0
+Dracendra (Lerio Saval) usa Ariete dracónico
+  -> Brumarina (Adriano Valerio) pierde 116 (116 -> 0) [combustion +25%]
+  Brumarina (Adriano Valerio) es derrotado
+Gútula (Adriano Valerio) usa Descarga de presión
+  -> Dracendra (Lerio Saval) pierde 139 (274 -> 135) x2
+
+  Reemplazo forzado en S0P1:
+    1) Mota (Adriano Valerio)
+  Criatura: 1
+  Gútula (Adriano Valerio) es sustituido por Mota (Adriano Valerio) (descarga_de_presion)
+Mota (Adriano Valerio) se materializa en S0P1
+
+  Reemplazo forzado en S0P0:
+    1) Gútula (Adriano Valerio)
+  Criatura: 1
+  Gútula (Adriano Valerio) entra en S0P0 (Reemplazo forzado)
+Gútula (Adriano Valerio) se materializa en S0P0
+  Manifestacion marea_reparadora de Gútula (Adriano Valerio)
+  Mota (Adriano Valerio) recupera 113 (267 -> 380)
+  Gútula (Adriano Valerio) recupera 42 (328 -> 370)
+
+=== Ronda 10 ===
+
+--- Adriano Valerio: ronda 10 ---
+  S1P0 (rival): Dracendra (Lerio Saval) 135/291 [desorientado(accuracy -25%; no puede repetir tecnica: 3 turnos)]
+  S1P1 (rival): Raigral (Lerio Saval) 113/421
+  S0P0 (tuya): Gútula (Adriano Valerio) 370/370
+  S0P1 (tuya): Mota (Adriano Valerio) 380/453 [paralizado(spe -50%; no puede subir: 4 turnos) saturado(matk -50%; no puede subir: 4 turnos)]
+  Intermedio: Risco (derrotada) | Brumarina (derrotada)
+  Reservas viables del rival: 1
+  Sin efectos de campo activos
+
+  S0P0: Gútula (Adriano Valerio)
+    1) Descarga de presión [magical, agua, PB 70, prio 0, single]
+    2) Depurar [status, agua, PB -, prio 0, single]
+    3) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    4) Empapar [magical, agua, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+     -  Intercambio -> Brumarina (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 3
+    La criatura lanza un puñetazo rápido contra un punto vulnerable del oponente. Si impacta, causa daño. Si se ejecuta en el primer turno en que la criatura puede actuar tras cada materialización y el objetivo todavía no ha actuado, lo hace retroceder y le impide actuar durante ese turno. En los turnos posteriores la técnica conserva su daño y prioridad, pero no interrumpe al objetivo, aunque no se haya utilizado durante el primer turno. La posibilidad de interrumpir se recupera al retirar a la criatura al Intermedio y materializarla de nuevo.
+    1) S1P0 (rival): Dracendra (Lerio Saval)
+    2) S1P1 (rival): Raigral (Lerio Saval)
+    3) S0P0 (tuya): Gútula (Adriano Valerio)
+    4) S0P1 (tuya): Mota (Adriano Valerio)
+  Objetivo: 1
+
+  S0P1: Mota (Adriano Valerio)
+    1) Rebufo [magical, aire, PB 55, prio 1, single]
+    2) Cortes de viento [magical, aire, PB 20 x1-5, prio 0, multi]
+    3) Desorientar [status, aire, PB -, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+     -  Intercambio -> Brumarina (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 2
+    Lanza entre 1 y 5 cuchillas de aire. Si al menos una impacta, la curación que reciba el objetivo se reduce un 25% hasta que se retire.
+  Hasta 2 objetivos (uno por impacto como maximo), en orden.
+    1) S1P0 (rival): Dracendra (Lerio Saval)
+    2) S1P1 (rival): Raigral (Lerio Saval)
+  Objetivo 1: 1
+    1) S1P1 (rival): Raigral (Lerio Saval)
+  Objetivo 2 (0 = terminar): 1
+
+--- Lerio Saval: ronda 10 ---
+  S0P0 (rival): Gútula (Adriano Valerio) 370/370
+  S0P1 (rival): Mota (Adriano Valerio) 380/453 [paralizado(spe -50%; no puede subir: 4 turnos) saturado(matk -50%; no puede subir: 4 turnos)]
+  S1P0 (tuya): Dracendra (Lerio Saval) 135/291 [desorientado(accuracy -25%; no puede repetir tecnica: 3 turnos)]
+  S1P1 (tuya): Raigral (Lerio Saval) 113/421
+  Intermedio: Brelatadire 648/648 | Talassar (derrotada)
+  Reservas viables del rival: 0
+  Sin efectos de campo activos
+
+  S1P0: Dracendra (Lerio Saval)
+    1) Fauces en llamas [physical, fuego, PB 60, prio 0, single]
+    2) Barrido de cola [physical, sin tipo, PB 75, prio 0, all]
+    3) Garra hendiente [physical, sin tipo, PB 75, prio 0, single]
+    4) Esquiva (100% de exito)
+    5) Intercambio -> Brelatadire (Lerio Saval)
+    6) Rendirse
+     -  Ariete dracónico [physical, fuego, PB 95, prio 0, single]: no disponible (desorientado: no puede repetir la tecnica del turno anterior (24.8); CANON-MECHANICS 14.3)
+     -  Intercambio -> Talassar (Lerio Saval): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 2
+    Barre con la cola y golpea a todos los rivales presentes. Requiere una cola capaz de realizar ese movimiento. Ocupa un espacio de técnica, sin consumir Coste de Vínculo.
+
+  S1P1: Raigral (Lerio Saval)
+    1) Púas cargadas [status, rayo, PB -, prio 2, single]
+    2) Salto estático [physical, rayo, PB 60, prio 1, single]
+    3) Estática [magical, rayo, PB 20, prio 0, single]
+    4) Garra hendiente [physical, sin tipo, PB 75, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brelatadire (Lerio Saval)
+    7) Rendirse
+     -  Intercambio -> Talassar (Lerio Saval): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 2
+    Golpea durante un salto acelerado por electricidad. 20% de Paralizado.
+    1) S0P0 (rival): Gútula (Adriano Valerio)
+    2) S0P1 (rival): Mota (Adriano Valerio)
+    3) S1P0 (tuya): Dracendra (Lerio Saval)
+    4) S1P1 (tuya): Raigral (Lerio Saval)
+  Objetivo: 1
+Gútula (Adriano Valerio) usa Puño preciso
+  -> Dracendra (Lerio Saval) pierde 2 (135 -> 133)
+  Dracendra (Lerio Saval) retrocede: no podra actuar este turno
+Raigral (Lerio Saval) usa Salto estático
+  -> Gútula (Adriano Valerio) pierde 114 (370 -> 256) x2
+Dracendra (Lerio Saval): la accion falla (retrocede y no puede actuar este turno)
+Mota (Adriano Valerio) usa Cortes de viento
+  2 impactos
+  -> Dracendra (Lerio Saval) pierde 5 (133 -> 128) x0.5 {usa Ataque magico: saturado -50%}
+  -> Dracendra (Lerio Saval) pierde 5 (128 -> 123) x0.5 {usa Ataque magico: saturado -50%}
+  Dracendra (Lerio Saval): cortes_de_viento (healing_mod)
+
+=== Ronda 11 ===
+
+--- Adriano Valerio: ronda 11 ---
+  S1P0 (rival): Dracendra (Lerio Saval) 123/291 [desorientado(accuracy -25%; no puede repetir tecnica: 2 turnos)]
+  S1P1 (rival): Raigral (Lerio Saval) 113/421
+  S0P0 (tuya): Gútula (Adriano Valerio) 256/370
+  S0P1 (tuya): Mota (Adriano Valerio) 380/453 [paralizado(spe -50%; no puede subir: 3 turnos) saturado(matk -50%; no puede subir: 3 turnos)]
+  Intermedio: Risco (derrotada) | Brumarina (derrotada)
+  Reservas viables del rival: 1
+  Sin efectos de campo activos
+
+  S0P0: Gútula (Adriano Valerio)
+    1) Descarga de presión [magical, agua, PB 70, prio 0, single]
+    2) Depurar [status, agua, PB -, prio 0, single]
+    3) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    4) Empapar [magical, agua, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+     -  Intercambio -> Brumarina (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Dispara agua comprimida; el retroceso impulsa al usuario fuera del campo después de causar daño. Ignora restricciones de retirada.
+    1) S1P0 (rival): Dracendra (Lerio Saval)
+    2) S1P1 (rival): Raigral (Lerio Saval)
+    3) S0P0 (tuya): Gútula (Adriano Valerio)
+    4) S0P1 (tuya): Mota (Adriano Valerio)
+  Objetivo: q
+  Opcion no valida (1-4).
+  Objetivo: 1
+
+  S0P1: Mota (Adriano Valerio)
+    1) Rebufo [magical, aire, PB 55, prio 1, single]
+    2) Cortes de viento [magical, aire, PB 20 x1-5, prio 0, multi]
+    3) Desorientar [status, aire, PB -, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+     -  Intercambio -> Brumarina (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 2
+    Lanza entre 1 y 5 cuchillas de aire. Si al menos una impacta, la curación que reciba el objetivo se reduce un 25% hasta que se retire.
+  Hasta 2 objetivos (uno por impacto como maximo), en orden.
+    1) S1P0 (rival): Dracendra (Lerio Saval)
+    2) S1P1 (rival): Raigral (Lerio Saval)
+  Objetivo 1: 1
+    1) S1P1 (rival): Raigral (Lerio Saval)
+  Objetivo 2 (0 = terminar): q
+  Opcion no valida (0-1).
+  Objetivo 2 (0 = terminar): 1
+
+--- Lerio Saval: ronda 11 ---
+  S0P0 (rival): Gútula (Adriano Valerio) 256/370
+  S0P1 (rival): Mota (Adriano Valerio) 380/453 [paralizado(spe -50%; no puede subir: 3 turnos) saturado(matk -50%; no puede subir: 3 turnos)]
+  S1P0 (tuya): Dracendra (Lerio Saval) 123/291 [desorientado(accuracy -25%; no puede repetir tecnica: 2 turnos)]
+  S1P1 (tuya): Raigral (Lerio Saval) 113/421
+  Intermedio: Brelatadire 648/648 | Talassar (derrotada)
+  Reservas viables del rival: 0
+  Sin efectos de campo activos
+
+  S1P0: Dracendra (Lerio Saval)
+    1) Fauces en llamas [physical, fuego, PB 60, prio 0, single]
+    2) Barrido de cola [physical, sin tipo, PB 75, prio 0, all]
+    3) Garra hendiente [physical, sin tipo, PB 75, prio 0, single]
+    4) Esquiva (100% de exito)
+    5) Intercambio -> Brelatadire (Lerio Saval)
+    6) Rendirse
+     -  Ariete dracónico [physical, fuego, PB 95, prio 0, single]: no disponible (desorientado: no puede repetir la tecnica del turno anterior (24.8); CANON-MECHANICS 14.3)
+     -  Intercambio -> Talassar (Lerio Saval): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    20% de Quemado.
+    1) S0P0 (rival): Gútula (Adriano Valerio)
+    2) S0P1 (rival): Mota (Adriano Valerio)
+    3) S1P0 (tuya): Dracendra (Lerio Saval)
+    4) S1P1 (tuya): Raigral (Lerio Saval)
+  Objetivo: 1
+
+  S1P1: Raigral (Lerio Saval)
+    1) Púas cargadas [status, rayo, PB -, prio 2, single]
+    2) Salto estático [physical, rayo, PB 60, prio 1, single]
+    3) Estática [magical, rayo, PB 20, prio 0, single]
+    4) Garra hendiente [physical, sin tipo, PB 75, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Intercambio -> Brelatadire (Lerio Saval)
+    7) Rendirse
+     -  Intercambio -> Talassar (Lerio Saval): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 2
+    Golpea durante un salto acelerado por electricidad. 20% de Paralizado.
+    1) S0P0 (rival): Gútula (Adriano Valerio)
+    2) S0P1 (rival): Mota (Adriano Valerio)
+    3) S1P0 (tuya): Dracendra (Lerio Saval)
+    4) S1P1 (tuya): Raigral (Lerio Saval)
+  Objetivo: 1
+Raigral (Lerio Saval) usa Salto estático
+  -> Gútula (Adriano Valerio) pierde 114 (256 -> 142) x2
+Dracendra (Lerio Saval) usa Fauces en llamas
+  -> Gútula (Adriano Valerio) pierde 92 (142 -> 50) x0.5 [combustion +25%]
+Mota (Adriano Valerio) usa Cortes de viento
+  1 impactos
+  -> Dracendra (Lerio Saval) pierde 5 (123 -> 118) x0.5 {usa Ataque magico: saturado -50%}
+  Dracendra (Lerio Saval): cortes_de_viento (healing_mod)
+Gútula (Adriano Valerio) usa Descarga de presión
+  -> Dracendra (Lerio Saval) pierde 118 (118 -> 0) x2
+  Dracendra (Lerio Saval) es derrotado
+  Gútula (Adriano Valerio) no puede ser sustituido (no hay reservas viables)
+
+  Reemplazo forzado en S1P0:
+    1) Brelatadire (Lerio Saval)
+  Criatura: 1
+  Brelatadire (Lerio Saval) entra en S1P0 (Reemplazo forzado)
+Brelatadire (Lerio Saval) se materializa en S1P0
+
+=== Ronda 12 ===
+
+--- Adriano Valerio: ronda 12 ---
+  S1P0 (rival): Brelatadire (Lerio Saval) 648/648
+  S1P1 (rival): Raigral (Lerio Saval) 113/421
+  S0P0 (tuya): Gútula (Adriano Valerio) 50/370
+  S0P1 (tuya): Mota (Adriano Valerio) 380/453 [paralizado(spe -50%; no puede subir: 2 turnos) saturado(matk -50%; no puede subir: 2 turnos)]
+  Intermedio: Risco (derrotada) | Brumarina (derrotada)
+  Reservas viables del rival: 0
+  Sin efectos de campo activos
+
+  S0P0: Gútula (Adriano Valerio)
+    1) Descarga de presión [magical, agua, PB 70, prio 0, single]
+    2) Depurar [status, agua, PB -, prio 0, single]
+    3) Puño preciso [physical, sin tipo, PB 15, prio 3, single]
+    4) Empapar [magical, agua, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+     -  Intercambio -> Brumarina (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Dispara agua comprimida; el retroceso impulsa al usuario fuera del campo después de causar daño. Ignora restricciones de retirada.
+    1) S1P0 (rival): Brelatadire (Lerio Saval)
+    2) S1P1 (rival): Raigral (Lerio Saval)
+    3) S0P0 (tuya): Gútula (Adriano Valerio)
+    4) S0P1 (tuya): Mota (Adriano Valerio)
+  Objetivo: 1
+
+  S0P1: Mota (Adriano Valerio)
+    1) Rebufo [magical, aire, PB 55, prio 1, single]
+    2) Cortes de viento [magical, aire, PB 20 x1-5, prio 0, multi]
+    3) Desorientar [status, aire, PB -, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+     -  Intercambio -> Brumarina (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: q
+  Opcion no valida (1-6).
+  Accion: 1
+    Golpea con una corriente generada por sus dos colas. Después de resolver el ataque puede retirarse voluntariamente y ser sustituido.
+    1) S1P0 (rival): Brelatadire (Lerio Saval)
+    2) S1P1 (rival): Raigral (Lerio Saval)
+    3) S0P0 (tuya): Gútula (Adriano Valerio)
+    4) S0P1 (tuya): Mota (Adriano Valerio)
+  Objetivo: 1
+
+--- Lerio Saval: ronda 12 ---
+  S0P0 (rival): Gútula (Adriano Valerio) 50/370
+  S0P1 (rival): Mota (Adriano Valerio) 380/453 [paralizado(spe -50%; no puede subir: 2 turnos) saturado(matk -50%; no puede subir: 2 turnos)]
+  S1P0 (tuya): Brelatadire (Lerio Saval) 648/648
+  S1P1 (tuya): Raigral (Lerio Saval) 113/421
+  Intermedio: Dracendra (derrotada) | Talassar (derrotada)
+  Reservas viables del rival: 0
+  Sin efectos de campo activos
+
+  S1P0: Brelatadire (Lerio Saval)
+    1) Quiebro aéreo [physical, aire, PB 90, prio 2, single]
+    2) Hoja de viento [magical, aire, PB 75, prio 0, single]
+    3) Pedrada [magical, tierra, PB 20, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Rendirse
+     -  Intercambio -> Dracendra (Lerio Saval): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+     -  Intercambio -> Talassar (Lerio Saval): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Corrige el salto a mitad del movimiento. Después de golpear, la Precisión del siguiente ataque dirigido contra él se reduce 25%.
+    1) S0P0 (rival): Gútula (Adriano Valerio)
+    2) S0P1 (rival): Mota (Adriano Valerio)
+    3) S1P0 (tuya): Brelatadire (Lerio Saval)
+    4) S1P1 (tuya): Raigral (Lerio Saval)
+  Objetivo: 1
+
+  S1P1: Raigral (Lerio Saval)
+    1) Púas cargadas [status, rayo, PB -, prio 2, single]
+    2) Salto estático [physical, rayo, PB 60, prio 1, single]
+    3) Estática [magical, rayo, PB 20, prio 0, single]
+    4) Garra hendiente [physical, sin tipo, PB 75, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Rendirse
+     -  Intercambio -> Dracendra (Lerio Saval): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+     -  Intercambio -> Talassar (Lerio Saval): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 2
+    Golpea durante un salto acelerado por electricidad. 20% de Paralizado.
+    1) S0P0 (rival): Gútula (Adriano Valerio)
+    2) S0P1 (rival): Mota (Adriano Valerio)
+    3) S1P0 (tuya): Brelatadire (Lerio Saval)
+    4) S1P1 (tuya): Raigral (Lerio Saval)
+  Objetivo: 1
+Brelatadire (Lerio Saval) usa Quiebro aéreo
+  -> Gútula (Adriano Valerio) pierde 50 (50 -> 0) [filo_del_viento +25%]
+  Gútula (Adriano Valerio) es derrotado
+  Brelatadire (Lerio Saval): quiebro_aereo (incoming_accuracy)
+Raigral (Lerio Saval) usa Salto estático
+  -> S0P0 esta vacia: el ataque va contra Mota (Adriano Valerio)
+  -> Mota (Adriano Valerio) pierde 62 (380 -> 318)
+  Mota (Adriano Valerio) ya estaba paralizado
+Mota (Adriano Valerio) usa Rebufo
+  -> Brelatadire (Lerio Saval) pierde 46 (648 -> 602) x2 {usa Ataque magico: saturado -50%}
+  Mota (Adriano Valerio) no puede ser sustituido (no hay reservas viables)
+Gútula (Adriano Valerio): la accion falla (el usuario ya no esta activo; la accion se pierde)
+  S0P0 queda vacia: no hay reservas
+
+=== Ronda 13 ===
+
+--- Adriano Valerio: ronda 13 ---
+  S1P0 (rival): Brelatadire (Lerio Saval) 602/648
+  S1P1 (rival): Raigral (Lerio Saval) 113/421
+  S0P0 (tuya): vacia
+  S0P1 (tuya): Mota (Adriano Valerio) 318/453 [paralizado(spe -50%; no puede subir: 1 turno) saturado(matk -50%; no puede subir: 1 turno)]
+  Intermedio: Risco (derrotada) | Brumarina (derrotada) | Gútula (derrotada)
+  Reservas viables del rival: 0
+  Sin efectos de campo activos
+
+  S0P1: Mota (Adriano Valerio)
+    1) Rebufo [magical, aire, PB 55, prio 1, single]
+    2) Cortes de viento [magical, aire, PB 20 x1-5, prio 0, multi]
+    3) Desorientar [status, aire, PB -, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Rendirse
+     -  Intercambio -> Risco (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+     -  Intercambio -> Brumarina (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+     -  Intercambio -> Gútula (Adriano Valerio): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Golpea con una corriente generada por sus dos colas. Después de resolver el ataque puede retirarse voluntariamente y ser sustituido.
+    1) S1P0 (rival): Brelatadire (Lerio Saval)
+    2) S1P1 (rival): Raigral (Lerio Saval)
+    3) S0P0 (tuya): vacia
+    4) S0P1 (tuya): Mota (Adriano Valerio)
+  Objetivo: 1
+
+--- Lerio Saval: ronda 13 ---
+  S0P0 (rival): vacia
+  S0P1 (rival): Mota (Adriano Valerio) 318/453 [paralizado(spe -50%; no puede subir: 1 turno) saturado(matk -50%; no puede subir: 1 turno)]
+  S1P0 (tuya): Brelatadire (Lerio Saval) 602/648
+  S1P1 (tuya): Raigral (Lerio Saval) 113/421
+  Intermedio: Dracendra (derrotada) | Talassar (derrotada)
+  Reservas viables del rival: 0
+  Sin efectos de campo activos
+
+  S1P0: Brelatadire (Lerio Saval)
+    1) Quiebro aéreo [physical, aire, PB 90, prio 2, single]
+    2) Hoja de viento [magical, aire, PB 75, prio 0, single]
+    3) Pedrada [magical, tierra, PB 20, prio 0, single]
+    4) Corte Viento [magical, aire, PB 20, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Rendirse
+     -  Intercambio -> Dracendra (Lerio Saval): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+     -  Intercambio -> Talassar (Lerio Saval): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 1
+    Corrige el salto a mitad del movimiento. Después de golpear, la Precisión del siguiente ataque dirigido contra él se reduce 25%.
+    1) S0P0 (rival): vacia
+    2) S0P1 (rival): Mota (Adriano Valerio)
+    3) S1P0 (tuya): Brelatadire (Lerio Saval)
+    4) S1P1 (tuya): Raigral (Lerio Saval)
+  Objetivo: 1
+
+  S1P1: Raigral (Lerio Saval)
+    1) Púas cargadas [status, rayo, PB -, prio 2, single]
+    2) Salto estático [physical, rayo, PB 60, prio 1, single]
+    3) Estática [magical, rayo, PB 20, prio 0, single]
+    4) Garra hendiente [physical, sin tipo, PB 75, prio 0, single]
+    5) Esquiva (100% de exito)
+    6) Rendirse
+     -  Intercambio -> Dracendra (Lerio Saval): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+     -  Intercambio -> Talassar (Lerio Saval): no disponible (no es una reserva viable; CANON-MECHANICS 26.1)
+  Accion: 2
+    Golpea durante un salto acelerado por electricidad. 20% de Paralizado.
+    1) S0P0 (rival): vacia
+    2) S0P1 (rival): Mota (Adriano Valerio)
+    3) S1P0 (tuya): Brelatadire (Lerio Saval)
+    4) S1P1 (tuya): Raigral (Lerio Saval)
+  Objetivo: 2
+Brelatadire (Lerio Saval) usa Quiebro aéreo
+  -> S0P0 esta vacia: el ataque va contra Mota (Adriano Valerio)
+  -> Mota (Adriano Valerio) pierde 274 (318 -> 44) [filo_del_viento +25%]
+  Brelatadire (Lerio Saval): quiebro_aereo (incoming_accuracy)
+Raigral (Lerio Saval) usa Salto estático
+  -> Mota (Adriano Valerio) pierde 44 (44 -> 0)
+  Mota (Adriano Valerio) es derrotado
+Mota (Adriano Valerio): la accion falla (el usuario ya no esta activo; la accion se pierde)
+  S0P1 queda vacia: no hay reservas
+
+Fin: {"kind":"victory","winner":1,"reason":"todas las criaturas de la Preparacion derrotadas (26.2)"}
+Resultado: {"kind":"victory","winner":1,"reason":"todas las criaturas de la Preparacion derrotadas (26.2)"}

@@ -2,17 +2,13 @@
 import type { ColonyState } from '../model/battle.js';
 import type { HordeCorpse } from '../model/types.js';
 
-/** Vitalidad: mult(n) = 1 + bonusPerCorpse * (n - 1) ^ exponent; con 1 cadaver vale x1 */
-export const HOLOMICOR_HP_SCALING = { bonusPerCorpse: 0.4, exponent: 0.7 } as const;
-
-/** Horda: hasta freeContact cadaveres golpean sin estorbarse; el resto rinde con exponente < 1 */
-export const HORDE_CONGESTION = { freeContact: 3, exponent: 0.5 } as const;
+// La Vitalidad es compartida e independiente del numero de cuerpos.
 
 /** Tope de impactos totales de una Horda */
-export const HORDE_MAX_HITS = 16;
+export const HORDE_MAX_HITS = 13;
 
 /** Modificador de dano de cada golpe de cadaver (en % sobre M) */
-export const HORDE_CORPSE_DAMAGE_PCT = -50;
+export const HORDE_CORPSE_DAMAGE_PCT = 0;
 
 /** Cadaveres que se suponen cuando la instancia no declara totalCorpseCount (comportamiento anterior: 3 golpes) */
 export const HORDE_DEFAULT_CORPSES = 3;
@@ -20,8 +16,7 @@ export const HORDE_DEFAULT_CORPSES = 3;
 const asCount = (n: number | undefined, fallback: number): number => (n !== undefined && Number.isFinite(n) ? Math.max(1, Math.floor(n)) : fallback);
 
 export function holomicorHpMultiplier(totalCorpseCount?: number): number {
-  const n = asCount(totalCorpseCount, 1);
-  return 1 + HOLOMICOR_HP_SCALING.bonusPerCorpse * (n - 1) ** HOLOMICOR_HP_SCALING.exponent;
+  return 1;
 }
 
 export function availableCorpses(c: ColonyState): number {
@@ -63,13 +58,12 @@ export function hasExplicitComposition(horde: readonly Pick<HordeCorpse, 'count'
   return horde.some((h) => h.count !== undefined);
 }
 
-/** Impactos totales de Horda con `corpses` cuerpos presentes (la congestion no depende del numero de objetivos) */
+/** Impactos totales de Horda con `corpses` cuerpos presentes (un cuerpo, un golpe; maximo 13 en total) */
 export function hordeHits(corpses: number): number {
   if (!Number.isFinite(corpses) || corpses < 1) return 0;
   const c = Math.floor(corpses);
-  const { freeContact, exponent } = HORDE_CONGESTION;
-  if (c <= freeContact) return c;
-  return Math.min(HORDE_MAX_HITS, Math.round(freeContact + (c - freeContact) ** exponent));
+  if (c < 3) return 0;
+  return Math.min(HORDE_MAX_HITS, c);
 }
 
 /** Reparte los impactos totales por igual entre los objetivos; si no es exacto, los primeros reciben uno mas (13 -> 7 + 6) */
@@ -80,4 +74,9 @@ export function hordeHitPlan(corpses: number, targets: number): number[] {
   const base = Math.floor(total / t);
   const extra = total % t;
   return Array.from({ length: t }, (_, i) => base + (i < extra ? 1 : 0));
+}
+
+/** Reparto provisional de la Vitalidad compartida entre cuerpos no destruidos. */
+export function usableCorpses(present: number, hp: number, maxHp: number, available = present): number {
+  return Math.min(present, Math.ceil(available * Math.max(0, Math.min(1, hp / maxHp))));
 }

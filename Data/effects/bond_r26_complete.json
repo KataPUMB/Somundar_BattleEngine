@@ -1,0 +1,495 @@
+{
+  "_meta": {
+    "purpose": "CANON-TECHNIQUES r26: 23 capacidades del vínculo pendientes; condiciones espaciales explícitas"
+  },
+  "techniques": {
+    "vinculo_fulgurom_pulso_magnetico": {
+      "effects": [
+        {
+          "trigger": "on_hit",
+          "target": "target",
+          "ops": [
+            {
+              "op": "disarm"
+            }
+          ]
+        }
+      ]
+    },
+    "vinculo_rizabal_cepo_de_raices": {
+      "effects": [
+        {
+          "trigger": "on_hit",
+          "target": "target",
+          "ops": [
+            {
+              "op": "applyStatus",
+              "status": "enraizado",
+              "chance": 100
+            }
+          ]
+        }
+      ],
+      "arena": {
+        "target": [
+          [
+            "penetrableGround"
+          ]
+        ]
+      }
+    },
+    "vinculo_lacumbra_velo_de_silencio": {
+      "effects": [
+        {
+          "trigger": "on_hit",
+          "target": "target",
+          "ops": [
+            {
+              "op": "mark",
+              "kind": "tag",
+              "tag": "sound_silence",
+              "expires": {
+                "turns": 2
+              },
+              "nextTurns": true
+            }
+          ]
+        }
+      ]
+    },
+    "vinculo_aurascuil_reflejo_ilusorio": {
+      "effects": [
+        {
+          "trigger": "on_hit",
+          "target": "self",
+          "ops": [
+            {
+              "op": "mark",
+              "kind": "tag",
+              "tag": "illusion_double",
+              "expires": "end_of_round"
+            }
+          ]
+        }
+      ],
+      "targetSide": "self"
+    },
+    "vinculo_gremorak_trampa_de_barro": {
+      "effects": [
+        {
+          "trigger": "on_hit",
+          "target": "target",
+          "ops": [
+            {
+              "op": "applyStatus",
+              "status": "agrietado",
+              "chance": 25
+            }
+          ],
+          "flags": {
+            "isSecondaryEffect": true
+          }
+        }
+      ],
+      "arena": {
+        "target": [
+          [
+            "existingGround"
+          ]
+        ]
+      }
+    },
+    "vinculo_megales_suelo_quebradizo": {
+      "effects": [
+        {
+          "trigger": "on_hit",
+          "target": "target",
+          "ops": [
+            {
+              "op": "applyStatus",
+              "status": "agrietado",
+              "chance": 25
+            }
+          ],
+          "flags": {
+            "isSecondaryEffect": true
+          }
+        }
+      ],
+      "arena": {
+        "target": [
+          [
+            "mineralGround"
+          ],
+          [
+            "groundContact"
+          ]
+        ]
+      }
+    },
+    "vinculo_aracnoir_telarana": {
+      "effects": [
+        {
+          "trigger": "on_hit",
+          "target": "target",
+          "ops": [
+            {
+              "op": "mark",
+              "kind": "temp_stage",
+              "tag": "web",
+              "stat": "spe",
+              "delta": -2,
+              "expires": "exit",
+              "noRefresh": true
+            },
+            {
+              "op": "applyStatus",
+              "status": "enraizado",
+              "chance": 100
+            }
+          ]
+        }
+      ],
+      "arena": {
+        "target": [
+          [
+            "anchorSurface"
+          ]
+        ]
+      }
+    },
+    "vinculo_mairahda_prision_de_espinas": {
+      "effects": [
+        {
+          "trigger": "on_hit",
+          "target": "target",
+          "ops": [
+            {
+              "op": "applyStatus",
+              "status": "enraizado",
+              "chance": 100
+            }
+          ],
+          "flags": {
+            "isSecondaryEffect": true
+          }
+        }
+      ],
+      "arena": {
+        "user": [
+          [
+            "vegetation",
+            "viableSeeds"
+          ]
+        ]
+      }
+    },
+    "vinculo_vercosalvi_raiz_guardiana": {
+      "effects": [
+        {
+          "trigger": "on_hit",
+          "target": "target",
+          "ops": [
+            {
+              "op": "stage",
+              "stats": [
+                "def",
+                "mdef"
+              ],
+              "n": 1
+            }
+          ]
+        }
+      ],
+      "targetSide": "ally",
+      "arena": {
+        "target": [
+          [
+            "vegetation"
+          ]
+        ]
+      }
+    },
+    "vinculo_numegor_muralla_mineral": {
+      "effects": [
+        {
+          "trigger": "on_hit",
+          "target": "target",
+          "ops": [
+            {
+              "op": "mark",
+              "kind": "damage_taken",
+              "expires": "end_of_next_round",
+              "halve": true,
+              "classes": [
+                "physical"
+              ],
+              "barrier": true
+            }
+          ]
+        }
+      ],
+      "targetSide": "ally",
+      "arena": {
+        "target": [
+          [
+            "mineralMatter"
+          ]
+        ]
+      }
+    },
+    "vinculo_pelagon_invocar_lluvia": {
+      "effects": [
+        {
+          "trigger": "on_use",
+          "target": "self",
+          "ops": [
+            {
+              "op": "setEnvironment",
+              "id": "llovizna"
+            }
+          ]
+        }
+      ],
+      "targetSide": "side"
+    },
+    "vinculo_tamegona_deslizamiento_terrestre": {
+      "effects": [],
+      "arena": {
+        "user": [
+          [
+            "mineralPath"
+          ]
+        ]
+      },
+      "handler": "delayed_strike"
+    },
+    "vinculo_tamegona_salva_de_roca": {
+      "effects": [
+        {
+          "trigger": "on_hit",
+          "target": "target",
+          "ops": [
+            {
+              "op": "applyStatus",
+              "status": "agrietado",
+              "chance": 50
+            }
+          ],
+          "flags": {
+            "isSecondaryEffect": true
+          }
+        }
+      ],
+      "arena": {
+        "user": [
+          [
+            "mineralMatter"
+          ]
+        ]
+      }
+    },
+    "vinculo_vajrakar_arco_conductor": {
+      "effects": [],
+      "arena": {
+        "user": [
+          [
+            "conductivePath"
+          ]
+        ]
+      }
+    },
+    "vinculo_mairahda_impulso_de_raices": {
+      "effects": [
+        {
+          "trigger": "on_hit",
+          "target": "self",
+          "ops": [
+            {
+              "op": "mark",
+              "kind": "tag",
+              "tag": "bond_dodge",
+              "expires": "end_of_round",
+              "evasion": true
+            }
+          ]
+        }
+      ],
+      "targetSide": "self",
+      "arena": {
+        "user": [
+          [
+            "penetrableGround",
+            "vegetation"
+          ],
+          [
+            "accessiblePath"
+          ]
+        ]
+      }
+    },
+    "vinculo_mairahda_bosque_de_espinas": {
+      "effects": [],
+      "arena": {
+        "user": [
+          [
+            "vegetation",
+            "viableSeeds"
+          ]
+        ]
+      }
+    },
+    "vinculo_maraviel_marea_creciente": {
+      "effects": [],
+      "arena": {
+        "user": [
+          [
+            "waterForWave"
+          ]
+        ]
+      }
+    },
+    "vinculo_vercosalvi_abrazo_del_bosque": {
+      "effects": [
+        {
+          "trigger": "after_damage",
+          "target": "target",
+          "ops": [
+            {
+              "op": "applyStatus",
+              "status": "enraizado",
+              "chance": 100
+            }
+          ],
+          "flags": {
+            "isSecondaryEffect": true
+          }
+        }
+      ],
+      "arena": {
+        "user": [
+          [
+            "vegetation"
+          ]
+        ]
+      }
+    },
+    "vinculo_vercosalvi_arboleda_reparadora": {
+      "effects": [
+        {
+          "trigger": "on_hit",
+          "target": "target",
+          "ops": [
+            {
+              "op": "heal",
+              "pct": 25
+            }
+          ]
+        }
+      ],
+      "targetSet": "all_allies",
+      "arena": {
+        "user": [
+          [
+            "vegetation"
+          ]
+        ]
+      }
+    },
+    "vinculo_numegor_bastion_mineral": {
+      "effects": [
+        {
+          "trigger": "on_hit",
+          "target": "target",
+          "ops": [
+            {
+              "op": "mark",
+              "kind": "damage_taken",
+              "expires": "end_of_next_round",
+              "pct": -25,
+              "classes": [
+                "physical"
+              ],
+              "barrier": true
+            }
+          ]
+        }
+      ],
+      "targetSet": "all_allies",
+      "arena": {
+        "user": [
+          [
+            "mineralGround"
+          ]
+        ]
+      }
+    },
+    "vinculo_numegor_fractura_terrestre": {
+      "effects": [],
+      "arena": {
+        "user": [
+          [
+            "mineralGround"
+          ]
+        ],
+        "target": [
+          [
+            "mineralGround"
+          ],
+          [
+            "groundContact"
+          ]
+        ]
+      }
+    },
+    "vinculo_umbrafen_fauces_de_la_noche": {
+      "effects": [
+        {
+          "trigger": "on_hit",
+          "target": "target",
+          "ops": [
+            {
+              "op": "applyStatus",
+              "status": "desvinculado",
+              "chance": 50
+            }
+          ],
+          "flags": {
+            "isSecondaryEffect": true
+          }
+        },
+        {
+          "trigger": "after_damage",
+          "target": "target",
+          "ops": [
+            {
+              "op": "mark",
+              "kind": "no_withdraw",
+              "voluntary": true,
+              "singleAttempt": true,
+              "expires": {
+                "turns": 2
+              },
+              "nextTurns": true,
+              "noRefresh": true
+            }
+          ],
+          "condition": {
+            "userForm": "vinculo_umbrafen_forma_ascension_de_las_sombras"
+          }
+        }
+      ]
+    },
+    "vinculo_kerauli_embestida_relampago": {
+      "effects": [],
+      "arena": {
+        "user": [
+          [
+            "conductivePath"
+          ]
+        ]
+      },
+      "handler": "lightning_travel"
+    }
+  }
+}

@@ -184,11 +184,15 @@ Campos opcionales de cada criatura:
 - `hpCurrent`: Vitalidad inicial; por defecto, la máxima.
 - `types` y `baseStatsNV50`: por defecto, los de la ficha de la especie. Si se indican otros, se usan y la validación muestra un aviso.
 - `canTransfigure`: indica si la criatura todavía puede transfigurarse; por defecto, sí cuando la especie tiene una forma siguiente.
-- `horde`: cuerpos de la colonia de Holómicor para la técnica Horda: `speciesId`, `techniqueId`, `count` (cuántos cuerpos de ese tipo) y, si la especie no está en la guía, `atkNV50`. Se materializan en el orden de la lista.
-- `totalCorpseCount`: tamaño de la colonia. Multiplica la Vitalidad máxima (×1 con un cadáver, ×11 con 100). Sin indicarlo, la Vitalidad no cambia y Horda hace 3 impactos.
+- `horde`: cuerpos de la colonia de Somícor u Holómicor para la técnica Horda: `speciesId`, `techniqueId`, `count` (cuántos cuerpos de ese tipo) y, si la especie no está en la guía, `atkNV50`. Se materializan en el orden de la lista. Para humanos corrientes, `speciesId: "humano"`, `techniqueId: "punetazo"` y `count` indican cuerpos sin necesidad de `atkNV50`; se usa Ataque 20 como referencia (escalado al NV colonial igual que los otros huéspedes).
+- `totalCorpseCount`: tamaño de la colonia de Somícor u Holómicor. La Vitalidad máxima no se multiplica. Si se omite, se deduce de los descriptores de cadáveres.
 - `initialMaterializedCorpseCount`: cadáveres materializados al entrar en combate; por defecto, todos los disponibles.
 - `destroyedCorpseCount`: cadáveres destruidos al empezar; por defecto, 0.
 
-Los cuerpos presentes (no el total) determinan los impactos totales de Horda, que se reparten por igual entre las criaturas elegidas como objetivo (13 impactos: 7 + 6), y cada golpe de cadáver hace un 50 % menos de daño. Además, solo cuando están todos los disponibles, activan las Manifestaciones de Holómicor. Al empezar cada ronda se puede materializar más cuerpos sin gastar la acción; reducirlos o cambiar de criatura son acciones de la posición. En modo interactivo el estado aparece como `Cadaveres: 12 / 100`.
+Los cuerpos presentes (no el total) determinan los impactos totales de Horda, que se reparten por igual entre las criaturas elegidas como objetivo (13 impactos: 7 + 6), con un golpe por cuerpo utilizable hasta 13 en total, sin reducción adicional de daño. Además, solo cuando están todos los disponibles, activan las Manifestaciones de Holómicor. Al empezar cada ronda se puede materializar más cuerpos sin gastar la acción; reducirlos o cambiar de criatura son acciones de la posición. En modo interactivo el estado aparece como `Cadaveres: 12 / 100`.
 
 La línea de transfiguración y las formas anteriores salen de la ficha. La validación comprueba que cada técnica equipada se aprenda con el NV de la criatura y que el NV alcance el mínimo de su forma.
+
+### Condiciones de terreno y capacidades espaciales (DEC-068)
+
+Para las capacidades del Vínculo que dependen de recursos del entorno, consulta `docs/PENDIENTES_TECNICAS_R26.md`: incluye la configuración `config.arena`, los requisitos, el perfil del cadáver humano y el alcance del modelo espacial. No se presuponen recursos del terreno que el escenario no declare.

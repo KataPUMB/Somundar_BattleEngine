@@ -10,9 +10,9 @@ export const SUPPORTED_OPS: ReadonlySet<OpKind> = new Set<OpKind>([
   'setFieldFlag', 'clearEnvironment', 'lockTechnique', 'ignoreDefense', 'attackStat', 'typeOverride', 'ignoreBarriers',
   'modifyPriority', 'removeMarks', 'consumeMark', 'modifyStat',
   'commitFirstTechnique', 'minHits', 'invertStages', 'capManifestationDamage', 'ignoreEnvironmentDamage', 'shareDamage',
-  'extendBarriers', 'typedLoss', 'survivesAt1Hp', 'divideDamage',
+  'extendBarriers', 'typedLoss', 'survivesAt1Hp', 'divideDamage', 'setPyroclasts', 'disarm',
 ]);
-export const SUPPORTED_HANDLERS: ReadonlySet<string> = new Set<string>(['horda']);
+export const SUPPORTED_HANDLERS: ReadonlySet<string> = new Set<string>(['horda','delayed_strike','lightning_travel']);
 
 export type CoverageStatus = 'implemented' | 'base_only_verified' | 'curated_pending' | 'uncurated' | 'needs_handler';
 
@@ -43,7 +43,7 @@ export function techniqueAvailability(t: Technique, mode: EffectsMode): Availabi
     return { status: 'needs_handler', executable: false, baseOnly: false, reason: 'parametros no numericos (poder o precision)' };
   }
   if (ov?.effects) {
-    if (ov.effects.length === 0) return { status: 'base_only_verified', executable: true, baseOnly: true };
+    if (ov.effects.length === 0) return ov.arena ? { status: 'implemented', executable: true, baseOnly: false } : { status: 'base_only_verified', executable: true, baseOnly: true };
     const missing = ov.effects.flatMap((e) => e.ops).filter((o) => !SUPPORTED_OPS.has(o.op));
     if (missing.length === 0) return { status: 'implemented', executable: true, baseOnly: false };
     const ops = [...new Set(missing.map((o) => o.op))].join(', ');

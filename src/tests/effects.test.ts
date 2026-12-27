@@ -116,7 +116,7 @@ test('24.1: Mitico es inmune a Desvinculado aplicado por una Entrada', () => {
   assert.equal(combatant(st, uid(1, 'myth')).statuses.length, 0);
 });
 
-test('Puno preciso: hace retroceder al objetivo que no ha actuado y falla fuera del primer turno', () => {
+test('Puno preciso: hace retroceder al objetivo que no ha actuado y conserva dano fuera del primer turno', () => {
   const p = creature('p', { equippedTechniques: ['puno_preciso', 'aranazo'] });
   let st = start(data, setup(sum('a'), [p]), setup(sum('z'), [rock('q', { equippedTechniques: ['aranazo'], baseStatsNV50: { ...tank, spe: 500 } })]));
   st = round(data, st, { S0P0: at('puno_preciso', 'S1P0'), S1P0: at('aranazo', 'S0P0') });
@@ -125,8 +125,9 @@ test('Puno preciso: hace retroceder al objetivo que no ha actuado y falla fuera 
   assert.equal(failed[0]!.actor, uid(1, 'q'));
   assert.equal(eventsOf(st, 'damage').filter((e) => e.actor === uid(1, 'q')).length, 0);
   st = round(data, st, { S0P0: at('puno_preciso', 'S1P0'), S1P0: at('aranazo', 'S0P0') });
-  assert.equal(eventsOf(st, 'technique_failed', 2).length, 1);
-  assert.equal(eventsOf(st, 'damage', 2).filter((e) => e.actor === uid(0, 'p')).length, 0);
+  assert.equal(eventsOf(st, 'technique_failed', 2).length, 0);
+  assert.equal(eventsOf(st, 'flinch', 2).length, 0);
+  assert.equal(eventsOf(st, 'damage', 2).filter((e) => e.actor === uid(0, 'p')).length, 1);
   assert.equal(eventsOf(st, 'damage', 2).filter((e) => e.actor === uid(1, 'q')).length, 1);
 });
 

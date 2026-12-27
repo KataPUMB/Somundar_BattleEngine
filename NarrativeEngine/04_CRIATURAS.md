@@ -1,8 +1,8 @@
 # Criaturas de Somundar
 
 SOURCE_ID: CREATURE-CORPUS
-REVISION: 27
-FECHA_ACTUALIZACION: 2026-12-26
+REVISION: 28
+FECHA_ACTUALIZACION: 2026-12-27
 TIPO: contenedor de fuentes completas con revisiones aceptadas del autor
 FUENTES: CANON-CREATURES
 
@@ -18,7 +18,7 @@ Actualización DEC-031 (21/12/2026): CANON-CREATURES r19. Los registros previos 
 
 SOURCE_ID: CANON-CREATURES
 REVISION_IMPORTACION: r1
-REVISION_ACTIVA: r27
+REVISION_ACTIVA: r28
 CAMBIOS_APLICADOS: DEC-001, DEC-003, DEC-005, DEC-010, DEC-013, DEC-014, DEC-015, DEC-016, DEC-017, DEC-018, DEC-019, DEC-020, DEC-021, DEC-022, DEC-023, DEC-024, DEC-025, DEC-026, DEC-027, DEC-030, DEC-031; DEC-046–050 según alcance
 NOMBRE_FISICO_OBSERVADO: ficha_completa_de_criaturas(6).md
 TIPO: Fuente normativa especializada
@@ -42,6 +42,8 @@ CAMBIO_R23: DEC-055–058 según alcance, delta v2.1. Localizadores regenerados.
 CAMBIO_R24: DEC-059, excepciones T3 por anatomía, Choque acorazado y aprendizaje en 11 fichas. Localizadores regenerados.
 
 CAMBIO_R25: DEC-060, reajuste aprobado de estadísticas base NV50 en 51 fichas. Sin cambio de aprendizaje ni clasificación mecánica. Localizadores conservados.
+
+CAMBIO_R28: DEC-068; Horda lineal y perfiles NV50 de las siete criaturas. Las cifras son concreciones de balance del simulador, revisables por el autor.
 
 CAMBIO_R27: DEC-061/062: matriz de locomoción y monturas de 188 fichas y conducta de Cornelín. (26/12/2026). Localizadores regenerados.
 
@@ -8585,14 +8587,14 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Perfil estadístico:** Ataque físico y Velocidad altos, Vitalidad considerable, Ataque mágico secundario y defensas moderadas. Sin Apoteosis ni contraparte natural.
 
-| Stat | Valor a NV 50 (pendiente) |
+| Stat | Valor a NV 50 |
 |---|---:|
-| Ataque físico | — |
-| Ataque mágico | — |
-| Defensa | — |
-| Defensa mágica | — |
-| Velocidad | — |
-| Vitalidad | — |
+| Ataque físico | 90 |
+| Ataque mágico | 60 |
+| Defensa | 55 |
+| Defensa mágica | 40 |
+| Velocidad | 80 |
+| Vitalidad | 330 |
 
 ### Capacidades del Vínculo
 
@@ -8640,14 +8642,14 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Perfil estadístico:** Ataque físico y Velocidad altos, Vitalidad considerable, Ataque mágico secundario y defensas moderadas. Sin Apoteosis ni contraparte natural.
 
-| Stat | Valor a NV 50 (pendiente) |
+| Stat | Valor a NV 50 |
 |---|---:|
-| Ataque físico | — |
-| Ataque mágico | — |
-| Defensa | — |
-| Defensa mágica | — |
-| Velocidad | — |
-| Vitalidad | — |
+| Ataque físico | 155 |
+| Ataque mágico | 95 |
+| Defensa | 90 |
+| Defensa mágica | 65 |
+| Velocidad | 135 |
+| Vitalidad | 550 |
 
 ### Capacidades del Vínculo
 
@@ -8706,14 +8708,14 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Perfil estadístico:** Ataque físico y Velocidad altos, Vitalidad considerable, Ataque mágico secundario y defensas moderadas. Sin Apoteosis ni contraparte natural.
 
-| Stat | Valor a NV 50 (pendiente) |
+| Stat | Valor a NV 50 |
 |---|---:|
-| Ataque físico | — |
-| Ataque mágico | — |
-| Defensa | — |
-| Defensa mágica | — |
-| Velocidad | — |
-| Vitalidad | — |
+| Ataque físico | 230 |
+| Ataque mágico | 130 |
+| Defensa | 140 |
+| Defensa mágica | 95 |
+| Velocidad | 195 |
+| Vitalidad | 900 |
 
 ### Capacidades del Vínculo
 
@@ -11608,14 +11610,14 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 **Transfiguración:** Nivel 18.  
 **Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
 
-| Stat | Valor a NV 50 (pendiente) |
+| Stat | Valor a NV 50 |
 |---|---:|
-| Ataque físico | — |
-| Ataque mágico | — |
-| Defensa | — |
-| Defensa mágica | — |
-| Velocidad | — |
-| Vitalidad | — |
+| Ataque físico | 35 |
+| Ataque mágico | 90 |
+| Defensa | 55 |
+| Defensa mágica | 80 |
+| Velocidad | 80 |
+| Vitalidad | 270 |
 
 ### Capacidades del Vínculo
 
@@ -11661,14 +11663,14 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
 
-| Stat | Valor a NV 50 (pendiente) |
+| Stat | Valor a NV 50 |
 |---|---:|
-| Ataque físico | — |
-| Ataque mágico | — |
-| Defensa | — |
-| Defensa mágica | — |
-| Velocidad | — |
-| Vitalidad | — |
+| Ataque físico | 55 |
+| Ataque mágico | 155 |
+| Defensa | 90 |
+| Defensa mágica | 130 |
+| Velocidad | 145 |
+| Vitalidad | 470 |
 
 ### Capacidades del Vínculo
 
@@ -11736,14 +11738,14 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Contraparte — Nimburai (15):** Gran zorro blanco de nueve colas que transfigura tras recuperar su libertad y elegir por sí mismo regresar junto a su invocador. Representa la libertad que Tenguro pretende restringir. Siente un odio natural hacia Nimburai por representar su antítesis; el odio es mutuo.
 
-| Stat | Valor a NV 50 (pendiente) |
+| Stat | Valor a NV 50 |
 |---|---:|
-| Ataque físico | — |
-| Ataque mágico | — |
-| Defensa | — |
-| Defensa mágica | — |
-| Velocidad | — |
-| Vitalidad | — |
+| Ataque físico | 85 |
+| Ataque mágico | 250 |
+| Defensa | 135 |
+| Defensa mágica | 190 |
+| Velocidad | 205 |
+| Vitalidad | 690 |
 
 ### Capacidades del Vínculo
 
@@ -12312,8 +12314,8 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Tipo:** Oscuro / Planta  
 **Categoría de poder:** Rara  
-**Descripción:** Colonia de hongos oscuros que controla entre tres y cinco cadáveres a la vez, según el individuo. Los huéspedes pueden ser personas, animales o criaturas; conservan su anatomía original y se coordinan como una sola entidad. El micelio sustituye o refuerza músculos, atraviesa articulaciones y emerge en cuerpos fúngicos visibles. Los cuerpos continúan deteriorándose y la colonia los refuerza con tejido fúngico, corteza y raíces. Un invocador puede escoger cadáveres útiles por su anatomía. No revive a los huéspedes ni recupera sus antiguos poderes. La multiplicidad corporal no concede acciones o Vínculos adicionales.   Cada colonia ocupa una posición y tiene una única reserva de Vitalidad, repartida entre los cuerpos controlados a efectos de su estado. Los cuerpos inutilizados por pérdida de Vitalidad pueden volver a levantarse mediante Regeneración micelial cuando la recuperación sea suficiente; los totalmente destruidos no se reconstruyen. Véase CANON-MECHANICS §26.4; el simulador determina la distribución concreta.
-**Tamaño:** Variable; depende del número, tamaño y disposición de los tres a cinco cuerpos.  
+**Descripción:** Colonia de hongos oscuros que controla varios cadáveres a la vez, según el individuo. Los huéspedes pueden ser personas, animales o criaturas; conservan su anatomía original y se coordinan como una sola entidad. El micelio sustituye o refuerza músculos, atraviesa articulaciones y emerge en cuerpos fúngicos visibles. Los cuerpos continúan deteriorándose y la colonia los refuerza con tejido fúngico, corteza y raíces. Un invocador puede escoger cadáveres útiles por su anatomía. No revive a los huéspedes ni recupera sus antiguos poderes. La multiplicidad corporal no concede acciones o Vínculos adicionales.   Cada colonia ocupa una posición y tiene una única reserva de Vitalidad, repartida entre los cuerpos controlados a efectos de su estado. Los cuerpos inutilizados por pérdida de Vitalidad pueden volver a levantarse mediante Regeneración micelial cuando la recuperación sea suficiente; los totalmente destruidos no se reconstruyen. Véase CANON-MECHANICS §26.4; el simulador determina la distribución concreta.
+**Tamaño:** Variable; depende del número, tamaño y disposición de los cuerpos que controla.  
 **Peso:** Variable; masa conjunta de los cuerpos ocupados y el micelio.  
 **Locomoción:** Variable según forma o huésped  
 **Montura:** No  
@@ -12373,7 +12375,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Tipo:** Oscuro / Planta  
 **Categoría de poder:** Súper rara  
-**Descripción:** Colonia fúngica distribuida entre varios cadáveres que funcionan juntos como un único organismo. Los huéspedes pueden ser personas, animales o criaturas de especies y tamaños diferentes, de modo que tampoco existe una silueta corporal fija: la identidad visual reside en el micelio oscuro, los nódulos y cuerpos fúngicos que invaden cada cadáver y en la coordinación imposible entre todos ellos. Al ser invocada puede manifestar simultáneamente varios de los cuerpos que la colonia ha incorporado a lo largo del tiempo; para quien la observa desde fuera puede parecer un grupo entero de criaturas, aunque el Vínculo corresponde a una sola entidad. Los invocadores experimentados buscan cadáveres especialmente poderosos para ampliar ese repertorio. La colonia no siente apego por cada huésped y redistribuye esporas y materia cuando uno queda inutilizado. Siente odio natural y recíproco hacia Vercosalvi, su contraparte. El número de cadáveres controlados es indeterminado y depende del desarrollo, tamaño y circunstancias de la colonia. No revive a los huéspedes ni recupera sus antiguos poderes; esta anatomía es distinta de Esporas de Devoción, que afecta a seres vivos. Horda conserva tres golpes y la colonia no obtiene acciones gratuitas.   Cada colonia ocupa una posición y tiene una única reserva de Vitalidad, repartida entre los cuerpos controlados a efectos de su estado. Los cuerpos inutilizados por pérdida de Vitalidad pueden volver a levantarse mediante Regeneración micelial cuando la recuperación sea suficiente; los totalmente destruidos no se reconstruyen. Véase CANON-MECHANICS §26.4; el simulador determina la distribución concreta.
+**Descripción:** Colonia fúngica distribuida entre varios cadáveres que funcionan juntos como un único organismo. Los huéspedes pueden ser personas, animales o criaturas de especies y tamaños diferentes, de modo que tampoco existe una silueta corporal fija: la identidad visual reside en el micelio oscuro, los nódulos y cuerpos fúngicos que invaden cada cadáver y en la coordinación imposible entre todos ellos. Al ser invocada puede manifestar simultáneamente varios de los cuerpos que la colonia ha incorporado a lo largo del tiempo; para quien la observa desde fuera puede parecer un grupo entero de criaturas, aunque el Vínculo corresponde a una sola entidad. Los invocadores experimentados buscan cadáveres especialmente poderosos para ampliar ese repertorio. La colonia no siente apego por cada huésped y redistribuye esporas y materia cuando uno queda inutilizado. Siente odio natural y recíproco hacia Vercosalvi, su contraparte. El número de cadáveres controlados es indeterminado y depende del desarrollo, tamaño y circunstancias de la colonia. No revive a los huéspedes ni recupera sus antiguos poderes; esta anatomía es distinta de Esporas de Devoción, que afecta a seres vivos. Horda ejecuta un golpe por cuerpo utilizable materializado, hasta trece, y la colonia no obtiene acciones gratuitas.   Cada colonia ocupa una posición y tiene una única reserva de Vitalidad, repartida entre los cuerpos controlados a efectos de su estado. Los cuerpos inutilizados por pérdida de Vitalidad pueden volver a levantarse mediante Regeneración micelial cuando la recuperación sea suficiente; los totalmente destruidos no se reconstruyen. Véase CANON-MECHANICS §26.4; el simulador determina la distribución concreta.
 **Tamaño:** Variable; depende del número, tamaño y especie de los cadáveres que la colonia haya incorporado.  
 **Peso:** Variable; depende del conjunto de cuerpos controlados y de la masa fúngica que los conecta.  
 **Locomoción:** Variable según forma o huésped  
@@ -12591,14 +12593,14 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Contraparte — Valdrakar (3):** Dragón occidental de escamas oscuras, blindaje dorsal dorado y grandes alas. Representa la custodia de un tesoro libremente entregado, frente a la apropiación mediante tributo. Siente un odio natural hacia Valdrakar por representar su antítesis; el odio es mutuo.
 
-| Stat | Valor a NV 50 (pendiente) |
+| Stat | Valor a NV 50 |
 |---|---:|
-| Ataque físico | — |
-| Ataque mágico | — |
-| Defensa | — |
-| Defensa mágica | — |
-| Velocidad | — |
-| Vitalidad | — |
+| Ataque físico | 230 |
+| Ataque mágico | 100 |
+| Defensa | 145 |
+| Defensa mágica | 115 |
+| Velocidad | 180 |
+| Vitalidad | 780 |
 
 ### Capacidades del Vínculo
 

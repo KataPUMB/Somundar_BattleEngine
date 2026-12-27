@@ -1,3 +1,4 @@
+import type { TargetDecl } from '../model/battle.js';
 import type { GameData } from '../../data/schema.js';
 import type { Action, BattleState, Combatant, Position, SideIndex, SideState } from '../model/battle.js';
 import { emit, type RollRecord } from '../log/events.js';
@@ -25,6 +26,7 @@ export interface EngineCtx {
   controllers: Controllers;
   depth?: number;
   declared?: Map<string, Action>;
+  delayedStrikes?: { uid: string; positionId: string; techniqueId: string; target: TargetDecl; cause: number }[];
   selfSwitches?: PendingSelfSwitch[];
   pendingReplacements?: string[];
   /** tecnicas en curso: sus Reemplazos e Intercambios forzados esperan a que terminen (28.5) */

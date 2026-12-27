@@ -32,7 +32,7 @@ export function withTarget(view: Readonly<BattleState>, side: SideIndex, opt: Ac
     target = { kind: 'position', positionId: pick(rng, occupied.length ? occupied : own.map((p) => p.id)) };
   } else {
     const enemies = enemyTargets(view, side);
-    target = opt.targeting === 'multi' ? { kind: 'sequence', positionIds: enemies } : { kind: 'position', positionId: pick(rng, enemies) };
+    target = opt.targeting === 'multi' ? { kind: 'sequence', positionIds: enemies.slice(0, opt.distinctTargets ?? enemies.length) } : { kind: 'position', positionId: pick(rng, enemies) };
   }
   return choice === undefined ? { ...a, target } : { ...a, target, choice };
 }

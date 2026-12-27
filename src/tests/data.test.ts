@@ -9,7 +9,7 @@ const { data, issues } = loadGameData(DATA_DIR);
 
 test('Data/ carga sin errores de esquema', () => {
   assert.deepEqual(issues.filter((i) => i.severity === 'error'), []);
-  assert.equal(data.techniques.size, 498);
+  assert.equal(data.techniques.size, 522);
   assert.equal(data.capabilities.size, 171);
   for (const cap of data.capabilities.values()) {
     if (cap.kind === 'form') assert.ok(cap.repertoire.every(id => data.capabilities.get(id)?.sourceSpecies === cap.sourceSpecies));
@@ -17,12 +17,12 @@ test('Data/ carga sin errores de esquema', () => {
   assert.ok(!data.species.get('palmatagma')!.signatureTechniques.some(id => data.capabilities.has(id)));
   assert.equal(data.manifestations.size, 139);
   assert.equal(data.statuses.size, 8);
-  assert.equal(data.species.size, 182);
+  assert.equal(data.species.size, 188);
 });
 
-test('los parametros no numericos se reportan como avisos', () => {
+test('los parametros no numericos con handler o precision curada no generan avisos', () => {
   const ids = issues.filter((i) => i.severity === 'warning' && i.file === 'techniques.json').map((i) => i.id);
-  assert.ok(ids.includes('horda'));
+  assert.deepEqual(ids, []);
 });
 
 test('los overrides curados se enlazan sin tocar los JSON generados', () => {
@@ -57,7 +57,7 @@ test('informe de cobertura coherente en strict y lenient', () => {
   assert.equal(strict.techniques.executable, (strict.techniques.byStatus.base_only_verified ?? 0) + (strict.techniques.byStatus.implemented ?? 0));
   assert.equal(lenient.techniques.executable, data.techniques.size - (lenient.techniques.byStatus.needs_handler ?? 0) - (lenient.techniques.byStatus.curated_pending ?? 0));
   assert.equal(strict.manifestations.executable, strict.manifestations.byStatus.implemented ?? 0);
-  assert.ok(strict.techniques.entries.some(e => !e.executable && e.status === 'uncurated'));
+  assert.equal(strict.techniques.executable, data.techniques.size);
   assert.equal(strict.manifestations.executable, data.manifestations.size);
 });
 

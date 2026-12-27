@@ -18,6 +18,7 @@ export function createCombatant(side: SideIndex, creature: BondedCreature, speci
     uid: `${side}:${creature.id}`,
     side,
     creature,
+    externalWeapon: creature.externalWeapon ? { ...creature.externalWeapon } : undefined,
     displayName: creature.nickname?.trim() || speciesName || creature.id,
     stable,
     maxHp: stable.hp,

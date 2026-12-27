@@ -84,5 +84,12 @@ export function loadGameData(dataDir: string): LoadResult {
     }
     t.override = { ...c.targetRules, ...t.override };
   }
-  return { data: { capabilities, techniques, manifestations, types, statuses, species }, issues };
+  const resolvedIssues = issues.filter(i => {
+    if (i.severity !== "warning" || i.file !== "techniques.json" || !i.id) return true;
+    const ov = techniques.get(i.id)?.override;
+    if (i.message.startsWith("precision no numerica")) return !(ov?.neverMiss || ov?.accuracyAssumed !== undefined || ov?.handler === "horda");
+    if (i.message.startsWith("poder por impacto no numerico")) return ov?.handler !== "horda";
+    return true;
+  });
+  return { data: { capabilities, techniques, manifestations, types, statuses, species }, issues: resolvedIssues };
 }

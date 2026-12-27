@@ -1,3 +1,4 @@
+import { ORDINARY_HUMAN_STATS, isOrdinaryHuman } from '../rules/human.js';
 import type { GameData, SpeciesData } from '../../data/schema.js';
 import type { BondedCreature, BondedCreatureInput, SideSetup, SideSetupInput, StatBlock } from '../model/types.js';
 
@@ -40,7 +41,8 @@ export function resolveCreature(c: BondedCreatureInput, data: GameData): BondedC
     transfigurationLine: sp ? sp.transfigurationLine : c.transfigurationLine,
     priorForms: sp ? priorFormsOf(data, sp).map((p) => p.id) : c.priorForms,
     canTransfigure: c.canTransfigure ?? !!sp?.nextForm,
-    horde: c.horde?.map((h) => ({ ...h, atkNV50: h.atkNV50 ?? data.species.get(h.speciesId)?.baseStatsNV50?.atk ?? Number.NaN })),
+    totalCorpseCount: c.totalCorpseCount ?? (c.horde?.length ? c.horde.reduce((n,h) => n + (h.count ?? 1),0) : undefined),
+    horde: c.horde?.map((h) => ({ ...h, atkNV50: h.atkNV50 ?? (isOrdinaryHuman(h.speciesId) ? ORDINARY_HUMAN_STATS.atk : data.species.get(h.speciesId)?.baseStatsNV50?.atk) ?? Number.NaN })),
   };
 }
 

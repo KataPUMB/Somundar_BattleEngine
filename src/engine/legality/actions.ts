@@ -1,3 +1,4 @@
+import { techniqueArenaFailure } from '../rules/arena.js';
 import { hasBondSource } from '../../data/schema.js';
 import type { Technique } from '../../data/schema.js';
 import type { Action, BattleState, Combatant, Position, TargetDecl } from '../model/battle.js';
@@ -6,7 +7,7 @@ import { auraOps, evalCondition, marksOf } from '../effects/runtime.js';
 import { allPositions, combatant, findPosition, sideOf, type EngineCtx } from '../pipeline/context.js';
 import { isViableReserve, restrictionActive } from '../pipeline/combatant.js';
 import { withdrawBlocker } from '../pipeline/lifecycle.js';
-import { hordeBodies, presentCorpses } from '../rules/horde.js';
+import { hordeBodies, presentCorpses, usableCorpses, availableCorpses } from '../rules/horde.js';
 
 export interface ActionOption {
   action: Action;
@@ -17,6 +18,7 @@ export interface ActionOption {
   targeting?: Technique['targeting'];
   targetSide?: 'self' | 'ally' | 'side' | 'any';
   choices?: string[];
+  distinctTargets?: number;
   /** legal pero fallara con seguridad al resolverse (p. ej. Puno preciso fuera del primer turno) */
   futile?: string;
   /** cantidades validas de cuerpos materializados que puede dejar la accion `corpses` */
@@ -32,6 +34,8 @@ export function techniqueBlockReason(ctx: EngineCtx, user: Combatant, t: Techniq
   const a = techniqueAvailability(t, ctx.st.config.effectsMode);
   if (!a.executable) return a.reason ?? 'tecnica no ejecutable';
   const ov = t.override;
+  const arena = techniqueArenaFailure(ctx.st, user, t);
+  if (arena) return arena;
   if (ov?.requiresInstinct && !user.creature.instinct) return 'la criatura no tiene fijada su aptitud (instinct)';
   if (user.personal && !user.creature.equippedTechniques.includes(t.id)) return 'técnica ajena a la forma actual';
   const capability = ctx.data.capabilities.get(t.id);
@@ -52,12 +56,13 @@ export function techniqueBlockReason(ctx: EngineCtx, user: Combatant, t: Techniq
   }
   if (ov?.handler === 'horda') {
     const horde = hordeBodies(user.creature.horde ?? []);
-    const needed = Math.min(3, presentCorpses(user.colony, user.creature, partial));
+    const needed = 3;
+    if (usableCorpses(presentCorpses(user.colony, user.creature, partial), user.hp, user.maxHp, user.colony ? availableCorpses(user.colony) : 3) < needed) return "Horda requiere tres cuerpos utilizables";
     const valid = horde.length >= needed && horde.every((h) => {
       const ct = ctx.data.techniques.get(h.techniqueId);
       return ct?.category === 'anatomical' && ct.class === 'physical' && typeof ct.power?.perHit === 'number';
     });
-    if (!valid) return `Horda requiere ${needed} descriptor${needed === 1 ? '' : 'es'} de cadaver con una tecnica anatomica fisica (creature.horde, GAP-HORDA)`;
+    if (!valid) return `Horda requiere ${needed} descriptores de cadaver con una tecnica anatomica fisica (creature.horde, GAP-HORDA)`;
   }
   return null;
 }
@@ -70,7 +75,7 @@ function techniqueOption(ctx: EngineCtx, user: Combatant, tid: string, partial: 
   if (!t) return { action: base, legal: false, reason: 'tecnica desconocida' };
   const side: NonNullable<ActionOption['targetSide']> = t.override?.targetSide ?? 'any';
   const targetPositions = side === 'ally' ? sideOf(ctx.st, user.side).positions.map((p) => p.id) : allPositions(ctx.st).map((p) => p.id);
-  const info = { targeting: t.override?.declareAs ?? t.targeting, targetSide: side, targetPositions, choices: t.override?.choices };
+  const info = { targeting: t.override?.declareAs ?? t.targeting, targetSide: side, targetPositions, choices: t.override?.choices, distinctTargets: t.override?.distinctTargets };
   const blocked = techniqueBlockReason(ctx, user, t, partial);
   if (blocked) return { action: base, legal: false, reason: blocked, ruleRef: 'CANON-MECHANICS 14.3', ...info };
   const fails = (t.override?.effects ?? []).find((e) => e.trigger === 'on_use' && e.ops.some((o) => o.op === 'failTechnique') && evalCondition(ctx, e.condition, { subject: user, user, technique: t, partial }));
@@ -91,6 +96,8 @@ export function legalActions(ctx: EngineCtx, positionId: string): ActionOption[]
       out.push({ action: { kind: 'technique', techniqueId: user.charging.techniqueId, target: user.charging.target }, legal: true, reason: 'ejecucion de la carga', ruleRef: 'CANON-MECHANICS 19.5 / GAP-CHARGE-ACTIONS' });
     } else {
       for (const tid of user.creature.equippedTechniques) out.push(techniqueOption(ctx, user, tid, false));
+      if (user.marks.some(m => m.kind === 'temp_stage' && m.params.tag === 'web')) out.push({action:{kind:'break_web'},legal:true,ruleRef:'CANON-TECHNIQUES Telaraña'});
+      if (user.personal && st.environment?.id === 'llovizna' && st.environment.sourceUid === user.uid) out.push({action:{kind:'dissipate_rain'},legal:true,ruleRef:'CANON-TECHNIQUES Invocar lluvia'});
       if (user.personal) out.push({ action: { kind: 'wait' }, legal: true, futile: 'sin acción personal', ruleRef: 'CANON-MECHANICS 38.5' });
       else out.push({ action: { kind: 'dodge' }, legal: true, ruleRef: 'CANON-MECHANICS 17' });
     }
@@ -156,6 +163,13 @@ function validateTarget(ctx: EngineCtx, t: Technique, target: TargetDecl, ownSid
   if (side === 'self' || side === 'side') return null;
   const pos = (id: string) => findPosition(ctx.st, id);
   const okPos = (id: string) => !!pos(id) && (side !== 'ally' || pos(id)!.side === ownSide);
+  if (t.override?.distinctTargets !== undefined) {
+    const ids = target.kind === 'position' ? [target.positionId] : target.kind === 'auto' ? [] : target.positionIds;
+    if (ids.length < 1 || ids.length > t.override.distinctTargets || new Set(ids).size !== ids.length || !ids.every(okPos)) {
+      return `requiere de una a ${t.override.distinctTargets} posiciones distintas y existentes`;
+    }
+    return null;
+  }
   switch (t.override?.declareAs ?? t.targeting) {
     case 'single':
       return target.kind === 'position' && okPos(target.positionId) ? null : side === 'ally' ? 'requiere una posicion aliada' : 'Objetivo unico requiere una posicion existente';

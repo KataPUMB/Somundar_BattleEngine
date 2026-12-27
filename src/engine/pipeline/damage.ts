@@ -79,7 +79,11 @@ export function computeHit(ctx: EngineCtx, h: HitScope, perHit: number): HitCalc
   let attackFrom: { c: Combatant; key: 'atk' | 'matk' | 'def' | 'mdef' | 'spe' } | null = null;
   if (h.attackOverride !== undefined) attack = effectiveStat(h.attackOverride, user.stages.atk, []);
   else if (atkOp?.from === 'target' && atkOp.stat === 'highest_attack') attack = Math.max(statOf(ctx, target, 'atk'), statOf(ctx, target, 'matk'));
-  else {
+  else if (atkOp?.stat === 'highest_defense') {
+    const key = statOf(ctx, user, 'def') >= statOf(ctx, user, 'mdef') ? 'def' : 'mdef';
+    attackFrom = { c: user, key };
+    attack = statOf(ctx, user, key);
+  } else {
     attackFrom = { c: user, key: atkOp ? (atkOp.stat as 'def' | 'mdef' | 'spe' | 'atk' | 'matk') : physical ? 'atk' : 'matk' };
     attack = statOf(ctx, user, attackFrom.key);
   }

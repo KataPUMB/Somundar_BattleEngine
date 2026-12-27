@@ -160,8 +160,9 @@ test('11. Cantidades negativas, cero, no enteras o que no aumentan se rechazan; 
   }
   const one = round(data, st, { S0P0: { kind: 'corpses', count: 1 }, S1P0: self('enfado') });
   assert.equal(colony(one).materialized, 1);
-  const only = round(data, one, attack());
-  assert.equal(lastCount(only).hits, 1);
+  assert.throws(() => round(data, one, attack()), DeclarationError);
+  const only = round(data, one, { S0P0: { kind: 'dodge' }, S1P0: self('enfado') });
+  assert.equal(colony(only).materialized, 1);
   assert.throws(() => round(data, only, { S0P0: { kind: 'corpses', count: 1 }, S1P0: self('enfado') }), DeclarationError);
   assert.throws(() => beginRound(data, start(data, setup(S('a'), [bench(), holo()], ['x']), setup(S('b'), [wall('w')])), grow(10)), DeclarationError);
   assert.throws(() => beginRound(data, start(data, setup(S('a'), [creature('n')]), setup(S('b'), [wall('w')])), [{ side: 0, creatureId: 'n', materializeCorpses: 5 }]), DeclarationError);

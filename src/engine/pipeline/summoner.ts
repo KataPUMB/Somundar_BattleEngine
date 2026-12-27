@@ -35,7 +35,7 @@ export function setPersonalForm(data: GameData, side: SideState, c: Combatant, i
 export function createPersonal(data: GameData, side: SideState): Combatant {
   const s = side.summoner;
   const c = createCombatant(side.index, {
-    id: '@summoner', nickname: s.name, speciesId: '@human', types: [], nv: s.amplitude!,
+    id: '@summoner', nickname: s.name, speciesId: '@human', types: [], nv: s.amplitude!, externalWeapon: s.externalWeapon,
     baseStatsNV50: s.baseStats!, fortaleza: {}, orientations: [], equippedTechniques: [],
     equippedManifestations: [], persistentStatuses: [],
   });

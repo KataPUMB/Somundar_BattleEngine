@@ -19,7 +19,7 @@
     "vinculo_palmatagma_zarpazo_excavador": {"effects": []},
     "vinculo_cervolasto_arco_de_descarga": {"effects": [{"trigger": "on_hit", "target": "target", "ops": [{"op": "applyStatus", "status": "paralizado", "chance": 25}], "flags": {"isSecondaryEffect": true}}]},
     "vinculo_valdrakar_aliento_igneo": {"effects": [{"trigger": "on_hit", "target": "target", "ops": [{"op": "applyStatus", "status": "quemado", "chance": 50}], "flags": {"isSecondaryEffect": true}}]},
-    "vinculo_valdrakar_vigor_draconico": {"effects": [{"trigger": "on_hit", "target": "self", "ops": [{"op": "stage", "stat": "atk", "n": 1}, {"op": "stage", "stat": "def", "n": 1}]}]},
+    "vinculo_valdrakar_sangre_de_la_forja": {"effects": [{"trigger": "on_hit", "target": "self", "ops": [{"op": "heal", "pct": 50}, {"op": "stage", "stat": "mdef", "n": 1}]}]},
     "vinculo_heliacris_haz_luminoso": {"effects": []},
     "vinculo_gelapagos_esquirlas_de_hielo": {"effects": []},
     "vinculo_vhalgrim_lanza_glacial": {"effects": []},

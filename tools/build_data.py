@@ -82,10 +82,11 @@ def cells(row):
 def parse_power(raw):
     if raw in (EM, "-", ""):
         return None
-    m = re.fullmatch(r"Variable\s*" + TIMES + r"\s*(\d+)", raw)
+    m = re.fullmatch(r"Variable\s*" + TIMES + r"\s*(\d+)(?:\s*[" + EN + r"-]\s*(\d+))?", raw)
     if m:
-        hits = int(m.group(1))
-        return {"base": None, "perHit": "variable", "hits": {"min": hits, "max": hits}, "effective": None}
+        lo = int(m.group(1))
+        hi = int(m.group(2)) if m.group(2) else lo
+        return {"base": None, "perHit": "variable", "hits": {"min": lo, "max": hi}, "effective": None}
     m = re.fullmatch(r"(\d+)\s*" + TIMES + r"\s*(\d+)(?:\s*[" + EN + r"-]\s*(\d+))?", raw)
     if m:
         per_hit, lo = int(m.group(1)), int(m.group(2))

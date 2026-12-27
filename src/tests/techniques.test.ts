@@ -236,11 +236,12 @@ test('Helar: supereficaz contra Planta aunque la tabla diga x0,5 (GAP-FORCED-SE)
   assert.equal(dmg(st, uid(0, 'a'))[0]!.data!.typeMult, 2);
 });
 
-test('Aliento de dragon ataca en el primer turno con Calima activa', () => {
-  const d = c('d', { equippedTechniques: ['aliento_de_dragon'], equippedManifestations: ['calima'] });
-  const st = round(data, start(data, setup(S('a'), [d]), setup(S('b'), [z()])), { S0P0: at('aliento_de_dragon', 'S1P0'), S1P0: self('enfado') });
-  assert.equal(eventsOf(st, 'charge_start').length, 0);
-  assert.equal(dmg(st, uid(0, 'd')).length, 1);
+test('Aliento de fuego conserva la carga ordinaria incluso con Calima activa', () => {
+  const d = c('d', { equippedTechniques: ['aliento_de_fuego'], equippedManifestations: ['calima'] });
+  const st = round(data, start(data, setup(S('a'), [d]), setup(S('b'), [z()])), { S0P0: self('aliento_de_fuego'), S1P0: self('enfado') });
+  assert.equal(eventsOf(st, 'charge_start').length, 1);
+  assert.equal(dmg(st, uid(0, 'd')).length, 0);
+  assert.equal(data.techniques.has('aliento_de_dragon'), false);
 });
 
 test('Retorno arcano impide usar tecnicas Miticas en el siguiente turno', () => {
@@ -253,10 +254,10 @@ test('Retorno arcano impide usar tecnicas Miticas en el siguiente turno', () => 
 });
 
 test('Infeccion: perdida al final de cada ronda y sin retirada voluntaria durante 2 rondas', () => {
-  const m = c('m', { speciesId: 'micora', types: ['planta'], equippedTechniques: ['infeccion'] });
+  const m = c('m', { speciesId: 'holomicor', nv: 50, types: ['oscuridad', 'planta'], equippedTechniques: ['infeccion'] });
   let st = start(data, setup(S('a'), [m]), setup(S('b'), [z({ baseStatsNV50: { ...FLAT_STATS, hp: 320 } }), c('q')]));
-  st = round(data, st, { S0P0: at('infeccion', 'S1P0'), S1P0: self('enfado') });
-  assert.equal(eventsOf(st, 'periodic_damage')[0]!.data!.loss, Math.round(320 * 0.0625));
+  st = round(data, st, { S0P0: self('infeccion'), S1P0: self('enfado') });
+  assert.equal(eventsOf(st, 'periodic_damage')[0]!.data!.loss, Math.round(320 * 0.125));
   assert.throws(() => round(data, st, { S0P0: { kind: 'dodge' }, S1P0: { kind: 'switch', incomingId: 'q' } }), DeclarationError);
   st = round(data, st, { S0P0: { kind: 'dodge' }, S1P0: self('enfado') });
   const r = round(data, st, { S0P0: { kind: 'dodge' }, S1P0: { kind: 'switch', incomingId: 'q' } });
@@ -308,17 +309,13 @@ test('Colapso destruye las barreras enemigas antes del dano e impide retirarse e
   assert.ok(eventsOf(st, 'mark', 2).some((e) => e.data!.kind === 'no_withdraw'));
 });
 
-test('Puno preciso fuera del primer turno se marca como futil y la IA aleatoria no lo elige', () => {
+test('Puno preciso fuera del primer turno sigue siendo util', () => {
   const a = c('a', { equippedTechniques: ['puno_preciso', 'aranazo'] });
   let st = beginRound(data, start(data, setup(S('a'), [a]), setup(S('b'), [z()])));
   const opt = (s: BattleState) => legalMap(data, s, 0).get('S0P0')!.find((o) => o.action.kind === 'technique' && o.action.techniqueId === 'puno_preciso')!;
   assert.equal(opt(st).futile, undefined);
   st = beginRound(data, resolveRound(data, st, { S0P0: at('aranazo', 'S1P0'), S1P0: self('enfado') }));
-  assert.ok(opt(st).legal && opt(st).futile);
-  for (let seed = 1; seed <= 50; seed++) {
-    const d = randomLegalPolicy.declare(st, 0, legalMap(data, st, 0), createRng(seed));
-    assert.notEqual((d.S0P0 as { techniqueId?: string }).techniqueId, 'puno_preciso');
-  }
+  assert.ok(opt(st).legal && !opt(st).futile);
 });
 
 test('23.1: la constante de dano del canon es 0,9375 (+25% sobre la anterior 0,75) y es configurable', () => {

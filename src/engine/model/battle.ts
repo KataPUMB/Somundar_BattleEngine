@@ -1,3 +1,5 @@
+import type { ArenaConfig } from '../rules/arena.js';
+import type { ExternalWeapon } from './types.js';
 import type { BondedCreature, PersistentStatus, StageKey, StatBlock, Summoner } from './types.js';
 import type { RngState } from '../rng.js';
 import type { BattleEvent } from '../log/events.js';
@@ -12,6 +14,9 @@ export interface ChargeState {
 }
 
 export interface Combatant {
+  /** Punto espacial abstracto, distinto de la posición lógica de invocación. */
+  spatialPoint?: string;
+  externalWeapon?: ExternalWeapon;
   protectorPositionId?: string;
   personalPassives?: string[];
   personal?: boolean;
@@ -137,6 +142,8 @@ export interface FieldState {
 }
 
 export interface BattleConfig {
+  /** Hechos espaciales explícitos del escenario, no geometría inventada. */
+  arena?: ArenaConfig;
   directSunlight?: boolean;
   hpPerHealingPower?: number;
   effectsMode: EffectsMode;
@@ -173,6 +180,7 @@ export interface BattleState {
   phase: Phase;
   sides: [SideState, SideState];
   environment: EnvironmentState | null;
+  pyroclasts?: { sourceUid: string; expiresAfterRound: number };
   field: FieldState;
   rng: RngState;
   log: BattleEvent[];
@@ -190,6 +198,8 @@ export type Action =
   | { kind: 'technique'; techniqueId: string; target: TargetDecl; choice?: string }
   | { kind: 'protect'; positionId: string }
   | { kind: 'wait' }
+  | { kind: 'break_web' }
+  | { kind: 'dissipate_rain' }
   | { kind: 'dodge' }
   | { kind: 'switch'; incomingId: string }
   | { kind: 'withdraw' }

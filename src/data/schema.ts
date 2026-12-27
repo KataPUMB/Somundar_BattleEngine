@@ -1,3 +1,4 @@
+import type { ArenaRequirement } from '../engine/rules/arena.js';
 import type { StatKey, StatusId, TypeId } from '../engine/model/types.js';
 import type { Condition, Effect } from '../engine/effects/dsl.js';
 
@@ -113,6 +114,7 @@ export interface SpeciesData {
 
 export interface TechniqueOverride {
   effects?: Effect[];
+  arena?: ArenaRequirement;
   charge?: boolean;
   contact?: boolean;
   neverMiss?: boolean;
@@ -120,6 +122,8 @@ export interface TechniqueOverride {
   /** self: sin objetivo declarado; ally: posicion propia; side: efecto de lado o de campo sin impactos */
   targetSide?: 'self' | 'ally' | 'side';
   declareAs?: 'single';
+  /** Hasta N posiciones distintas, un impacto por posición (19.4). */
+  distinctTargets?: number;
   noConsecutiveUse?: boolean;
   chargeSkipEnvironment?: string[];
   usableIf?: Condition;

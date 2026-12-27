@@ -1,3 +1,4 @@
+import { refreshBondRain } from '../rules/bond-special.js';
 import type { Combatant, Position } from '../model/battle.js';
 import type { Trigger } from '../effects/dsl.js';
 import { emit } from '../log/events.js';
@@ -19,8 +20,12 @@ const RAW_TRIGGERS: Partial<Record<Trigger, string[]>> = {
 export function placeOnField(ctx: EngineCtx, c: Combatant, pos: Position, cause?: number): number {
   c.location = 'field';
   c.positionId = pos.id;
+  delete c.spatialPoint;
   c.dodgeStreak = 0;
   c.turnsSinceEntry = 0;
+  // DEC-066: una nueva materializacion no hereda la declaracion de la anterior.
+  // beginRound habilita el turno al terminar las Entradas de inicio de ronda.
+  c.presentAtDeclaration = false;
   c.entryBonusesUsed = [];
   c.committedTechnique = null;
   c.flinched = false;
@@ -107,6 +112,7 @@ export function exitField(ctx: EngineCtx, c: Combatant, kind: ExitKind, cause?: 
   c.positionId = null;
   if (c.colony) c.colony.materialized = 0;
   c.location = kind === 'defeat' ? 'defeated' : kind === 'out' ? 'out' : 'intermedio';
+  refreshBondRain(ctx);
   return emit(ctx.st, {
     type: kind === 'defeat' ? 'defeat' : 'exit',
     actor: c.uid,
@@ -133,13 +139,14 @@ export function forcedReplacement(ctx: EngineCtx, positionId: string, cause?: nu
   materializeWithEntry(ctx, combatant(ctx.st, uid), pos, ev);
 }
 
-export function withdrawBlocker(c: Combatant, voluntary: boolean): string | null {
+export function withdrawBlocker(c: Combatant, voluntary: boolean, attempt = false): string | null {
   if (c.personal) return 'posición personal';
   if (voluntary) {
     const rooted = restrictionActive(c, 'no_voluntary_withdraw');
     if (rooted) return rooted;
   }
-  const m = c.marks.find((x) => x.kind === 'no_withdraw' && (voluntary ? x.params.voluntary : x.params.forced));
+  const m = c.marks.find((x) => x.kind === 'no_withdraw' && (voluntary ? x.params.voluntary : x.params.forced) && (!x.params.singleAttempt || attempt));
+  if (m?.params.singleAttempt && attempt) c.marks = c.marks.filter(x => x !== m);
   return m ? m.source : null;
 }
 
@@ -166,6 +173,8 @@ export function performSelfSwitch(ctx: EngineCtx, p: PendingSelfSwitch): void {
       emit(ctx.st, { ...base, type: 'self_switch_declined', data: { source: p.source } });
       return;
     }
+    const attemptBlocker = withdrawBlocker(c,true,true);
+    if (attemptBlocker) { emit(ctx.st,{...base,type:'self_switch_failed',data:{source:p.source,reason:attemptBlocker}}); return; }
   } else {
     const blocker = p.ignoreRestrictions ? null : withdrawBlocker(c, false);
     if (blocker) {

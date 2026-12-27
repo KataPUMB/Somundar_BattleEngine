@@ -138,12 +138,12 @@
     "jiron_cortante": { "effects": [{ "trigger": "passive", "target": "self", "condition": { "targetMissedLastDamaging": true }, "ops": [{ "op": "modifyDamage", "pct": 100 }], "ruleRef": "GAP-DOUBLE" }] },
     "salto_de_hollin": { "effects": [{ "trigger": "after_use", "target": "self", "ops": [{ "op": "mark", "kind": "incoming_accuracy", "pct": -25, "evasion": true, "expires": "exit" }] }] },
     "asalto_ahumado": { "effects": [{ "trigger": "on_hit", "target": "target", "condition": { "targetHasNotActed": true }, "ops": [{ "op": "applyStatus", "status": "quemado", "chance": 30 }], "flags": { "isSecondaryEffect": true } }] },
-    "infeccion": { "effects": [{ "trigger": "on_hit", "target": "target", "ops": [
-      { "op": "mark", "kind": "periodic", "loss": 6.25, "tag": "infeccion", "expires": "exit" },
+    "infeccion": { "effects": [{ "trigger": "on_hit", "target": "target", "condition": { "targetLacksMark": "infeccion" }, "ops": [
+      { "op": "mark", "kind": "periodic", "loss": 12.5, "tag": "infeccion", "expires": "exit" },
       { "op": "mark", "kind": "no_withdraw", "voluntary": true, "expires": { "rounds": 2 } }
     ], "ruleRef": "GAP-ROUND-COUNT" }] },
     "regeneracion_micelial": { "targetSide": "self", "effects": [{ "trigger": "on_hit", "target": "self", "ops": [{ "op": "heal", "pct": 50 }] }] },
-    "horda": { "handler": "horda", "note": "Requiere estadisticas y anatomia de especies de cadaveres (CANON-CREATURES ausente)." },
+    "horda": { "handler": "horda", "note": "Desde tres cuerpos utilizables; impactos variables, maximo 13 (decision del autor 27/12/2026)." },
     "encajar": { "targetSide": "self", "effects": [{ "trigger": "on_hit", "target": "self", "ops": [{ "op": "mark", "kind": "damage_taken", "pct": -50, "classes": ["physical"], "consume": true, "onSurvive": [{ "op": "stage", "stat": "atk", "n": 1 }], "expires": "exit" }] }] },
     "carga_excavadora": { "effects": [{ "trigger": "passive", "target": "self", "ops": [{ "op": "ignoreDefense", "positiveStagesOnly": true }] }] },
     "no_ceder": { "targetSide": "self", "effects": [{ "trigger": "on_hit", "target": "self", "ops": [

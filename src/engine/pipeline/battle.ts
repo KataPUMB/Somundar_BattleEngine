@@ -1,3 +1,5 @@
+import { breakWeb, DELAYED_STRIKE, silenced, refreshBondRain } from '../rules/bond-special.js';
+import { addMark } from '../effects/runtime.js';
 import { createPersonal, setPersonalForm } from './summoner.js';
 import type { GameData, Technique } from '../../data/schema.js';
 import {
@@ -304,7 +306,7 @@ function resolveSwitch(ctx: EngineCtx, f: Frozen, frozen: Frozen[]): void {
   interceptSwitch(ctx, f, frozen);
   const out = stillOccupies(ctx, f);
   if (!out) return fail(ctx, f, 'la criatura saliente ya no ocupa la posicion', 'CANON-MECHANICS 14.3');
-  const blocker = withdrawBlocker(out, true);
+  const blocker = withdrawBlocker(out, true, true);
   if (blocker) return fail(ctx, f, `${blocker}: la Retirada voluntaria se ha vuelto ilegal`, 'CANON-MECHANICS 16.4 / 24.5');
   const incoming = sideOf(ctx.st, f.side).combatants.find((c) => c.creature.id === (f.action as { incomingId: string }).incomingId);
   if (!incoming || !isViableReserve(incoming)) return fail(ctx, f, 'el reemplazo ya no es viable', 'CANON-MECHANICS 16.4');
@@ -324,7 +326,7 @@ function resolveWithdraw(ctx: EngineCtx, f: Frozen): void {
   if (!out) return fail(ctx, f, 'la criatura saliente ya no ocupa la posicion', 'CANON-MECHANICS 14.3');
   const pos = findPosition(ctx.st, f.positionId);
   if (!pos?.temporary) return fail(ctx, f, 'solo puede vaciarse una posicion temporal', 'CANON-MECHANICS 16.4 / GAP-ADEPT-SUSTAIN');
-  const blocker = withdrawBlocker(out, true);
+  const blocker = withdrawBlocker(out, true, true);
   if (blocker) return fail(ctx, f, `${blocker}: la Retirada voluntaria se ha vuelto ilegal`, 'CANON-MECHANICS 16.4 / 24.5');
   f.done = true;
   startAction(out);
@@ -338,7 +340,7 @@ function resolveCorpses(ctx: EngineCtx, f: Frozen): void {
   if (f.action.kind !== 'corpses') return;
   const c = stillOccupies(ctx, f);
   if (!c?.colony) return fail(ctx, f, 'la criatura ya no ocupa la posicion', 'CANON-MECHANICS 14.3');
-  const blocker = withdrawBlocker(c, true);
+  const blocker = withdrawBlocker(c, true, true);
   if (blocker) return fail(ctx, f, `${blocker}: la Retirada voluntaria se ha vuelto ilegal`, 'CANON-MECHANICS 16.4 / 24.5');
   const to = f.action.count;
   if (!Number.isInteger(to) || to < 1 || to >= c.colony.materialized) return fail(ctx, f, 'la cantidad de cadaveres ya no es valida', 'CANON-MECHANICS 16.4');
@@ -377,6 +379,7 @@ export function effectivePriority(ctx: EngineCtx, t: Technique, user: Combatant)
 function actionKey(ctx: EngineCtx, f: Frozen): number[] {
   const a = f.action as { techniqueId: string };
   const c = combatant(ctx.st, f.actorUid);
+  if (f.action.kind === 'break_web' || f.action.kind === 'dissipate_rain') return [0, ctx.st.field.trickRoomRounds > 0 ? -speedOf(ctx,c) : speedOf(ctx,c)];
   const t = ctx.data.techniques.get(a.techniqueId)!;
   const continuing = c.charging?.techniqueId === t.id;
   const speed = speedOf(ctx, c);
@@ -387,6 +390,21 @@ function actionKey(ctx: EngineCtx, f: Frozen): number[] {
 // CANON-MECHANICS 28.5.15
 function resolveAction(ctx: EngineCtx, f: Frozen): void {
   const a = f.action;
+  if (a.kind === 'dissipate_rain') {
+    const c = stillOccupies(ctx,f);
+    if (!c || c.flinched) return fail(ctx,f,'no puede disipar la lluvia','CANON-TECHNIQUES Invocar lluvia');
+    startAction(c); f.done = true; c.dodgeStreak = 0; c.lastTurnTechniqueId = null;
+    if (ctx.st.environment?.id !== 'llovizna' || ctx.st.environment.sourceUid !== c.uid) return fail(ctx,f,'la lluvia ya no está activa','CANON-TECHNIQUES Invocar lluvia');
+    ctx.st.environment = null; emit(ctx.st,{type:'environment_cleared',actor:c.uid,data:{environment:'llovizna',reason:'disipación voluntaria'},ruleRef:'CANON-TECHNIQUES Invocar lluvia'});
+    return;
+  }
+  if (a.kind === 'break_web') {
+    const c = stillOccupies(ctx,f);
+    if (!c || c.flinched) return fail(ctx,f,'no puede romper la red','CANON-TECHNIQUES Telaraña');
+    startAction(c); f.done = true; c.dodgeStreak = 0; c.lastTurnTechniqueId = null;
+    if (!breakWeb(ctx,c)) return fail(ctx,f,'la red ya no está presente','CANON-TECHNIQUES Telaraña');
+    return;
+  }
   if (a.kind !== 'technique' && a.kind !== 'partial') return;
   const t = ctx.data.techniques.get(a.techniqueId)!;
   if (a.kind === 'partial') {
@@ -407,6 +425,7 @@ function resolveAction(ctx: EngineCtx, f: Frozen): void {
   const c = stillOccupies(ctx, f);
   if (!c) return fail(ctx, f, 'el usuario ya no esta activo; la accion se pierde', 'CANON-MECHANICS 16.6 / 28.5.15');
   if (c.flinched) return fail(ctx, f, 'retrocede y no puede actuar este turno', 'CANON-TECHNIQUES / GAP-FLINCH');
+  if (silenced(c,t)) return fail(ctx,f,'Velo de silencio interrumpe la emisión sonora','CANON-TECHNIQUES Velo de silencio');
   const continuing = c.charging?.techniqueId === t.id;
   if (!continuing) {
     const blocked = techniqueBlockReason(ctx, c, t, false);
@@ -426,6 +445,12 @@ function resolveAction(ctx: EngineCtx, f: Frozen): void {
   const target = continuing ? c.charging!.target : a.target;
   c.charging = null;
   const ev = emit(ctx.st, { type: 'technique', actor: c.uid, targets: target.kind === 'position' ? [target.positionId] : [], data: { technique: t.id, priority: t.priority, chargeSkipped: skip || undefined }, ruleRef: 'CANON-MECHANICS 18' });
+  if (t.id === DELAYED_STRIKE) {
+    addMark(ctx,c,{kind:'tag',source:t.id,by:c.uid,expires:{kind:'end_of_round',round:ctx.st.round},params:{tag:'travel_dodge'}},ev);
+    (ctx.delayedStrikes ??= []).push({uid:c.uid,positionId:f.positionId,techniqueId:t.id,target,cause:ev});
+    emit(ctx.st,{type:'trajectory_started',actor:c.uid,data:{technique:t.id,dodgeChance:25},cause:ev});
+    return;
+  }
   executeTechnique(ctx, t, c, target, ev, false, a.choice);
 }
 
@@ -483,6 +508,16 @@ function endOfRoundMarks(ctx: EngineCtx): void {
 function closeRound(ctx: EngineCtx, surrendered: Set<SideIndex>): void {
   const st = ctx.st;
   st.phase = 'close';
+  // El desplazamiento termina después de las acciones principales y antes de las pérdidas de cierre.
+  for (const p of ctx.delayedStrikes ?? []) {
+    const c = combatant(st,p.uid); const t = ctx.data.techniques.get(p.techniqueId)!;
+    c.marks = c.marks.filter(m => m.params.tag !== 'travel_dodge');
+    const failReason = c.location !== 'field' || c.positionId !== p.positionId || c.flinched ? 'trayectoria interrumpida' : techniqueBlockReason(ctx,c,t,false);
+    if (failReason) { emit(st,{type:'trajectory_interrupted',actor:c.uid,data:{technique:t.id,reason:failReason},cause:p.cause}); continue; }
+    emit(st,{type:'trajectory_completed',actor:c.uid,data:{technique:t.id},cause:p.cause});
+    executeTechnique(ctx,t,c,p.target,p.cause);
+    flushPending(ctx,p.cause);
+  }
   const turnHolders = orderDesc(ctx, st.sides.flatMap((s) => s.combatants).filter(hadTurn), (c) => [speedOf(ctx, c)], 'end_of_turn', (c) => c.uid);
   for (const c of turnHolders) {
     for (const s of c.statuses) {
@@ -503,8 +538,21 @@ function closeRound(ctx: EngineCtx, surrendered: Set<SideIndex>): void {
       flushPending(ctx);
     }
   }
+  // Fenómeno independiente del gran Campo/Clima/Anomalía, pérdida fija sin precisión.
+  if (st.pyroclasts) {
+    const p = st.pyroclasts;
+    for (const c of st.sides.flatMap(s => s.combatants).filter(c => c.location === 'field' && c.creature.speciesId !== 'typherion')) {
+      const before = c.hp; const loss = Math.min(before,Math.round(c.maxHp * 0.15));
+      c.hp -= loss; if (loss > 0) c.damagedThisRound = true;
+      const ev = emit(st,{type:'environment_damage',actor:p.sourceUid,targets:[c.uid],data:{source:'lluvia_de_piroclastos',loss,before,after:c.hp},ruleRef:'CANON-MECHANICS 25.6'});
+      afterHpLoss(ctx,c,before,ev); defeatIfZero(ctx,c,ev);
+    }
+    flushPending(ctx);
+    if (st.round >= p.expiresAfterRound) { delete st.pyroclasts; emit(st,{type:'phenomenon_expired',data:{phenomenon:'lluvia_de_piroclastos'}}); }
+  }
+  refreshBondRain(ctx);
   endOfRoundMarks(ctx);
-  emit(st, { type: 'end_of_round', ruleRef: 'CANON-MECHANICS 28.6.17' });
+  emit(st, { type: 'end_of_round' , ruleRef: 'CANON-MECHANICS 28.6.17' });
 
   for (const c of turnHolders) {
     if (!hadTurn(c)) continue;
@@ -642,7 +690,7 @@ export function resolveRound(data: GameData, state: BattleState, declarations: D
     if (c.location === 'field') startAction(c);
   }
   const key = (f: Frozen) => actionKey(ctx, f);
-  let queue = orderDesc(ctx, frozen.filter((f) => !f.done && (f.action.kind === 'technique' || f.action.kind === 'partial')), key, 'action_order', (x) => x.actorUid);
+  let queue = orderDesc(ctx, frozen.filter((f) => !f.done && (f.action.kind === 'technique' || f.action.kind === 'partial' || f.action.kind === 'break_web' || f.action.kind === 'dissipate_rain')), key, 'action_order', (x) => x.actorUid);
   emit(st, { type: 'action_order', data: { order: queue.map((f) => f.actorUid) }, ruleRef: 'CANON-MECHANICS 28.5.12-14' });
   let keys = new Map(queue.map((f) => [f, key(f)]));
   while (queue.length > 0) {

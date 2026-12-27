@@ -18,7 +18,7 @@ export const OP_KINDS = [
   'stealStage', 'stageHighest', 'convertStages', 'selfDamage', 'distributeHeal', 'attackStat', 'typeOverride',
   'ignoreBarriers', 'setFieldFlag', 'clearEnvironment', 'removeMarks', 'consumeMark',
   'commitFirstTechnique', 'minHits', 'invertStages', 'capManifestationDamage', 'ignoreEnvironmentDamage', 'shareDamage',
-  'extendBarriers', 'typedLoss',
+  'extendBarriers', 'typedLoss', 'setPyroclasts', 'disarm',
 ] as const;
 export type OpKind = (typeof OP_KINDS)[number];
 
@@ -29,6 +29,7 @@ export interface Op {
 
 export interface Condition {
   directSunlight?: boolean;
+  userForm?: string;
   techniqueType?: string[];
   techniqueClass?: ('physical' | 'magical' | 'status')[];
   subjectTypes?: string[];
@@ -45,6 +46,7 @@ export interface Condition {
   targetMissedLastDamaging?: boolean;
   targetDeclaredStatusTechnique?: boolean;
   targetHasMark?: string;
+  targetLacksMark?: string;
   userHasMark?: string;
   userFirstTurnSinceEntry?: boolean;
   userHpBelowPct?: number;
@@ -74,7 +76,7 @@ export interface Condition {
 export const CONDITION_KEYS: readonly (keyof Condition)[] = [
   'techniqueType', 'techniqueClass', 'subjectTypes', 'subjectNotTypes', 'targetHasAnyStatus', 'targetHasStatus',
   'targetHpBelowPct', 'targetHasNotActed', 'targetHasPositiveStage', 'targetHasNegativeStage', 'targetMissedLastDamaging',
-  'directSunlight', 'targetFaster', 'targetSpeedReduced', 'targetWithdrawalBlocked', 'targetDeclaredStatusTechnique', 'targetHasMark', 'userHasMark', 'userFirstTurnSinceEntry', 'userHpBelowPct',
+  'directSunlight', 'userForm', 'targetFaster', 'targetSpeedReduced', 'targetWithdrawalBlocked', 'targetDeclaredStatusTechnique', 'targetHasMark', 'targetLacksMark', 'userHasMark', 'userFirstTurnSinceEntry', 'userHpBelowPct',
   'userHpAtLeastPct', 'userDamagedThisRound', 'userDealtDamageLastRound', 'environmentIs', 'environmentIsNot', 'choice', 'minHitsOnTarget',
   'techniquePhase', 'subjectHasStatus', 'subjectCharging', 'subjectCanTransfigure', 'techniqueCategory', 'techniqueTypeNotOwn',
   'techniqueHasAdditionalEffects', 'techniqueFirstUseEver', 'techniqueCharged', 'userUsedAllTechniques', 'userEquipMaxCostAtMost',

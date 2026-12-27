@@ -1,8 +1,8 @@
 # Personajes, profesores y trayectorias
 
 SOURCE_ID: CHARACTER-CORPUS
-REVISION: 29
-FECHA_ACTUALIZACION: 2026-12-26
+REVISION: 30
+FECHA_ACTUALIZACION: 2026-12-27
 TIPO: contenedor de fuentes completas con revisiones aceptadas del autor
 FUENTES: CANON-NOVELS
 
@@ -20,7 +20,7 @@ Actualización DEC-032 (22/12/2026): CANON-NOVELS r20. Néspira de Maelle al ing
 
 SOURCE_ID: CANON-NOVELS
 REVISION_IMPORTACION: r1
-REVISION_ACTIVA: r29
+REVISION_ACTIVA: r30
 CAMBIO_R7: Incorporado íntegramente al dossier el anexo de Preparaciones de los 16 alumnos del primer curso 349–350 EI. Tabla mensual canónica por DEC-012; equipamientos y aprendizaje como diseño técnico pendiente de aceptación narrativa individual. Se eliminan dependencias operativas del documento auxiliar.
 CAMBIO_R6: Ajuste explícito de la posición de Elvia (4.ª al ingreso; 3.ª al cierre) y exclusión de Fausto del cuarteto por coherencia con su procrastinación. Los equipamientos concretos se registran como propuesta de preparación, no como hechos ya narrados; DEC-011.
 CAMBIO_R5: Corrección explícita del autor: Ciro no lleva el apellido Lurigan; Lurigan es el nombre de su criatura. Incorporada la versión más reciente de personajes.md, conservando las fichas y cronología de r4. Decisiones registradas en CANON-DECISIONS DEC-007 a DEC-009.
@@ -10941,7 +10941,7 @@ Conservar **Bosque de Verdalrin**, grafía comprobada en CANON-SOLMER. Es un bos
 
 **Decisión de sustitución expresa:** las fichas actualmente disponibles describen a Mícora como hongo móvil sin control de cadáveres explícito y a Somícor como colonia de un único cadáver (fichas 168–169). El autor corrige ambas. Mícora puede utilizar un cadáver; Somícor puede controlar entre tres y cinco cadáveres a la vez, sin fijar una cantidad idéntica para todos los individuos; Holómicor puede controlar un número indeterminado, dependiente del desarrollo y tamaño de la colonia y de las circunstancias. Cada colonia es una entidad, no un Vínculo por cadáver. Los cuerpos pueden proceder de personas, animales o criaturas. No convertir la capacidad de utilizar cadáveres en una facultad de revivirlos o recuperar sus antiguos poderes.
 
-Actualizar las descripciones, tamaño, peso y referencias al huésped de Mícora y Somícor de modo coherente con su anatomía. Conservar requisitos, Esporas de Devoción y Apoteosis; las estadísticas base vigentes son las de CANON-CREATURES r25 (DEC-060). Orden de exclusivas vigente: Regeneración micelial de Mícora NV10 (12,5), Horda de Somícor al transfigurarse NV19 (25), Infección de Holómicor al transfigurarse por Apoteosis NV mínimo 35 (37,5). Corte de vínculo NV21 en Somícor y heredado en Holómicor. Infección no está disponible para los Somícor del encuentro. La multiplicidad de cuerpos es una propiedad anatómica de la colonia, distinta de Esporas de Devoción (que afecta seres vivos). Regeneración micelial recompone los cuerpos ocupados y recupera 50 % de Vitalidad máxima de la colonia, sin reconstruir cadáveres totalmente destruidos. Horda conserva sus tres golpes explícitos mientras no se decida otra cosa: disponer de más cuerpos no concede más golpes por técnica ni acciones gratuitas. La resolución es la fijada en CANON-MECHANICS §26.4 (DEC-047): una posición y Vitalidad por colonia; los cuerpos caídos pueden volver a levantarse por Regeneración micelial en función de la recuperación. El simulador calcula la distribución.
+Actualizar las descripciones, tamaño, peso y referencias al huésped de Mícora y Somícor de modo coherente con su anatomía. Conservar requisitos, Esporas de Devoción y Apoteosis; las estadísticas base vigentes son las de CANON-CREATURES r25 (DEC-060). Orden de exclusivas vigente: Regeneración micelial de Mícora NV10 (12,5), Horda de Somícor al transfigurarse NV19 (25), Infección de Holómicor al transfigurarse por Apoteosis NV mínimo 35 (37,5). Corte de vínculo NV21 en Somícor y heredado en Holómicor. Infección no está disponible para los Somícor del encuentro. La multiplicidad de cuerpos es una propiedad anatómica de la colonia, distinta de Esporas de Devoción (que afecta seres vivos). Regeneración micelial recompone los cuerpos ocupados y recupera 50 % de Vitalidad máxima de la colonia, sin reconstruir cadáveres totalmente destruidos. Por DEC-068, Horda ejecuta un golpe por cuerpo utilizable materializado, hasta trece; no concede acciones gratuitas. La resolución es la fijada en CANON-MECHANICS §26.4 (DEC-047): una posición y Vitalidad por colonia; los cuerpos caídos pueden volver a levantarse por Regeneración micelial en función de la recuperación. El simulador calcula la distribución.
 
 **Encuentro de segundo:** Maelle, Silvia y Brenn localizan Somícor por separado antes de reunirse. Maelle ayuda a Cornelín con Noctargo contra los cadáveres de una colonia que se repliega; reconoce al trabajador por el remiendo y el potro se vincula voluntariamente; no hay una sexta colonia; Silvia encuentra otro sin ayuda de Cauzarzas; Brenn localiza otro desde el aire tras vincularse con Filsin. Los dos trabajadores buscados están entre los cadáveres descubiertos por Maelle y Silvia. Las colonias individuales pertenecen al conjunto posterior de cinco Somícor; se fija un mínimo de quince cuerpos entre las cinco colonias. Concreción de trabajo: dieciséis (3/3/3/3/4), sin fijar procedencia de todos ni equiparar el desarrollo equivalente de simulación con NV activo. No añadir las colonias iniciales como bajas independientes. Los estudiantes vencen con relativa facilidad; Dracendra de Brenn quema los últimos filamentos y las chicas contribuyen a contener las colonias y conservar restos identificables. Cauzarzas se vincula con Silvia después del combate. Los guardabosques recuperan los restos y explican la diferencia de escala con Holómicor. La crisis local queda resuelta sin una segunda catástrofe de Valdir, pero no explica los cadáveres del núcleo antiguo. Los combates se resuelven al redactar sus capítulos; no forman parte del mantenimiento de las fuentes.
 
@@ -11437,7 +11437,7 @@ Todos los individuos son Somícor (Oscuro/Planta, Rara). Base NV50: Ataque físi
 
 | Técnica | PB | Precisión | Coste para vinculados | Regla |
 |---|---:|---:|---:|---|
-| Horda | Variable ×3 | Según técnica | 25 | Tres cuerpos utilizables, tres golpes anatómicos separados |
+| Horda | Variable × 3–13 | Según técnica | 25 | Un golpe anatómico por cuerpo utilizable materializado, máximo trece |
 | Regeneración micelial | — | 100 % | 12,5 | Recupera 50 % de Vitalidad máxima de la colonia; no reconstruye cuerpos destruidos |
 | Ectoplasma corrosivo | 55 | 100 % | 25 | 10 % de Desvinculado |
 | Corte de vínculo | — | 100 % | 25 | Aplica Desvinculado |

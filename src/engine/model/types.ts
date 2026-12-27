@@ -23,7 +23,10 @@ export interface AdeptSustain {
   chancePct?: number;
 }
 
+export interface ExternalWeapon { id: string; ferromagnetic: boolean; integrated?: boolean }
+
 export interface Summoner {
+  externalWeapon?: ExternalWeapon;
   baseStats?: StatBlock;
   equippedTechniques?: string[];
   activeForm?: string | null;
@@ -47,6 +50,7 @@ export interface PersistentStatus {
 }
 
 export interface BondedCreature {
+  externalWeapon?: ExternalWeapon;
   id: string;
   /** sustituye al nombre de la especie en el log y la consola */
   nickname?: string;
