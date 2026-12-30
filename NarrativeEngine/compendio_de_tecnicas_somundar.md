@@ -1,9 +1,9 @@
-# Compendio de técnicas Somundar — revisión 28
+# Compendio de técnicas Somundar — revisión 27
 
 SOURCE_ID: CANON-TECHNIQUES
-REVISION_ACTIVA: r28
+REVISION_ACTIVA: r27
 FECHA_ACTUALIZACION: 2026-12-27
-TIPO: copia sincronizada de consulta; autoridad operativa en 05_SISTEMA_DE_INVOCACION.md (DEC-070)
+TIPO: copia sincronizada de consulta; autoridad operativa en 05_SISTEMA_DE_INVOCACION.md (DEC-068)
 
 Este documento reorganiza el sistema de técnicas de Somundar sin convertir los tipos en repertorios automáticos. Una criatura sólo puede aprender las técnicas que su especie, anatomía, afinidad y desarrollo permitan. El objetivo del catálogo es que las técnicas compartidas proporcionen un lenguaje común al sistema mientras las técnicas especiales definan funciones de combate propias para cada especie.
 
@@ -3507,7 +3507,7 @@ No aplica Paralizado, no elimina etapas, no reduce Velocidad, no altera gravedad
 |---:|---:|---:|---:|---|---|
 | Variable × 3–13 | Según técnica | 25 | +0 | Multiobjetivo | T2 |
 
-**Descripción de efectos:** Requiere al menos tres cadáveres utilizables y realiza un golpe por cada cadáver utilizable materializado, hasta un máximo de 13 golpes totales por acción; cada golpe corresponde a un cadáver distinto. El límite es espacial, no una curva de progresión, y no amplía la capacidad anatómica de la especie. Somícor admite como máximo cinco huéspedes y, por tanto, un máximo efectivo de cinco golpes; Holómicor conserva su capacidad anatómica propia y el límite de trece golpes por acción. Cada golpe se resuelve por separado usando el Ataque físico y las capacidades anatómicas de la especie a la que pertenecía ese cadáver, escaladas al Nivel de Vínculo actual de la colonia que ejecuta la técnica; puede usar una técnica anatómica compatible con ese cuerpo. Los cadáveres no recuperan magia elemental, Manifestaciones ni propiedades de su antiguo Vínculo. Para el encuentro de criaturas libres, utilizar el desarrollo equivalente elegido para el simulador, no un NV diegético. Conservar una acción y una Vitalidad compartida por colonia.
+**Descripción de efectos:** Requiere al menos tres cadáveres utilizables y realiza un golpe por cada cadáver utilizable materializado, hasta un máximo de 13 golpes totales por acción; cada golpe corresponde a un cadáver distinto. El límite es espacial, no una curva de progresión. Se aplica a Somícor y Holómicor. Cada golpe se resuelve por separado usando el Ataque físico y las capacidades anatómicas de la especie a la que pertenecía ese cadáver, escaladas al Nivel de Vínculo actual de la colonia que ejecuta la técnica; puede usar una técnica anatómica compatible con ese cuerpo. Los cadáveres no recuperan magia elemental, Manifestaciones ni propiedades de su antiguo Vínculo. Para el encuentro de criaturas libres, utilizar el desarrollo equivalente elegido para el simulador, no un NV diegético. Conservar una acción y una Vitalidad compartida por colonia.
 
 ### 170. Holómicor — Infección
 **Tipo:** Planta · **Clase:** Estado
@@ -5454,6 +5454,10 @@ Son técnicas equipables de cambio de forma del Invocador (Estado, subtipo Trans
 **Descripción de efectos:** Adopta forma de hada de cuerpo humano: las alas de ave se convierten en alas feéricas ligeras y translúcidas; los colores iridiscentes azul, violeta y oro pasan al cabello y a la piel, que brilla mágicamente. Vuela a gran velocidad y puede convertirse momentáneamente en relámpago durante su tránsito personal hacia un espacio visible y libre por una trayectoria conductora o aire ionizado. En combate utiliza Embestida relámpago.
 
 **Perfil de estadísticas:** Bonificaciones sobre la semilla (aditivas a Amplitud): Ataque físico +300%; Ataque mágico +700%; Defensa +300%; Defensa mágica +300%; Velocidad +700%; Vitalidad +700%.
+
+**Repertorio cerrado:** Embestida relámpago; Lluvia de centellas; Vuelo relámpago.
+
+**Facultades y condiciones particulares:** CANON-CREATURES > Keraulí > Capacidades del Vínculo; CANON-MECHANICS > 38.
 
 **Repertorio cerrado:** Embestida relámpago; Lluvia de centellas; Vuelo relámpago.
 

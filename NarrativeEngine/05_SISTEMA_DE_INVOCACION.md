@@ -2,11 +2,11 @@
 
 SOURCE_ID: SYSTEM-CORPUS
 REVISION: 28
-FECHA_ACTUALIZACION: 2026-12-27
+FECHA_ACTUALIZACION: 2026-12-30
 TIPO: contenedor de fuentes completas con revisiones aceptadas del autor
-FUENTES: CANON-MECHANICS, CANON-TECHNIQUES, CANON-MANIFESTATIONS
+FUENTES: CANON-MECHANICS, CANON-TECHNIQUES, CANON-MANIFESTATIONS, CANON-TRAINING, CANON-STUDIES
 
-Tres especialistas con fronteras conservadas. CANON-MECHANICS rige la resolución general; los compendios describen efectos particulares y excepciones expresas. Para acceso se cruza CANON-CREATURES y el estado del individuo. Consultar ISS-004 sobre etapas negativas e ISS-013 sobre la Prioridad +6 y la referencia a Esquiva de Cristal del Tiempo (CANON-TECHNIQUES r17). No leer los tres catálogos enteros para una consulta local.
+Cinco fuentes especializadas con fronteras conservadas. CANON-TRAINING y CANON-STUDIES regulan la formación y no sustituyen los tres especialistas mecánicos. CANON-MECHANICS rige la resolución general; los compendios describen efectos particulares y excepciones expresas. Para acceso se cruza CANON-CREATURES y el estado del individuo. Consultar ISS-004 sobre etapas negativas e ISS-013 sobre la Prioridad +6 y la referencia a Esquiva de Cristal del Tiempo (CANON-TECHNIQUES r17). No leer los tres catálogos enteros para una consulta local.
 
 Los bloques entre INICIO_FUENTE y FIN_FUENTE contienen las fuentes completas. La importación r1 identifica su procedencia; REVISION_ACTIVA conserva las decisiones previas e incorpora DEC-015/016: CANON-MECHANICS r13, CANON-TECHNIQUES r17 y CANON-MANIFESTATIONS r6 (DEC-020), con el orden de DEC-019 preservado. La metadata y la navegación permanecen fuera del cuerpo de cada fuente. El contenido ajeno a esos cambios se conserva; la autoridad pertenece a cada especialista y a sus secciones.
 
@@ -42,13 +42,11 @@ CAMBIO_R21: DEC-068; Horda lineal en §26.4.
 
 CAMBIO_R20: DEC-061/065: transporte y representación narrativa. (26/12/2026). Localizadores regenerados.
 
-CAMBIO_R22: DEC-069; límite anatómico de Somícor explícito en §26.4; no altera Horda de Holómicor.
-
 ### Navegación local de CANON-MECHANICS
 
-Índice de encabezados del cuerpo íntegro en **revisión activa r22**. Línea 1 = primera línea de contenido del cuerpo tras INICIO_FUENTE (sin las líneas en blanco iniciales). No son líneas del contenedor. Los encabezados sólo localizan; consultar el pasaje original.
+Índice de encabezados del cuerpo íntegro en **revisión activa r20**. Línea 1 = primera línea de contenido del cuerpo tras INICIO_FUENTE (sin las líneas en blanco iniciales). No son líneas del contenedor. Los encabezados sólo localizan; consultar el pasaje original.
 
-| Línea de la fuente r22 | Ruta / encabezado literal |
+| Línea de la fuente r20 | Ruta / encabezado literal |
 |---:|---|
 | 1 | Mecánicas de invocación de Somundar |
 | 3 | Mecánicas de invocación de Somundar > Propósito y criterio de uso |
@@ -139,226 +137,226 @@ CAMBIO_R22: DEC-069; límite anatómico de Somícor explícito en §26.4; no alt
 | 715 | 9. Orientación y Fortaleza > 9.1. Filosofía |
 | 721 | 9. Orientación y Fortaleza > 9.2. Dos Orientaciones activas |
 | 732 | 9. Orientación y Fortaleza > 9.3. Ganancia de Fortaleza |
-| 744 | 9. Orientación y Fortaleza > 9.4. Capacidad total y límite por estadística |
-| 763 | 9. Orientación y Fortaleza > 9.5. Reorientación |
-| 788 | 10. Manifestaciones del Vínculo |
-| 790 | 10. Manifestaciones del Vínculo > 10.1. Naturaleza |
-| 798 | 10. Manifestaciones del Vínculo > 10.2. Capacidad por Nivel de Vínculo |
-| 829 | 10. Manifestaciones del Vínculo > 10.3. Compatibilidad elemental |
-| 837 | 10. Manifestaciones del Vínculo > 10.4. Equipamiento único |
-| 845 | 10. Manifestaciones del Vínculo > 10.5. Manifestaciones Globales |
-| 849 | 10. Manifestaciones del Vínculo > 10.6. Coste y Amplitud |
-| 853 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación |
-| 857 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación > Pasivas |
-| 872 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación > De Materialización o Entrada |
-| 890 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación > De Salida o Retirada |
-| 898 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación > De Respuesta |
-| 902 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación > De fin de turno o fin de ronda |
-| 906 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación > De Campo, Clima o Anomalía |
-| 910 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación > Otros desencadenantes |
-| 916 | 10. Manifestaciones del Vínculo > 10.8. Manifestaciones en el despliegue inicial |
-| 930 | 10. Manifestaciones del Vínculo > 10.9. Efectos simultáneos |
-| 942 | 10. Manifestaciones del Vínculo > 10.10. «Hasta sus últimas consecuencias» |
-| 952 | 10. Manifestaciones del Vínculo > 10.11. Transmisión de Manifestaciones |
-| 967 | 10. Manifestaciones del Vínculo > 10.11. Transmisión de Manifestaciones > Funcionamiento |
-| 993 | 10. Manifestaciones del Vínculo > 10.11. Transmisión de Manifestaciones > Consolidación |
-| 1017 | 10. Manifestaciones del Vínculo > 10.11. Transmisión de Manifestaciones > Dificultad según rareza |
-| 1029 | 10. Manifestaciones del Vínculo > 10.11. Transmisión de Manifestaciones > Coste de la transmisión |
-| 1050 | 10. Manifestaciones del Vínculo > 10.11. Transmisión de Manifestaciones > Límites |
-| 1064 | 11. Estamento de Invocadores |
-| 1068 | 11. Estamento de Invocadores > 11.1. Despertado |
-| 1078 | 11. Estamento de Invocadores > 11.2. Iniciado |
-| 1101 | 11. Estamento de Invocadores > 11.3. Adepto |
-| 1113 | 11. Estamento de Invocadores > 11.4. Invocador |
-| 1131 | 11. Estamento de Invocadores > 11.5. Magíster |
-| 1153 | 11. Estamento de Invocadores > 11.6. Arconte |
-| 1178 | 12. Simultaneidad |
-| 1180 | 12. Simultaneidad > 12.1. Máximo absoluto |
-| 1186 | 12. Simultaneidad > 12.2. Dificultad metafísica |
-| 1202 | 12. Simultaneidad > 12.3. Amplitud no equivale a simultaneidad |
-| 1213 | 13. Modelo de combate |
-| 1215 | 13. Modelo de combate > 13.0. Tiempo real y convención académica |
-| 1236 | 13. Modelo de combate > 13.1. Preparación comprometida |
-| 1242 | 13. Modelo de combate > 13.2. Número de posiciones |
-| 1254 | 13. Modelo de combate > 13.3. Una acción por posición y ronda |
-| 1266 | 13. Modelo de combate > 13.4. Despliegue inicial |
-| 1281 | 14. Declaración de acciones y objetivos |
-| 1283 | 14. Declaración de acciones y objetivos > 14.1. Declaración |
-| 1300 | 14. Declaración de acciones y objetivos > 14.2. Objetivos por posición |
-| 1314 | 14. Declaración de acciones y objetivos > 14.3. Acción que se vuelve ilegal |
-| 1326 | 15. Orden de una ronda |
-| 1342 | 16. Intercambios |
-| 1344 | 16. Intercambios > 16.1. Consumo de acción |
-| 1350 | 16. Intercambios > 16.2. Orden entre Intercambios |
-| 1358 | 16. Intercambios > 16.3. Cadena completa |
-| 1373 | 16. Intercambios > 16.4. Intercambio fallido |
-| 1379 | 16. Intercambios > 16.5. Intercambio forzado |
-| 1385 | 16. Intercambios > 16.6. Reemplazo por derrota |
-| 1398 | 17. Esquiva |
-| 1417 | 18. Prioridad, Velocidad y empates |
-| 1419 | 18. Prioridad, Velocidad y empates > 18.1. Prioridad |
-| 1440 | 18. Prioridad, Velocidad y empates > 18.2. Velocidad |
-| 1446 | 18. Prioridad, Velocidad y empates > 18.3. Empate exacto |
-| 1454 | 19. Técnicas |
-| 1456 | 19. Técnicas > 19.1. Física |
-| 1460 | 19. Técnicas > 19.2. Mágica |
-| 1464 | 19. Técnicas > 19.3. Estado |
-| 1468 | 19. Técnicas > 19.4. Técnicas multigolpe |
-| 1487 | 19. Técnicas > 19.5. Técnicas de carga |
-| 1495 | 19. Técnicas > 19.6. Retroceso |
-| 1501 | 20. Precisión |
-| 1503 | 20. Precisión > 20.1. Precisión base |
-| 1509 | 20. Precisión > 20.2. Modificadores |
-| 1523 | 20. Precisión > 20.3. Nunca falla |
-| 1529 | 21. Estadísticas |
-| 1540 | 21. Estadísticas > 21.1. Valor antes de modificadores temporales |
-| 1546 | 21. Estadísticas > 21.2. Etapas |
-| 1577 | 21. Estadísticas > 21.3. Modificadores porcentuales directos |
-| 1591 | 21. Estadísticas > 21.4. Salida y etapas |
-| 1602 | 22. Tipos |
-| 1626 | 22. Tipos > 22.1. Tabla de efectividad |
-| 1641 | 22. Tipos > 22.2. Tipos duales |
-| 1653 | 23. Daño |
-| 1655 | 23. Daño > 23.1. Fórmula base |
-| 1670 | 23. Daño > 23.2. Multiplicador acumulado |
-| 1680 | 23. Daño > 23.3. Divisores defensivos |
-| 1690 | 23. Daño > 23.4. Técnicas que ignoran Defensa |
-| 1696 | 23. Daño > 23.5. Límites |
-| 1722 | 23. Daño > 23.6. Ausencias deliberadas |
-| 1734 | 24. Problemas de estado |
-| 1736 | 24. Problemas de estado > 24.1. Regla general |
-| 1738 | 24. Problemas de estado > 24.1. Regla general > Coexistencia, restricciones e inmunidades |
-| 1767 | 24. Problemas de estado > 24.1. Regla general > Persistencia y curación |
-| 1775 | 24. Problemas de estado > 24.2. Contadores de turnos |
-| 1783 | 24. Problemas de estado > 24.3. Quemado |
-| 1790 | 24. Problemas de estado > 24.4. Saturado |
-| 1797 | 24. Problemas de estado > 24.5. Enraizado |
-| 1804 | 24. Problemas de estado > 24.6. Agrietado |
-| 1809 | 24. Problemas de estado > 24.7. Paralizado |
-| 1814 | 24. Problemas de estado > 24.8. Desorientado |
-| 1819 | 24. Problemas de estado > 24.9. Espíritu Cercenado |
-| 1827 | 24. Problemas de estado > 24.10. Desvinculado |
-| 1847 | 24. Problemas de estado > 24.11. Mítico |
-| 1853 | 25. Campos, Climas y Anomalías |
-| 1855 | 25. Campos, Climas y Anomalías > 25.1. Espacio ambiental global |
-| 1863 | 25. Campos, Climas y Anomalías > 25.2. Alcance |
-| 1871 | 25. Campos, Climas y Anomalías > 25.3. Efectos laterales |
-| 1875 | 25. Campos, Climas y Anomalías > 25.4. Campo Helado |
-| 1900 | 25. Campos, Climas y Anomalías > 25.5. Campo Magnético |
-| 1926 | 25. Campos, Climas y Anomalías > 25.6. Lluvia de piroclastos — fenómeno ambiental especial |
-| 1932 | 26. Derrota y final del combate |
-| 1934 | 26. Derrota y final del combate > 26.1. Derrota de una criatura |
-| 1948 | 26. Derrota y final del combate > 26.2. Derrota total del invocador |
-| 1959 | 26. Derrota y final del combate > 26.3. Rendición y huida |
-| 1967 | 26. Derrota y final del combate > 26.4. Colonias con varios cuerpos |
-| 1975 | 27. Combate formal y combate real |
-| 1977 | 27. Combate formal y combate real > 27.1. Duelo formal |
-| 1981 | 27. Combate formal y combate real > 27.2. Combate real |
-| 1991 | 27. Combate formal y combate real > 27.3. Protección del invocador en combate abierto |
-| 2013 | 28. Orden absoluto de resolución |
-| 2017 | 28. Orden absoluto de resolución > 28.1. Despliegue inicial del combate |
-| 2031 | 28. Orden absoluto de resolución > 28.2. Inicio de ronda |
-| 2039 | 28. Orden absoluto de resolución > 28.3. Intercambios voluntarios |
-| 2054 | 28. Orden absoluto de resolución > 28.4. Esquivas |
-| 2058 | 28. Orden absoluto de resolución > 28.5. Técnicas y demás acciones |
-| 2082 | 28. Orden absoluto de resolución > 28.6. Cierre |
-| 2093 | 29. Ejemplo de despliegue inicial y Clima |
-| 2111 | 30. Ejemplo de Intercambio táctico |
-| 2134 | 31. Ejemplo de objetivo por posición |
-| 2152 | 32. Ejemplo de Materialización parcial |
-| 2171 | 33. Ejemplo de curva de Nivel y Fortaleza |
-| 2191 | 34. Reglas que nunca deben romperse al narrar un combate |
-| 2223 | 35. Tabla de tipos de invocaciones |
-| 2225 | 35. Tabla de tipos de invocaciones > Resumen por tipo |
-| 2238 | 35. Tabla de tipos de invocaciones > Multiplicadores |
-| 2246 | 35. Tabla de tipos de invocaciones > Tabla completa |
-| 2261 | 35. Tabla de tipos de invocaciones > Tipos duales |
-| 2273 | 36. Problemas de estado |
-| 2295 | 36. Problemas de estado > Coexistencia e inmunidades — resumen de 24.1 |
-| 2313 | 36. Problemas de estado > 🔥 Quemado - Fuego |
-| 2318 | 36. Problemas de estado > 💧 Saturado - Agua |
-| 2327 | 36. Problemas de estado > 🌿 Enraizado - Planta |
-| 2334 | 36. Problemas de estado > 🪨 Agrietado - Tierra |
-| 2339 | 36. Problemas de estado > 🌪️ Desorientado - Aire |
-| 2344 | 36. Problemas de estado > ⚡ Paralizado - Rayo |
-| 2349 | 36. Problemas de estado > ☀️ Espíritu Cercenado - Luz |
-| 2357 | 36. Problemas de estado > 🌑 Desvinculado - Oscuridad |
-| 2364 | 37. Criterio narrativo |
-| 2403 | 37. Criterio narrativo > 37.1. Reconstrucción causal de una ronda |
-| 2429 | 37. Criterio narrativo > 37.1. Reconstrucción causal de una ronda > Continuidad entre rondas |
-| 2445 | 37. Criterio narrativo > 37.1. Reconstrucción causal de una ronda > Causalidad visible |
-| 2463 | 37. Criterio narrativo > 37.1. Reconstrucción causal de una ronda > Principio de continuidad causal |
-| 2475 | 38. Capacidades del Vínculo (DEC-020) |
-| 2477 | 38. Capacidades del Vínculo (DEC-020) > 38.1. Naturaleza y grados de despertar |
-| 2497 | 38. Capacidades del Vínculo (DEC-020) > 38.2. Preparación y disponibilidad |
-| 2505 | 38. Capacidades del Vínculo (DEC-020) > 38.3. Desvinculado y naturaleza de las Capacidades del Vínculo |
-| 2513 | 38. Capacidades del Vínculo (DEC-020) > 38.4. Elementos y repertorios personales |
-| 2525 | 38. Capacidades del Vínculo (DEC-020) > 38.5. El Invocador combatiente |
-| 2539 | 38. Capacidades del Vínculo (DEC-020) > 38.6. Estadísticas humanas e Invocadores |
-| 2557 | 38. Capacidades del Vínculo (DEC-020) > 38.7. Transformaciones, estadísticas y Cuerpo elemental |
-| 2573 | 38. Capacidades del Vínculo (DEC-020) > 38.8. Esquiva mediante técnicas de Capacidad del Vínculo |
-| 2583 | 38. Capacidades del Vínculo (DEC-020) > 38.9. Protección del Invocador y Derrota total |
-| 2595 | 38. Capacidades del Vínculo (DEC-020) > 38.10. Autoridad del registro de combate y función narrativa |
-| 2603 | 38. Capacidades del Vínculo (DEC-020) > 38.11. Tránsito entre realidades |
-| 2607 | 38. Capacidades del Vínculo (DEC-020) > 38.12. NV90 — naturaleza, disponibilidad y extinción |
-| 2617 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio |
-| 2619 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D1. Naturaleza y despertar |
-| 2642 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D2. Inmunidad, liberación y contrapartes naturales |
-| 2644 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D2. Inmunidad, liberación y contrapartes naturales > D2.1. Protección apoteósica |
-| 2652 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D2. Inmunidad, liberación y contrapartes naturales > D2.2. Ruptura por la contraparte |
-| 2670 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D3. Holómicor — Esporas de Devoción |
-| 2677 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D3. Holómicor — Esporas de Devoción > D3.1. Infección y efecto |
-| 2687 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D3. Holómicor — Esporas de Devoción > D3.2. Grados de devoción |
-| 2699 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D3. Holómicor — Esporas de Devoción > D3.3. Persistencia y extensión |
-| 2707 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D3. Holómicor — Esporas de Devoción > D3.4. Extinción y curación |
-| 2718 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D3. Holómicor — Esporas de Devoción > D3.5. Resistencia y evasión de personas corrientes |
-| 2724 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D4. Naugrima — Velo de la Realidad |
-| 2739 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D4. Naugrima — Velo de la Realidad > D4.1. Resistencia y evasión de personas corrientes |
-| 2745 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D5. Gremorak — Reino Usurpado |
-| 2762 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D5. Gremorak — Reino Usurpado > D5.1. Resistencia y evasión de personas corrientes |
-| 2768 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D6. Tenguro — Jaula Invisible |
-| 2781 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D6. Tenguro — Jaula Invisible > D6.1. Resistencia y evasión de personas corrientes |
-| 2786 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D7. Manticorax — Tributo de Sangre |
-| 2793 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D7. Manticorax — Tributo de Sangre > D7.1. Constitución del pacto |
-| 2799 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D7. Manticorax — Tributo de Sangre > D7.2. Transferencia de vida y sumisión |
-| 2805 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D7. Manticorax — Tributo de Sangre > D7.3. Ruptura y restitución |
-| 2811 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D7. Manticorax — Tributo de Sangre > D7.4. Resistencia y evasión de personas corrientes |
-| 2817 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D8. Omukade — Marionetas Vivientes |
-| 2830 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D8. Omukade — Marionetas Vivientes > D8.1. Resistencia y evasión de personas corrientes |
-| 2836 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D9. Umbrafen — Dominio de las Sombras |
-| 2842 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D9. Umbrafen — Dominio de las Sombras > D9.1. NV50 — Tránsito de las sombras |
-| 2848 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D9. Umbrafen — Dominio de las Sombras > D9.2. NV90 — Traslado de materia entre realidades |
-| 2863 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D9. Umbrafen — Dominio de las Sombras > D9.3. Resistencia y evasión de personas corrientes |
-| 2869 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D10. Archelia — Purga de Dominio |
-| 2889 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D10. Archelia — Purga de Dominio > D10.1. Resistencia y evasión de personas corrientes |
-| 2894 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D11. Gelápagos y Vhalgrim — Esferas glaciales |
-| 2896 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D11. Gelápagos y Vhalgrim — Esferas glaciales > D11.1. Propiedades comunes |
-| 2904 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D11. Gelápagos y Vhalgrim — Esferas glaciales > D11.2. Acceso y visita |
-| 2912 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D11. Gelápagos y Vhalgrim — Esferas glaciales > D11.3. Gelápagos — Refugio de Cristal |
-| 2924 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D11. Gelápagos y Vhalgrim — Esferas glaciales > D11.3. Gelápagos — Refugio de Cristal > Resistencia y evasión de personas corrientes |
-| 2929 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D11. Gelápagos y Vhalgrim — Esferas glaciales > D11.4. Vhalgrim — Cárcel de Hielo |
-| 2947 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D11. Gelápagos y Vhalgrim — Esferas glaciales > D11.4. Vhalgrim — Cárcel de Hielo > Resistencia y evasión de personas corrientes |
-| 2954 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D11. Gelápagos y Vhalgrim — Esferas glaciales > D11.5. Indestructibilidad y liberación |
-| 2960 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia |
-| 2962 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T1. Naturaleza y despertar |
-| 2990 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T2. Riftari — El Juicio de la Llama |
-| 2999 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T3. Undaria — Cuerpo sin Cauce |
-| 3007 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T4. Mairahda — Raíces del Legado |
-| 3020 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T5. Vajrakar — Instante Infinito |
-| 3028 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T6. Parohim — El Sendero de los Reflejos |
-| 3041 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T7. Amra — El Abismo Interior |
-| 3052 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T8. Valdrakar — Tesoro del Vínculo |
-| 3063 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T9. Maraviel — El Mar que Recuerda |
-| 3074 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T10. Vercosalvi — Sello de Ámbar |
-| 3085 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T11. Numegor — Memoria de la Piedra |
-| 3093 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T12. Nimburai — Espíritu Errante |
-| 3101 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T13. Lernyra — Nueve Encarnaciones |
-| 3111 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T14. Tamegona — La Arcilla del Mundo |
-| 3122 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T15. Anemarca — Desprendimiento Espiritual |
-| 3133 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T16. Nerakous — Corazón de la Tormenta |
-| 3145 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T18. Fényrax — Renacimiento (segundo retorno) |
-| 3160 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T19. Keraulí — Brújula Primordial |
-| 3169 | 38. Capacidades del Vínculo (DEC-020) > 38.15. Técnicas de los Primordiales |
+| 746 | 9. Orientación y Fortaleza > 9.4. Capacidad total y límite por estadística |
+| 765 | 9. Orientación y Fortaleza > 9.5. Reorientación |
+| 790 | 10. Manifestaciones del Vínculo |
+| 792 | 10. Manifestaciones del Vínculo > 10.1. Naturaleza |
+| 802 | 10. Manifestaciones del Vínculo > 10.2. Capacidad por Nivel de Vínculo |
+| 833 | 10. Manifestaciones del Vínculo > 10.3. Compatibilidad elemental |
+| 841 | 10. Manifestaciones del Vínculo > 10.4. Equipamiento único |
+| 849 | 10. Manifestaciones del Vínculo > 10.5. Manifestaciones Globales |
+| 853 | 10. Manifestaciones del Vínculo > 10.6. Coste y Amplitud |
+| 857 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación |
+| 861 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación > Pasivas |
+| 876 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación > De Materialización o Entrada |
+| 894 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación > De Salida o Retirada |
+| 902 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación > De Respuesta |
+| 906 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación > De fin de turno o fin de ronda |
+| 910 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación > De Campo, Clima o Anomalía |
+| 914 | 10. Manifestaciones del Vínculo > 10.7. Tipos de Manifestación según su activación > Otros desencadenantes |
+| 920 | 10. Manifestaciones del Vínculo > 10.8. Manifestaciones en el despliegue inicial |
+| 934 | 10. Manifestaciones del Vínculo > 10.9. Efectos simultáneos |
+| 946 | 10. Manifestaciones del Vínculo > 10.10. «Hasta sus últimas consecuencias» |
+| 956 | 10. Manifestaciones del Vínculo > 10.11. Transmisión de Manifestaciones |
+| 971 | 10. Manifestaciones del Vínculo > 10.11. Transmisión de Manifestaciones > Funcionamiento |
+| 997 | 10. Manifestaciones del Vínculo > 10.11. Transmisión de Manifestaciones > Consolidación |
+| 1021 | 10. Manifestaciones del Vínculo > 10.11. Transmisión de Manifestaciones > Dificultad según rareza |
+| 1033 | 10. Manifestaciones del Vínculo > 10.11. Transmisión de Manifestaciones > Coste de la transmisión |
+| 1054 | 10. Manifestaciones del Vínculo > 10.11. Transmisión de Manifestaciones > Límites |
+| 1068 | 11. Estamento de Invocadores |
+| 1072 | 11. Estamento de Invocadores > 11.1. Despertado |
+| 1082 | 11. Estamento de Invocadores > 11.2. Iniciado |
+| 1105 | 11. Estamento de Invocadores > 11.3. Adepto |
+| 1117 | 11. Estamento de Invocadores > 11.4. Invocador |
+| 1135 | 11. Estamento de Invocadores > 11.5. Magíster |
+| 1157 | 11. Estamento de Invocadores > 11.6. Arconte |
+| 1182 | 12. Simultaneidad |
+| 1184 | 12. Simultaneidad > 12.1. Máximo absoluto |
+| 1190 | 12. Simultaneidad > 12.2. Dificultad metafísica |
+| 1206 | 12. Simultaneidad > 12.3. Amplitud no equivale a simultaneidad |
+| 1217 | 13. Modelo de combate |
+| 1219 | 13. Modelo de combate > 13.0. Tiempo real y convención académica |
+| 1240 | 13. Modelo de combate > 13.1. Preparación comprometida |
+| 1246 | 13. Modelo de combate > 13.2. Número de posiciones |
+| 1258 | 13. Modelo de combate > 13.3. Una acción por posición y ronda |
+| 1270 | 13. Modelo de combate > 13.4. Despliegue inicial |
+| 1285 | 14. Declaración de acciones y objetivos |
+| 1287 | 14. Declaración de acciones y objetivos > 14.1. Declaración |
+| 1304 | 14. Declaración de acciones y objetivos > 14.2. Objetivos por posición |
+| 1318 | 14. Declaración de acciones y objetivos > 14.3. Acción que se vuelve ilegal |
+| 1330 | 15. Orden de una ronda |
+| 1346 | 16. Intercambios |
+| 1348 | 16. Intercambios > 16.1. Consumo de acción |
+| 1354 | 16. Intercambios > 16.2. Orden entre Intercambios |
+| 1362 | 16. Intercambios > 16.3. Cadena completa |
+| 1377 | 16. Intercambios > 16.4. Intercambio fallido |
+| 1383 | 16. Intercambios > 16.5. Intercambio forzado |
+| 1389 | 16. Intercambios > 16.6. Reemplazo por derrota |
+| 1402 | 17. Esquiva |
+| 1421 | 18. Prioridad, Velocidad y empates |
+| 1423 | 18. Prioridad, Velocidad y empates > 18.1. Prioridad |
+| 1444 | 18. Prioridad, Velocidad y empates > 18.2. Velocidad |
+| 1450 | 18. Prioridad, Velocidad y empates > 18.3. Empate exacto |
+| 1458 | 19. Técnicas |
+| 1460 | 19. Técnicas > 19.1. Física |
+| 1464 | 19. Técnicas > 19.2. Mágica |
+| 1468 | 19. Técnicas > 19.3. Estado |
+| 1472 | 19. Técnicas > 19.4. Técnicas multigolpe |
+| 1491 | 19. Técnicas > 19.5. Técnicas de carga |
+| 1499 | 19. Técnicas > 19.6. Retroceso |
+| 1505 | 20. Precisión |
+| 1507 | 20. Precisión > 20.1. Precisión base |
+| 1513 | 20. Precisión > 20.2. Modificadores |
+| 1527 | 20. Precisión > 20.3. Nunca falla |
+| 1533 | 21. Estadísticas |
+| 1544 | 21. Estadísticas > 21.1. Valor antes de modificadores temporales |
+| 1550 | 21. Estadísticas > 21.2. Etapas |
+| 1581 | 21. Estadísticas > 21.3. Modificadores porcentuales directos |
+| 1595 | 21. Estadísticas > 21.4. Salida y etapas |
+| 1606 | 22. Tipos |
+| 1630 | 22. Tipos > 22.1. Tabla de efectividad |
+| 1645 | 22. Tipos > 22.2. Tipos duales |
+| 1657 | 23. Daño |
+| 1659 | 23. Daño > 23.1. Fórmula base |
+| 1674 | 23. Daño > 23.2. Multiplicador acumulado |
+| 1684 | 23. Daño > 23.3. Divisores defensivos |
+| 1694 | 23. Daño > 23.4. Técnicas que ignoran Defensa |
+| 1700 | 23. Daño > 23.5. Límites |
+| 1726 | 23. Daño > 23.6. Ausencias deliberadas |
+| 1738 | 24. Problemas de estado |
+| 1740 | 24. Problemas de estado > 24.1. Regla general |
+| 1742 | 24. Problemas de estado > 24.1. Regla general > Coexistencia, restricciones e inmunidades |
+| 1771 | 24. Problemas de estado > 24.1. Regla general > Persistencia y curación |
+| 1779 | 24. Problemas de estado > 24.2. Contadores de turnos |
+| 1787 | 24. Problemas de estado > 24.3. Quemado |
+| 1794 | 24. Problemas de estado > 24.4. Saturado |
+| 1801 | 24. Problemas de estado > 24.5. Enraizado |
+| 1808 | 24. Problemas de estado > 24.6. Agrietado |
+| 1813 | 24. Problemas de estado > 24.7. Paralizado |
+| 1818 | 24. Problemas de estado > 24.8. Desorientado |
+| 1823 | 24. Problemas de estado > 24.9. Espíritu Cercenado |
+| 1831 | 24. Problemas de estado > 24.10. Desvinculado |
+| 1851 | 24. Problemas de estado > 24.11. Mítico |
+| 1857 | 25. Campos, Climas y Anomalías |
+| 1859 | 25. Campos, Climas y Anomalías > 25.1. Espacio ambiental global |
+| 1867 | 25. Campos, Climas y Anomalías > 25.2. Alcance |
+| 1875 | 25. Campos, Climas y Anomalías > 25.3. Efectos laterales |
+| 1879 | 25. Campos, Climas y Anomalías > 25.4. Campo Helado |
+| 1904 | 25. Campos, Climas y Anomalías > 25.5. Campo Magnético |
+| 1930 | 25. Campos, Climas y Anomalías > 25.6. Lluvia de piroclastos — fenómeno ambiental especial |
+| 1936 | 26. Derrota y final del combate |
+| 1938 | 26. Derrota y final del combate > 26.1. Derrota de una criatura |
+| 1952 | 26. Derrota y final del combate > 26.2. Derrota total del invocador |
+| 1963 | 26. Derrota y final del combate > 26.3. Rendición y huida |
+| 1971 | 26. Derrota y final del combate > 26.4. Colonias con varios cuerpos |
+| 1979 | 27. Combate formal y combate real |
+| 1981 | 27. Combate formal y combate real > 27.1. Duelo formal |
+| 1985 | 27. Combate formal y combate real > 27.2. Combate real |
+| 1995 | 27. Combate formal y combate real > 27.3. Protección del invocador en combate abierto |
+| 2017 | 28. Orden absoluto de resolución |
+| 2021 | 28. Orden absoluto de resolución > 28.1. Despliegue inicial del combate |
+| 2035 | 28. Orden absoluto de resolución > 28.2. Inicio de ronda |
+| 2043 | 28. Orden absoluto de resolución > 28.3. Intercambios voluntarios |
+| 2058 | 28. Orden absoluto de resolución > 28.4. Esquivas |
+| 2062 | 28. Orden absoluto de resolución > 28.5. Técnicas y demás acciones |
+| 2086 | 28. Orden absoluto de resolución > 28.6. Cierre |
+| 2097 | 29. Ejemplo de despliegue inicial y Clima |
+| 2115 | 30. Ejemplo de Intercambio táctico |
+| 2138 | 31. Ejemplo de objetivo por posición |
+| 2156 | 32. Ejemplo de Materialización parcial |
+| 2175 | 33. Ejemplo de curva de Nivel y Fortaleza |
+| 2195 | 34. Reglas que nunca deben romperse al narrar un combate |
+| 2227 | 35. Tabla de tipos de invocaciones |
+| 2229 | 35. Tabla de tipos de invocaciones > Resumen por tipo |
+| 2242 | 35. Tabla de tipos de invocaciones > Multiplicadores |
+| 2250 | 35. Tabla de tipos de invocaciones > Tabla completa |
+| 2265 | 35. Tabla de tipos de invocaciones > Tipos duales |
+| 2277 | 36. Problemas de estado |
+| 2299 | 36. Problemas de estado > Coexistencia e inmunidades — resumen de 24.1 |
+| 2317 | 36. Problemas de estado > 🔥 Quemado - Fuego |
+| 2322 | 36. Problemas de estado > 💧 Saturado - Agua |
+| 2331 | 36. Problemas de estado > 🌿 Enraizado - Planta |
+| 2338 | 36. Problemas de estado > 🪨 Agrietado - Tierra |
+| 2343 | 36. Problemas de estado > 🌪️ Desorientado - Aire |
+| 2348 | 36. Problemas de estado > ⚡ Paralizado - Rayo |
+| 2353 | 36. Problemas de estado > ☀️ Espíritu Cercenado - Luz |
+| 2361 | 36. Problemas de estado > 🌑 Desvinculado - Oscuridad |
+| 2368 | 37. Criterio narrativo |
+| 2407 | 37. Criterio narrativo > 37.1. Reconstrucción causal de una ronda |
+| 2433 | 37. Criterio narrativo > 37.1. Reconstrucción causal de una ronda > Continuidad entre rondas |
+| 2449 | 37. Criterio narrativo > 37.1. Reconstrucción causal de una ronda > Causalidad visible |
+| 2467 | 37. Criterio narrativo > 37.1. Reconstrucción causal de una ronda > Principio de continuidad causal |
+| 2479 | 38. Capacidades del Vínculo (DEC-020) |
+| 2481 | 38. Capacidades del Vínculo (DEC-020) > 38.1. Naturaleza y grados de despertar |
+| 2501 | 38. Capacidades del Vínculo (DEC-020) > 38.2. Preparación y disponibilidad |
+| 2509 | 38. Capacidades del Vínculo (DEC-020) > 38.3. Desvinculado y naturaleza de las Capacidades del Vínculo |
+| 2517 | 38. Capacidades del Vínculo (DEC-020) > 38.4. Elementos y repertorios personales |
+| 2529 | 38. Capacidades del Vínculo (DEC-020) > 38.5. El Invocador combatiente |
+| 2543 | 38. Capacidades del Vínculo (DEC-020) > 38.6. Estadísticas humanas e Invocadores |
+| 2561 | 38. Capacidades del Vínculo (DEC-020) > 38.7. Transformaciones, estadísticas y Cuerpo elemental |
+| 2577 | 38. Capacidades del Vínculo (DEC-020) > 38.8. Esquiva mediante técnicas de Capacidad del Vínculo |
+| 2587 | 38. Capacidades del Vínculo (DEC-020) > 38.9. Protección del Invocador y Derrota total |
+| 2599 | 38. Capacidades del Vínculo (DEC-020) > 38.10. Autoridad del registro de combate y función narrativa |
+| 2607 | 38. Capacidades del Vínculo (DEC-020) > 38.11. Tránsito entre realidades |
+| 2611 | 38. Capacidades del Vínculo (DEC-020) > 38.12. NV90 — naturaleza, disponibilidad y extinción |
+| 2621 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio |
+| 2623 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D1. Naturaleza y despertar |
+| 2646 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D2. Inmunidad, liberación y contrapartes naturales |
+| 2648 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D2. Inmunidad, liberación y contrapartes naturales > D2.1. Protección apoteósica |
+| 2656 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D2. Inmunidad, liberación y contrapartes naturales > D2.2. Ruptura por la contraparte |
+| 2674 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D3. Holómicor — Esporas de Devoción |
+| 2681 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D3. Holómicor — Esporas de Devoción > D3.1. Infección y efecto |
+| 2691 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D3. Holómicor — Esporas de Devoción > D3.2. Grados de devoción |
+| 2703 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D3. Holómicor — Esporas de Devoción > D3.3. Persistencia y extensión |
+| 2711 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D3. Holómicor — Esporas de Devoción > D3.4. Extinción y curación |
+| 2722 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D3. Holómicor — Esporas de Devoción > D3.5. Resistencia y evasión de personas corrientes |
+| 2728 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D4. Naugrima — Velo de la Realidad |
+| 2743 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D4. Naugrima — Velo de la Realidad > D4.1. Resistencia y evasión de personas corrientes |
+| 2749 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D5. Gremorak — Reino Usurpado |
+| 2766 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D5. Gremorak — Reino Usurpado > D5.1. Resistencia y evasión de personas corrientes |
+| 2772 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D6. Tenguro — Jaula Invisible |
+| 2785 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D6. Tenguro — Jaula Invisible > D6.1. Resistencia y evasión de personas corrientes |
+| 2790 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D7. Manticorax — Tributo de Sangre |
+| 2797 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D7. Manticorax — Tributo de Sangre > D7.1. Constitución del pacto |
+| 2803 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D7. Manticorax — Tributo de Sangre > D7.2. Transferencia de vida y sumisión |
+| 2809 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D7. Manticorax — Tributo de Sangre > D7.3. Ruptura y restitución |
+| 2815 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D7. Manticorax — Tributo de Sangre > D7.4. Resistencia y evasión de personas corrientes |
+| 2821 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D8. Omukade — Marionetas Vivientes |
+| 2834 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D8. Omukade — Marionetas Vivientes > D8.1. Resistencia y evasión de personas corrientes |
+| 2840 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D9. Umbrafen — Dominio de las Sombras |
+| 2846 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D9. Umbrafen — Dominio de las Sombras > D9.1. NV50 — Tránsito de las sombras |
+| 2852 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D9. Umbrafen — Dominio de las Sombras > D9.2. NV90 — Traslado de materia entre realidades |
+| 2867 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D9. Umbrafen — Dominio de las Sombras > D9.3. Resistencia y evasión de personas corrientes |
+| 2873 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D10. Archelia — Purga de Dominio |
+| 2893 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D10. Archelia — Purga de Dominio > D10.1. Resistencia y evasión de personas corrientes |
+| 2898 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D11. Gelápagos y Vhalgrim — Esferas glaciales |
+| 2900 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D11. Gelápagos y Vhalgrim — Esferas glaciales > D11.1. Propiedades comunes |
+| 2908 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D11. Gelápagos y Vhalgrim — Esferas glaciales > D11.2. Acceso y visita |
+| 2916 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D11. Gelápagos y Vhalgrim — Esferas glaciales > D11.3. Gelápagos — Refugio de Cristal |
+| 2928 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D11. Gelápagos y Vhalgrim — Esferas glaciales > D11.3. Gelápagos — Refugio de Cristal > Resistencia y evasión de personas corrientes |
+| 2933 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D11. Gelápagos y Vhalgrim — Esferas glaciales > D11.4. Vhalgrim — Cárcel de Hielo |
+| 2951 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D11. Gelápagos y Vhalgrim — Esferas glaciales > D11.4. Vhalgrim — Cárcel de Hielo > Resistencia y evasión de personas corrientes |
+| 2958 | 38. Capacidades del Vínculo (DEC-020) > 38.13. Catálogo de Poderes de Dominio > D11. Gelápagos y Vhalgrim — Esferas glaciales > D11.5. Indestructibilidad y liberación |
+| 2964 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia |
+| 2966 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T1. Naturaleza y despertar |
+| 2994 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T2. Riftari — El Juicio de la Llama |
+| 3003 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T3. Undaria — Cuerpo sin Cauce |
+| 3011 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T4. Mairahda — Raíces del Legado |
+| 3024 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T5. Vajrakar — Instante Infinito |
+| 3032 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T6. Parohim — El Sendero de los Reflejos |
+| 3045 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T7. Amra — El Abismo Interior |
+| 3056 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T8. Valdrakar — Tesoro del Vínculo |
+| 3067 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T9. Maraviel — El Mar que Recuerda |
+| 3078 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T10. Vercosalvi — Sello de Ámbar |
+| 3089 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T11. Numegor — Memoria de la Piedra |
+| 3097 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T12. Nimburai — Espíritu Errante |
+| 3105 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T13. Lernyra — Nueve Encarnaciones |
+| 3115 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T14. Tamegona — La Arcilla del Mundo |
+| 3126 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T15. Anemarca — Desprendimiento Espiritual |
+| 3137 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T16. Nerakous — Corazón de la Tormenta |
+| 3149 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T18. Fényrax — Renacimiento (segundo retorno) |
+| 3164 | 38. Capacidades del Vínculo (DEC-020) > 38.14. Catálogo de Poderes de Trascendencia > T19. Keraulí — Brújula Primordial |
+| 3173 | 38. Capacidades del Vínculo (DEC-020) > 38.15. Técnicas de los Primordiales |
 
 INICIO_FUENTE: CANON-MECHANICS
 
@@ -1044,7 +1042,7 @@ Una técnica perteneciente a una criatura vinculada pero no preparada tampoco oc
 
 La suma del Coste de Vínculo de todas las técnicas equipadas en las cuatro criaturas preparadas no puede superar la Amplitud del invocador.
 
-La Amplitud es una capacidad estable, no una reserva.
+La Amplitud es una capacidad estable, no una reserva. Su desarrollo resulta del progreso general: Profundidad, aprendizaje y práctica de técnicas, conocimiento de Manifestaciones, dominio de la materialización y otras capacidades. No hay un ejercicio aislado ni una relación numérica nueva con el alcance o la Profundidad. Véase CANON-TRAINING §9 y CANON-STUDIES.
 
 La Amplitud real es una propiedad del Invocador, distinta de la carga demostrada y acreditada. La acreditación corresponde a una configuración mantenida y ejecutada de manera fiable, con comprobación pertinente de carga superior cuando proceda; una persona puede omitir Vínculos o capacidades. El desarrollo suele ser más fácil en tramos bajos y se ralentiza con la Amplitud elevada, pudiendo requerir años. No se fija función matemática ni experiencia por combate. Aprendizaje, comprensión de Manifestaciones, diversificación, entrenamiento y ejecución contribuyen al desarrollo. Técnicas anatómicas y elementales menores de coste 0 y Manifestaciones ordinarias no añaden coste por sí solas.
 
@@ -1096,6 +1094,8 @@ Seleccionar esas Orientaciones no aumenta ninguna estadística por sí solo.
 ## 9.3. Ganancia de Fortaleza
 
 El entrenamiento significativo permite acumular Fortaleza únicamente en estadísticas actualmente orientadas.
+
+El Ataque físico se trabaja mediante esfuerzo corporal y técnicas físicas; el mágico mediante emisiones y técnicas mágicas propias. La Defensa se desarrolla fortaleciendo la estructura corporal, no recibiendo golpes; la Defensa mágica, mediante el esfuerzo de reforzar sus estructuras o naturaleza mágica, incluso en reposo. La Velocidad se ejercita mediante desplazamientos, reacción y rapidez de ejecución. La Vitalidad se desarrolla mediante actividad general sostenida y también mediante alimentación: las criaturas no necesitan ser alimentadas, pero hacerlo contribuye a su Vitalidad si es compatible con su naturaleza y Orientación. Una misma técnica puede trabajar dos Orientaciones según el esfuerzo efectivo. No se establecen tasas de ganancia. Véase CANON-TRAINING §6.
 
 La Fortaleza se registra internamente en puntos porcentuales enteros.
 
@@ -1152,6 +1152,8 @@ La Fortaleza nunca se redistribuye por cambiar la Preparación entre dos combate
 # 10. Manifestaciones del Vínculo
 
 ## 10.1. Naturaleza
+
+La teoría académica de las Manifestaciones estudia sus efectos y condiciones mecánicas, incluidas las de rivales y criaturas ajenas. Conocimiento teórico no implica acceso al patrón. Véase CANON-STUDIES §4.7.
 
 Las Manifestaciones nacen de la relación entre criatura e invocador.
 
@@ -1570,7 +1572,7 @@ La acreditación del Estamento de Invocador es independiente de las mediciones o
 
 Tener Amplitud suficiente para mantener técnicas de dos criaturas no significa automáticamente saber sostener dos criaturas materializadas.
 
-La simultaneidad es una capacidad entrenada independiente.
+La simultaneidad es una capacidad entrenada independiente. Se ejercita gradualmente mediante mantenimiento de dos criaturas, actividades cotidianas, atención y coordinación. El Invocador domina la capacidad, aunque puede reaccionar más lentamente o con menor precisión que otro; estas diferencias son narrativas, no modificadores nuevos de combate. Hasta Invocador existen métodos relativamente comunes; no existe un método conocido que garantice alcanzar Magíster o Arconte. Véase CANON-TRAINING §§2–5 y 12.
 
 ---
 
@@ -2332,7 +2334,7 @@ Una huida no se considera automáticamente un Intercambio y puede requerir accio
 
 Cada colonia de Mícora, Somícor u Holómicor constituye una criatura y un Vínculo, ocupa una sola posición de combate y posee una única reserva de Vitalidad máxima, independientemente de los cadáveres ocupados. El daño que recibe cualquiera de los cuerpos reduce la Vitalidad de la colonia; los cuerpos representan porciones de esa reserva y pueden quedar sanos, heridos o inutilizados según la Vitalidad restante. Por ejemplo, al perder el 50% de su Vitalidad una colonia de tres cuerpos puede tener uno inutilizado, otro herido y otro sano. El simulador calcula la distribución concreta, sin imponer aquí una fórmula de reparto o redondeo.
 
-Regeneración micelial recupera el 50% de la Vitalidad máxima de la colonia y recompone los cuerpos, pudiendo levantar de nuevo los caídos cuando la recuperación lo permita. Un cadáver totalmente destruido no se reconstruye mediante esta técnica. No se resucita a los huéspedes ni se recuperan sus poderes; Esporas de Devoción afecta seres vivos y es distinta de esta anatomía. Cada colonia dispone de una acción principal por ronda; Horda requiere al menos tres cuerpos utilizables y ejecuta un golpe por cuerpo utilizable materializado, con un máximo general de 13 por acción, siempre sujeto al límite anatómico: Mícora controla uno, Somícor entre tres y cinco (máximo efectivo de cinco golpes), Holómicor conserva su capacidad propia. El número de cuerpos no multiplica la Vitalidad máxima de ficha ni concede acciones adicionales.
+Regeneración micelial recupera el 50% de la Vitalidad máxima de la colonia y recompone los cuerpos, pudiendo levantar de nuevo los caídos cuando la recuperación lo permita. Un cadáver totalmente destruido no se reconstruye mediante esta técnica. No se resucita a los huéspedes ni se recuperan sus poderes; Esporas de Devoción afecta seres vivos y es distinta de esta anatomía. Cada colonia dispone de una acción principal por ronda; Horda requiere al menos tres cuerpos utilizables y ejecuta un golpe por cuerpo utilizable materializado, con un máximo total de 13 por acción (Somícor y Holómicor). El número de cuerpos no multiplica la Vitalidad máxima de ficha ni concede acciones adicionales.
 
 **Infección (Holómicor):** afecta a todos los enemigos válidos presentes al resolverse (§14.2). Cada infectado pierde 12,5% de Vitalidad máxima al final de cada ronda mientras esté materializado. Durante las primeras dos rondas impide sólo el Intercambio voluntario; una técnica que permite salir pese a esta restricción puede hacerlo y toda salida efectiva elimina su infección. No se reaplica sobre un infectado: no se acumula daño ni se renueva el bloqueo; una vez eliminado puede infectarse de nuevo. Esporas de Devoción es una facultad distinta.
 
@@ -3540,7 +3542,7 @@ FIN_FUENTE: CANON-MECHANICS
 
 SOURCE_ID: CANON-TECHNIQUES
 REVISION_IMPORTACION: r1
-REVISION_ACTIVA: r28
+REVISION_ACTIVA: r27
 CAMBIOS_APLICADOS: DEC-001, DEC-006, DEC-010, DEC-014, DEC-015, DEC-016, DEC-017, DEC-018, DEC-019, DEC-020, DEC-021, DEC-022, DEC-023, DEC-024, DEC-025, DEC-026, DEC-027, DEC-030, DEC-031; DEC-046–050 según alcance
 NOMBRE_FISICO_OBSERVADO: compendio_de_tecnicas_somundar(2).md
 TIPO: Fuente normativa especializada
@@ -3569,627 +3571,625 @@ CAMBIO_R27: DEC-068; Horda lineal, máximo 13 impactos.
 
 CAMBIO_R26: DEC-066/067: Puño preciso y Llamarada. (26/12/2026). Localizadores regenerados.
 
-CAMBIO_R28: DEC-069; Horda respeta límite anatómico por especie. Sin cambios de parámetros.
-
 ### Navegación local de CANON-TECHNIQUES
 
-Índice de encabezados del cuerpo íntegro en **revisión activa r28**. Línea 1 = primera línea de contenido del cuerpo tras INICIO_FUENTE (sin las líneas en blanco iniciales). No son líneas del contenedor. Los encabezados sólo localizan; consultar el pasaje original.
+Índice de encabezados del cuerpo íntegro en **revisión activa r26**. Línea 1 = primera línea de contenido del cuerpo tras INICIO_FUENTE (sin las líneas en blanco iniciales). No son líneas del contenedor. Los encabezados sólo localizan; consultar el pasaje original.
 
-| Línea de la fuente r28 | Ruta / encabezado literal |
+| Línea de la fuente r26 | Ruta / encabezado literal |
 |---:|---|
-| 1 | Compendio de técnicas Somundar — revisión 28 |
-| 5 | Compendio de técnicas Somundar — revisión 28 > Terminología |
-| 20 | Compendio de técnicas Somundar — revisión 28 > Reglas de uso |
-| 38 | Compendio de técnicas Somundar — revisión 28 > Coste de Vínculo y equipamiento |
-| 50 | Compendio de técnicas Somundar — revisión 28 > Principio de refinamiento elemental |
-| 56 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas |
-| 60 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Arañazo |
-| 69 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Picoteo frenético |
-| 78 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Ráfaga de zarpazos |
-| 87 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Golpe tentáculo |
-| 96 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Mordisco |
-| 105 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Picotazo |
-| 114 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Puñetazo |
-| 123 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Coletazo |
-| 132 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Embestida |
-| 141 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Golpe de ala |
-| 150 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Golpe de aleta |
-| 159 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Patada |
-| 168 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Colmillazo |
-| 177 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Cornada |
-| 186 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Impacto de caparazón |
-| 195 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Latigazo |
-| 204 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Pisotón |
-| 213 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Zarpazo |
-| 222 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Puño preciso |
-| 231 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Desgarrar |
-| 240 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Gancho ascendente |
-| 249 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Mordisco de presa |
-| 258 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Taladrar |
-| 267 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Aleta cortante |
-| 276 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Descenso aéreo |
-| 285 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Patadón |
-| 294 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Barrido de cola |
-| 303 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Garra hendiente |
-| 312 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Mordisco profundo |
-| 321 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Puño cruzado |
-| 330 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Golpe circular |
-| 339 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Barrido de ala |
-| 348 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Arrollar |
-| 357 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Barrido de cornamenta |
-| 366 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Doble impacto |
-| 375 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Azote tentacular |
-| 384 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Choque acorazado |
-| 393 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Embestida pesada |
-| 402 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Garra perforante |
-| 411 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Impacto acorazado |
-| 420 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Cornada poderosa |
-| 429 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Garra brutal |
-| 438 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Mordida brutal |
-| 447 | Compendio de técnicas Somundar — revisión 28 > Técnicas anatómicas > Pisotón aplastante |
-| 456 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales |
-| 464 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Fuego |
-| 466 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Fuego > Prender |
-| 475 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Fuego > Llama |
-| 484 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Fuego > Proyectil ígneo |
-| 493 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Fuego > Proyectiles ígneos |
-| 502 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Fuego > Llamarada |
-| 511 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Fuego > Fauces en llamas |
-| 520 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Fuego > Martillo magmático |
-| 529 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Fuego > Paso de ceniza |
-| 538 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Fuego > Bomba de magma |
-| 547 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Fuego > Bola de fuego |
-| 556 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Fuego > Incinerar |
-| 565 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Fuego > Aliento de fuego |
-| 574 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Fuego > Envite ardiente |
-| 583 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Fuego > Conflagración |
-| 594 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Agua |
-| 596 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Agua > Agua curativa |
-| 605 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Agua > Depurar |
-| 614 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Agua > Saturar |
-| 623 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Agua > Empapar |
-| 632 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Agua > Chorro |
-| 641 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Agua > Salva a presión |
-| 650 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Agua > Vapor abrasador |
-| 659 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Agua > Cola de agua |
-| 668 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Agua > Descarga de presión |
-| 677 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Agua > Gelifracción |
-| 686 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Agua > Cavitación |
-| 695 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Agua > Lanza de hielo |
-| 704 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Agua > Helar |
-| 713 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Agua > Impulso hidráulico |
-| 722 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Planta |
-| 724 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Planta > Presa de raíces |
-| 733 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Planta > Rebrotar |
-| 742 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Planta > Renovar |
-| 751 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Planta > Púa |
-| 760 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Planta > Semilla acerada |
-| 769 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Planta > Lluvia de espinas |
-| 778 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Planta > Látigo de lianas |
-| 787 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Planta > Raíz de agarre |
-| 796 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Planta > Polen urticante |
-| 805 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Planta > Liana de retorno |
-| 814 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Planta > Maraña |
-| 823 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Planta > Drenar |
-| 832 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Planta > Fruto explosivo |
-| 841 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Planta > Martillo de raíces |
-| 850 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Planta > Lanza de espinas |
-| 859 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Planta > Tronco arrollador |
-| 868 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Planta > Florecer |
-| 877 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Tierra |
-| 879 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Tierra > Fractura |
-| 888 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Tierra > Pedrada |
-| 897 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Tierra > Esquirla de cuarzo |
-| 906 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Tierra > Salva de esquirlas |
-| 915 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Tierra > Embate de roca |
-| 924 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Tierra > Granalla mineral |
-| 933 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Tierra > Maza de basalto |
-| 942 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Tierra > Salto de arena |
-| 951 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Tierra > Jabalina de hierro |
-| 960 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Tierra > Bala de plata |
-| 969 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Tierra > Sacudida |
-| 978 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Tierra > Prensa tectónica |
-| 987 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Tierra > Avalancha |
-| 996 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Tierra > Terremoto |
-| 1005 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Aire |
-| 1007 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Aire > Desorientar |
-| 1016 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Aire > Corte Viento |
-| 1025 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Aire > Ráfaga |
-| 1034 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Aire > Cortes de viento |
-| 1043 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Aire > Onda sónica |
-| 1052 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Aire > Corrientes cambiantes |
-| 1061 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Aire > Turbulencia |
-| 1070 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Aire > Hoja de viento |
-| 1079 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Aire > Vendaval cortante |
-| 1088 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Aire > Tornado |
-| 1097 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Rayo |
-| 1099 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Rayo > Calambre |
-| 1108 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Rayo > Estática |
-| 1117 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Rayo > Chispa |
-| 1126 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Rayo > Cadena de chispas |
-| 1135 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Rayo > Arco eléctrico |
-| 1144 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Rayo > Garra de tormenta |
-| 1153 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Rayo > Carga excesiva |
-| 1162 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Rayo > Salto de voltaje |
-| 1171 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Rayo > Relámpago |
-| 1180 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Rayo > Lanza de plasma |
-| 1189 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Rayo > Rayo |
-| 1198 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Luz |
-| 1200 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Luz > Corte espiritual |
-| 1209 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Luz > Purificar |
-| 1218 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Luz > Recomponer |
-| 1227 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Luz > Sacramento |
-| 1236 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Luz > Resplandor |
-| 1245 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Luz > Haz de luz |
-| 1254 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Luz > Salva radiante |
-| 1263 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Luz > Oleada sagrada |
-| 1272 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Luz > Envite radiante |
-| 1281 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Luz > Centelleo |
-| 1290 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Luz > Rayo purificador |
-| 1299 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Luz > Filo del alba |
-| 1308 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Luz > Orbe del alba |
-| 1317 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Luz > Lanza prismática |
-| 1326 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Luz > Columna sagrada |
-| 1335 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Oscuro |
-| 1337 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Oscuro > Corte de vínculo |
-| 1346 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Oscuro > Pacto de sangre |
-| 1355 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Oscuro > Tinieblas |
-| 1364 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Oscuro > Saeta umbría |
-| 1373 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Oscuro > Absorber vida |
-| 1382 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Oscuro > Salva de saetas |
-| 1391 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Oscuro > Ectoplasma corrosivo |
-| 1400 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Oscuro > Desgarro maldito |
-| 1409 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Oscuro > Desvanecerse |
-| 1418 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Oscuro > Pisar la sombra |
-| 1427 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Oscuro > Drenar vida |
-| 1436 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Oscuro > Calavera maldita |
-| 1445 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Oscuro > Mal de ojo |
-| 1454 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Oscuro > Hueste espectral |
-| 1463 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Oscuro > Arremetida suicida |
-| 1472 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Mítico |
-| 1474 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Mítico > Bala arcana |
-| 1483 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Mítico > Proyectil arcano |
-| 1492 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Mítico > Pulso primordial |
-| 1501 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Mítico > Ruptura primordial |
-| 1510 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Mítico > Embate primordial |
-| 1519 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Mítico > Salva arcana |
-| 1528 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Mítico > Paso imposible |
-| 1537 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Mítico > Golpe soberano |
-| 1546 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Mítico > Impacto soberano |
-| 1555 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Mítico > Desborde mítico |
-| 1564 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Mítico > Fuerza titánica |
-| 1573 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Mítico > Fractura de esencia |
-| 1582 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Mítico > Retorno arcano |
-| 1591 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Mítico > Colisión primordial |
-| 1600 | Compendio de técnicas Somundar — revisión 28 > Técnicas elementales > Mítico > Ruptura absoluta |
-| 1609 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento |
-| 1613 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Aumentos de características |
-| 1615 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Aumentos de características > Ataque |
-| 1617 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Enfado |
-| 1626 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Afilar |
-| 1635 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Danza de combate |
-| 1644 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Danza de combate > Ataque mágico |
-| 1646 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Canalizar |
-| 1655 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Concentración intensa |
-| 1664 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Impulso mágico |
-| 1673 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Impulso mágico > Defensa |
-| 1675 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Endurecer |
-| 1684 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Fortificar |
-| 1693 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Postura firme |
-| 1702 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Postura firme > Defensa mágica |
-| 1704 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Resguardo |
-| 1713 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Mente firme |
-| 1722 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Mente firme > Velocidad |
-| 1724 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Acelerar |
-| 1733 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Aceleración |
-| 1742 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Reducciones de características |
-| 1744 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Reducciones de características > Ataque |
-| 1746 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Debilitar |
-| 1755 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Intimidar |
-| 1764 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Intimidar > Ataque mágico |
-| 1766 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Dispersar energía |
-| 1775 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Disrupción |
-| 1784 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Disrupción > Defensa |
-| 1786 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Romper guardia |
-| 1795 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Quebrar postura |
-| 1804 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Quebrar postura > Defensa mágica |
-| 1806 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Desconcentrar |
-| 1815 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Romper concentración |
-| 1824 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Romper concentración > Velocidad |
-| 1826 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Frenar |
-| 1835 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Desestabilizar |
-| 1844 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Control, protección y otras técnicas de Estado |
-| 1846 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Anular impulso |
-| 1855 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Anular prioridad |
-| 1866 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Barrera de fuerza |
-| 1877 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Consumir el vínculo |
-| 1886 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Estela |
-| 1897 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Velocidad invertida |
-| 1908 | Compendio de técnicas Somundar — revisión 28 > Técnicas sin elemento > Zona antimagia |
-| 1919 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales |
-| 1923 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 1. Brasal — Golpe candente |
-| 1932 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 2. Dracendra — Ariete dracónico |
-| 1941 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 3. Valdrakar — Fauces incandescentes |
-| 1950 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 4. Neril — Sentir la corriente |
-| 1959 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 5. Talassar — Chorro a reacción |
-| 1968 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 6. Maraviel — Marea inversa |
-| 1977 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 7. Velarc — Rocío de astas |
-| 1986 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 8. Varemar — Cornamenta viva |
-| 1995 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 9. Vercosalvi — Bosque andante |
-| 2004 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 10. Gorim — Puño de piedra |
-| 2013 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 11. Targor — Cuerpo monolítico |
-| 2022 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 12. Numegor — Desprendimiento |
-| 2031 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 13. Nimburu — Rebufo |
-| 2040 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 14. Nimbaro — Quiebro |
-| 2049 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 15. Nimburai — Nueve corrientes |
-| 2058 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 16. Zairu — Arranque |
-| 2067 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 17. Keraul — Arco serpentino |
-| 2076 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 18. Nerakous — Cielo conductor |
-| 2085 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 19. Nulem — Fogonazo |
-| 2094 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 20. Aureon — Guardia solar |
-| 2103 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 21. Archelia — Bajo mi amparo |
-| 2112 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 22. Umbrín — Rastro |
-| 2121 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 23. Noctargo — Caza de sombra |
-| 2130 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 24. Umbrafen — Caza espectral |
-| 2139 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 25. Broncian — Hollín ardiente |
-| 2148 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 26. Vetamur — Veta incandescente |
-| 2157 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 27. Bráscajo — Caparazón incandescente |
-| 2166 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 28. Cervolasto — Tenaza voltaica |
-| 2175 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 29. Cauzarzas — Espinas candentes |
-| 2184 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 30. Zarpiroza — Espinas de rebrote |
-| 2193 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 31. Florain — Lumbre ventral |
-| 2202 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 32. Solandra — Llama blanca |
-| 2211 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 33. Ascuil — Cola de brasa |
-| 2220 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 34. Aurascuil — Estela dorada |
-| 2229 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 35. Pantarin — Panzazo |
-| 2238 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 36. Darnalo — Salto sísmico |
-| 2247 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 37. Juncel — Impulso elástico |
-| 2256 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 38. Batrioma — Jardín dorsal |
-| 2265 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 39. Brumel — Campana de presión |
-| 2274 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 40. Belusamunda — Nube osmótica |
-| 2283 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 41. Linganui — Latigazo sinuoso |
-| 2292 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 42. Fulguilla — Abrazo voltaico |
-| 2301 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 43. Brotalí — Hocico de brotes |
-| 2310 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 44. Rizabal — Arado de raíces |
-| 2319 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 45. Camalín — Sesteo |
-| 2328 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 46. Camabara — Remanso |
-| 2337 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 47. Sonderir — Hoja trampa |
-| 2346 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 48. Nerponterre — Digestión |
-| 2355 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 49. Rolfel — Polen nutritivo |
-| 2364 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 50. Flarosol — Flor solar |
-| 2373 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 51. Estapel — Garra paralizante |
-| 2384 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 52. Raflegor — Mordisco radicular |
-| 2395 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 53. Zeropid — Rodar en placas |
-| 2404 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 54. Musgarma — Caparazón fértil |
-| 2413 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 55. Nipto — Socavar |
-| 2422 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 56. Palmatagma — Taladro al rojo |
-| 2431 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 57. Ofelito — Muda de pizarra |
-| 2440 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 58. Litófis — Muralla quebrada |
-| 2449 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 59. Zercual — Cristal opaco |
-| 2458 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 60. Luminax — Prisma de retorno |
-| 2467 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 61. Álverin — Rasante |
-| 2476 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 62. Torvalán — Estampido |
-| 2485 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 63. Lenipon — Polvillo de alas |
-| 2494 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 64. Verdálula — Siembra al vuelo |
-| 2503 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 65. Cirrín — Deshilado |
-| 2512 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 66. Zanolah — Instinto adoptado |
-| 2521 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 67. Curmin — Eco exacto |
-| 2530 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 68. Noctivelo — Silencio de alas |
-| 2539 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 69. Fulmus — Chisporroteo |
-| 2548 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 70. Centelox — Estela eléctrica |
-| 2557 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 71. Pardochis — Cornada estática |
-| 2566 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 72. Fulgurom — Cuerno mineral |
-| 2575 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 73. Zulpin — Pulso intermitente |
-| 2584 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 74. Valdoroi — Arco blanco |
-| 2593 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 75. Noxilo — Reflejo galvánico |
-| 2602 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 76. Bramentor — Apagón |
-| 2611 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 77. Lucilo — Salto de luz |
-| 2620 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 78. Heliacris — Rebote solar |
-| 2629 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 79. Irisela — Escamas prismáticas |
-| 2638 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 80. Halaria — Cinta de luz |
-| 2647 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 81. Pelnir — Señal de banco |
-| 2656 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 82. Zularem — Faro profundo |
-| 2665 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 83. Vitrel — Escama espejo |
-| 2674 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 84. Talifano — Bóveda cristalina |
-| 2683 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 85. Bural — Cabeza baja |
-| 2692 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 86. Leucauro — Carga cegadora |
-| 2701 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 87. Murrín — Mordida baja |
-| 2710 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 88. Palutra — Arrastre de corriente |
-| 2719 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 89. Velín — Borrar el contorno |
-| 2728 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 90. Lacumbra — Jirón cortante |
-| 2737 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 91. Calánima — Mueca |
-| 2746 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 92. Calignis — Boca del brasero |
-| 2755 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 93. Kairil — Puño de marea |
-| 2764 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 94. Kairomar — Estallido térmico |
-| 2773 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 95. Kairathor — Doble ruptura |
-| 2782 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 96. Lurigan — Disparo gular |
-| 2791 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 97. Pelaskos — Cañón gular |
-| 2800 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 98. Pelagón — Bombardeo hidráulico |
-| 2809 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 99. Dalgoni — Prenderse |
-| 2818 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 100. Copolusa — Polen anestésico |
-| 2827 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 101. Velaflora — Dispersión |
-| 2836 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 102. Nairen — Patada rasante |
-| 2845 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 103. Valeduno — Quiebro aéreo |
-| 2854 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 104. Brelatadire — Salto balístico |
-| 2863 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 105. Melín — Encajar |
-| 2872 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 106. Barramel — Carga excavadora |
-| 2881 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 107. Megalés — No ceder |
-| 2890 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 108. Eosmis — Compresión |
-| 2899 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 109. Brumarina — Lluvia propia |
-| 2908 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 110. Tempestral — Tormenta encarnada |
-| 2917 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 111. Fulgocerno — Embestida de chispa |
-| 2926 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 112. Voltacerno — Cuerno al rojo |
-| 2935 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 113. Brontocerno — Carga de tormenta |
-| 2944 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 114. Anjí — Electroestimulación |
-| 2955 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 115. Raján — Placaje eléctrico |
-| 2966 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 116. Bajrang — Martillazo en picado |
-| 2981 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 117. Cornelín — Cuerno sereno |
-| 2990 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 118. Unisylva — Savia luminosa |
-| 2999 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 119. Silvakeros — Lanza vital |
-| 3008 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 120. Néspira — Seda umbría |
-| 3017 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 121. Deinarach — Trama quebradiza |
-| 3026 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 122. Aracnoir — Telaraña de ruina |
-| 3035 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 123. Prunel — Brasa desprendida |
-| 3044 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 124. Ignar — Fuego guiado |
-| 3053 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 125. Riftari — Punto blanco |
-| 3062 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 126. Gútula — Ceder |
-| 3071 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 127. Náyara — Licuar |
-| 3080 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 128. Undaria — Forma de ola |
-| 3089 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 129. Talíade — Arraigo |
-| 3098 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 130. Dariad — Aguardar |
-| 3107 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 131. Mairahda — Momento justo |
-| 3116 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 132. Artelar — Aletazo de pala |
-| 3125 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 133. Litharra — Cuchillas cruzadas |
-| 3134 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 134. Tamegona — Marea mineral |
-| 3143 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 135. Filsin — Sin inercia |
-| 3152 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 136. Foceri — Retorno |
-| 3161 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 137. Anemarca — Cizalla |
-| 3170 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 138. Cistra — Salto estático |
-| 3179 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 139. Raigral — Púas cargadas |
-| 3188 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 140. Vajrakar — Asalto del rayo |
-| 3197 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 141. Aelio — Corona de motas |
-| 3206 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 142. Lefaries — Velo luminoso |
-| 3215 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 143. Parohim — Revelar |
-| 3224 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 144. Sargot — Aprovechar hueco |
-| 3233 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 145. Sedopan — Tu miedo |
-| 3242 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 146. Amra — Forma del miedo |
-| 3251 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 147. Pirarín — Pluma ígnea |
-| 3260 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 148. Faresban — Lágrimas de fénix |
-| 3269 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 149. Fényrax — Canto final |
-| 3278 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 150. Murlín — Pulso abisal |
-| 3287 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 151. Abisalia — Acecho |
-| 3296 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 152. Naugrima — Pavor abisal |
-| 3305 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 153. Gelarín — Salva cristalina |
-| 3314 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 154. Gelarion — Bóveda cristalina |
-| 3340 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 155. Gelápagos — Cataclismo glacial |
-| 3359 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 156. Vhal — Tentáculos umbríos |
-| 3370 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 157. Vhalok — Látigo de hielo |
-| 3381 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 158. Vhalgrim — Prisión de hielo |
-| 3394 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 159. Karún — Remolino de plumas |
-| 3405 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 160. Karasén — Salva de plumas |
-| 3416 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 161. Tenguro — Ciclón envolvente |
-| 3427 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 162. Mukiri — Atracción magnética |
-| 3438 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 163. Mukarón — Cañón de inducción |
-| 3449 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 164. Omukade — Pulso magnético |
-| 3462 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 165. Grotín — Mano larga |
-| 3471 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 166. Corvexan — Blindaje de despojos |
-| 3480 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 167. Gremorak — Saqueo |
-| 3489 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 168. Mícora — Regeneración micelial |
-| 3498 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 169. Somícor — Horda |
-| 3507 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 170. Holómicor — Infección |
-| 3516 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 171. Nilloh — Salto de hollín |
-| 3525 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 172. Cinthera — Asalto ahumado |
-| 3534 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 173. Manticorax — Aguijón drenante |
-| 3545 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 174. Telnice — Chispa fugaz |
-| 3554 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 175. Astrapí — Cruce relámpago |
-| 3563 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 176. Keraulí — Línea de relámpago |
-| 3572 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 177. Nirdih — Tres mordiscos |
-| 3581 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 178. Karydha — Regenerar cabezas |
-| 3590 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 179. Lernyra — Cerco de nueve |
-| 3599 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 180. Typherion |
-| 3601 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 180. Typherion > Lluvia de piroclastos |
-| 3610 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 181. Thaumarion |
-| 3612 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 181. Thaumarion > Ola primordial |
-| 3621 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 182. Genethor |
-| 3623 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 182. Genethor > A la vida, lo que es de la vida |
-| 3632 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 183. Ouregon |
-| 3634 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 183. Ouregon > Mazazo primordial |
-| 3643 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 184. Delphyreon |
-| 3645 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 184. Delphyreon > Hipercán |
-| 3654 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 185. Keraunippos |
-| 3656 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 185. Keraunippos > Carga de las Valquirias |
-| 3665 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 186. Photerion |
-| 3667 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 186. Photerion > Revelación absoluta |
-| 3676 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 186. Photerion > Mediodía |
-| 3685 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 187. Skoterion |
-| 3687 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 187. Skoterion > Negación |
-| 3696 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 187. Skoterion > Colapso |
-| 3705 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 188. Chronoboros |
-| 3707 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 188. Chronoboros > Cristal del Tiempo |
-| 3716 | Compendio de técnicas Somundar — revisión 28 > Técnicas especiales > 188. Chronoboros > Devorar el tiempo |
-| 3729 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo |
-| 3733 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > Reglas del repertorio y palabras clave |
-| 3759 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) |
-| 3765 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Toque de fuego |
-| 3773 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Toque sanador |
-| 3781 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Zarza espinosa |
-| 3789 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Puño de piedra |
-| 3797 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Cuchilla de aire |
-| 3805 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Toque eléctrico |
-| 3813 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Saeta de luz |
-| 3821 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Saeta oscura |
-| 3829 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Proyectil arcano |
-| 3837 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Toque helador |
-| 3845 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 |
-| 3847 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Arco de descarga |
-| 3855 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Esfera luminosa |
-| 3863 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Manto de niebla |
-| 3871 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Pulso eléctrico |
-| 3879 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Piel de roca |
-| 3887 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Estampido sónico |
-| 3895 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Sutura vegetal |
-| 3903 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Velo de invisibilidad |
-| 3911 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Sobreaceleración |
-| 3919 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Pulso magnético |
-| 3927 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Cepo de raíces |
-| 3935 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Perfume hipnótico |
-| 3945 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Savia solar |
-| 3955 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Haz luminoso |
-| 3963 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Escudo prismático |
-| 3971 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Velo de silencio |
-| 3979 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Garras paralizantes |
-| 3989 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Reflejo ilusorio |
-| 3997 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Destello |
-| 4005 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Onda ígnea |
-| 4013 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Espejismo sensorial |
-| 4021 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Presión descendente |
-| 4029 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Descarga de tormenta |
-| 4037 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Absorción cinética |
-| 4045 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Presa flotante |
-| 4053 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Luz restauradora |
-| 4061 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Trampa de barro |
-| 4069 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Suelo quebradizo |
-| 4077 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Esquirlas de hielo |
-| 4085 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Cañón de agua |
-| 4093 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Telaraña |
-| 4101 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Impulso muscular |
-| 4109 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Lanza glacial |
-| 4117 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Propulsión ígnea |
-| 4125 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Agua sanadora |
-| 4133 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Paso aéreo |
-| 4141 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Instante dilatado |
-| 4149 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Paso Umbrío |
-| 4157 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Rayo dirigido |
-| 4165 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Rugido de valor |
-| 4173 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Regeneración reptiliana |
-| 4181 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Impulso eléctrico |
-| 4189 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Prisión de espinas |
-| 4197 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Zarpazo excavador |
-| 4207 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Tensión muscular |
-| 4215 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 |
-| 4217 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Sangre de la forja |
-| 4225 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Manto de borrasca |
-| 4233 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Rayo de plasma |
-| 4243 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Drenaje micelial |
-| 4253 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Polen parasitario |
-| 4263 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Corriente protectora |
-| 4271 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Raíz guardiana |
-| 4279 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Muralla mineral |
-| 4287 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Suspensión aérea |
-| 4295 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Pararrayos |
-| 4303 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Barrera luminosa |
-| 4311 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Aullido de la noche |
-| 4319 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Invocar lluvia |
-| 4327 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Hilos cortantes |
-| 4335 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Puño de cavitación |
-| 4345 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Puñetazo eléctrico |
-| 4355 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Zarpazo de fuego |
-| 4365 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Cúpula de hielo |
-| 4375 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Prisión glacial |
-| 4385 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Plumas cortantes |
-| 4395 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Descarga eléctrica |
-| 4405 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Rayo de Brontocerno |
-| 4415 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Aguijón drenante |
-| 4425 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 |
-| 4427 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Impulso de fuego |
-| 4437 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Lanza de fuego |
-| 4447 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Manto de llamas |
-| 4457 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Látigo de agua |
-| 4467 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Reflujo |
-| 4477 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Corriente envolvente |
-| 4487 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Deslizamiento terrestre |
-| 4497 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Coraza mineral |
-| 4507 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Salva de roca |
-| 4517 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Cuchilla de viento |
-| 4527 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Quiebro de viento |
-| 4537 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Viento a favor |
-| 4547 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Respuesta nerviosa |
-| 4557 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Percepción acelerada |
-| 4567 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Arco conductor |
-| 4577 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Impulso de raíces |
-| 4587 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Corteza reforzada |
-| 4597 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Bosque de espinas |
-| 4607 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Teletransporte |
-| 4617 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Pilar de luz |
-| 4627 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Luz interior |
-| 4637 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Bala del vacío |
-| 4647 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Manto de oscuridad |
-| 4657 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Salto del vacío |
-| 4667 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Aliento ígneo |
-| 4677 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Garra incandescente |
-| 4687 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Escamas de dragón |
-| 4697 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Marea creciente |
-| 4707 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Lanza de profundidad |
-| 4717 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Corriente reparadora |
-| 4727 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Corteza protectora |
-| 4737 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Abrazo del bosque |
-| 4747 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Arboleda reparadora |
-| 4757 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Puño de obsidiana |
-| 4767 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Bastión mineral |
-| 4777 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Fractura terrestre |
-| 4787 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Vendaval de nueve colas |
-| 4797 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Salto de las nubes |
-| 4807 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Corte del horizonte |
-| 4817 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Rayo de tormenta |
-| 4827 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Lluvia de rayos |
-| 4837 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Nube de tormenta |
-| 4847 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Rugido del alba |
-| 4857 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Santuario luminoso |
-| 4867 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Garra luminosa |
-| 4877 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Emboscada sombría |
-| 4887 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Fauces de la noche |
-| 4897 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Manto de penumbra |
-| 4907 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Triple mordida |
-| 4917 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Renovación de la hidra |
-| 4927 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Guardia de tres cabezas |
-| 4937 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Embestida relámpago |
-| 4947 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Lluvia de centellas |
-| 4957 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Vuelo relámpago |
-| 4967 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) |
-| 4971 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Fuego) |
-| 4977 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Agua) |
-| 4983 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Tierra) |
-| 4989 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Aire) |
-| 4995 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Rayo) |
-| 5001 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Planta) |
-| 5007 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Luz) |
-| 5013 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Oscuridad) |
-| 5019 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) |
-| 5023 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Garras de topo |
-| 5037 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Flor hipnótica |
-| 5051 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma solar |
-| 5065 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Garras paralizantes (transformación) |
-| 5079 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma de rinoceronte |
-| 5093 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma micelial |
-| 5107 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Caparazón de hielo |
-| 5121 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Pinzas de mantis |
-| 5135 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma de gorila |
-| 5149 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Rostro tentacular |
-| 5163 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Alas de cuervo |
-| 5177 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma de ciempiés |
-| 5191 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma de manticora |
-| 5205 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación del fuego |
-| 5219 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación del agua |
-| 5233 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación terrestre |
-| 5247 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación del aire |
-| 5261 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación del rayo |
-| 5275 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación vegetal |
-| 5289 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación de la luz |
-| 5303 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación de la oscuridad |
-| 5317 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión dracónica |
-| 5331 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión marina |
-| 5345 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión del bosque |
-| 5359 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión mineral |
-| 5373 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión de las nueve colas |
-| 5387 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión de la tormenta |
-| 5401 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión leonina |
-| 5415 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión de las sombras |
-| 5429 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión de la hidra |
-| 5443 | Compendio de técnicas Somundar — revisión 28 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión del relámpago |
+| 1 | Compendio de técnicas Somundar — revisión 27 |
+| 5 | Compendio de técnicas Somundar — revisión 27 > Terminología |
+| 20 | Compendio de técnicas Somundar — revisión 27 > Reglas de uso |
+| 38 | Compendio de técnicas Somundar — revisión 27 > Coste de Vínculo y equipamiento |
+| 50 | Compendio de técnicas Somundar — revisión 27 > Principio de refinamiento elemental |
+| 56 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas |
+| 60 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Arañazo |
+| 69 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Picoteo frenético |
+| 78 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Ráfaga de zarpazos |
+| 87 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Golpe tentáculo |
+| 96 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Mordisco |
+| 105 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Picotazo |
+| 114 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Puñetazo |
+| 123 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Coletazo |
+| 132 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Embestida |
+| 141 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Golpe de ala |
+| 150 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Golpe de aleta |
+| 159 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Patada |
+| 168 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Colmillazo |
+| 177 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Cornada |
+| 186 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Impacto de caparazón |
+| 195 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Latigazo |
+| 204 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Pisotón |
+| 213 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Zarpazo |
+| 222 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Puño preciso |
+| 231 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Desgarrar |
+| 240 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Gancho ascendente |
+| 249 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Mordisco de presa |
+| 258 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Taladrar |
+| 267 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Aleta cortante |
+| 276 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Descenso aéreo |
+| 285 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Patadón |
+| 294 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Barrido de cola |
+| 303 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Garra hendiente |
+| 312 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Mordisco profundo |
+| 321 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Puño cruzado |
+| 330 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Golpe circular |
+| 339 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Barrido de ala |
+| 348 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Arrollar |
+| 357 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Barrido de cornamenta |
+| 366 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Doble impacto |
+| 375 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Azote tentacular |
+| 384 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Choque acorazado |
+| 393 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Embestida pesada |
+| 402 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Garra perforante |
+| 411 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Impacto acorazado |
+| 420 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Cornada poderosa |
+| 429 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Garra brutal |
+| 438 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Mordida brutal |
+| 447 | Compendio de técnicas Somundar — revisión 27 > Técnicas anatómicas > Pisotón aplastante |
+| 456 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales |
+| 464 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Fuego |
+| 466 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Fuego > Prender |
+| 475 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Fuego > Llama |
+| 484 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Fuego > Proyectil ígneo |
+| 493 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Fuego > Proyectiles ígneos |
+| 502 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Fuego > Llamarada |
+| 511 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Fuego > Fauces en llamas |
+| 520 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Fuego > Martillo magmático |
+| 529 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Fuego > Paso de ceniza |
+| 538 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Fuego > Bomba de magma |
+| 547 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Fuego > Bola de fuego |
+| 556 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Fuego > Incinerar |
+| 565 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Fuego > Aliento de fuego |
+| 574 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Fuego > Envite ardiente |
+| 583 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Fuego > Conflagración |
+| 594 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Agua |
+| 596 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Agua > Agua curativa |
+| 605 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Agua > Depurar |
+| 614 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Agua > Saturar |
+| 623 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Agua > Empapar |
+| 632 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Agua > Chorro |
+| 641 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Agua > Salva a presión |
+| 650 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Agua > Vapor abrasador |
+| 659 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Agua > Cola de agua |
+| 668 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Agua > Descarga de presión |
+| 677 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Agua > Gelifracción |
+| 686 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Agua > Cavitación |
+| 695 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Agua > Lanza de hielo |
+| 704 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Agua > Helar |
+| 713 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Agua > Impulso hidráulico |
+| 722 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Planta |
+| 724 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Planta > Presa de raíces |
+| 733 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Planta > Rebrotar |
+| 742 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Planta > Renovar |
+| 751 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Planta > Púa |
+| 760 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Planta > Semilla acerada |
+| 769 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Planta > Lluvia de espinas |
+| 778 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Planta > Látigo de lianas |
+| 787 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Planta > Raíz de agarre |
+| 796 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Planta > Polen urticante |
+| 805 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Planta > Liana de retorno |
+| 814 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Planta > Maraña |
+| 823 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Planta > Drenar |
+| 832 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Planta > Fruto explosivo |
+| 841 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Planta > Martillo de raíces |
+| 850 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Planta > Lanza de espinas |
+| 859 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Planta > Tronco arrollador |
+| 868 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Planta > Florecer |
+| 877 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Tierra |
+| 879 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Tierra > Fractura |
+| 888 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Tierra > Pedrada |
+| 897 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Tierra > Esquirla de cuarzo |
+| 906 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Tierra > Salva de esquirlas |
+| 915 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Tierra > Embate de roca |
+| 924 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Tierra > Granalla mineral |
+| 933 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Tierra > Maza de basalto |
+| 942 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Tierra > Salto de arena |
+| 951 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Tierra > Jabalina de hierro |
+| 960 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Tierra > Bala de plata |
+| 969 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Tierra > Sacudida |
+| 978 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Tierra > Prensa tectónica |
+| 987 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Tierra > Avalancha |
+| 996 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Tierra > Terremoto |
+| 1005 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Aire |
+| 1007 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Aire > Desorientar |
+| 1016 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Aire > Corte Viento |
+| 1025 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Aire > Ráfaga |
+| 1034 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Aire > Cortes de viento |
+| 1043 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Aire > Onda sónica |
+| 1052 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Aire > Corrientes cambiantes |
+| 1061 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Aire > Turbulencia |
+| 1070 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Aire > Hoja de viento |
+| 1079 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Aire > Vendaval cortante |
+| 1088 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Aire > Tornado |
+| 1097 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Rayo |
+| 1099 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Rayo > Calambre |
+| 1108 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Rayo > Estática |
+| 1117 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Rayo > Chispa |
+| 1126 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Rayo > Cadena de chispas |
+| 1135 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Rayo > Arco eléctrico |
+| 1144 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Rayo > Garra de tormenta |
+| 1153 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Rayo > Carga excesiva |
+| 1162 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Rayo > Salto de voltaje |
+| 1171 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Rayo > Relámpago |
+| 1180 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Rayo > Lanza de plasma |
+| 1189 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Rayo > Rayo |
+| 1198 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Luz |
+| 1200 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Luz > Corte espiritual |
+| 1209 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Luz > Purificar |
+| 1218 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Luz > Recomponer |
+| 1227 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Luz > Sacramento |
+| 1236 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Luz > Resplandor |
+| 1245 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Luz > Haz de luz |
+| 1254 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Luz > Salva radiante |
+| 1263 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Luz > Oleada sagrada |
+| 1272 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Luz > Envite radiante |
+| 1281 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Luz > Centelleo |
+| 1290 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Luz > Rayo purificador |
+| 1299 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Luz > Filo del alba |
+| 1308 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Luz > Orbe del alba |
+| 1317 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Luz > Lanza prismática |
+| 1326 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Luz > Columna sagrada |
+| 1335 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Oscuro |
+| 1337 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Oscuro > Corte de vínculo |
+| 1346 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Oscuro > Pacto de sangre |
+| 1355 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Oscuro > Tinieblas |
+| 1364 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Oscuro > Saeta umbría |
+| 1373 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Oscuro > Absorber vida |
+| 1382 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Oscuro > Salva de saetas |
+| 1391 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Oscuro > Ectoplasma corrosivo |
+| 1400 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Oscuro > Desgarro maldito |
+| 1409 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Oscuro > Desvanecerse |
+| 1418 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Oscuro > Pisar la sombra |
+| 1427 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Oscuro > Drenar vida |
+| 1436 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Oscuro > Calavera maldita |
+| 1445 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Oscuro > Mal de ojo |
+| 1454 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Oscuro > Hueste espectral |
+| 1463 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Oscuro > Arremetida suicida |
+| 1472 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Mítico |
+| 1474 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Mítico > Bala arcana |
+| 1483 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Mítico > Proyectil arcano |
+| 1492 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Mítico > Pulso primordial |
+| 1501 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Mítico > Ruptura primordial |
+| 1510 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Mítico > Embate primordial |
+| 1519 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Mítico > Salva arcana |
+| 1528 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Mítico > Paso imposible |
+| 1537 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Mítico > Golpe soberano |
+| 1546 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Mítico > Impacto soberano |
+| 1555 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Mítico > Desborde mítico |
+| 1564 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Mítico > Fuerza titánica |
+| 1573 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Mítico > Fractura de esencia |
+| 1582 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Mítico > Retorno arcano |
+| 1591 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Mítico > Colisión primordial |
+| 1600 | Compendio de técnicas Somundar — revisión 27 > Técnicas elementales > Mítico > Ruptura absoluta |
+| 1609 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento |
+| 1613 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Aumentos de características |
+| 1615 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Aumentos de características > Ataque |
+| 1617 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Enfado |
+| 1626 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Afilar |
+| 1635 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Danza de combate |
+| 1644 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Danza de combate > Ataque mágico |
+| 1646 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Canalizar |
+| 1655 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Concentración intensa |
+| 1664 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Impulso mágico |
+| 1673 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Impulso mágico > Defensa |
+| 1675 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Endurecer |
+| 1684 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Fortificar |
+| 1693 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Postura firme |
+| 1702 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Postura firme > Defensa mágica |
+| 1704 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Resguardo |
+| 1713 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Mente firme |
+| 1722 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Mente firme > Velocidad |
+| 1724 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Acelerar |
+| 1733 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Aceleración |
+| 1742 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Reducciones de características |
+| 1744 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Reducciones de características > Ataque |
+| 1746 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Debilitar |
+| 1755 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Intimidar |
+| 1764 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Intimidar > Ataque mágico |
+| 1766 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Dispersar energía |
+| 1775 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Disrupción |
+| 1784 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Disrupción > Defensa |
+| 1786 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Romper guardia |
+| 1795 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Quebrar postura |
+| 1804 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Quebrar postura > Defensa mágica |
+| 1806 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Desconcentrar |
+| 1815 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Romper concentración |
+| 1824 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Romper concentración > Velocidad |
+| 1826 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Frenar |
+| 1835 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Desestabilizar |
+| 1844 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Control, protección y otras técnicas de Estado |
+| 1846 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Anular impulso |
+| 1855 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Anular prioridad |
+| 1866 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Barrera de fuerza |
+| 1877 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Consumir el vínculo |
+| 1886 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Estela |
+| 1897 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Velocidad invertida |
+| 1908 | Compendio de técnicas Somundar — revisión 27 > Técnicas sin elemento > Zona antimagia |
+| 1919 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales |
+| 1923 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 1. Brasal — Golpe candente |
+| 1932 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 2. Dracendra — Ariete dracónico |
+| 1941 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 3. Valdrakar — Fauces incandescentes |
+| 1950 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 4. Neril — Sentir la corriente |
+| 1959 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 5. Talassar — Chorro a reacción |
+| 1968 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 6. Maraviel — Marea inversa |
+| 1977 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 7. Velarc — Rocío de astas |
+| 1986 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 8. Varemar — Cornamenta viva |
+| 1995 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 9. Vercosalvi — Bosque andante |
+| 2004 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 10. Gorim — Puño de piedra |
+| 2013 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 11. Targor — Cuerpo monolítico |
+| 2022 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 12. Numegor — Desprendimiento |
+| 2031 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 13. Nimburu — Rebufo |
+| 2040 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 14. Nimbaro — Quiebro |
+| 2049 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 15. Nimburai — Nueve corrientes |
+| 2058 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 16. Zairu — Arranque |
+| 2067 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 17. Keraul — Arco serpentino |
+| 2076 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 18. Nerakous — Cielo conductor |
+| 2085 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 19. Nulem — Fogonazo |
+| 2094 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 20. Aureon — Guardia solar |
+| 2103 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 21. Archelia — Bajo mi amparo |
+| 2112 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 22. Umbrín — Rastro |
+| 2121 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 23. Noctargo — Caza de sombra |
+| 2130 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 24. Umbrafen — Caza espectral |
+| 2139 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 25. Broncian — Hollín ardiente |
+| 2148 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 26. Vetamur — Veta incandescente |
+| 2157 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 27. Bráscajo — Caparazón incandescente |
+| 2166 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 28. Cervolasto — Tenaza voltaica |
+| 2175 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 29. Cauzarzas — Espinas candentes |
+| 2184 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 30. Zarpiroza — Espinas de rebrote |
+| 2193 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 31. Florain — Lumbre ventral |
+| 2202 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 32. Solandra — Llama blanca |
+| 2211 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 33. Ascuil — Cola de brasa |
+| 2220 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 34. Aurascuil — Estela dorada |
+| 2229 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 35. Pantarin — Panzazo |
+| 2238 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 36. Darnalo — Salto sísmico |
+| 2247 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 37. Juncel — Impulso elástico |
+| 2256 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 38. Batrioma — Jardín dorsal |
+| 2265 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 39. Brumel — Campana de presión |
+| 2274 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 40. Belusamunda — Nube osmótica |
+| 2283 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 41. Linganui — Latigazo sinuoso |
+| 2292 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 42. Fulguilla — Abrazo voltaico |
+| 2301 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 43. Brotalí — Hocico de brotes |
+| 2310 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 44. Rizabal — Arado de raíces |
+| 2319 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 45. Camalín — Sesteo |
+| 2328 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 46. Camabara — Remanso |
+| 2337 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 47. Sonderir — Hoja trampa |
+| 2346 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 48. Nerponterre — Digestión |
+| 2355 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 49. Rolfel — Polen nutritivo |
+| 2364 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 50. Flarosol — Flor solar |
+| 2373 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 51. Estapel — Garra paralizante |
+| 2384 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 52. Raflegor — Mordisco radicular |
+| 2395 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 53. Zeropid — Rodar en placas |
+| 2404 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 54. Musgarma — Caparazón fértil |
+| 2413 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 55. Nipto — Socavar |
+| 2422 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 56. Palmatagma — Taladro al rojo |
+| 2431 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 57. Ofelito — Muda de pizarra |
+| 2440 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 58. Litófis — Muralla quebrada |
+| 2449 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 59. Zercual — Cristal opaco |
+| 2458 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 60. Luminax — Prisma de retorno |
+| 2467 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 61. Álverin — Rasante |
+| 2476 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 62. Torvalán — Estampido |
+| 2485 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 63. Lenipon — Polvillo de alas |
+| 2494 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 64. Verdálula — Siembra al vuelo |
+| 2503 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 65. Cirrín — Deshilado |
+| 2512 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 66. Zanolah — Instinto adoptado |
+| 2521 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 67. Curmin — Eco exacto |
+| 2530 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 68. Noctivelo — Silencio de alas |
+| 2539 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 69. Fulmus — Chisporroteo |
+| 2548 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 70. Centelox — Estela eléctrica |
+| 2557 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 71. Pardochis — Cornada estática |
+| 2566 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 72. Fulgurom — Cuerno mineral |
+| 2575 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 73. Zulpin — Pulso intermitente |
+| 2584 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 74. Valdoroi — Arco blanco |
+| 2593 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 75. Noxilo — Reflejo galvánico |
+| 2602 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 76. Bramentor — Apagón |
+| 2611 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 77. Lucilo — Salto de luz |
+| 2620 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 78. Heliacris — Rebote solar |
+| 2629 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 79. Irisela — Escamas prismáticas |
+| 2638 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 80. Halaria — Cinta de luz |
+| 2647 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 81. Pelnir — Señal de banco |
+| 2656 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 82. Zularem — Faro profundo |
+| 2665 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 83. Vitrel — Escama espejo |
+| 2674 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 84. Talifano — Bóveda cristalina |
+| 2683 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 85. Bural — Cabeza baja |
+| 2692 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 86. Leucauro — Carga cegadora |
+| 2701 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 87. Murrín — Mordida baja |
+| 2710 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 88. Palutra — Arrastre de corriente |
+| 2719 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 89. Velín — Borrar el contorno |
+| 2728 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 90. Lacumbra — Jirón cortante |
+| 2737 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 91. Calánima — Mueca |
+| 2746 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 92. Calignis — Boca del brasero |
+| 2755 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 93. Kairil — Puño de marea |
+| 2764 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 94. Kairomar — Estallido térmico |
+| 2773 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 95. Kairathor — Doble ruptura |
+| 2782 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 96. Lurigan — Disparo gular |
+| 2791 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 97. Pelaskos — Cañón gular |
+| 2800 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 98. Pelagón — Bombardeo hidráulico |
+| 2809 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 99. Dalgoni — Prenderse |
+| 2818 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 100. Copolusa — Polen anestésico |
+| 2827 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 101. Velaflora — Dispersión |
+| 2836 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 102. Nairen — Patada rasante |
+| 2845 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 103. Valeduno — Quiebro aéreo |
+| 2854 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 104. Brelatadire — Salto balístico |
+| 2863 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 105. Melín — Encajar |
+| 2872 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 106. Barramel — Carga excavadora |
+| 2881 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 107. Megalés — No ceder |
+| 2890 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 108. Eosmis — Compresión |
+| 2899 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 109. Brumarina — Lluvia propia |
+| 2908 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 110. Tempestral — Tormenta encarnada |
+| 2917 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 111. Fulgocerno — Embestida de chispa |
+| 2926 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 112. Voltacerno — Cuerno al rojo |
+| 2935 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 113. Brontocerno — Carga de tormenta |
+| 2944 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 114. Anjí — Electroestimulación |
+| 2955 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 115. Raján — Placaje eléctrico |
+| 2966 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 116. Bajrang — Martillazo en picado |
+| 2981 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 117. Cornelín — Cuerno sereno |
+| 2990 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 118. Unisylva — Savia luminosa |
+| 2999 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 119. Silvakeros — Lanza vital |
+| 3008 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 120. Néspira — Seda umbría |
+| 3017 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 121. Deinarach — Trama quebradiza |
+| 3026 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 122. Aracnoir — Telaraña de ruina |
+| 3035 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 123. Prunel — Brasa desprendida |
+| 3044 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 124. Ignar — Fuego guiado |
+| 3053 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 125. Riftari — Punto blanco |
+| 3062 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 126. Gútula — Ceder |
+| 3071 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 127. Náyara — Licuar |
+| 3080 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 128. Undaria — Forma de ola |
+| 3089 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 129. Talíade — Arraigo |
+| 3098 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 130. Dariad — Aguardar |
+| 3107 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 131. Mairahda — Momento justo |
+| 3116 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 132. Artelar — Aletazo de pala |
+| 3125 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 133. Litharra — Cuchillas cruzadas |
+| 3134 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 134. Tamegona — Marea mineral |
+| 3143 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 135. Filsin — Sin inercia |
+| 3152 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 136. Foceri — Retorno |
+| 3161 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 137. Anemarca — Cizalla |
+| 3170 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 138. Cistra — Salto estático |
+| 3179 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 139. Raigral — Púas cargadas |
+| 3188 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 140. Vajrakar — Asalto del rayo |
+| 3197 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 141. Aelio — Corona de motas |
+| 3206 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 142. Lefaries — Velo luminoso |
+| 3215 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 143. Parohim — Revelar |
+| 3224 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 144. Sargot — Aprovechar hueco |
+| 3233 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 145. Sedopan — Tu miedo |
+| 3242 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 146. Amra — Forma del miedo |
+| 3251 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 147. Pirarín — Pluma ígnea |
+| 3260 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 148. Faresban — Lágrimas de fénix |
+| 3269 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 149. Fényrax — Canto final |
+| 3278 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 150. Murlín — Pulso abisal |
+| 3287 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 151. Abisalia — Acecho |
+| 3296 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 152. Naugrima — Pavor abisal |
+| 3305 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 153. Gelarín — Salva cristalina |
+| 3314 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 154. Gelarion — Bóveda cristalina |
+| 3340 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 155. Gelápagos — Cataclismo glacial |
+| 3359 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 156. Vhal — Tentáculos umbríos |
+| 3370 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 157. Vhalok — Látigo de hielo |
+| 3381 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 158. Vhalgrim — Prisión de hielo |
+| 3394 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 159. Karún — Remolino de plumas |
+| 3405 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 160. Karasén — Salva de plumas |
+| 3416 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 161. Tenguro — Ciclón envolvente |
+| 3427 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 162. Mukiri — Atracción magnética |
+| 3438 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 163. Mukarón — Cañón de inducción |
+| 3449 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 164. Omukade — Pulso magnético |
+| 3462 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 165. Grotín — Mano larga |
+| 3471 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 166. Corvexan — Blindaje de despojos |
+| 3480 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 167. Gremorak — Saqueo |
+| 3489 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 168. Mícora — Regeneración micelial |
+| 3498 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 169. Somícor — Horda |
+| 3507 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 170. Holómicor — Infección |
+| 3516 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 171. Nilloh — Salto de hollín |
+| 3525 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 172. Cinthera — Asalto ahumado |
+| 3534 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 173. Manticorax — Aguijón drenante |
+| 3545 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 174. Telnice — Chispa fugaz |
+| 3554 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 175. Astrapí — Cruce relámpago |
+| 3563 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 176. Keraulí — Línea de relámpago |
+| 3572 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 177. Nirdih — Tres mordiscos |
+| 3581 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 178. Karydha — Regenerar cabezas |
+| 3590 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 179. Lernyra — Cerco de nueve |
+| 3599 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 180. Typherion |
+| 3601 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 180. Typherion > Lluvia de piroclastos |
+| 3610 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 181. Thaumarion |
+| 3612 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 181. Thaumarion > Ola primordial |
+| 3621 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 182. Genethor |
+| 3623 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 182. Genethor > A la vida, lo que es de la vida |
+| 3632 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 183. Ouregon |
+| 3634 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 183. Ouregon > Mazazo primordial |
+| 3643 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 184. Delphyreon |
+| 3645 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 184. Delphyreon > Hipercán |
+| 3654 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 185. Keraunippos |
+| 3656 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 185. Keraunippos > Carga de las Valquirias |
+| 3665 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 186. Photerion |
+| 3667 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 186. Photerion > Revelación absoluta |
+| 3676 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 186. Photerion > Mediodía |
+| 3685 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 187. Skoterion |
+| 3687 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 187. Skoterion > Negación |
+| 3696 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 187. Skoterion > Colapso |
+| 3705 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 188. Chronoboros |
+| 3707 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 188. Chronoboros > Cristal del Tiempo |
+| 3716 | Compendio de técnicas Somundar — revisión 27 > Técnicas especiales > 188. Chronoboros > Devorar el tiempo |
+| 3729 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo |
+| 3733 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > Reglas del repertorio y palabras clave |
+| 3759 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) |
+| 3765 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Toque de fuego |
+| 3773 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Toque sanador |
+| 3781 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Zarza espinosa |
+| 3789 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Puño de piedra |
+| 3797 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Cuchilla de aire |
+| 3805 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Toque eléctrico |
+| 3813 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Saeta de luz |
+| 3821 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Saeta oscura |
+| 3829 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Proyectil arcano |
+| 3837 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 0. Magia elemental básica (NV50) > Toque helador |
+| 3845 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 |
+| 3847 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Arco de descarga |
+| 3855 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Esfera luminosa |
+| 3863 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Manto de niebla |
+| 3871 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Pulso eléctrico |
+| 3879 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Piel de roca |
+| 3887 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Estampido sónico |
+| 3895 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Sutura vegetal |
+| 3903 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Velo de invisibilidad |
+| 3911 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Sobreaceleración |
+| 3919 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Pulso magnético |
+| 3927 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Cepo de raíces |
+| 3935 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Perfume hipnótico |
+| 3945 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Savia solar |
+| 3955 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Haz luminoso |
+| 3963 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Escudo prismático |
+| 3971 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Velo de silencio |
+| 3979 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Garras paralizantes |
+| 3989 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Reflejo ilusorio |
+| 3997 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Destello |
+| 4005 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Onda ígnea |
+| 4013 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Espejismo sensorial |
+| 4021 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Presión descendente |
+| 4029 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Descarga de tormenta |
+| 4037 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Absorción cinética |
+| 4045 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Presa flotante |
+| 4053 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Luz restauradora |
+| 4061 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Trampa de barro |
+| 4069 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Suelo quebradizo |
+| 4077 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Esquirlas de hielo |
+| 4085 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Cañón de agua |
+| 4093 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Telaraña |
+| 4101 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Impulso muscular |
+| 4109 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Lanza glacial |
+| 4117 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Propulsión ígnea |
+| 4125 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Agua sanadora |
+| 4133 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Paso aéreo |
+| 4141 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Instante dilatado |
+| 4149 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Paso Umbrío |
+| 4157 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Rayo dirigido |
+| 4165 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Rugido de valor |
+| 4173 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Regeneración reptiliana |
+| 4181 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Impulso eléctrico |
+| 4189 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Prisión de espinas |
+| 4197 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Zarpazo excavador |
+| 4207 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 1. Técnicas de NV50 > Tensión muscular |
+| 4215 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 |
+| 4217 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Sangre de la forja |
+| 4225 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Manto de borrasca |
+| 4233 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Rayo de plasma |
+| 4243 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Drenaje micelial |
+| 4253 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Polen parasitario |
+| 4263 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Corriente protectora |
+| 4271 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Raíz guardiana |
+| 4279 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Muralla mineral |
+| 4287 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Suspensión aérea |
+| 4295 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Pararrayos |
+| 4303 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Barrera luminosa |
+| 4311 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Aullido de la noche |
+| 4319 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Invocar lluvia |
+| 4327 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Hilos cortantes |
+| 4335 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Puño de cavitación |
+| 4345 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Puñetazo eléctrico |
+| 4355 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Zarpazo de fuego |
+| 4365 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Cúpula de hielo |
+| 4375 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Prisión glacial |
+| 4385 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Plumas cortantes |
+| 4395 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Descarga eléctrica |
+| 4405 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Rayo de Brontocerno |
+| 4415 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 2. Técnicas de NV60 > Aguijón drenante |
+| 4425 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 |
+| 4427 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Impulso de fuego |
+| 4437 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Lanza de fuego |
+| 4447 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Manto de llamas |
+| 4457 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Látigo de agua |
+| 4467 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Reflujo |
+| 4477 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Corriente envolvente |
+| 4487 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Deslizamiento terrestre |
+| 4497 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Coraza mineral |
+| 4507 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Salva de roca |
+| 4517 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Cuchilla de viento |
+| 4527 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Quiebro de viento |
+| 4537 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Viento a favor |
+| 4547 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Respuesta nerviosa |
+| 4557 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Percepción acelerada |
+| 4567 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Arco conductor |
+| 4577 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Impulso de raíces |
+| 4587 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Corteza reforzada |
+| 4597 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Bosque de espinas |
+| 4607 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Teletransporte |
+| 4617 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Pilar de luz |
+| 4627 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Luz interior |
+| 4637 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Bala del vacío |
+| 4647 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Manto de oscuridad |
+| 4657 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Salto del vacío |
+| 4667 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Aliento ígneo |
+| 4677 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Garra incandescente |
+| 4687 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Escamas de dragón |
+| 4697 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Marea creciente |
+| 4707 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Lanza de profundidad |
+| 4717 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Corriente reparadora |
+| 4727 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Corteza protectora |
+| 4737 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Abrazo del bosque |
+| 4747 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Arboleda reparadora |
+| 4757 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Puño de obsidiana |
+| 4767 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Bastión mineral |
+| 4777 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Fractura terrestre |
+| 4787 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Vendaval de nueve colas |
+| 4797 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Salto de las nubes |
+| 4807 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Corte del horizonte |
+| 4817 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Rayo de tormenta |
+| 4827 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Lluvia de rayos |
+| 4837 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Nube de tormenta |
+| 4847 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Rugido del alba |
+| 4857 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Santuario luminoso |
+| 4867 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Garra luminosa |
+| 4877 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Emboscada sombría |
+| 4887 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Fauces de la noche |
+| 4897 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Manto de penumbra |
+| 4907 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Triple mordida |
+| 4917 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Renovación de la hidra |
+| 4927 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Guardia de tres cabezas |
+| 4937 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Embestida relámpago |
+| 4947 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Lluvia de centellas |
+| 4957 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 3. Técnicas de NV70 > Vuelo relámpago |
+| 4967 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) |
+| 4971 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Fuego) |
+| 4977 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Agua) |
+| 4983 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Tierra) |
+| 4989 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Aire) |
+| 4995 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Rayo) |
+| 5001 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Planta) |
+| 5007 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Luz) |
+| 5013 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 4. Pasivas equipables de Cuerpo elemental (NV60) > Cuerpo elemental (Oscuridad) |
+| 5019 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) |
+| 5023 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Garras de topo |
+| 5037 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Flor hipnótica |
+| 5051 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma solar |
+| 5065 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Garras paralizantes (transformación) |
+| 5079 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma de rinoceronte |
+| 5093 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma micelial |
+| 5107 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Caparazón de hielo |
+| 5121 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Pinzas de mantis |
+| 5135 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma de gorila |
+| 5149 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Rostro tentacular |
+| 5163 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Alas de cuervo |
+| 5177 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma de ciempiés |
+| 5191 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Forma de manticora |
+| 5205 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación del fuego |
+| 5219 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación del agua |
+| 5233 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación terrestre |
+| 5247 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación del aire |
+| 5261 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación del rayo |
+| 5275 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación vegetal |
+| 5289 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación de la luz |
+| 5303 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Encarnación de la oscuridad |
+| 5317 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión dracónica |
+| 5331 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión marina |
+| 5345 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión del bosque |
+| 5359 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión mineral |
+| 5373 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión de las nueve colas |
+| 5387 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión de la tormenta |
+| 5401 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión leonina |
+| 5415 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión de las sombras |
+| 5429 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión de la hidra |
+| 5443 | Compendio de técnicas Somundar — revisión 27 > Técnicas de Capacidad del Vínculo > 5. Técnicas de transformación (NV50, NV60 y NV70) > Ascensión del relámpago |
 
 INICIO_FUENTE: CANON-TECHNIQUES
 
-# Compendio de técnicas Somundar — revisión 28
+# Compendio de técnicas Somundar — revisión 27
 
 Este documento reorganiza el sistema de técnicas de Somundar sin convertir los tipos en repertorios automáticos. Una criatura sólo puede aprender las técnicas que su especie, anatomía, afinidad y desarrollo permitan. El objetivo del catálogo es que las técnicas compartidas proporcionen un lenguaje común al sistema mientras las técnicas especiales definan funciones de combate propias para cada especie.
 
@@ -7693,7 +7693,7 @@ No aplica Paralizado, no elimina etapas, no reduce Velocidad, no altera gravedad
 |---:|---:|---:|---:|---|---|
 | Variable × 3–13 | Según técnica | 25 | +0 | Multiobjetivo | T2 |
 
-**Descripción de efectos:** Requiere al menos tres cadáveres utilizables y realiza un golpe por cada cadáver utilizable materializado, hasta un máximo de 13 golpes totales por acción; cada golpe corresponde a un cadáver distinto. El límite es espacial, no una curva de progresión, y no amplía la capacidad anatómica de la especie. Somícor admite como máximo cinco huéspedes y, por tanto, un máximo efectivo de cinco golpes; Holómicor conserva su capacidad anatómica propia y el límite de trece golpes por acción. Cada golpe se resuelve por separado usando el Ataque físico y las capacidades anatómicas de la especie a la que pertenecía ese cadáver, escaladas al Nivel de Vínculo actual de la colonia que ejecuta la técnica; puede usar una técnica anatómica compatible con ese cuerpo. Los cadáveres no recuperan magia elemental, Manifestaciones ni propiedades de su antiguo Vínculo. Para el encuentro de criaturas libres, utilizar el desarrollo equivalente elegido para el simulador, no un NV diegético. Conservar una acción y una Vitalidad compartida por colonia.
+**Descripción de efectos:** Requiere al menos tres cadáveres utilizables y realiza un golpe por cada cadáver utilizable materializado, hasta un máximo de 13 golpes totales por acción; cada golpe corresponde a un cadáver distinto. El límite es espacial, no una curva de progresión. Se aplica a Somícor y Holómicor. Cada golpe se resuelve por separado usando el Ataque físico y las capacidades anatómicas de la especie a la que pertenecía ese cadáver, escaladas al Nivel de Vínculo actual de la colonia que ejecuta la técnica; puede usar una técnica anatómica compatible con ese cuerpo. Los cadáveres no recuperan magia elemental, Manifestaciones ni propiedades de su antiguo Vínculo. Para el encuentro de criaturas libres, utilizar el desarrollo equivalente elegido para el simulador, no un NV diegético. Conservar una acción y una Vitalidad compartida por colonia.
 
 ### 170. Holómicor — Infección
 **Tipo:** Planta · **Clase:** Estado
@@ -11365,3 +11365,1200 @@ Y algunas Manifestaciones todavía esperan a que alguien descubra, por primera v
 
 FIN_FUENTE: CANON-MANIFESTATIONS
 
+---
+
+## Fuente CANON-TRAINING
+
+SOURCE_ID: CANON-TRAINING
+REVISION_IMPORTACION: r1
+REVISION_ACTIVA: r1
+CAMBIOS_APLICADOS: DEC-069
+NOMBRE_FISICO_OBSERVADO: entrenamientos.md
+TIPO: Canon especializado de formación
+AUTORIDAD: Entrenamiento de invocadores y criaturas; subordinado a las reglas y datos de las fuentes especializadas correspondientes
+ALCANCE: Prácticas y contenidos formativos; duraciones orientativas, no currículo obligatorio ni mecánica adicional
+
+INICIO_FUENTE: CANON-TRAINING
+
+# Entrenamiento de invocadores y criaturas
+
+## Índice temático
+
+- 1. Naturaleza del entrenamiento y diferencias individuales
+- 2. Mapa de entrenamiento según Estamento
+- 3. Materialización completa
+- 4. Simultaneidad
+- 4.1. Mantenimiento y habituación
+- 4.2. Incorporación a la vida cotidiana
+- 4.3. Atención y coordinación activa
+- 5. Materialización parcial
+- 6. Fortaleza: entrenamiento deliberado según la criatura
+- 6.1. Ataque físico (FOR-AF)
+- 6.2. Ataque mágico (FOR-AM)
+- 6.3. Defensa física (FOR-DF)
+- 6.4. Defensa mágica (FOR-DM)
+- 6.5. Velocidad (FOR-VE)
+- 6.6. Vitalidad (FOR-VI)
+- 6.7. Diseño de una sesión específica
+- 7. Entrenamiento de técnicas y aplicaciones
+- 8. Profundidad: filosofía, convivencia y experiencia
+- 9. Amplitud: consecuencia del desarrollo general
+- 10. Práctica de Manifestaciones y Preparaciones
+- 11. Capacidades del Vínculo: entrenamiento personal avanzado
+- 12. Más allá de Invocador: ejercicios de Magísteres y Arcontes
+- 13. Aplicación editorial: cómo escribir una sesión
+- 14. Deducción de ejercicios a partir de las fuentes
+
+## 1. Naturaleza del entrenamiento y diferencias individuales
+
+Entrenar es practicar una capacidad: materializar, sostener simultaneidad, ejecutar una técnica, fortalecer una criatura, ejercitar una facultad personal o desenvolverse en una situación real. Estudiar es adquirir comprensión y conocimiento, aunque ambos procesos puedan producirse durante una misma actividad.
+
+Hasta el Estamento de Invocador se conocen métodos relativamente comunes para aprender las habilidades esenciales. No son un itinerario obligatorio, ni un calendario de ascensos, ni una garantía de éxito. Un Despertado puede no avanzar nunca; un profesional puede permanecer Adepto durante toda su vida y ejercer competentemente un oficio. Un Invocador puede tener una simultaneidad estable y ser bastante más lento que otro al distribuir su atención. Las aptitudes, la disciplina, la disponibilidad de tiempo, la anatomía, las relaciones con cada criatura y las circunstancias vitales producen diferencias profundas.
+
+A partir de Invocador no se conoce un método general para alcanzar Magíster o Arconte. Son grados excepcionales de desarrollo de la invocación. Una vida entera de trabajo y estudio no garantiza alcanzarlos, y las personas tienen profesiones, familias, intereses y obligaciones distintas. Tampoco todos los Arcontes desarrollan las mismas capacidades o siguen las mismas tradiciones.
+
+Las duraciones que siguen son **referencias orientativas de duración de sesiones aceptadas por el autor**, útiles para situar una escena; no son tiempos canónicos de adquisición, límites fisiológicos, requisitos de evaluación ni tasas de progreso. Pueden reducirse, interrumpirse o alargarse según el alumno, la criatura y el entorno. Una tarde de tres horas puede contener varios ejercicios, pausas, conversación y cambios de criatura; no implica tres horas de esfuerzo intenso ininterrumpido.
+
+No introducir penalizaciones numéricas, traits, probabilidades, Prioridades ni bonificaciones nuevas a partir de estas diferencias. Narrativamente un alumno puede tardar dos segundos más en responder a una situación que otro, quedarse momentáneamente desconcertado o cometer un error de colocación. El motor seguirá empleando las reglas y estadísticas vigentes hasta que el autor decida formalizar rasgos individuales. Los niveles y puntos de Profundidad son herramientas de autor, no una puntuación perceptible por los personajes. Las mediciones de Amplitud sí forman parte de la práctica universitaria; no deben confundirse con un número de confianza ni con una medición directa de la esencia del Vínculo.
+
+## 2. Mapa de entrenamiento según Estamento
+
+**Despertado**
+- Trabajo característico: Reconocer el Vínculo, materializar y retirar una primera criatura, situarla en el espacio, acostumbrarse a su presencia y ensayar movimientos naturales.
+- Qué no implica: No presupone enseñanza formal ni una rutina diaria.
+
+**Iniciado**
+- Trabajo característico: Materialización dirigida y en acción, Preparación elemental, entrenamiento de técnicas y Fortaleza, alternancia de criaturas cuando disponga de ellas. Primeros intentos de simultaneidad cuando esté preparado.
+- Qué no implica: No sostiene necesariamente dos criaturas a la vez.
+
+**Adepto**
+- Trabajo característico: Mantener dos criaturas durante periodos crecientes, combinar la actividad cotidiana con ellas, coordinar acciones y trabajar materialización parcial. Perfeccionar técnicas y Preparaciones.
+- Qué no implica: No domina todavía la simultaneidad ni necesariamente la materialización parcial.
+
+**Invocador**
+- Trabajo característico: Simultaneidad estable y materialización parcial dominada. Refinar ambas, especializar criaturas y técnicas, ampliar repertorio y, cuando se despierten, practicar Capacidades del Vínculo.
+- Qué no implica: No tiene necesariamente poderes personales despertados ni es un maestro de todas las disciplinas.
+
+**Magíster**
+- Trabajo característico: Desarrollo excepcional, especialización, ejecución de gran precisión, dominio de facultades disponibles, investigación o experiencia aplicada de enorme exigencia.
+- Qué no implica: No existe curso, ejercicio o duración que permita fabricar Magísteres.
+
+**Arconte**
+- Trabajo característico: Aplicaciones extremas y personales de las capacidades ya adquiridas, mantenimiento de infraestructuras, experiencias y facultades de escala extraordinaria según su Vínculo.
+- Qué no implica: No tiene tres criaturas activas, ni acceso universal a todos los poderes, ni una rutina común de formación.
+
+
+Un ejercicio de un grado anterior sigue siendo útil después: una Transfiguración obliga a recalibrar la anatomía; una nueva pareja de criaturas exige habituación sensorial; una técnica recién aprendida necesita práctica aunque su invocador sea un Magíster.
+
+## 3. Materialización completa
+
+Cátedra de referencia: Materialización y Simultaneidad (Silvano Moure). La dificultad inicial reside en situar una existencia corporal distinta de la humana en la realidad. No es simplemente desear que aparezca. Hay que comprender su volumen, su orientación y su posición respecto a los objetos y al propio invocador.
+
+**MAT-01 · Primeras materializaciones**
+- Procedimiento concreto: En un claro despejado, materializar la criatura junto al invocador, retirarla y volver a establecer su presencia. Dejar que el alumno reconozca las sensaciones del proceso antes de cambiar la colocación.
+- Duración orientativa y uso: 5–15 min; Despertados, muy habitual al principio.
+- Señal de dificultad o progreso: Aparece a una distancia no deseada o el alumno necesita detenerse para situarla.
+
+**MAT-02 · Posición sobre marcas**
+- Procedimiento concreto: Marcar con tiza, piedras o cuerdas varios espacios del tamaño de la criatura. Materializarla en el indicado, primero mirando y después desde otras orientaciones.
+- Duración orientativa y uso: 15–30 min; Despertado/Iniciado, habitual.
+- Señal de dificultad o progreso: Aparece desplazada del centro o necesita recolocarse después.
+
+**MAT-03 · Orientación y apoyo**
+- Procedimiento concreto: Situar postes alrededor de una marca; la criatura debe aparecer mirando al poste elegido, con los apoyos, la cola o las alas colocados como se pretende.
+- Duración orientativa y uso: 15–30 min; Iniciado, habitual.
+- Señal de dificultad o progreso: Confundir la dirección del hocico con la del cuerpo o situar mal una extremidad.
+
+**MAT-04 · Volumen disponible**
+- Procedimiento concreto: Delimitar con cuerdas una zona de paso, un espacio entre árboles o una plataforma amplia. Calcular dónde cabe la criatura con su postura y anatomía reales antes de materializar.
+- Duración orientativa y uso: 20–40 min; Iniciado, habitual con cuerpos grandes o singulares.
+- Señal de dificultad o progreso: El lugar admite el cuerpo en reposo pero no el giro de la cola o la apertura de las alas.
+
+**MAT-05 · Distancia y ubicación relativa**
+- Procedimiento concreto: Elegir puntos seguros a distancias crecientes dentro del alcance real del invocador. Repetir la colocación desde distintas posiciones propias; después intentar un punto lateral o situado a la espalda, conocido previamente.
+- Duración orientativa y uso: 15–30 min; Iniciado en adelante, periódico.
+- Señal de dificultad o progreso: Pierde precisión con distancia, orientación o referencias pobres. No se fija alcance universal ni se presupone materializar a través de obstáculos.
+
+**MAT-06 · Invocador en movimiento**
+- Procedimiento concreto: Caminar junto a una línea y materializar a la criatura a un lado o delante, en el punto convenido, sin detenerse. Introducir cambios de dirección y señales inesperadas.
+- Duración orientativa y uso: 15–30 min; Iniciado avanzado, frecuente.
+- Señal de dificultad o progreso: Calcula la ubicación según el lugar donde estaba un instante antes.
+
+**MAT-07 · Materialización en acción**
+- Procedimiento concreto: Colocar la criatura preparada para iniciar un giro, una batida, una embestida o un golpe válido. El movimiento debe continuar naturalmente al adquirir presencia física.
+- Duración orientativa y uso: 20–40 min; Iniciado, habitual en entrenamiento de técnicas.
+- Señal de dificultad o progreso: Aparece bien situada pero debe dar un paso adicional o girarse antes de actuar.
+
+**MAT-08 · Recalibración anatómica**
+- Procedimiento concreto: Tras una Transfiguración, volver a medir alcance corporal, espacio de apoyo, tamaño de alas y cola; repetir MAT-02/03/04/07 con el cuerpo actual.
+- Duración orientativa y uso: 15–30 min por sesión durante las jornadas necesarias; recurrente cuando cambia la forma.
+- Señal de dificultad o progreso: El alumno sigue calculando con las proporciones anteriores.
+
+**MAT-09 · Elección entre criaturas**
+- Procedimiento concreto: Fuera de peligro, trabajar la alternancia entre individuos preparados con cuerpos muy diferentes. Situar primero a uno y después al otro en espacios adecuados, sin reutilizar mecánicamente las mismas referencias.
+- Duración orientativa y uso: 20–40 min; Iniciado avanzado/Adepto, habitual.
+- Señal de dificultad o progreso: La precisión disminuye al cambiar de una criatura pequeña a una de gran volumen.
+
+
+En combate estructurado se respetan Preparación, posiciones, acciones y resolución de Manifestaciones. La materialización en acción no permite atacar gratuitamente durante un Intercambio ordinario. La mejora de alcance y precisión no crea un derecho a materializar en lugares arbitrarios.
+
+## 4. Simultaneidad
+
+La simultaneidad se ejercita de modo semejante a un músculo: exposición gradual, recuperación y habituación a experimentar el mundo desde varias existencias. No es una reserva de energía ni una técnica para hacer desaparecer las sensaciones de las criaturas. El invocador aprende a convivir con ellas, distinguirlas, prestarles atención cuando corresponde y continuar ocupándose de su propia vida.
+
+El Vínculo transmite lo que permite su Profundidad real. No todas las criaturas aportan sentidos humanos ni se presupone una imagen visual nítida, telepatía verbal o acceso perfecto a sus pensamientos. Las parejas de criaturas pueden ser más o menos difíciles para un mismo alumno.
+
+### 4.1. Mantenimiento y habituación
+
+**SIM-01 · Dos criaturas en reposo**
+- Procedimiento: Sentarse en un sitio tranquilo y materializar las dos criaturas preparadas. Dejarlas reposar, sin dirigirlas ni realizar otra tarea. Retirar una si el esfuerzo se vuelve excesivo.
+- Duración orientativa / frecuencia: Primeros intentos de segundos o pocos minutos; bloques de 5–20 min cuando resulte posible. Muy habitual en Adeptos.
+- Dificultad típica: Mareo, confusión entre perspectivas o necesidad de retirar a una de ellas.
+
+**SIM-02 · Perspectivas separadas**
+- Procedimiento: Una criatura permanece a la sombra, otra al sol, o ambas orientadas en direcciones distintas. El alumno distingue las sensaciones que proceden de cada una y las de su propio cuerpo.
+- Duración orientativa / frecuencia: 10–25 min; habitual.
+- Dificultad típica: Atribuye una sensación al cuerpo equivocado o se concentra exclusivamente en una corriente.
+
+**SIM-03 · Movimiento autónomo**
+- Procedimiento: El invocador permanece quieto mientras sus criaturas pasean, juegan o exploran un entorno seguro por iniciativa propia. No intenta dirigir cada paso.
+- Duración orientativa / frecuencia: 15–30 min; habitual.
+- Dificultad típica: Un estímulo inesperado en una de ellas absorbe su atención.
+
+**SIM-04 · Cambio de pareja**
+- Procedimiento: Repetir ejercicios sencillos con distintas combinaciones de criaturas preparadas, atendiendo a sus sentidos, temperamentos y hábitos.
+- Duración orientativa / frecuencia: 15–30 min; periódico, especialmente con nuevos Vínculos o Transfiguraciones.
+- Dificultad típica: La combinación acostumbrada es fácil; otra provoca confusión.
+
+
+### 4.2. Incorporación a la vida cotidiana
+
+**SIM-05 · Lectura**
+- Procedimiento: Leer un tratado, una carta o una novela mientras ambas criaturas están presentes. Volver a una página anterior si se descubre que se ha perdido el hilo.
+- Duración orientativa / frecuencia: 20–60 min; muy habitual en estudiantes.
+- Dificultad típica: Ha leído varias líneas sin comprenderlas porque una criatura se distrajo.
+
+**SIM-06 · Escritura y cálculo**
+- Procedimiento: Copiar un texto, resolver cuentas o redactar un trabajo con ambas materializadas.
+- Duración orientativa / frecuencia: 20–45 min; habitual.
+- Dificultad típica: Repite palabras, pierde una cuenta o tarda mucho más de lo normal.
+
+**SIM-07 · Tareas domésticas**
+- Procedimiento: Preparar comida, ordenar la habitación, doblar ropa, limpiar el equipo o realizar una labor sencilla mientras las criaturas permanecen activas en un lugar adecuado.
+- Duración orientativa / frecuencia: 15–60 min; habitual cuando el espacio y la seguridad lo permiten.
+- Dificultad típica: Detiene la labor cada vez que una criatura reclama su atención.
+
+**SIM-08 · Paseo y paisaje**
+- Procedimiento: Caminar y observar el camino mientras las criaturas se mueven a ritmos propios. Introducir rutas conocidas y después recorridos menos familiares.
+- Duración orientativa / frecuencia: 20–90 min; habitual en alumnos con mantenimiento suficiente.
+- Dificultad típica: Confunde la orientación propia con la de una criatura o deja de observar el terreno.
+
+**SIM-09 · Conversación**
+- Procedimiento: Hablar con un compañero; después discutir un asunto complejo, seguir una explicación o jugar a un juego de mesa.
+- Duración orientativa / frecuencia: 15–60 min; habitual.
+- Dificultad típica: Pierde el hilo de la conversación, tarda en responder o pide que se le repita una pregunta.
+
+
+Estos ejercicios son legítimos incluso si el contenido del capítulo no trata del entrenamiento. No hace falta que el personaje anuncie que está entrenando. Puede simplemente haber decidido salir a pasear con dos criaturas mientras habla con alguien.
+
+### 4.3. Atención y coordinación activa
+
+**SIM-10 · Observación distribuida**
+- Procedimiento: Situar a las criaturas en puntos distintos y pedir a un compañero que cambie objetos de lugar o muestre señales. Identificar los sucesos usando la información realmente accesible por cada Vínculo.
+- Duración orientativa / frecuencia: 15–30 min; frecuente en prácticas avanzadas.
+- Dificultad típica: Reconoce lo ocurrido en una zona e ignora la otra.
+
+**SIM-11 · Recorridos independientes**
+- Procedimiento: Las criaturas recorren dos circuitos conocidos; el alumno se ocupa de un tercero o de una tarea propia. Añadir indicaciones ocasionales según avance el dominio.
+- Duración orientativa / frecuencia: 20–40 min; Adepto, frecuente.
+- Dificultad típica: Interrumpir a una criatura hace que pierda el seguimiento de la otra.
+
+**SIM-12 · Atención selectiva**
+- Procedimiento: Mientras ambas realizan tareas sencillas, pedir a una que se detenga, cambie de dirección o regrese, dejando que la otra continúe.
+- Duración orientativa / frecuencia: 10–25 min; habitual.
+- Dificultad típica: Transmite una intención imprecisa o detiene innecesariamente la segunda actividad.
+
+**SIM-13 · Técnicas independientes**
+- Procedimiento: Cada criatura trabaja una técnica equipada en su blanco. El alumno observa sus dificultades y coordina el comienzo o corrección de cada acción.
+- Duración orientativa / frecuencia: 20–40 min; Adepto avanzado/Invocador.
+- Dificultad típica: Atiende a una ejecución y reacciona tarde al error de la otra.
+
+**SIM-14 · Coordinación complementaria**
+- Procedimiento: Dos criaturas resuelven una tarea común, por ejemplo, una desplaza objetos ligeros con una corriente y la otra los intercepta, si sus capacidades lo permiten.
+- Duración orientativa / frecuencia: 20–45 min; frecuente en parejas entrenadas juntas.
+- Dificultad típica: Ambas actúan correctamente por separado, pero no se sincronizan.
+
+**SIM-15 · Señales imprevistas**
+- Procedimiento: Durante ejercicios simultáneos, el compañero cambia el objetivo de una criatura o altera el recorrido. El alumno debe adaptarse sin desorganizar la otra tarea.
+- Duración orientativa / frecuencia: 15–30 min; Adepto avanzado/Invocador, periódico.
+- Dificultad típica: Respuesta tardía, vacilación o elección incorrecta.
+
+**SIM-16 · Práctica de combate**
+- Procedimiento: Combate controlado con dos criaturas activas, objetivos diferentes y cambios de situación. Se observa si el alumno mantiene la capacidad de pensar y reaccionar con ambos Vínculos.
+- Duración orientativa / frecuencia: 15–40 min incluyendo pausas y varias prácticas; avanzado.
+- Dificultad típica: Puede sostenerlas, pero toma decisiones más despacio o coordina peor bajo presión.
+
+
+Un Invocador ya puede sostener dos criaturas con soltura. SIM-10 a SIM-16 no dejan de ser útiles: perfeccionan atención, reacción y coordinación, no reenseñan por obligación la capacidad básica. Nunca se usa una tercera criatura activa para aumentar la dificultad.
+
+## 5. Materialización parcial
+
+Cátedras de referencia: Silvano Moure (ejecución y geometría), Tiberio Falcao (anatomía), Teodora Gouveia (técnica). Requiere haber comprendido qué estructura física o mágica realiza la acción, cómo se orienta y cómo participa el resto de la anatomía de la criatura. El estudio anatómico asociado se desarrolla en CANON-STUDIES §4.3.
+
+La facilidad anatómica varía entre alumnos. Consultar CANON-NOVELS para aptitudes individuales; el método ordinario exige observación, estudio anatómico y repetición.
+
+**PAR-01 · Identificación de la estructura**
+- Procedimiento concreto: Con la criatura completa, observar cómo ejecuta un movimiento. Localizar la estructura que actúa, sus apoyos y su trayectoria; retirarla e intentar materializar sólo lo necesario para ese movimiento.
+- Duración orientativa / uso: 15–30 min; Adepto avanzado, fundamental.
+- Dificultad típica: Intenta reproducir demasiada anatomía o no identifica el movimiento necesario.
+
+**PAR-02 · Contacto anatómico**
+- Procedimiento concreto: Elegir una acción sencilla, por ejemplo, mover un blanco ligero mediante una cola. Materializarla para realizar la acción y finalizar la materialización parcial.
+- Duración orientativa / uso: 15–30 min; habitual al aprender.
+- Dificultad típica: Alcanza el blanco con un ángulo incorrecto o la parte aparece fuera de la posición prevista.
+
+**PAR-03 · Precisión y trayectoria**
+- Procedimiento concreto: Desplazar el blanco, cambiar su altura o el ángulo de contacto; repetir la misma acción sin necesidad de una materialización completa.
+- Duración orientativa / uso: 20–40 min; habitual.
+- Dificultad típica: Puede producir la estructura, pero no colocarla con la exactitud requerida.
+
+**PAR-04 · Estructuras múltiples**
+- Procedimiento concreto: Practicar una acción que requiera más de una estructura corporal de la misma criatura, cuando el movimiento o la emisión exige la cooperación de varias partes. Identificar qué partes son indispensables.
+- Duración orientativa / uso: 20–40 min; avanzado.
+- Dificultad típica: Reproduce una parte correcta pero insuficiente para ejecutar la técnica.
+
+**PAR-05 · Canalización mágica**
+- Procedimiento concreto: Observar la emisión mágica de la criatura completa y reproducir mediante materialización parcial la estructura necesaria para la técnica preparada. En cuerpos sin anatomía convencional, investigar distribución, cohesión, densidad o movimiento según su naturaleza antes de decidir qué materializar.
+- Duración orientativa / uso: 20–40 min; avanzado; puede requerir semanas de aprendizaje, sin plazo universal.
+- Dificultad típica: Comprende el resultado visible, pero no la anatomía o estructura que lo produce.
+
+**PAR-06 · Técnicas de Estado**
+- Procedimiento concreto: Elegir una técnica de Estado realmente preparada y estudiar cómo se manifiesta la estructura necesaria para ejecutarla. No limitar la disciplina a garras y ataques.
+- Duración orientativa / uso: 15–30 min; Invocador, periódico.
+- Dificultad típica: Intenta aplicar el mismo procedimiento anatómico que con un ataque físico a un efecto de naturaleza distinta.
+
+**PAR-07 · Movimiento propio y geometría**
+- Procedimiento concreto: Caminar, variar la posición propia o acercarse a una zona de práctica y ejecutar una materialización parcial en el lugar adecuado.
+- Duración orientativa / uso: 15–30 min; frecuente en Invocadores.
+- Dificultad típica: La ejecución funciona estando quieto, pero pierde precisión en movimiento.
+
+**PAR-08 · Dos Vínculos activos**
+- Procedimiento concreto: Mantener una criatura completamente materializada mientras se ejecuta una acción parcial con una segunda criatura preparada; después invertir los papeles.
+- Duración orientativa / uso: 15–35 min; transición Adepto/Invocador y perfeccionamiento posterior.
+- Dificultad típica: Se concentra en la parcial y desatiende la criatura completa.
+
+**PAR-09 · Aplicación práctica**
+- Procedimiento concreto: Resolver un obstáculo o una tarea para la que una materialización completa resulte incómoda: alcanzar, apartar, mover o proteger mediante una estructura adecuada.
+- Duración orientativa / uso: 20–45 min o durante una salida; especialización.
+- Dificultad típica: Elige una estructura demasiado grande o una técnica inadecuada para el espacio.
+
+**PAR-10 · Decisión en combate**
+- Procedimiento concreto: Reconocer cuándo conviene la forma parcial, cuándo la completa y cuándo no usar esa criatura; practicar contra un compañero en situaciones controladas.
+- Duración orientativa / uso: 20–40 min incluyendo pausas; avanzado.
+- Dificultad típica: Domina la ejecución aislada, pero elige mal el momento o el ángulo.
+
+
+No establecer partes fallidas autónomas, heridas inevitables, costes nuevos ni duración mínima de una parte materializada. El modo metafísico exacto de un intento fallido no está cerrado. CANON-MECHANICS permite cualquier técnica preparada mediante materialización parcial, incluso una técnica de carga conforme a sus reglas específicas. La parcial ocupa una posición y un Vínculo activo, no altera Prioridad, no es Entrada ni Retirada y no activa Manifestaciones. Dos criaturas completas excluyen una tercera parcial. No se confunde con las Capacidades del Vínculo, que son facultades personales.
+
+## 6. Fortaleza: entrenamiento deliberado según la criatura
+
+Cátedra de referencia: Desarrollo del Invocador (Galo Almeira); colaboración con Técnicas y Resolución del Combate (Teodora Gouveia), Desarrollo de Criaturas y Combate Aplicado (Tiberio Falcao) y Afinidades, Daño y Estados (Feliciano Borga).
+
+La Orientación selecciona hacia dónde se dirige el entrenamiento; la Fortaleza se desarrolla mediante el trabajo real. Cada criatura admite hasta dos Orientaciones activas. No se obtiene Fortaleza automáticamente por derrotar enemigos, seleccionar una Orientación, equipar técnicas o repetir un gesto carente de esfuerzo significativo. El tipo de trabajo y la naturaleza de la criatura importan más que el nombre del ejercicio. Una sesión puede trabajar ambas Orientaciones mediante la misma técnica.
+
+### 6.1. Ataque físico (FOR-AF)
+
+- **AF-01 · Fuerza contra resistencia (20–40 min):** empujar un tronco preparado, arrastrar una carga apropiada o mover objetos cada vez más resistentes. Adaptar apoyos y postura a su cuerpo; no exigir a un elemental el mismo procedimiento que a un cuadrúpedo.
+- **AF-02 · Golpe anatómico (15–30 min):** practicar técnicas de golpe, mordida, zarpazo, barrido o embestida que realmente pueda aprender, contra blancos resistentes adecuados. Concentrarse en coordinación corporal y fuerza transmitida. Alternar ángulos y dejar espacio para el recorrido.
+- **AF-03 · Fuerza específica de técnica (20–40 min):** trabajar las estructuras y el impulso que requiere una técnica física propia. Si utiliza un elemento como impulso corporal, entrenar la fuerza y coordinación de ese movimiento sin confundirlo con una emisión de ataque mágico.
+
+Son rutinas muy habituales en criaturas orientadas al Ataque físico. El progreso se reconoce por un movimiento más sólido, un blanco desplazado más lejos en condiciones comparables o la capacidad de trabajar contra resistencias antes excesivas. El efecto formal de la técnica no cambia por decreto narrativo.
+
+### 6.2. Ataque mágico (FOR-AM)
+
+- **AM-01 · Emisión dirigida (15–35 min):** lanzar llamas, chorros, rayos, corrientes o proyectiles adecuados a la criatura y a las técnicas que conoce. Trabajar una emisión consistente contra blancos compatibles con el elemento.
+- **AM-02 · Intensidad y concentración (20–40 min):** practicar una técnica mágica contra materiales de resistencia creciente o blancos de tamaño diferente; comprobar si se consigue el efecto buscado sin dispersión innecesaria.
+- **AM-03 · Control del elemento (15–40 min):** congelar un volumen apropiado de agua, desplazar blancos con una corriente de aire o concentrar un chorro, si existe la capacidad correspondiente. La tarea se adapta al mecanismo mágico de la criatura.
+
+Muy habitual en orientaciones mágicas; normalmente se desarrolla al mismo tiempo que el entrenamiento de técnicas. No todas las emisiones son técnicas distintas ni se adquiere automáticamente una técnica por generar un elemento.
+
+### 6.3. Defensa física (FOR-DF)
+
+No se entrena una defensa haciendo que la criatura reciba golpes repetidamente. Se fortalece la estructura que le permite resistirlos.
+
+- **DF-01 · Desarrollo corporal (20–45 min):** carga, sostén del propio peso, locomoción contra una resistencia apropiada o trabajo postural. El vuelo sostenido puede desarrollar la estructura corporal de una criatura alada cuando corresponda a su anatomía y Orientación, sin que nadie la ataque.
+- **DF-02 · Estabilidad y apoyos (15–30 min):** mantener una postura bajo su propio peso, trabajar en pendientes o transportar una carga compatible con su anatomía. En criaturas sin esqueleto, estudiar cómo estabilizan su propia sustancia.
+- **DF-03 · Cohesión física (15–30 min):** para criaturas de cuerpo deformable, practicar sostener la forma o reorganizar su estructura corporal ante una exigencia de movimiento compatible con la especie.
+
+Habitual cuando Defensa es una Orientación. Comprobar la resistencia mediante observaciones no equivale a entrenarla recibiendo impactos. No inventar facultades de cohesión o blindaje ajenas a la especie.
+
+### 6.4. Defensa mágica (FOR-DM)
+
+Se desarrolla mediante el esfuerzo de reforzar la resistencia mágica propia de la criatura; no exige proyectar un ataque ni recibirlo. Puede ser un trabajo interno apenas visible.
+
+- **DM-01 · Refuerzo de estructuras propias (15–30 min):** la criatura permanece materializada, quizá en reposo, concentrando esfuerzo en reforzar mágicamente las estructuras que la protegen, como escamas, tegumentos u otras estructuras compatibles. No necesita moverlas, adquirir una técnica nueva ni mostrar necesariamente un resplandor.
+- **DM-02 · Sostén de estructuras vegetales (15–40 min):** una criatura vegetal capaz de producir o controlar raíces o enredaderas trabaja manteniéndolas, extendiéndolas y reforzando su organización de acuerdo con su naturaleza. No convertir cualquier raíz en una barrera mágica ni asignar la capacidad universalmente al tipo Planta.
+- **DM-03 · Estabilidad de la sustancia elemental (10–30 min):** en un ser de vapor, agua u otra materia no convencional, intentar mantener la integridad de su propia sustancia mediante el mecanismo defensivo que corresponda a esa especie. Es una familia de posibles ejercicios; la forma exacta depende de su ficha y no presupone una técnica.
+
+Habitual en criaturas orientadas a Defensa mágica, pero difícil de describir desde fuera. El invocador puede percibir el esfuerzo por el Vínculo, dentro de sus capacidades. No añadir síntomas universales ni afirmar que todos los elementales se fortalecen del mismo modo.
+
+### 6.5. Velocidad (FOR-VE)
+
+- **VE-01 · Carreras y aceleración (15–30 min):** recorridos breves entre marcas, arrancadas desde el reposo, persecución de un objetivo de práctica. Adecuar locomoción a tierra, agua, vuelo o flotación.
+- **VE-02 · Cambios de trayectoria (20–40 min):** sortear postes, girar, frenar, retomar impulso y corregir el recorrido. Una criatura alada puede practicar despegues y giros; una ágil en tierra, sucesiones de saltos.
+- **VE-03 · Reacción (10–25 min):** responder a señales que aparecen en momentos o direcciones variables, sin conocer de antemano el movimiento exigido. Distinguir reacción de la criatura y retraso del invocador.
+- **VE-04 · Rapidez técnica (15–35 min):** repetir un golpe de cola, una embestida, una emisión mágica u otra técnica adecuada intentando reducir el tiempo que requiere el gesto sin descomponer su ejecución. No modificar la Prioridad formal por esta práctica.
+
+Muy habitual en criaturas orientadas a Velocidad. El desplazamiento rápido no es la única expresión de esta estadística; la reacción y la ejecución de técnicas también ofrecen entrenamiento real.
+
+### 6.6. Vitalidad (FOR-VI)
+
+Vitalidad es la capacidad general de la criatura para sostener actividad y desarrollarse; no se reduce a correr durante mucho tiempo ni equivale a Defensa.
+
+- **VI-01 · Actividad sostenida (20–60 min):** caminatas, vuelo prolongado, natación, exploración o trabajo elemental continuado, en función de su naturaleza. Aumentar gradualmente la exigencia sin tratar el agotamiento como requisito.
+- **VI-02 · Trabajo alternado (30–60 min):** combinar tareas de intensidad moderada con pausas y recuperación, observando cuánto tiempo puede continuar la criatura manteniendo la calidad de su actividad.
+- **VI-03 · Alimentación (el tiempo natural de una comida):** ofrecer alimento adecuado a la naturaleza y preferencias de la criatura. Las criaturas no necesitan ser alimentadas por el invocador para subsistir; alimentarlas favorece el desarrollo de su Vitalidad. En seres no animales, no inventar una dieta humana: consultar su naturaleza y decidir con fundamento qué puede constituir alimentación. Es una actividad habitual para quienes tienen esta Orientación y también puede ser una expresión cotidiana de afecto.
+
+La alimentación no es una curación instantánea, una bonificación automática por comida ni un método para eludir los límites de Fortaleza. En el sistema actual la ganancia de Fortaleza exige Orientación activa; el detalle cuantitativo de este mecanismo permanece pendiente de fijación. Un personaje puede alimentar a su criatura sin que la escena anuncie una ganancia estadística.
+
+#### 6.7. Diseño de una sesión específica
+
+Elegir las Orientaciones activas, identificar qué estructuras y capacidades permiten trabajarlas y seleccionar técnicas pertinentes. Alternar esfuerzos de fuerza y rapidez si ambas Orientaciones lo permiten; combinar locomoción de esfuerzo corporal con refuerzo mágico interno si las Orientaciones son defensivas. Una sesión combinada puede durar 45–80 minutos con pausas. El progreso se reconoce por el trabajo efectivo, no por el nombre del ejercicio. Dos individuos de la misma especie pueden entrenar de forma muy distinta.
+
+## 7. Entrenamiento de técnicas y aplicaciones
+
+Aprender una técnica no equivale a equiparla ni a dominarla en una situación compleja. Consultar CANON-CREATURES para el acceso de la especie y el estado del individuo; CANON-TECHNIQUES para ejecución y efectos. Las técnicas anatómicas y elementales menores de coste cero también ocupan espacio si se equipan. Un movimiento natural no equipado no adquiere por ello el efecto formal de una técnica.
+
+**TEC-01**
+- Ejercicio concreto: Descomponer el movimiento o emisión, ensayar los gestos y reconstruir la ejecución completa; especialmente al aprender una técnica.
+- Duración orientativa / uso: 15–40 min, habitual.
+
+**TEC-02**
+- Ejercicio concreto: Repetir contra blancos estáticos de distintas distancias o tamaños para perfeccionar colocación y consistencia.
+- Duración orientativa / uso: 15–30 min, habitual.
+
+**TEC-03**
+- Ejercicio concreto: Emplear blancos móviles o señales inesperadas; adaptar la trayectoria sin alterar los efectos formales de la técnica.
+- Duración orientativa / uso: 20–40 min, intermedio.
+
+**TEC-04**
+- Ejercicio concreto: Ejecutar desde distintas posturas y orientaciones, incluyendo materialización dirigida cuando sea pertinente.
+- Duración orientativa / uso: 15–35 min, habitual.
+
+**TEC-05**
+- Ejercicio concreto: Entrenar fuerza, intensidad o rapidez de una técnica según la Orientación activa. Un mismo golpe puede trabajar fuerza y rapidez; una emisión puede trabajar intensidad mágica si corresponde.
+- Duración orientativa / uso: 20–40 min, habitual.
+
+**TEC-06**
+- Ejercicio concreto: Ensayar una técnica de Estado: producir su efecto en condiciones permitidas, reconocer qué requiere y observar su aplicación.
+- Duración orientativa / uso: 15–35 min, especializado.
+
+**TEC-07**
+- Ejercicio concreto: Practicar la técnica bajo presión controlada, con un compañero que varía posición o respuesta.
+- Duración orientativa / uso: 20–40 min, avanzado.
+
+**TEC-08**
+- Ejercicio concreto: Integrarla en la Preparación: practicarla junto a las otras opciones equipadas, alternar criaturas fuera del peligro y elegir cuándo utilizarla.
+- Duración orientativa / uso: 30–60 min, periódico.
+
+**TEC-09**
+- Ejercicio concreto: Practicar el efecto distintivo de la técnica. Si su efecto depende de la colocación inicial, trabajar esa geometría; si permite una Retirada, ensayar su transición conforme a la regla; si emplea un impulso corporal, trabajar su mecanismo de propulsión.
+- Duración orientativa / uso: 20–40 min, especializado.
+
+
+No utilizar sacos de golpes como explicación universal. Si una técnica depende de una colocación exacta, el trabajo principal debe ser la colocación. Si una criatura debe aprender a concentrar una emisión, el ejercicio debe mostrar esa emisión. La práctica mejora las capacidades del individuo según las reglas vigentes; no reescribe el Poder Base, los efectos secundarios o la Prioridad de una técnica.
+
+## 8. Profundidad: filosofía, convivencia y experiencia
+
+No es una destreza susceptible de convertirse en un programa de ejercicios con puntos, objetivos semanales o un cuaderno de Vínculo. Es la relación entre dos seres: comprenderse a uno mismo, comprender al otro y su esencia, conocer lo que se está dispuesto a hacer por él, confiar y compartir una vida. La Virtuación representa el desarrollo virtuoso de esa relación; su cuantificación pertenece al sistema de autor.
+
+La meditación es una práctica deliberada de comprensión, no una manera garantizada de subir Nivel de Vínculo. La filosofía estudia qué significa ser esa criatura, cómo se experimenta el mundo desde su naturaleza y qué puede comprender de la existencia humana. Una relación puede profundizar enormemente sin que sus integrantes se dediquen al estudio filosófico formal.
+
+**Meditación compartida**
+- Cómo puede desarrollarse: Sentarse o permanecer tranquilo con una criatura, atender a las sensaciones que transmite y contemplar qué significan para ella. Preguntarse por qué una nube se mueve como lo hace o qué significa percibir el calor como parte de la propia existencia.
+- Duración y carácter: Desde unos minutos hasta una hora o más según la persona; voluntaria, habitual entre quienes encuentran útil esta vía.
+
+**Comprensión recíproca**
+- Cómo puede desarrollarse: Durante la meditación o la convivencia, intentar comunicarle experiencias humanas que no conoce y comprender las suyas sin asumir que funcionan como las nuestras.
+- Duración y carácter: Sin plazo; puede producirse en una conversación, un paseo o una tarde de meditación.
+
+**Juego y convivencia**
+- Cómo puede desarrollarse: Pasar tiempo juntos, jugar con las cosas que interesan a la criatura, compartir descanso, actividades y comidas cuando corresponda.
+- Duración y carácter: Cotidiano; no requiere objetivos ni planificación académica.
+
+**Exploración por iniciativa de la criatura**
+- Cómo puede desarrollarse: Acompañarla a conocer un entorno que le interesa; descubrir qué busca, evita o disfruta.
+- Duración y carácter: Una tarde, una jornada o un viaje; espontáneo o deliberado.
+
+**Confianza y desacuerdo**
+- Cómo puede desarrollarse: Respetar su negativa, afrontar un conflicto real, reparar una ruptura de confianza o asumir una responsabilidad mutua.
+- Duración y carácter: Experiencias singulares, no ejercicios que se provoquen artificialmente.
+
+**Vivencias decisivas**
+- Cómo puede desarrollarse: Viajes, trabajo, peligros compartidos, protección mutua, duelos significativos, pérdidas, decisiones y descubrimientos.
+- Duración y carácter: Pueden ocupar un instante o décadas; no cuantificar en la narración.
+
+
+La meditación es recíproca: el invocador intenta comprender cómo existe la criatura y permite que ella comprenda cómo existe él. Ambos comparten experiencias por el Vínculo según su capacidad real. Comprender una existencia etérea exige abandonar referencias humanas; no se presupone que todas las criaturas perciban igual. Véase CANON-WORLD §4, filosofía del Vínculo.
+
+## 9. Amplitud: consecuencia del desarrollo general
+
+La Amplitud representa la capacidad estable de sostener una Preparación compleja. Es una medida global que evoluciona con el aprendizaje de técnicas, la comprensión de Manifestaciones, la Profundidad, la práctica de la invocación y el desarrollo del individuo. Es útil para la Universidad porque resume parte del resultado de multitud de trabajos distintos. No es un depósito de energía, una puntuación de la relación ni la medida exclusiva de cada una de las habilidades.
+
+No existe un ejercicio único de Amplitud. Las actividades de las secciones anteriores contribuyen, junto con el estudio y las experiencias. Puede trabajarse durante 30–60 minutos en la integración de una configuración: revisar qué técnicas ya conoce cada criatura, elegir las que se quieren emplear y ensayar su ejecución conjunta hasta sostener una Preparación más compleja. Puede dedicarse otra tarde a comprender una Manifestación, otra a materializar con mayor precisión y otra a practicar las técnicas. La mejora de Amplitud puede aparecer después de meses de trabajo acumulado; no asignar ganancias por sesión.
+
+No afirmar que la Amplitud compra alcance, simultaneidad o Profundidad ni que toda Manifestación añade Coste. Mecánicamente la Complejidad se calcula por el Coste de las técnicas equipadas; las Manifestaciones ordinarias no añaden coste por sí mismas. La relación entre alcance de materialización y desarrollo general no tiene fórmula establecida aquí. Amplitud real, carga demostrada y acreditación universitaria son conceptos distintos. Las mediciones sirven para acreditar capacidad, no constituyen por sí mismas entrenamiento.
+
+## 10. Práctica de Manifestaciones y Preparaciones
+
+- **MAN-01 · Reconstrucción de patrón (20–45 min, según dificultad):** después de recibir una Proyección de patrón válida o adquirir el conocimiento por una vía permitida, intentar comprender y consolidar el patrón en un Vínculo compatible. Puede exigir días o mucho más según rareza, sin plazo inventado. No basta leer una descripción.
+- **MAN-02 · Desencadenante (15–30 min):** reproducir en un entorno controlado la condición real de activación de una Manifestación equipada; reconocer qué sucede durante Entrada, Retirada u otro desencadenante específico. No asumir activación mediante materialización parcial.
+- **MAN-03 · Interacción (20–40 min):** probar dos configuraciones válidas en prácticas comparables, observando la relación entre Manifestaciones, técnicas, Campos, Climas o Anomalías. La Preparación se reorganiza fuera del peligro. Respetar equipamiento único, compatibilidad y reglas de resolución.
+- **PRE-01 · Alternancia funcional (20–40 min):** practicar con criaturas preparadas de funciones distintas y descubrir qué respuesta es más útil en condiciones concretas. No transformar la Preparación durante la amenaza.
+- **PRE-02 · Intercambio y respuesta (20–40 min):** ensayar cuándo retirar a una criatura, cuándo aprovechar un efecto de Entrada y cómo responder si se pierde una posición. Las acciones se resuelven según las reglas ordinarias.
+- **PRE-03 · Práctica con compañero (30–60 min con pausas):** plantear un objetivo concreto y poner a prueba las decisiones del invocador con su Preparación real. La táctica emerge de las criaturas, las técnicas y la experiencia, no de memorizar una estrategia universal.
+
+Habituales desde Iniciado/Adepto en sus variantes básicas. Las configuraciones raras, los patrones complejos y las interacciones menos documentadas son más propios de Invocadores especializados.
+
+## 11. Capacidades del Vínculo: entrenamiento personal avanzado
+
+No son técnicas de materialización ni Manifestaciones. Son facultades del propio invocador nacidas de la relación, según CANON-MECHANICS §38 y la ficha de la criatura fuente. Su despertar requiere forma final, Amplitud suficiente (≥250) y el grado de Profundidad correspondiente. NV50 es el primer grado ordinario; NV60, NV70 y NV90 sólo conceden las facultades que correspondan a la línea. No todos los Invocadores tienen una criatura en forma final ni todos poseen transformaciones. No se añaden facultades porque un personaje necesite resolver una escena.
+
+La práctica de un poder ya despertado desarrolla su dominio narrativo, su uso personal, la coordinación, la experiencia y el conocimiento. No aumenta por sí sola el Poder Base de sus técnicas ni altera los perfiles mecánicos definidos.
+
+**CAP-01 · Magia personal básica**
+- Ejercicio concreto: Ejecutar la magia elemental concedida por una fuente disponible contra blancos compatibles, aprender a orientar la emisión desde el propio cuerpo y distinguirla de invocar a la criatura.
+- Duración / frecuencia orientativa: 15–30 min; habitual tras el despertar.
+
+**CAP-02 · Poder menor propio**
+- Ejercicio concreto: Practicar una tarea que corresponda exactamente a la facultad: sanar cuando proceda, mover o recuperar objetos si el poder lo autoriza, emplear una capacidad sensorial o de locomoción concedida. Empezar por aplicaciones pequeñas y controladas.
+- Duración / frecuencia orientativa: 15–45 min; personalizado.
+
+**CAP-03 · Poder mayor**
+- Ejercicio concreto: Explorar las condiciones y límites de la facultad recién despertada. Si concede tolerancia ambiental, practicar tareas dentro de su tolerancia real sin extenderla a inmunidades o condiciones no descritas.
+- Duración / frecuencia orientativa: 20–60 min; especializado, supervisión si procede.
+
+**CAP-04 · Adaptación a la transformación**
+- Ejercicio concreto: Adoptar y revertir la forma equipada; caminar, girar, manipular objetos, orientarse con sentidos y extremidades distintos. Aprender la postura, las dimensiones y la locomoción del propio cuerpo transformado.
+- Duración / frecuencia orientativa: 15–40 min; habitual tras adquirir una forma nueva.
+
+**CAP-05 · Vuelo personal**
+- Ejercicio concreto: Si la facultad concede vuelo, practicar despegue, aterrizaje, giros, planeo y orientación en un espacio seguro. Después realizar rutas de exigencia creciente y aprender a convivir con la pérdida posible de disponibilidad.
+- Duración / frecuencia orientativa: 20–60 min; sólo para formas que vuelan.
+
+**CAP-06 · Locomoción acuática u otra**
+- Ejercicio concreto: Si su facultad lo permite, nadar, desplazarse con corrientes, reconstruir la postura o atravesar espacios compatibles con la forma. Comprobar condiciones de respiración, cohesión, salida y disponibilidad según la ficha.
+- Duración / frecuencia orientativa: 20–60 min; específico de la fuente.
+
+**CAP-07 · Repertorio de forma**
+- Ejercicio concreto: Entrenar las técnicas que pertenecen a la transformación activa y las transiciones entre formas permitidas, sin extraer una técnica de su repertorio cerrado ni ampliar espacios.
+- Duración / frecuencia orientativa: 20–45 min; habitual entre quienes poseen transformaciones.
+
+**CAP-08 · Coordinación personal y criaturas**
+- Ejercicio concreto: Cuando las reglas y la situación lo permitan, resolver una tarea mediante la propia capacidad mientras coordina los Vínculos activos. Combinar el entrenamiento de atención con la nueva locomoción o facultad.
+- Duración / frecuencia orientativa: 20–45 min; avanzado.
+
+**CAP-09 · Exploración y oficio**
+- Ejercicio concreto: Utilizar facultades reales durante viajes, rescates, trabajos de forja, exploración de cavernas, rutas aéreas o lugares acuáticos apropiados. La experiencia compartida con la criatura puede contribuir a la relación.
+- Duración / frecuencia orientativa: Horas, jornadas o expediciones; depende de la profesión y el poder.
+
+**CAP-10 · Dominio/Trascendencia**
+- Ejercicio concreto: Sólo en las líneas y condiciones correspondientes, explorar la facultad NV90 mediante aplicaciones autorizadas por su descripción. Los efectos con consecuencias irreversibles o colectivas no son ejercicios de repetición rutinaria.
+- Duración / frecuencia orientativa: Sin duración estándar; extraordinario y personalizado.
+
+
+
+## 12. Más allá de Invocador: ejercicios de Magísteres y Arcontes
+
+Esta sección es un repertorio de situaciones posibles, no un programa de ascenso. En los grados excepcionales el entrenamiento se vuelve inseparable de la vida profesional y de las facultades individuales. La misma persona puede continuar haciendo ejercicios sencillos con una criatura nueva y, a la vez, realizar trabajos de enorme escala con otra.
+
+**Materialización de precisión extrema**
+- Qué se hace: Colocar cuerpos grandes en condiciones complejas y aprovechar sus capacidades reales con gran exactitud; perfeccionar parciales y transiciones ya legales.
+- Duración y normalidad: Sesiones personales de 20–60 min; sólo según necesidad.
+
+**Configuraciones de elevada Complejidad**
+- Qué se hace: Consolidar Preparaciones exigentes y comparar su rendimiento en tareas reales.
+- Duración y normalidad: Jornadas o meses de trabajo discontinuo; no garantiza ascenso.
+
+**Repertorio personal de capacidades**
+- Qué se hace: Profundizar en la aplicación de facultades propias, dominar formas y aprender a desenvolverse con ellas en circunstancias nuevas.
+- Duración y normalidad: Sesiones de minutos a horas y práctica vital continuada; depende de cada fuente.
+
+**Trabajo a gran escala**
+- Qué se hace: Si el repertorio lo permite, sostener o dirigir Campos, Climas, estructuras o trabajos vinculados a infraestructura. Coordinar con artesanos, marineros, guardabosques y otros profesionales.
+- Duración y normalidad: Según el trabajo; horas o periodos mucho mayores sólo si la facultad lo permite. Excepcional.
+
+**Expediciones de conocimiento**
+- Qué se hace: Explorar regiones y ambientes accesibles mediante sus criaturas y facultades; adquirir experiencia con condiciones desconocidas.
+- Duración y normalidad: Días, semanas o meses; voluntario, no obligatorio para el ascenso.
+
+**Práctica aplicada de protección**
+- Qué se hace: Trabajar en protección de comunidades, rescate, escolta o gestión de crisis, según su función y capacidades.
+- Duración y normalidad: Según la misión; no se simulan catástrofes reales para ganar Profundidad.
+
+**Dominio de un poder singular**
+- Qué se hace: Investigar aplicaciones de una facultad de Dominio o Trascendencia ya despertada, dentro de sus reglas y límites.
+- Duración y normalidad: No normalizable. Puede requerir preparación prolongada o no admitir experimentación repetida.
+
+
+Las aplicaciones de infraestructura dependen de facultades concretas; no se generalizan los logros extraordinarios de un individuo. La Presencia no es una facultad ofensiva entrenable por separado en ausencia de una regla expresa.
+
+## 13. Aplicación editorial: cómo escribir una sesión
+
+Antes de escribir «entrenó», determinar internamente qué criatura está presente, su forma y Orientaciones al corte, el objetivo, el procedimiento, la dificultad específica y el resultado observable. No es necesario explicar todo al lector. Consultar las fichas y la Preparación cuando la escena mencione una técnica o Manifestación concreta.
+
+La escena debe mostrar una acción concreta y su dificultad. Una sesión de fuerza se reconoce por el esfuerzo contra resistencia; una de velocidad, por arrancadas, cambios de dirección, reacción o rapidez de ejecución; una de refuerzo mágico puede parecer reposo desde fuera. La diferencia entre ambas perspectivas es útil para narrar. Consultar el procedimiento de deducción del apartado 14.
+
+El entrenamiento no debe ocupar siempre la escena completa. Puede formar parte de una conversación, una salida, un oficio o un momento de intimidad con las criaturas. Cuando el ejercicio tenga importancia narrativa, mostrar aquello que lo diferencia de los demás.
+
+
+## 14. Deducción de ejercicios a partir de las fuentes
+
+No almacenar repertorios de entrenamiento por especie. Para cada escena:
+
+1. Consultar CANON-NOVELS y el corte narrativo: individuo, forma actual, Orientaciones, técnicas aprendidas y equipadas, Manifestaciones conocidas/equipadas, poderes personales despertados y capacidad real del invocador. Si falta un dato, no asumirlo como hecho.
+2. Consultar CANON-CREATURES: descripción, anatomía, locomoción, naturaleza elemental, capacidades naturales, acceso por Nivel y por entrenamiento. Distinguir lo natural de una técnica formal y de una facultad personal.
+3. Consultar CANON-TECHNIQUES: descripción de la ejecución, clase, estructura implicada, efecto y condiciones. Elegir un ejercicio que trabaje el mecanismo real. Una técnica aprendida no equipada puede estudiarse o incorporarse mediante una Preparación legal; no utilizarla como equipada sin hacerlo.
+4. Consultar CANON-MANIFESTATIONS: efecto, desencadenante, compatibilidad y límites de las Manifestaciones relevantes. Para una práctica de activación, comprobar acceso y equipamiento reales; para estudio teórico basta conocimiento accesible.
+5. Consultar CANON-MECHANICS: Orientaciones activas, restricciones de Preparación, alcance, simultaneidad, parciales y facultades personales. Elegir un objetivo concreto y un ejercicio de este repertorio, adaptarlo a las estructuras reales y establecer dificultad, duración flexible y resultado observable.
+6. Si la criatura es etérea, colonial, vegetal o de otra anatomía singular, no imponer musculatura, extremidades, alimentación o sentidos humanos. Si una estructura o efecto no está descrito, tratarlo como hipótesis de estudio, no como nueva capacidad.
+
+La práctica no modifica automáticamente estadísticas, Prioridades, efectos, probabilidad, alcance ni repertorios. Las ventajas y defectos individuales de atención, rapidez o precisión pueden expresarse narrativamente sin trasladarlos al motor.
+
+FIN_FUENTE: CANON-TRAINING
+
+---
+
+## Fuente CANON-STUDIES
+
+SOURCE_ID: CANON-STUDIES
+REVISION_IMPORTACION: r1
+REVISION_ACTIVA: r1
+CAMBIOS_APLICADOS: DEC-069
+NOMBRE_FISICO_OBSERVADO: estudios.md
+TIPO: Canon especializado de formación
+AUTORIDAD: Estudios y especializaciones de invocadores; subordinado a las reglas y datos de las fuentes especializadas correspondientes
+ALCANCE: Prácticas y contenidos formativos; duraciones orientativas, no currículo obligatorio ni mecánica adicional
+
+INICIO_FUENTE: CANON-STUDIES
+
+# Estudios y especializaciones de invocadores
+
+## Índice temático
+
+- 1. Naturaleza del estudio y diferencias entre personas
+- 2. Niveles de conocimiento y acceso
+- 3. Las ocho cátedras de la Universidad Imperial
+- 4. Estudios fundamentales
+- 4.1. Filosofía y Fundamentos del Vínculo — Eulalia Cordeia
+- 4.2. Desarrollo del Invocador — Galo Almeira
+- 4.3. Materialización y Simultaneidad — Silvano Moure
+- 4.4. Técnicas y Resolución del Combate — Teodora Gouveia
+- 4.5. Movimiento Táctico y Sustituciones — Domitia Serpa
+- 4.6. Afinidades, Daño y Estados — Feliciano Borga
+- 4.7. Manifestaciones del Vínculo — Emilia Cabral
+- 4.8. Desarrollo de Criaturas y Combate Aplicado — Tiberio Falcao
+- 5. Estudios avanzados de invocación
+- 5.1. Las Transfiguraciones míticas y los límites del conocimiento
+- 6. Especializaciones de historia natural
+- 6.1. Diseño de investigaciones anatómicas y naturalistas
+- 7. Estudios de materiales y especialización técnica
+- 8. Estudios de aplicación civil y aprovechamiento de capacidades
+- 9. Cómo se estudia: situaciones disponibles para la narración
+- 10. Criterio editorial: evitar el estudio inespecífico
+- 11. Selección de temas mediante las fuentes
+
+## 1. Naturaleza del estudio y diferencias entre personas
+
+No todos los estudiantes estudian con la misma intensidad, curiosidad, disciplina, capacidad, pasión o propósito. Uno puede dedicar apenas el tiempo necesario a conocer sus criaturas y ejercer su profesión; otro pasa sus tardes en la biblioteca, compara tratados, busca maestros, observa ejemplares salvajes y desarrolla interés por cuestiones que no mejorarán directamente su rendimiento en combate. Algunos prefieren el trabajo práctico y otros el estudio teórico; algunos tienen responsabilidades familiares, laborales o económicas que les impiden dedicar su vida a la invocación. Ni una buena memoria ni la erudición garantizan destreza práctica. Tampoco todos los invocadores necesitan una formación universitaria.
+
+Las aptitudes personales varían; consultar CANON-NOVELS para los talentos específicos. Una comprensión intuitiva puede ahorrar estudio a un individuo sin convertirse en el método general ni garantizar competencia en otros campos.
+
+El estudio proporciona comprensión; el entrenamiento desarrolla una capacidad mediante su ejercicio. Un alumno puede estudiar qué estructuras intervienen en una técnica sin ejecutarla, y una criatura puede entrenar esa misma técnica sin que su invocador esté realizando una investigación anatómica. En otros casos ambas actividades se complementan.
+
+La Amplitud puede aumentar como consecuencia de esta formación general, no porque leer un tratado conceda automáticamente una cantidad fija. La Profundidad es una relación y la comprensión filosófica es una de sus vías de desarrollo; no se trata de convertir las experiencias íntimas en registros de puntuación. Las diferencias de habilidad se reflejan en la narración, no mediante nuevos modificadores del motor.
+
+Las duraciones aquí aceptadas son referencias para organizar escenas, no periodos oficiales, horas lectivas obligatorias ni garantías de adquisición de conocimiento. Leer una descripción puede llevar minutos y comprender sus implicaciones años. Las actividades de las distintas cátedras son posibilidades compatibles con sus dominios; no constituyen un temario universitario aprobado de asignaturas y cursos cerrados.
+
+## 2. Niveles de conocimiento y acceso
+
+**Despertado**
+- Estudios característicos: Qué es el Vínculo, cómo reconocer y materializar su primera criatura, anatomía elemental, hábitos y capacidades naturales.
+- Acceso y límites: Información común, familiar, oral o escrita; no presupone alfabetización ni escuela.
+
+**Iniciado**
+- Estudios característicos: Preparación, técnicas comunes y anatómicas, Orientación, Fortaleza, principios de materialización, afinidades y Manifestaciones habituales.
+- Acceso y límites: Formación conocida y transmisible. Puede estudiar temas avanzados por curiosidad sin dominarlos.
+
+**Adepto**
+- Estudios característicos: Anatomía funcional más precisa, simultaneidad, bases de materialización parcial, interacciones de técnicas, selección de Manifestaciones y Preparaciones según sus criaturas.
+- Acceso y límites: La mayor parte de los fundamentos es accesible en la Universidad. No todos los alumnos dedican igual esfuerzo a cada disciplina.
+
+**Invocador**
+- Estudios característicos: Técnicas complejas, patrones raros, anatomías y formas poco conocidas, Capacidades del Vínculo, investigación aplicada, especialización profesional.
+- Acceso y límites: Los problemas se vuelven menos generales. El acceso depende de recursos, viajes, ejemplares, maestros y permisos.
+
+**Magíster**
+- Estudios característicos: Estudio especializado de conocimientos muy escasos, investigación original, profundización filosófica o práctica vital extraordinaria.
+- Acceso y límites: No existe itinerario académico conocido que produzca Magísteres. Algunos pueden ser eruditos; otros deben su dominio principalmente a su vida y experiencia.
+
+**Arconte**
+- Estudios característicos: Problemas y facultades singulares, Transfiguraciones y Apoteosis raras, aplicaciones de escala extraordinaria y conocimientos reservados.
+- Acceso y límites: No constituye una etapa universitaria ordinaria. Un Arconte conoce aquello que ha aprendido, no todos los secretos de la invocación.
+
+
+Los estamentos no son barreras de lectura. Un Adepto puede investigar una Manifestación rarísima, pero no por ello conocer su patrón; un Despertado puede estudiar tratados especializados sin poder aplicar su contenido. A partir de Invocador, la formación tiene direcciones muy distintas y no se supone que cada persona recorra todas ellas. La mayoría de los trabajos avanzados aquí recogidos son especializaciones voluntarias, no asignaturas necesarias para ascender.
+
+## 3. Las ocho cátedras de la Universidad Imperial
+
+La Universidad ya cuenta con ocho cátedras abiertas. Los profesores son especialistas en sus campos, no entrenadores personales ordinarios de cada alumno. El refuerzo individual es excepcional. Una misma cuestión puede interesar a varias cátedras desde perspectivas distintas: Galo estudia qué trabajo fortalece una criatura, Teodora estudia cómo ejecuta una técnica y Tiberio comprende la anatomía que permite ese movimiento.
+
+**Eulalia Cordeia**
+- Cátedra vigente: Fundamentos del Vínculo
+- Pregunta central: ¿Qué significa vincular dos existencias y comprender su esencia?
+- Estudios característicos: Filosofía del Vínculo, identidad, comprensión recíproca, Intermedio y experiencias compartidas.
+
+**Galo Almeira**
+- Cátedra vigente: Desarrollo del Invocador
+- Pregunta central: ¿Cómo se desarrollan y organizan las capacidades adquiridas?
+- Estudios característicos: Amplitud, Complejidad, Preparaciones, Coste, Orientaciones, Fortaleza y especialización.
+
+**Silvano Moure**
+- Cátedra vigente: Materialización y Simultaneidad
+- Pregunta central: ¿Cómo adquiere presencia física una criatura y cómo se sostienen varias perspectivas?
+- Estudios característicos: Geometría corporal, posición, movimiento, materialización parcial y coordinación simultánea.
+
+**Teodora Gouveia**
+- Cátedra vigente: Técnicas y Resolución del Combate
+- Pregunta central: ¿Cómo funciona y se resuelve una técnica?
+- Estudios característicos: Técnicas físicas, mágicas, de Estado, anatomía aplicada, aprendizaje, Prioridad, precisión y resolución.
+
+**Domitia Serpa**
+- Cátedra vigente: Movimiento Táctico y Sustituciones
+- Pregunta central: ¿Quién ocupa una posición, cuándo y por qué?
+- Estudios característicos: Entrada, Retirada, Intercambio, reemplazos y consecuencias de las sustituciones. No locomoción física ni repertorios universales de estrategias.
+
+**Feliciano Borga**
+- Cátedra vigente: Afinidades, Daño y Estados
+- Pregunta central: ¿Cómo interactúan las capacidades y qué efectos producen?
+- Estudios característicos: Afinidades, resistencias, defensa, curación, estados y comparación de efectos.
+
+**Emilia Cabral**
+- Cátedra vigente: Manifestaciones del Vínculo
+- Pregunta central: ¿Cómo se adquieren, equipan y relacionan los patrones?
+- Estudios característicos: Manifestaciones comunes y raras, compatibilidad, transmisión y fenómenos complejos.
+
+**Tiberio Falcao**
+- Cátedra vigente: Desarrollo de Criaturas y Combate Aplicado
+- Pregunta central: ¿Qué permite la naturaleza de una criatura y cómo se aplica fuera de un sistema aislado?
+- Estudios característicos: Anatomía, comportamiento, desarrollo, Transfiguraciones, límites físicos, rescate y aplicaciones reales.
+
+
+La historia natural, la ciencia de materiales, la agronomía y los oficios pueden convertirse en campos de investigación y especializaciones dentro o fuera de la Universidad. No se crea una novena cátedra ni se presupone que todo naturalista sea invocador.
+
+## 4. Estudios fundamentales
+
+### 4.1. Filosofía y Fundamentos del Vínculo — Eulalia Cordeia
+
+La Profundidad no se aprende como se aprende una tabla de afinidades. Su fundamento metafísico, la esencia y la reciprocidad se desarrollan en CANON-WORLD §4. La criatura recibe comprensión del mundo humano y presta su poder; las experiencias de ambos enriquecen la relación. La filosofía trata de comprender la esencia de la criatura, la propia existencia y la relación que las une. Un ser humano puede imaginar con relativa facilidad algunos comportamientos de un dragón o un animal terrestre. Comprender qué significa existir como nube, llama, corriente o ser vegetal requiere desprenderse de conceptos humanos que no se corresponden necesariamente con la experiencia de la criatura. Comprender no equivale a controlar ni a apropiarse de su voluntad.
+
+**FUN-01 · Naturaleza del Vínculo**
+- Actividad concreta: Escuchar una explicación sobre la relación entre criatura e invocador, comparar vinculación con obediencia y discutir por qué vencer a una criatura no equivale a establecer un Vínculo.
+- Duración orientativa / etapa: Una clase o lectura de 30–60 min; básico.
+
+**FUN-02 · Identidad e Intermedio**
+- Actividad concreta: Examinar qué permanece de la criatura cuando deja de tener presencia física; distinguir continuidad de identidad, cuerpo e integración de objetos.
+- Duración orientativa / etapa: 30–90 min; básico, con profundizaciones avanzadas.
+
+**FUN-03 · Lenguaje y comunicación**
+- Actividad concreta: Reflexionar sobre la diferencia entre percibir un impulso, comprender una intención y comunicarse mediante conceptos complejos. Considerar ejemplos de relaciones distintas.
+- Duración orientativa / etapa: 30–60 min; básico/intermedio.
+
+**FUN-04 · La esencia del otro**
+- Actividad concreta: Leer o escuchar una reflexión filosófica sobre un modo de existencia no humano; contemplar qué significa para un ser de vapor desplazarse, conservar una forma o relacionarse con el viento. La meditación correspondiente pertenece a la práctica personal.
+- Duración orientativa / etapa: Una tarde o varias conversaciones; todos los grados.
+
+**FUN-05 · Reciprocidad**
+- Actividad concreta: Debatir cómo se influyen mutuamente las dos existencias sin dejar de ser individuos distintos; examinar qué significa aceptar una voluntad ajena, confiar y acompañarla.
+- Duración orientativa / etapa: 30–90 min; básico y recurrente.
+
+**FUN-06 · Experiencia y transformación de la relación**
+- Actividad concreta: Reflexionar sobre decisiones, protección, conflictos, convivencia y viajes; comprender que dos relaciones profundas pueden haberse desarrollado de formas completamente diferentes.
+- Duración orientativa / etapa: Sin plazo; reflexión a lo largo de la vida.
+
+
+**Ejemplo de estudio:** Eulalia explica que la criatura es una extensión recíproca sin dejar de ser otro individuo. Un alumno comprende las palabras, pero no su sentido hasta que intenta entender a su criatura durante la convivencia. Otro puede llegar a la misma comprensión por una experiencia sin haber leído tratado alguno.
+
+No se prescribe un cuaderno de Vínculo, un inventario de emociones, evaluaciones periódicas de confianza ni un registro de cuánto ha mejorado la Profundidad tras meditar. Tampoco se habla del Nivel de Vínculo como una cifra que el personaje lee o siente. Las fórmulas, factores y niveles internos sirven al autor. Las discusiones filosóficas no revelan automáticamente secretos, métodos de Apoteosis ni patrones.
+
+### 4.2. Desarrollo del Invocador — Galo Almeira
+
+Galo estudia qué trabajo desarrolla realmente a un invocador y sus criaturas. Su especialidad comprende la relación entre técnicas, Preparación y Fortaleza. No enseña un ejercicio único para aumentar la Amplitud ni presenta el Estamento como una recompensa que concede capacidades.
+
+**DES-01 · Preparación**
+- Actividad concreta: Comparar configuraciones de criaturas, identificar qué puede utilizarse de inmediato y distinguir repertorio aprendido de equipado.
+- Duración / etapa: 30–60 min; básico.
+
+**DES-02 · Complejidad y Coste**
+- Actividad concreta: Examinar tablas de técnicas, comparar configuraciones legalmente sostenibles y estudiar cómo incorporar una técnica más compleja. No tratar su Coste como energía consumida al atacar.
+- Duración / etapa: 30–90 min; básico.
+
+**DES-03 · Orientación y especialización**
+- Actividad concreta: Analizar dos individuos de la misma especie entrenados de manera distinta. Determinar qué ejercicios desarrollan las Orientaciones elegidas y cuáles no.
+- Duración / etapa: Una clase o tarde; básico.
+
+**DES-04 · Fortaleza y técnica**
+- Actividad concreta: Descomponer el trabajo físico o mágico de una técnica: qué permite desarrollar fuerza, rapidez o control; comparar dos objetivos de entrenamiento con una misma ejecución.
+- Duración / etapa: 30–90 min; básico/intermedio.
+
+**DES-05 · Compatibilidad del entrenamiento**
+- Actividad concreta: Diseñar una tarde de entrenamiento para dos Orientaciones activas, según la anatomía y capacidades reales. Contrastar el plan con el trabajo que la criatura puede efectuar.
+- Duración / etapa: 30–60 min; Iniciado/Adepto.
+
+**DES-06 · Desarrollo y acreditación**
+- Actividad concreta: Comprender cómo se realiza una medición de Amplitud, qué acredita y qué no demuestra; interpretar la diferencia entre carga demostrada y capacidad real.
+- Duración / etapa: Una clase; universitario habitual.
+
+**DES-07 · Reorientación**
+- Actividad concreta: Estudiar por qué cambiar una función futura no traslada instantáneamente Fortaleza ya adquirida. Analizar el tiempo y trabajo necesarios para desarrollar otras capacidades.
+- Duración / etapa: 30–90 min; intermedio.
+
+
+
+### 4.3. Materialización y Simultaneidad — Silvano Moure
+
+El estudio de la materialización comprende geometría, volumen, postura, alcance y anatomía funcional. La simultaneidad se aprende fundamentalmente practicándola, pero puede estudiarse cómo influyen los sentidos, la coordinación y la distribución de la atención.
+
+**GEO-01 · Volumen corporal**
+- Actividad concreta: Medir el largo, altura, apoyos y envergadura de la propia criatura. Dibujar sobre papel el espacio que ocupa en reposo y durante un movimiento.
+- Duración / etapa: 30–90 min; Despertado/Iniciado.
+
+**GEO-02 · Orientación y trayectoria**
+- Actividad concreta: Comparar las posiciones iniciales desde las que puede comenzar un ataque o movimiento. Calcular el espacio necesario para girar una cola o desplegar un ala.
+- Duración / etapa: 30–60 min; Iniciado.
+
+**GEO-03 · Colocación relativa**
+- Actividad concreta: Representar sobre un plano sencillo la posición del invocador, la criatura y su objetivo; resolver variaciones de distancia y orientación dentro del alcance disponible.
+- Duración / etapa: 30–60 min; Iniciado/Adepto.
+
+**GEO-04 · Perspectivas no humanas**
+- Actividad concreta: Comparar cómo se desplazan, observan y reaccionan las dos criaturas de un alumno. Identificar qué diferencias dificultan su coordinación sin asumir percepción visual humana.
+- Duración / etapa: 30–60 min; Adepto.
+
+**GEO-05 · Anatomía para parciales**
+- Actividad concreta: Consultar ilustraciones y observar qué partes del cuerpo o estructuras mágicas intervienen en la acción que se quiere materializar parcialmente. Dibujar la trayectoria y discutir qué es indispensable.
+- Duración / etapa: Una tarde o varias sesiones; Adepto avanzado/Invocador.
+
+**GEO-06 · Anatomías inusuales**
+- Actividad concreta: Investigar la materialización de cuerpos vaporosos, serpentinos, vegetales u otros con geometría variable. Formular una hipótesis y probarla posteriormente en entrenamiento.
+- Duración / etapa: Varias tardes; intermedio/avanzado.
+
+
+
+### 4.4. Técnicas y Resolución del Combate — Teodora Gouveia
+
+**TEC-E01 · Técnicas anatómicas**
+- Actividad concreta: Leer las descripciones de técnicas anatómicas comunes de golpe, mordida, zarpazo o embestida; distinguir movimiento natural de técnica formal entrenada.
+- Duración / etapa: 30–60 min; básico.
+
+**TEC-E02 · Técnicas elementales comunes**
+- Actividad concreta: Comparar cómo distintas criaturas producen llamas, chorros, corrientes o proyectiles. Estudiar qué requiere su ejecución sin generalizar el repertorio por elemento.
+- Duración / etapa: 45–90 min; básico.
+
+**TEC-E03 · Clases y efectos**
+- Actividad concreta: Distinguir técnicas Físicas, Mágicas y de Estado; examinar sus objetivos, condiciones y resultados reales.
+- Duración / etapa: 30–60 min; básico.
+
+**TEC-E04 · Resolución**
+- Actividad concreta: Resolver ejemplos de acciones declaradas, Prioridad y Velocidad, objetivo, precisión y orden de consecuencias. Diferenciar la convención académica de la continuidad del tiempo real.
+- Duración / etapa: 30–90 min; Iniciado/Adepto.
+
+**TEC-E05 · Técnicas especiales**
+- Actividad concreta: Estudiar las técnicas de carga, multigolpe, retroceso y otros efectos que cambian la forma de resolver una acción.
+- Duración / etapa: Una clase o tarde; intermedio.
+
+**TEC-E06 · Técnica singular de la especie**
+- Actividad concreta: Investigar una técnica exclusiva: qué anatomía utiliza, qué efecto distingue su ejecución y cómo se relaciona con otras opciones disponibles.
+- Duración / etapa: 45–120 min o varias tardes; intermedio/avanzado.
+
+
+
+### 4.5. Movimiento Táctico y Sustituciones — Domitia Serpa
+
+La táctica personal no suele estudiarse como una doctrina general. Se desarrolla con el repertorio concreto, la experiencia y los problemas a los que se enfrenta un invocador. La cátedra de Domitia sí tiene un objeto preciso y enseñable: cómo se ocupan, conservan, abandonan y sustituyen las posiciones.
+
+**SUS-01 · Entrada y Retirada**
+- Actividad concreta: Leer descripciones de situaciones de combate y distinguir una retirada, un intercambio, un reemplazo y una derrota.
+- Duración / etapa: 30–60 min; básico.
+
+**SUS-02 · Efectos de sustitución**
+- Actividad concreta: Comparar qué efectos pueden activarse al entrar o retirarse y qué sucede cuando la sustitución es forzada.
+- Duración / etapa: 45–90 min; básico/intermedio.
+
+**SUS-03 · Gestión de posiciones**
+- Actividad concreta: Reconstruir un enfrentamiento de entrenamiento identificando qué criaturas ocupaban las posiciones y qué consecuencias tuvo cambiar una de ellas.
+- Duración / etapa: Una clase o tarde; intermedio.
+
+**SUS-04 · Repertorio propio**
+- Actividad concreta: Examinar qué técnicas y Manifestaciones de las criaturas propias pueden facilitar una retirada o incorporación. La selección de tácticas será personal.
+- Duración / etapa: 30–90 min; Adepto en adelante.
+
+**SUS-05 · Revisión de una decisión**
+- Actividad concreta: Tras un duelo, comparar el resultado de un intercambio con las alternativas legales que estaban disponibles entonces. No incorporar una capacidad que el alumno desconocía o no llevaba preparada.
+- Duración / etapa: 20–60 min; cuando resulte útil.
+
+
+
+### 4.6. Afinidades, Daño y Estados — Feliciano Borga
+
+**AFI-01 · Afinidades comunes**
+- Actividad concreta: Consultar las relaciones entre elementos, distinguir resistencias y debilidades de una especie y estudiar casos sencillos.
+- Duración / etapa: 30–60 min; básico.
+
+**AFI-02 · Tipos duales**
+- Actividad concreta: Comparar las interacciones de criaturas de dos tipos mediante casos documentados, evitando extrapolaciones intuitivas.
+- Duración / etapa: 45–90 min; Iniciado/Adepto.
+
+**AFI-03 · Defensa y naturaleza del ataque**
+- Actividad concreta: Comparar impactos físicos con emisiones mágicas y determinar qué capacidades defensivas son pertinentes. No confundir la apariencia elemental con la clase de una técnica.
+- Duración / etapa: 30–90 min; básico.
+
+**AFI-04 · Estados**
+- Actividad concreta: Estudiar el desencadenante, persistencia, inmunidades y condiciones de eliminación de estados comunes, a partir de las reglas y casos accesibles.
+- Duración / etapa: Una clase o tarde; básico/intermedio.
+
+**AFI-05 · Curación y recuperación**
+- Actividad concreta: Comparar técnicas de curación, restauración y eliminación de estados. Distinguir recuperar Vitalidad de desarrollar Fortaleza de Vitalidad.
+- Duración / etapa: 30–90 min; intermedio.
+
+**AFI-06 · Observación comparada**
+- Actividad concreta: Examinar resultados de prácticas ya realizadas con distintos blancos o condiciones y determinar qué variables explican las diferencias.
+- Duración / etapa: 45–120 min; intermedio.
+
+
+Feliciano puede utilizar balanzas, escalas, tablas y mediciones disponibles en la Universidad para enseñar comparaciones. Las fórmulas completas del motor, cifras internas de Nivel de Vínculo, porcentajes y estadísticas de autor no deben volcarse sin más como conocimiento diegético. La existencia de una disciplina cuantitativa no significa que sus alumnos dispongan de la hoja de datos del simulador.
+
+### 4.7. Manifestaciones del Vínculo — Emilia Cabral
+
+La teoría de las Manifestaciones es estrictamente mecánica: se estudia el catálogo de Manifestaciones conocidas por la sociedad, no sólo las que puede equipar el estudiante. Cualquier invocador se beneficia de conocer las que podría usar un rival, sus efectos, compatibilidad, activación, duración, restricciones, interacciones y respuestas posibles. Los tratados básicos cubren las comunes; la investigación avanzada busca las raras, regionales o mal documentadas. La finalidad no es comprender filosóficamente la esencia del Vínculo; eso pertenece a Fundamentos. Distinguir conocer la descripción, reconocer un efecto, recibir un patrón por transmisión, aprenderlo, equiparlo y activarlo. No atribuir al personaje el catálogo omnisciente de autor ni hacer que un libro conceda el patrón.
+
+**MAN-E01 · Manifestaciones comunes**
+- Actividad concreta: Leer descripciones de patrones accesibles, distinguir sus efectos y estudiar en qué criaturas pueden equiparse según su compatibilidad.
+- Duración / etapa: 30–90 min; básico.
+
+**MAN-E02 · Desencadenantes**
+- Actividad concreta: Comparar patrones pasivos y aquellos que dependen de materialización, entrada, retirada, respuesta u otras condiciones.
+- Duración / etapa: 30–90 min; básico/intermedio.
+
+**MAN-E03 · Distribución del repertorio**
+- Actividad concreta: Estudiar equipamiento único, compatibilidad y posible traslado de patrones entre criaturas propias. Comparar configuraciones legales.
+- Duración / etapa: 30–60 min; Adepto.
+
+**MAN-E04 · Relación entre patrones**
+- Actividad concreta: Leer ejemplos de interacción entre Manifestaciones, Campos, Climas y Anomalías. Distinguir su efecto propio de lo que aportan técnicas y otras reglas.
+- Duración / etapa: Una clase o tarde; intermedio.
+
+**MAN-E05 · Proyección de patrón**
+- Actividad concreta: Estudiar qué exige transmitir un patrón y por qué una descripción escrita no equivale a recibirlo y consolidarlo.
+- Duración / etapa: 30–90 min de teoría; Iniciado/Adepto, práctica según acceso.
+
+**MAN-E06 · Búsqueda en tratados**
+- Actividad concreta: Comparar referencias a patrones, nombres regionales, usuarios y efectos descritos. Separar noticias, hipótesis y patrones realmente disponibles.
+- Duración / etapa: Varias tardes; intermedio/avanzado.
+
+
+El objetivo de formación es conocer tantas Manifestaciones públicas como sea posible, incluidas las ajenas a las criaturas propias. No todos los alumnos saben todas las Manifestaciones comunes; su acceso depende de las vías reales de enseñanza y conocimiento. La posesión de un libro o una ficha de autor nunca equivale automáticamente a poseer el patrón. Aprender, equipar y utilizar son operaciones distintas.
+
+### 4.8. Desarrollo de Criaturas y Combate Aplicado — Tiberio Falcao
+
+**CRI-01 · Identificación**
+- Actividad concreta: Consultar ilustraciones, comparar rasgos y reconocer las formas de una línea de Transfiguración frecuente.
+- Duración / etapa: 30–60 min; básico.
+
+**CRI-02 · Anatomía general**
+- Actividad concreta: Dibujar o examinar partes del cuerpo, distinguir extremidades, órganos visibles, superficies de apoyo y locomoción.
+- Duración / etapa: 30–90 min; básico.
+
+**CRI-03 · Anatomía funcional**
+- Actividad concreta: Observar la criatura en movimiento y determinar cómo su forma permite utilizar una técnica, transportar un objeto o salvar un obstáculo.
+- Duración / etapa: 45–120 min; básico/intermedio.
+
+**CRI-04 · Transfiguraciones conocidas**
+- Actividad concreta: Comparar las formas habituales de una línea, estudiar cambios anatómicos y distinguir condiciones conocidas de acontecimientos singulares.
+- Duración / etapa: Una tarde; intermedio.
+
+**CRI-05 · Límites físicos**
+- Actividad concreta: Estudiar qué dimensiones, pesos y tipos de movimiento permiten transportar a un adulto, atravesar un espacio o trabajar sobre determinado terreno.
+- Duración / etapa: 30–90 min; básico/intermedio.
+
+**CRI-06 · Aplicación real**
+- Actividad concreta: Analizar qué criaturas y capacidades serían útiles para protección, huida, rescate, escolta o un trabajo concreto. Consultar anatomía y repertorio antes de formular una solución.
+- Duración / etapa: Una clase o tarde; intermedio.
+
+
+El interés naturalista puede aparecer desde muy joven: dibujar estructuras, preguntarse por la función de una articulación, observar cómo se comporta una criatura alada en tierra o comparar formas de una línea. No todos los descubrimientos tienen que ser relevantes para un duelo.
+
+## 5. Estudios avanzados de invocación
+
+Estos temas no constituyen un currículo común que empiece automáticamente al adquirir el Estamento de Invocador. Un alumno interesado puede iniciar algunos antes, pero la aplicación práctica y el acceso a fuentes dependerán de sus capacidades. Son estudios frecuentemente especializados, con información escasa o fragmentaria.
+
+**AV-01 · Técnicas de alta Complejidad**
+- Investigación concreta: Comparar descripciones de técnicas difíciles, examinar sus requisitos, localizar ejemplares capaces de ejecutarlas y determinar cómo incorporarlas a una Preparación propia.
+- Duración probable / acceso: Semanas o meses; tratados y práctica, según disponibilidad.
+
+**AV-02 · Técnica desconocida o mal descrita**
+- Investigación concreta: Contrastar testimonios, observar una demostración si se consigue y distinguir una técnica real de una interpretación errónea de una Manifestación o capacidad natural.
+- Duración probable / acceso: Variable; no garantiza identificarla ni aprenderla.
+
+**AV-03 · Materialización de anatomías poco conocidas**
+- Investigación concreta: Observar ejemplares con cuerpos extraordinarios, estudiar su movimiento y reconstruir qué estructuras intervienen en técnicas específicas.
+- Duración probable / acceso: Días a meses; acceso al ejemplar y conocimiento especializado.
+
+**AV-04 · Manifestaciones raras**
+- Investigación concreta: Buscar referencias en bibliotecas, correspondencia, testimonios, maestros y tradiciones regionales; comparar evidencias y tratar de localizar a alguien capaz y dispuesto a transmitir el patrón.
+- Duración probable / acceso: Meses, años o investigación infructuosa.
+
+**AV-05 · Interacciones poco documentadas**
+- Investigación concreta: Formular hipótesis sobre una combinación legal de patrones y técnicas, observar resultados comparables y determinar si confirman o contradicen la hipótesis.
+- Duración probable / acceso: Varias sesiones o meses; requiere repertorio y condiciones reales.
+
+**AV-06 · Capacidades del Vínculo**
+- Investigación concreta: Investigar las facultades de una línea en su forma final, distinguir efectos personales y de criatura, reconocer límites y examinar su aplicación.
+- Duración probable / acceso: Variable; fuentes especialistas, tradición y experiencia directa.
+
+**AV-07 · Transformaciones personales**
+- Investigación concreta: Estudiar anatomía, locomoción y repertorio cerrado de una forma realmente conocida, incluyendo consecuencias de perder disponibilidad de la fuente.
+- Duración probable / acceso: Semanas o más; información desigual.
+
+**AV-08 · Transfiguraciones singulares**
+- Investigación concreta: Comparar los casos documentados de Transfiguración por acontecimiento, investigar biografías y testimonios, evitar identificar correlaciones con condiciones suficientes.
+- Duración probable / acceso: Meses o años; puede no resolverse.
+
+**AV-09 · Magia esotérica**
+- Investigación concreta: Investigar tradiciones fragmentarias, tratados incompletos, criaturas extraordinarias, Dominios o Trascendencias cuando existan evidencias accesibles.
+- Duración probable / acceso: Sin duración estándar; conocimiento frecuentemente reservado.
+
+
+Las capacidades personales y las transformaciones están sujetas a CANON-MECHANICS §38 y a cada ficha. No se inventan poderes, grados de despertar ni técnicas mediante un trabajo académico. Las fuentes de autor describen reglas que los personajes pueden ignorar.
+
+### 5.1. Las Transfiguraciones míticas y los límites del conocimiento
+
+No existe un procedimiento publicado y generalmente conocido para conseguir una Transfiguración mítica. Las condiciones de Apoteosis registradas en las fichas son conocimiento de autor, no instrucciones disponibles para los estudiantes. Es posible conocer la existencia de una forma final, haber visto a un Arconte junto a ella o leer una descripción de sus facultades sin conocer cómo llegó a alcanzarla.
+
+Las personas que consiguen tales resultados son muy pocas. No todas escriben, se dedican a enseñar ni desean transmitir su experiencia. Las que investigan deben depender de testimonios y del acceso a los escasos individuos que poseen ese conocimiento. Un Arconte puede negarse a compartirlo por razones personales, políticas, filosóficas, por considerar peligroso extender ese poder o simplemente por falta de interés. No atribuir automáticamente ninguna de estas motivaciones a un Arconte concreto sin evidencia.
+
+
+Una investigación puede terminar con un conocimiento parcial: un nombre, un lugar, el testimonio de un testigo, una contradicción en dos relatos. No es obligatorio que produzca una revelación, ni que cada misterio se resuelva durante la vida del investigador.
+
+## 6. Especializaciones de historia natural
+
+Los estudios de criaturas no se limitan a clasificarlas por elemento o a conocer qué técnicas pueden aprender. Existe espacio para naturalistas, observadores de campo y especialistas en anatomía, materiales y comportamiento. Los fundamentos pueden interesar a estudiantes jóvenes; los estudios detallados son líneas avanzadas de trabajo que pueden constituir una profesión independiente. No todos los naturalistas necesitan estar vinculados a los ejemplares que estudian.
+
+**NAT-01 · Anatomía comparada**
+- Trabajo concreto: Medir y dibujar extremidades, alas, colas, articulaciones y otras estructuras; comparar individuos de la misma especie y formas relacionadas.
+- Duración y carácter: 1–3 h por observación; proyecto de semanas.
+
+**NAT-02 · Locomoción**
+- Trabajo concreto: Observar despegues, carreras, natación, flotación o movimientos de cuerpos no convencionales; relacionar las trayectorias con la anatomía.
+- Duración y carácter: 30–120 min por sesión; repetido en distintos ambientes.
+
+**NAT-03 · Anatomía mágica**
+- Trabajo concreto: Estudiar qué estructuras naturales intervienen en una emisión o efecto elemental; distinguir aquello observado de una explicación todavía hipotética.
+- Duración y carácter: Varias tardes o meses, según acceso y complejidad.
+
+**NAT-04 · Variación individual**
+- Trabajo concreto: Comparar coloraciones, dimensiones, hábitos y preferencias de distintos ejemplares; separar características de especie y particularidades del individuo.
+- Duración y carácter: Varias observaciones o una campaña de campo.
+
+**NAT-05 · Comportamiento**
+- Trabajo concreto: Observar horarios de actividad, reposo, juego, sociabilidad, territorio y reacción a otros seres; no atribuir necesariamente motivos humanos.
+- Duración y carácter: Horas o jornadas repetidas.
+
+**NAT-06 · Hábitats y ecología**
+- Trabajo concreto: Registrar suelo, agua, vegetación, humedad, luz y otras condiciones de los lugares donde se encuentran ejemplares. Comparar regiones y estaciones.
+- Duración y carácter: Jornadas, semanas o estudios estacionales.
+
+**NAT-07 · Rastros**
+- Trabajo concreto: Reconocer indicios, huellas, restos, nidos o alteraciones del entorno que permitan inferir la presencia de una especie. Verificar la identificación mediante observación cuando sea posible.
+- Duración y carácter: Una salida de 1–4 h o campaña de varios días.
+
+**NAT-08 · Desarrollo y Transfiguración**
+- Trabajo concreto: Comparar formas y documentar cambios observables en anatomía, movimiento, alimentación cuando proceda y conducta. No inferir método de Apoteosis sólo a partir del resultado.
+- Duración y carácter: Meses o años si exige observar el cambio real.
+
+**NAT-09 · Criaturas libres y vinculadas**
+- Trabajo concreto: Comparar diferencias observables de comportamiento y relación con humanos sin asumir que una criatura vinculada ha perdido su identidad o naturaleza.
+- Duración y carácter: Campaña de campo; depende de ejemplares y acceso.
+
+**NAT-10 · Interacciones entre especies**
+- Trabajo concreto: Observar convivencia, competición, dependencia o relaciones ecológicas; evitar inventar una relación específica cuando no esté documentada.
+- Duración y carácter: Jornadas repetidas o estudios de larga duración.
+
+**NAT-11 · Alimentación y vitalidad**
+- Trabajo concreto: Examinar qué aceptan como alimento distintos ejemplares y cómo se relaciona la alimentación de criaturas vinculadas con su desarrollo general. Diferenciar alimentación voluntaria, preferencias y necesidades de criaturas libres.
+- Duración y carácter: Varias tardes o seguimiento prolongado.
+
+
+Las herramientas disponibles incluyen ilustraciones, cuadernillos de campo, reglas, calibres, balanzas, lupas de materiales documentados y plumas de reserva según recursos del investigador. Los registros de mediciones y observaciones naturales son pertinentes aquí; no confundirlos con un cuaderno que burocratice la relación afectiva del Vínculo. No modernizar automáticamente la Universidad con laboratorios eléctricos, sensores digitales o terminología científica ajena al mundo.
+
+### 6.1. Diseño de investigaciones anatómicas y naturalistas
+
+Elegir una pregunta que pueda resolverse mediante observación: qué estructuras permiten una locomoción, cómo cambia una forma tras una Transfiguración, qué condiciones alteran un cuerpo no convencional, qué material produce o qué comportamiento muestra. Consultar las fichas y los tratados accesibles al personaje, comparar individuos o circunstancias y separar observación de hipótesis. No convertir una aplicación plausible en una facultad demostrada.
+
+## 7. Estudios de materiales y especialización técnica
+
+Una sociedad en la que existen criaturas con propiedades extraordinarias puede desarrollar oficios y ciencias aplicadas alrededor de sus materiales, sin que todos los artesanos sean invocadores. Este campo puede atraer a personas sin interés por combatir y permitir carreras completas de investigación, comercio, ingeniería artesanal, agricultura y construcción.
+
+Distinguir tres fenómenos:
+
+1. Un material natural procedente de una criatura, utilizado por artesanos sin necesitar una invocación constante.
+2. Una propiedad o procedimiento que un invocador permite aprovechar durante un trabajo específico.
+3. Un efecto sobrenatural que depende de una facultad activa, de su fuente o de condiciones particulares. No suponer que permanece en un objeto después de finalizar el efecto si la regla no lo autoriza.
+
+**MAT-E01 · Fibras vegetales**
+- Trabajo de investigación: Clasificar fibras de fuentes documentadas; comparar absorción, flexibilidad, elaboración y durabilidad en muestras.
+- Aplicación y duración orientativa: Papel, secantes y textiles cuando corresponda; días o semanas.
+
+**MAT-E02 · Adhesivos y secreciones**
+- Trabajo de investigación: Preparar muestras con mucílago de Sonderir; comparar adherencia sobre papel, madera u otras superficies y comportamiento con humedad.
+- Aplicación y duración orientativa: Etiquetas y papelería; varias sesiones de 1–2 h.
+
+**MAT-E03 · Óptica**
+- Trabajo de investigación: Seleccionar materiales transparentes de origen documentado, examinar transparencia e inclusiones, comparar resultados de tallado y pulido con un óptico.
+- Aplicación y duración orientativa: Lupas, gafas e instrumentos; aprendizaje especializado prolongado.
+
+**MAT-E04 · Instrumentos de escritura**
+- Trabajo de investigación: Examinar durabilidad y utilidad de plumas de Faresban; comparar instrumentos ordinarios con los profesionales.
+- Aplicación y duración orientativa: Escritura y copiado; días de pruebas y experiencia de oficio.
+
+**MAT-E05 · Materiales y calor**
+- Trabajo de investigación: Investigar materiales resistentes al calor, procedimientos de calentamiento o secado, en colaboración con un taller y criaturas adecuadas.
+- Aplicación y duración orientativa: Forja, cerámica, secado; proyectos de semanas. No asignar resistencia sobrenatural sin fuente.
+
+**MAT-E06 · Inspiración en anatomía**
+- Trabajo de investigación: Estudiar cómo una estructura natural resuelve un problema y trasladar su principio a un instrumento ordinario.
+- Aplicación y duración orientativa: Diseño artesanal; por ejemplo, conducciones de tormenta inspiradas en Pardochis, ya presentes en Solmer.
+
+**MAT-E07 · Procesamiento y calidad**
+- Trabajo de investigación: Estudiar por qué dos muestras de la misma procedencia dan resultados distintos, qué preparación requiere cada una y qué parte se descarta.
+- Aplicación y duración orientativa: Producción y comercio; investigación continua.
+
+**MAT-E08 · Disponibilidad y sostenibilidad**
+- Trabajo de investigación: Investigar procedencia, método de obtención, cantidad disponible, coste y consecuencias para el entorno y las criaturas.
+- Aplicación y duración orientativa: Organización de talleres y abastecimiento; meses o campañas.
+
+
+No inventar un sistema industrial. Solmer dispone de talleres, artesanos, ópticos, copistas, gremios e instrumentos de medición avanzados para su contexto, pero depende de producción material concreta y transporte ordinario. Los materiales raros no sustituyen por defecto a los comunes.
+
+## 8. Estudios de aplicación civil y aprovechamiento de capacidades
+
+La pregunta central es qué puede hacer una persona no invocadora con ayuda de una criatura vinculada y entrenada por otra persona. Un agricultor puede conocer mejor las necesidades de sus campos que el invocador que lo asiste; un carpintero o ingeniero puede dirigir el trabajo de acuerdo con su conocimiento profesional. El invocador conserva la relación y control vincular correspondientes; los demás no adquieren el Vínculo ni pueden materializar la criatura por sí mismos.
+
+Cada aplicación necesita comprobar anatomía, capacidad natural, técnica o poder específico, disponibilidad de la fuente, dimensiones, entorno y esfuerzo. No basta que una criatura pertenezca a un elemento determinado. Estas líneas de investigación son ejemplos de especializaciones posibles; sus resultados concretos no quedan establecidos como hechos del mundo por incluirlos en este documento.
+
+**CIV-01 · Riego y gestión de agua**
+- Qué estudiarían y cómo: Medir necesidades de un campo, distribución y desniveles; probar la capacidad de una criatura acuática de dirigir agua hacia acequias o sectores delimitados. Comparar resultados con riego ordinario.
+- Aplicación posible y alcance: Una criatura acuática puede ser útil si su capacidad real permite el volumen y distribución requeridos. El riego de campos muy grandes es una hipótesis de aplicación, no una técnica nueva ni un caudal fijado.
+
+**CIV-02 · Preparación de terreno**
+- Qué estudiarían y cómo: Identificar las plantas que deben retirarse, delimitar la parcela, comparar métodos de extracción o control de raíces y vegetación compatibles con la criatura.
+- Aplicación posible y alcance: Una criatura vegetal con la capacidad adecuada podría facilitar desbroce y construcción. No se establece que cualquier especie pueda eliminar todas las malas hierbas instantáneamente.
+
+**CIV-03 · Silvicultura y madera**
+- Qué estudiarían y cómo: Estudiar el crecimiento de árboles, zonas de replantación, especies útiles y ciclos de aprovechamiento. Comparar trabajo ordinario y asistencia de criaturas capaces de favorecer crecimiento.
+- Aplicación posible y alcance: Consultar CANON-SOLMER para precedentes de gestión forestal; no generalizar las capacidades ni el acceso a secretos locales.
+
+**CIV-04 · Drenaje y limpieza de canales**
+- Qué estudiarían y cómo: Analizar acumulación de sedimentos, anchura de canales, dirección de corrientes y mantenimiento. Probar capacidades acuáticas o de movimiento de materiales adecuadas.
+- Aplicación posible y alcance: Mejora de trabajos de riego y drenaje; el volumen y ritmo dependen de la capacidad real.
+
+**CIV-05 · Construcción y transporte**
+- Qué estudiarían y cómo: Estudiar peso de materiales, apoyos, terreno, alcance de extremidades y capacidad de carga; comparar usos de distintas criaturas.
+- Aplicación posible y alcance: Traslado de piedra, madera o herramientas con colaboración de artesanos. No suponer montura o capacidad de transporte por tamaño aparente.
+
+**CIV-06 · Minería y exploración**
+- Qué estudiarían y cómo: Estudiar terreno, acceso, estabilidad y capacidades de locomoción o excavación autorizadas. Identificar qué trabajos requieren colaboración humana.
+- Aplicación posible y alcance: Acceso o traslado en lugares difíciles; una facultad de excavación no garantiza estabilidad del terreno ni protección universal.
+
+**CIV-07 · Forja, cocción y secado**
+- Qué estudiarían y cómo: Comparar aportes de calor, duración de procesos y condiciones de materiales junto a especialistas de oficio.
+- Aplicación posible y alcance: Trabajo térmico asistido por criaturas; consultar los precedentes de CANON-WORLD. No convertir una técnica de combate en suministro ilimitado de calor.
+
+**CIV-08 · Agricultura y procesamiento**
+- Qué estudiarían y cómo: Estudiar necesidades de siembra, polinización, siega, trilla, aventado o secado y qué capacidades concretas facilitan cada trabajo.
+- Aplicación posible y alcance: Mejora de procesos ya contemplados en CANON-WORLD. El agricultor aporta conocimiento que el invocador puede no poseer.
+
+**CIV-09 · Rescate y asistencia**
+- Qué estudiarían y cómo: Analizar necesidades de evacuación, acceso y transporte según capacidades reales, además de límites de curación y recuperación.
+- Aplicación posible y alcance: Colaboración con guardias, sanadores y trabajadores. No inventar poderes médicos ni ignorar consecuencias de la pérdida de la fuente.
+
+**CIV-10 · Navegación e infraestructura**
+- Qué estudiarían y cómo: Investigar corrientes, navegación, estructura de embarcaciones y fenómenos que facultades concretas puedan sostener.
+- Aplicación posible y alcance: Consultar los casos extraordinarios de CANON-WORLD; no generalizar su tecnología ni sus facultades.
+
+
+Una jornada de observación de campo puede durar varias horas; un proyecto de mejora de riego, silvicultura o materiales puede ocupar una estación completa o años. La colaboración entre personas de distintas profesiones es el objeto del estudio. No todas estas aplicaciones tienen que ser investigadas por estudiantes de la Universidad, y muchas pueden desarrollarse directamente en un oficio.
+
+## 9. Cómo se estudia: situaciones disponibles para la narración
+
+**Lectura dirigida**
+- Actividad visible: Un alumno busca capítulos concretos, compara ilustraciones, consulta un índice o copia una descripción que necesita.
+- Duración orientativa: 20–90 min.
+
+**Comparación de tratados**
+- Actividad visible: Reúne dos obras que describen de manera diferente una especie, técnica o Manifestación, y señala qué afirmaciones no coinciden.
+- Duración orientativa: 1–3 h o varias tardes.
+
+**Cátedra abierta**
+- Actividad visible: Escucha una explicación, observa una demostración, plantea una cuestión precisa o resuelve un ejercicio propuesto.
+- Duración orientativa: Una clase; no se fija duración oficial.
+
+**Discusión académica**
+- Actividad visible: Varios alumnos debaten qué estructura utiliza una criatura, cómo funciona una técnica o qué conclusión permite una observación.
+- Duración orientativa: 15–90 min.
+
+**Trabajo anatómico**
+- Actividad visible: Dibuja, mide, compara posiciones y consulta ilustraciones con la criatura presente.
+- Duración orientativa: 30–120 min.
+
+**Gabinete o taller**
+- Actividad visible: Usa lupas, balanzas, reglas y materiales para comparar muestras; colabora con artesanos.
+- Duración orientativa: 1–3 h.
+
+**Observación de campo**
+- Actividad visible: Registra ejemplares, rastros, hábitos, terreno y circunstancias; puede regresar al mismo lugar otro día.
+- Duración orientativa: Horas o jornadas.
+
+**Experimento controlado**
+- Actividad visible: Cambia una condición de una práctica, compara resultados y decide qué hipótesis puede sostener.
+- Duración orientativa: 30–120 min; repetición si procede.
+
+**Búsqueda de fuentes raras**
+- Actividad visible: Pide acceso, consulta catálogos, busca nombres de maestros, escribe correspondencia o visita otra biblioteca.
+- Duración orientativa: Días, semanas o meses.
+
+**Aprendizaje de oficio**
+- Actividad visible: Acompaña a profesionales, comprende sus necesidades y prueba qué capacidades pueden ayudarlos.
+- Duración orientativa: Jornadas o periodos prolongados.
+
+**Investigación vital**
+- Actividad visible: Viaja, entrevista especialistas, vive situaciones difíciles y desarrolla un conocimiento que no está sistematizado en tratados.
+- Duración orientativa: Años o décadas; extraordinariamente personal.
+
+
+Los cuadernillos sirven para ejercicios, esquemas, trabajos, anatomía, comparaciones y notas de campo. Son normales en la cultura material de la Universidad. No se prescribe registro escrito de la confianza, intimidad o Profundidad de una relación con una criatura. La filosofía puede estudiarse leyendo y discutiendo, y practicarse meditando, sin tener que medir lo que se experimenta.
+
+## 10. Criterio editorial: evitar el estudio inespecífico
+
+Antes de escribir que un personaje está estudiando, identificar qué quiere conocer, qué material tiene disponible, qué hace con él, por qué le interesa y qué duda concreta trata de resolver. El resultado puede ser incompleto o inexistente. No todos los alumnos necesitan estudiar diariamente, ni todos estudian con el mismo método. Tampoco todos los pasajes deben convertirse en explicaciones de mecánica.
+
+Actividades narrativas concretas: comparar una ilustración anatómica con una estructura en movimiento; contrastar dos tratados sobre el desencadenante de una Manifestación; pedir a un artesano que explique las propiedades de un material; buscar fuentes sobre una forma extraordinaria sin obtener su método de Transfiguración. El objeto de estudio nace del repertorio, intereses y conocimiento del personaje.
+
+La finalidad de estas actividades es disponer de actividades que se puedan insertar en la vida cotidiana: una mesa con tratados abiertos, una discusión entre amigos, una visita a un taller, una tarde en el patio con una regla y un cuadernillo, una búsqueda frustrada en la biblioteca. El texto sólo debe mostrar los detalles necesarios para la escena. La precisión de la actividad no exige convertir la novela en un manual.
+
+
+## 11. Selección de temas mediante las fuentes
+
+Para generar un estudio concreto, recuperar descripción y anatomía en CANON-CREATURES, técnicas aprendibles/aprendidas/equipadas y descripción en CANON-TECHNIQUES, Manifestaciones en CANON-MANIFESTATIONS, reglas en CANON-MECHANICS y el estado, intereses y acceso del personaje en CANON-NOVELS. Para aplicaciones civiles consultar CANON-WORLD y CANON-SOLMER, identificar necesidades de un oficio y capacidades acreditadas. No presuponer que la criatura puede generar recursos ilimitados o que un no invocador puede utilizar personalmente poderes del Vínculo: puede beneficiarse del trabajo de otro invocador y de materiales realmente disponibles. Elegir un tema, una pregunta y una actividad visible, con una fuente diegética plausible. Las condiciones míticas son verdad de autor reservada y no forman parte del conocimiento académico general.
+
+FIN_FUENTE: CANON-STUDIES

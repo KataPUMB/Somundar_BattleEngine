@@ -1,7 +1,7 @@
 # Criaturas de Somundar
 
 SOURCE_ID: CREATURE-CORPUS
-REVISION: 30
+REVISION: 28
 FECHA_ACTUALIZACION: 2026-12-27
 TIPO: contenedor de fuentes completas con revisiones aceptadas del autor
 FUENTES: CANON-CREATURES
@@ -18,7 +18,7 @@ Actualización DEC-031 (21/12/2026): CANON-CREATURES r19. Los registros previos 
 
 SOURCE_ID: CANON-CREATURES
 REVISION_IMPORTACION: r1
-REVISION_ACTIVA: r30
+REVISION_ACTIVA: r28
 CAMBIOS_APLICADOS: DEC-001, DEC-003, DEC-005, DEC-010, DEC-013, DEC-014, DEC-015, DEC-016, DEC-017, DEC-018, DEC-019, DEC-020, DEC-021, DEC-022, DEC-023, DEC-024, DEC-025, DEC-026, DEC-027, DEC-030, DEC-031; DEC-046–050 según alcance
 NOMBRE_FISICO_OBSERVADO: ficha_completa_de_criaturas(6).md
 TIPO: Fuente normativa especializada
@@ -47,15 +47,11 @@ CAMBIO_R28: DEC-068; Horda lineal y perfiles NV50 de las siete criaturas. Las ci
 
 CAMBIO_R27: DEC-061/062: matriz de locomoción y monturas de 188 fichas y conducta de Cornelín. (26/12/2026). Localizadores regenerados.
 
-CAMBIO_R29: DEC-069; Llamarada de Dracendra NV24 y restitución del límite de cinco huéspedes de Somícor.
-
-CAMBIO_R30: DEC-070; aclaración documental de vigencia de las siete tablas NV50 ya incorporadas; ningún valor modificado.
-
 ### Navegación local de CANON-CREATURES
 
-Índice de encabezados del cuerpo íntegro en **revisión activa r30**. Línea 1 = primera línea de contenido del cuerpo tras INICIO_FUENTE (sin las líneas en blanco iniciales). No son líneas del contenedor. Los encabezados sólo localizan; consultar el pasaje original.
+Índice de encabezados del cuerpo íntegro en **revisión activa r27**. Línea 1 = primera línea de contenido del cuerpo tras INICIO_FUENTE (sin las líneas en blanco iniciales). No son líneas del contenedor. Los encabezados sólo localizan; consultar el pasaje original.
 
-| Línea de la fuente r30 | Ruta / encabezado literal |
+| Línea de la fuente r27 | Ruta / encabezado literal |
 |---:|---|
 | 1 | Guía completa de criaturas de Somundar |
 | 17 | Guía completa de criaturas de Somundar > Formas, transfiguración y vida en libertad |
@@ -1296,9 +1292,9 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 - Nivel 10: Proyectil ígneo
 - Nivel 18: Fauces en llamas
 - Nivel 22: Proyectiles ígneos
-- Nivel 24: Llamarada
 - Nivel 28: Ariete dracónico (exclusiva)
 - Nivel 29: Prender
+- Nivel 34: Llamarada
 - Nivel 39: Bomba de magma
 - Nivel 50: Incinerar
 - Nivel 55: Aliento de fuego
@@ -8587,7 +8583,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 **Montura:** No  
 **Transporte:** Sin soporte corporal adecuado para adulto; objetos sólo si anatomía lo permite  
 **Transfiguración:** Nivel 18.  
-**Estado de integración:** identidad y anatomía incorporadas; estadísticas NV50 vigentes incorporadas por DEC-068 (DEC-070 confirma que no requieren instalación adicional); otros parámetros de técnicas sujetos a ISS-016. Dimensiones, niveles ordinarios y repertorio compartido propuestos. Factor de Profundización pendiente de aprobación.
+**Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Dimensiones, niveles ordinarios y repertorio compartido propuestos. Factor de Profundización pendiente de aprobación.
 
 **Perfil estadístico:** Ataque físico y Velocidad altos, Vitalidad considerable, Ataque mágico secundario y defensas moderadas. Sin Apoteosis ni contraparte natural.
 
@@ -8642,7 +8638,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 **Montura:** Sí  
 **Transporte:** T; brazos/espalda  
 **Transfiguración:** Nivel 38.  
-**Estado de integración:** identidad y anatomía incorporadas; estadísticas NV50 vigentes incorporadas por DEC-068 (DEC-070 confirma que no requieren instalación adicional); otros parámetros de técnicas sujetos a ISS-016. Dimensiones, niveles ordinarios y repertorio compartido propuestos. Factor de Profundización pendiente de aprobación.
+**Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Dimensiones, niveles ordinarios y repertorio compartido propuestos. Factor de Profundización pendiente de aprobación.
 
 **Perfil estadístico:** Ataque físico y Velocidad altos, Vitalidad considerable, Ataque mágico secundario y defensas moderadas. Sin Apoteosis ni contraparte natural.
 
@@ -8708,7 +8704,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 **Montura:** Sí  
 **Transporte:** T; brazos/hombros  
 
-**Estado de integración:** identidad y anatomía incorporadas; estadísticas NV50 vigentes incorporadas por DEC-068 (DEC-070 confirma que no requieren instalación adicional); otros parámetros de técnicas sujetos a ISS-016. Dimensiones, niveles ordinarios y repertorio compartido propuestos. Factor de Profundización pendiente de aprobación.
+**Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Dimensiones, niveles ordinarios y repertorio compartido propuestos. Factor de Profundización pendiente de aprobación.
 
 **Perfil estadístico:** Ataque físico y Velocidad altos, Vitalidad considerable, Ataque mágico secundario y defensas moderadas. Sin Apoteosis ni contraparte natural.
 
@@ -11612,7 +11608,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 **Montura:** No  
 **Transporte:** Sin soporte corporal adecuado para adulto; objetos sólo si anatomía lo permite  
 **Transfiguración:** Nivel 18.  
-**Estado de integración:** identidad y anatomía incorporadas; estadísticas NV50 vigentes incorporadas por DEC-068 (DEC-070 confirma que no requieren instalación adicional); otros parámetros de técnicas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
+**Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
 
 | Stat | Valor a NV 50 |
 |---|---:|
@@ -11665,7 +11661,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 **Transporte:** Sin soporte corporal adecuado para adulto; objetos sólo si anatomía lo permite  
 **Transfiguración:** Evento por apoteosis · **Nivel de Vínculo mínimo:** 35 · **La jaula invisible.** Karasén y su invocador deben conseguir que un individuo que dispone de una posibilidad real de marcharse decida permanecer bajo su dominio por miedo o dependencia deliberadamente provocados por ambos. La permanencia debe dejar de depender de una barrera física inmediata. Se opone al regreso libre de Nimbaro en la Apoteosis de Nimburai.  
 
-**Estado de integración:** identidad y anatomía incorporadas; estadísticas NV50 vigentes incorporadas por DEC-068 (DEC-070 confirma que no requieren instalación adicional); otros parámetros de técnicas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
+**Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
 
 | Stat | Valor a NV 50 |
 |---|---:|
@@ -11738,7 +11734,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 **Montura:** Sí  
 **Transporte:** V; lomo  
 
-**Estado de integración:** identidad y anatomía incorporadas; estadísticas NV50 vigentes incorporadas por DEC-068 (DEC-070 confirma que no requieren instalación adicional); otros parámetros de técnicas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
+**Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
 
 **Contraparte — Nimburai (15):** Gran zorro blanco de nueve colas que transfigura tras recuperar su libertad y elegir por sí mismo regresar junto a su invocador. Representa la libertad que Tenguro pretende restringir. Siente un odio natural hacia Nimburai por representar su antítesis; el odio es mutuo.
 
@@ -12318,7 +12314,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 
 **Tipo:** Oscuro / Planta  
 **Categoría de poder:** Rara  
-**Descripción:** Colonia de hongos oscuros que controla entre tres y cinco cadáveres a la vez, según el individuo, nunca más de cinco. Los huéspedes pueden ser personas, animales o criaturas; conservan su anatomía original y se coordinan como una sola entidad. El micelio sustituye o refuerza músculos, atraviesa articulaciones y emerge en cuerpos fúngicos visibles. Los cuerpos continúan deteriorándose y la colonia los refuerza con tejido fúngico, corteza y raíces. Un invocador puede escoger cadáveres útiles por su anatomía. No revive a los huéspedes ni recupera sus antiguos poderes. La multiplicidad corporal no concede acciones o Vínculos adicionales.   Cada colonia ocupa una posición y tiene una única reserva de Vitalidad, repartida entre los cuerpos controlados a efectos de su estado. Los cuerpos inutilizados por pérdida de Vitalidad pueden volver a levantarse mediante Regeneración micelial cuando la recuperación sea suficiente; los totalmente destruidos no se reconstruyen. Véase CANON-MECHANICS §26.4; el simulador determina la distribución concreta.
+**Descripción:** Colonia de hongos oscuros que controla varios cadáveres a la vez, según el individuo. Los huéspedes pueden ser personas, animales o criaturas; conservan su anatomía original y se coordinan como una sola entidad. El micelio sustituye o refuerza músculos, atraviesa articulaciones y emerge en cuerpos fúngicos visibles. Los cuerpos continúan deteriorándose y la colonia los refuerza con tejido fúngico, corteza y raíces. Un invocador puede escoger cadáveres útiles por su anatomía. No revive a los huéspedes ni recupera sus antiguos poderes. La multiplicidad corporal no concede acciones o Vínculos adicionales.   Cada colonia ocupa una posición y tiene una única reserva de Vitalidad, repartida entre los cuerpos controlados a efectos de su estado. Los cuerpos inutilizados por pérdida de Vitalidad pueden volver a levantarse mediante Regeneración micelial cuando la recuperación sea suficiente; los totalmente destruidos no se reconstruyen. Véase CANON-MECHANICS §26.4; el simulador determina la distribución concreta.
 **Tamaño:** Variable; depende del número, tamaño y disposición de los cuerpos que controla.  
 **Peso:** Variable; masa conjunta de los cuerpos ocupados y el micelio.  
 **Locomoción:** Variable según forma o huésped  
@@ -12591,7 +12587,7 @@ No despierta capacidades en esta forma. La línea las concede en su forma final 
 **Montura:** Sí  
 **Transporte:** T; lomo, evitar aguijón  
 
-**Estado de integración:** identidad y anatomía incorporadas; estadísticas NV50 vigentes incorporadas por DEC-068 (DEC-070 confirma que no requieren instalación adicional); otros parámetros de técnicas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
+**Estado de integración:** identidad y anatomía incorporadas; parámetros de técnicas y estadísticas sujetos a ISS-016. Factor de Profundización pendiente de aprobación.
 
 **Función táctica:** atacante físico de Fuego y Oscuro con recuperación propia de Vitalidad.
 
@@ -13835,6 +13831,52 @@ Chronoboros puede refugiarse en espacios menores que su longitud aparente porque
 ### Capacidades del Vínculo
 
 No concede Capacidades del Vínculo: Primordial de existencia independiente; sus facultades pertenecen a su naturaleza propia.
+
+### Técnicas
+
+#### Aprende por nivel
+- Nivel 1: Bala arcana
+- Nivel 1: Mordisco
+- Nivel 1: Coletazo
+- Nivel 1: Embestida
+- Nivel 1: Mordisco de presa
+- Nivel 1: Embestida pesada
+- Nivel 1: Mordida brutal
+- Nivel 10: Proyectil arcano
+- Nivel 25: Pulso primordial
+- Nivel 35: Embate primordial
+- Nivel 40: Ruptura primordial
+- Nivel 45: Salva arcana
+- Nivel 52: Golpe soberano
+- Nivel 65: Impacto soberano
+- Nivel 80: Desborde mítico
+- Nivel 90: Retorno arcano
+- Nivel 94: Cristal del Tiempo (exclusiva)
+- Nivel 95: Ruptura absoluta
+- Nivel 100: Devorar el tiempo (exclusiva)
+
+#### Aprende por entrenamiento
+- Acelerar
+- Canalizar
+- Debilitar
+- Desconcentrar
+- Dispersar energía
+- Endurecer
+- Resguardo
+- Recomponer
+- Paso imposible
+- Aceleración
+- Concentración intensa
+- Disrupción
+- Romper concentración
+- Mente firme
+- Anular impulso
+- Anular prioridad
+- Velocidad invertida
+
+FIN_FUENTE: CANON-CREATURES
+
+istencia independiente; sus facultades pertenecen a su naturaleza propia.
 
 ### Técnicas
 

@@ -2,7 +2,7 @@
 
 SOURCE_ID: WORLD-CORPUS
 REVISION: 19
-FECHA_ACTUALIZACION: 2026-12-26
+FECHA_ACTUALIZACION: 2026-12-30
 TIPO: contenedor de fuentes completas con revisiones aceptadas del autor
 FUENTES: CANON-WORLD, CANON-SOLMER
 
@@ -18,7 +18,7 @@ Actualización DEC-031 (21/12/2026): CANON-WORLD r14; CANON-SOLMER r3 sin cambio
 
 SOURCE_ID: CANON-WORLD
 REVISION_IMPORTACION: r1
-REVISION_ACTIVA: r17
+REVISION_ACTIVA: r18
 CAMBIOS_APLICADOS: DEC-003, DEC-006, DEC-013, DEC-014, DEC-015, DEC-016, DEC-017, DEC-018, DEC-019, DEC-020, DEC-021, DEC-026, DEC-028, DEC-030, DEC-031; DEC-046–050 según alcance
 NOMBRE_FISICO_OBSERVADO: Somundar(1).md
 TIPO: Canon general de mundo
@@ -37,9 +37,11 @@ CAMBIO_R16: DEC-046–050 según alcance, localizadores regenerados.
 
 CAMBIO_R17: DEC-064: sucesión imperial. (26/12/2026). Localizadores regenerados.
 
+CAMBIO_R18: DEC-069; simbiosis, esencia humana, singularidad del Intermedio y filosofía de las Capacidades del Vínculo.
+
 ### Navegación local de CANON-WORLD
 
-Índice de encabezados del cuerpo íntegro en **revisión activa r17**. Línea 1 = primera línea de contenido del cuerpo tras INICIO_FUENTE (sin las líneas en blanco iniciales). No son líneas del contenedor. Los encabezados sólo localizan; consultar el pasaje original.
+Índice de encabezados del cuerpo íntegro en **revisión activa r18**. Línea 1 = primera línea de contenido del cuerpo tras INICIO_FUENTE (sin las líneas en blanco iniciales). No son líneas del contenedor. Los encabezados sólo localizan; consultar el pasaje original.
 
 | Línea de la fuente r17 | Ruta / encabezado literal |
 |---:|---|
@@ -56,400 +58,403 @@ CAMBIO_R17: DEC-064: sucesión imperial. (26/12/2026). Localizadores regenerados
 | 114 | 3. Metafísica: el inter-esse > 3.2. De la vida a la magia |
 | 130 | 3. Metafísica: el inter-esse > 3.3. La metafísica no está resuelta |
 | 152 | 4. El Vínculo |
-| 170 | 4. El Vínculo > 4.1. El Intermedio |
-| 178 | 4. El Vínculo > 4.1. El Intermedio > 4.1.1. Objetos integrados y tránsito al Intermedio |
-| 186 | 4. El Vínculo > 4.2. Una criatura, una línea, un Vínculo |
-| 196 | 4. El Vínculo > 4.3. Profundidad y comunicación |
-| 208 | 5. Estamento de Invocadores |
-| 216 | 5. Estamento de Invocadores > Despertado |
-| 222 | 5. Estamento de Invocadores > Iniciado |
-| 228 | 5. Estamento de Invocadores > Adepto |
-| 232 | 5. Estamento de Invocadores > Invocador |
-| 240 | 5. Estamento de Invocadores > Magíster |
-| 246 | 5. Estamento de Invocadores > Arconte |
-| 258 | 6. Límites operativos del Vínculo |
-| 262 | 6. Límites operativos del Vínculo > 6.1. Preparación |
-| 270 | 6. Límites operativos del Vínculo > 6.2. Simultaneidad |
-| 276 | 6. Límites operativos del Vínculo > 6.3. Técnicas |
-| 282 | 6. Límites operativos del Vínculo > 6.4. Manifestaciones |
-| 296 | 6. Límites operativos del Vínculo > 6.5. Problemas de estado |
-| 324 | 6. Límites operativos del Vínculo > 6.6. Capacidades del Vínculo |
-| 336 | 7. Criaturas |
-| 344 | 7. Criaturas > 7.1. Categorías de poder |
-| 356 | 7. Criaturas > 7.2. Tipos |
-| 376 | 7. Criaturas > 7.3. Transfiguración |
-| 394 | 7. Criaturas > 7.4. Criaturas como memoria histórica |
-| 416 | 7. Criaturas > 7.5. Contrapartes naturales y condición preprimordial |
-| 435 | 7. Criaturas > 7.6. Cosmología de los nueve Primordiales — conocimiento de autor |
-| 437 | 7. Criaturas > 7.6. Cosmología de los nueve Primordiales — conocimiento de autor > La creación y sus relaciones de origen |
-| 449 | 7. Criaturas > 7.6. Cosmología de los nueve Primordiales — conocimiento de autor > La asimetría original de la luz y la oscuridad |
-| 463 | 7. Criaturas > 7.6. Cosmología de los nueve Primordiales — conocimiento de autor > El cierre del círculo: Chronoboros |
-| 475 | 7. Criaturas > 7.6. Cosmología de los nueve Primordiales — conocimiento de autor > Principios y localizaciones — conocimiento de autor |
-| 492 | 7. Criaturas > 7.6. Cosmología de los nueve Primordiales — conocimiento de autor > Defensa del continente del fuego — conocimiento de autor |
-| 501 | 7. Criaturas > 7.6. Cosmología de los nueve Primordiales — conocimiento de autor > 7.6.1. Profecía del viajero — tradición reservada |
-| 509 | 7. Criaturas > 7.6. Cosmología de los nueve Primordiales — conocimiento de autor > 7.6.2. Bosque de los Arcontes — conocimiento reservado y de autor |
-| 519 | 7. Criaturas > 7.7. Dominio y Trascendencia |
-| 523 | 8. Muerte y liberación |
-| 548 | 9. Cómo las criaturas construyen sociedades |
-| 586 | 10. Imperio de Solmer |
-| 606 | 10. Imperio de Solmer > Lengua: solmerio |
-| 620 | 11. Liran |
-| 642 | 11. Liran > Hagen Veyr y los Jinetes de Dragón |
-| 646 | 11. Liran > Lengua: lirven |
-| 658 | 12. Corona Azur |
-| 672 | 12. Corona Azur > Corona y grandes casas |
-| 676 | 12. Corona Azur > Vigilia de las Candelas |
-| 680 | 12. Corona Azur > Aguja del Mediodía |
-| 686 | 12. Corona Azur > Versants |
-| 690 | 12. Corona Azur > Versants > Las peculiaridades de la Vigilia |
-| 696 | 12. Corona Azur > Versants > El Padre de las Candelas |
-| 708 | 12. Corona Azur > Versants > Chronoboros — conocimiento de autor |
-| 714 | 12. Corona Azur > Versants > Etienne de Versants y su relación con el pueblo |
-| 718 | 12. Corona Azur > Anesi |
-| 726 | 12. Corona Azur > Castillo de Mentón |
-| 734 | 12. Corona Azur > Lengua: azurés |
-| 744 | 13. Reinos del Viento |
-| 768 | 13. Reinos del Viento > Lenguas: khurai y shenzai |
-| 784 | 14. Valmor |
-| 814 | 14. Valmor > Lengua: valmorio |
-| 824 | 15. Dominio de las Mareas |
-| 850 | 15. Dominio de las Mareas > Lengua: maray |
-| 862 | 16. Dominio de Aurelia |
-| 886 | 16. Dominio de Aurelia > Lenguas: aurelí y sus dialectos |
-| 898 | 17. Tierras de Coralis |
-| 916 | 17. Tierras de Coralis > Lenguas: coralí y el continuo oriental |
-| 928 | 18. Corona de Verdantis |
-| 960 | 18. Corona de Verdantis > Lengua: verdari |
-| 972 | 19. Naciones de Kelanor |
-| 1006 | 19. Naciones de Kelanor > Lengua: kelárico |
-| 1018 | 20. Navegantes de las Corrientes |
-| 1052 | 20. Navegantes de las Corrientes > 20.1. Los tres Arcontes de Morante |
-| 1066 | 20. Navegantes de las Corrientes > 20.2. Economía de Morante |
-| 1091 | 20. Navegantes de las Corrientes > 20.3. Lenguas de Morante |
-| 1107 | 21. Lenguas de Somundar — tabla de referencia |
-| 1129 | 22. Religión |
-| 1165 | 22. Religión > 22.1. Tradición marítima y conocimiento de Skoterion |
-| 1171 | 22. Religión > 22.1. Tradición marítima y conocimiento de Skoterion > El que se comía el mundo |
-| 1179 | 22. Religión > 22.1. Tradición marítima y conocimiento de Skoterion > Conocimiento reservado sobre las nieblas |
-| 1183 | 23. Guerra |
-| 1217 | 24. Comercio, viaje e información |
-| 1247 | 24. Comercio, viaje e información > 24.1. Difusión cultural y saber especializado |
-| 1253 | 24. Comercio, viaje e información > 24.2. Vida sexual y autonomía |
-| 1259 | 24. Comercio, viaje e información > 24.3. Mundo de las Sombras — conocimiento reservado |
-| 1263 | 25. Relaciones entre culturas |
-| 1293 | 26. Materiales y objetos de Somundar |
-| 1294 | 26. Materiales y objetos de Somundar > Propósito y estado del documento |
-| 1316 | 26. Materiales y objetos de Somundar > 1. Principios generales |
-| 1318 | 26. Materiales y objetos de Somundar > 1. Principios generales > Objetos integrados en Transfiguraciones |
-| 1322 | 26. Materiales y objetos de Somundar > 1. Principios generales > 1.1. Un material no conserva una técnica |
-| 1336 | 26. Materiales y objetos de Somundar > 1. Principios generales > 1.2. La propiedad activa suele perderse |
-| 1348 | 26. Materiales y objetos de Somundar > 1. Principios generales > 1.3. Algunas propiedades sobreviven parcialmente |
-| 1362 | 26. Materiales y objetos de Somundar > 1. Principios generales > 1.4. Primera forma y formas transfiguradas |
-| 1376 | 26. Materiales y objetos de Somundar > 1. Principios generales > 1.5. No existe una industria moderna de criaturas |
-| 1394 | 26. Materiales y objetos de Somundar > 1. Principios generales > 1.6. La crueldad existe |
-| 1410 | 26. Materiales y objetos de Somundar > 2. Escala de disponibilidad comercial |
-| 1428 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas |
-| 1430 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.1. Pluma y plumón de Pirarín |
-| 1436 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.1. Pluma y plumón de Pirarín > Propiedades |
-| 1442 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.1. Pluma y plumón de Pirarín > Usos |
-| 1453 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.1. Pluma y plumón de Pirarín > Consecuencia cultural |
-| 1461 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.2. Pluma de Faresban |
-| 1467 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.2. Pluma de Faresban > Propiedades |
-| 1473 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.2. Pluma de Faresban > Usos |
-| 1482 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.2. Pluma de Faresban > Particularidad |
-| 1490 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.3. Pluma de Fényrax |
-| 1496 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.3. Pluma de Fényrax > Propiedad fundamental |
-| 1504 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.3. Pluma de Fényrax > La pluma de grabador |
-| 1517 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.3. Pluma de Fényrax > Usos |
-| 1529 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.3. Pluma de Fényrax > Límite esencial |
-| 1537 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.3. Pluma de Fényrax > Consecuencia cultural |
-| 1557 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.4. Fibra de Dalgoni |
-| 1563 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.4. Fibra de Dalgoni > Propiedades |
-| 1569 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.4. Fibra de Dalgoni > Usos |
-| 1582 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.4. Fibra de Dalgoni > Importancia |
-| 1590 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.5. Fibra y filamento de Copolusa |
-| 1596 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.5. Fibra y filamento de Copolusa > Propiedades |
-| 1600 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.5. Fibra y filamento de Copolusa > Usos |
-| 1611 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.5. Fibra y filamento de Copolusa > Límite |
-| 1619 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.6. Mucílago de Sonderir |
-| 1625 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.6. Mucílago de Sonderir > Propiedades |
-| 1631 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.6. Mucílago de Sonderir > Usos |
-| 1643 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.6. Mucílago de Sonderir > Consecuencia |
-| 1651 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.7. Escama de Vitrel |
-| 1657 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.7. Escama de Vitrel > Propiedades |
-| 1663 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.7. Escama de Vitrel > Usos |
-| 1675 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.7. Escama de Vitrel > Límite |
-| 1685 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.8. Placa de Talifano |
-| 1691 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.8. Placa de Talifano > Propiedades |
-| 1697 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.8. Placa de Talifano > Usos |
-| 1707 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.8. Placa de Talifano > Límite |
-| 1713 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.9. Escamas prismáticas de Irisela |
-| 1719 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.9. Escamas prismáticas de Irisela > Propiedades |
-| 1723 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.9. Escamas prismáticas de Irisela > Usos |
-| 1733 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.9. Escamas prismáticas de Irisela > Consecuencia |
-| 1739 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.10. Exuvia de Bráscajo |
-| 1745 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.10. Exuvia de Bráscajo > Propiedades |
-| 1749 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.10. Exuvia de Bráscajo > Usos |
-| 1759 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.10. Exuvia de Bráscajo > Límite |
-| 1765 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.11. Placa de Cervolasto |
-| 1771 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.11. Placa de Cervolasto > Propiedades |
-| 1777 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.11. Placa de Cervolasto > Usos |
-| 1787 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.12. Cuerno conductor de Pardochis |
-| 1793 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.12. Cuerno conductor de Pardochis > Propiedades |
-| 1799 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.12. Cuerno conductor de Pardochis > Usos directos |
-| 1807 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.12. Cuerno conductor de Pardochis > Consecuencia tecnológica mayor |
-| 1819 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.13. Cuerno mineralizado de Fulgurom |
-| 1825 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.13. Cuerno mineralizado de Fulgurom > Propiedades |
-| 1829 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.13. Cuerno mineralizado de Fulgurom > Usos |
-| 1837 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.13. Cuerno mineralizado de Fulgurom > Límite |
-| 1843 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.14. Púas de Raigral |
-| 1849 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.14. Púas de Raigral > Propiedades |
-| 1853 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.14. Púas de Raigral > Usos actuales |
-| 1864 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.15. Pelo de Nilloh |
-| 1870 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.15. Pelo de Nilloh > Propiedades |
-| 1874 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.15. Pelo de Nilloh > Usos |
-| 1884 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.15. Pelo de Nilloh > Consecuencia |
-| 1892 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.16. Pelo de Umbrín |
-| 1898 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.16. Pelo de Umbrín > Propiedades |
-| 1902 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.16. Pelo de Umbrín > Usos |
-| 1912 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.16. Pelo de Umbrín > Particularidad cultural |
-| 1920 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.17. «Pelaje» de Noctargo |
-| 1936 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.18. Cristales dorsales de Zercual |
-| 1942 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.18. Cristales dorsales de Zercual > Propiedades |
-| 1948 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.18. Cristales dorsales de Zercual > Usos |
-| 1957 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.18. Cristales dorsales de Zercual > Límite |
-| 1963 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.19. Cristal de Luminax |
-| 1969 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.19. Cristal de Luminax > Propiedades |
-| 1973 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.19. Cristal de Luminax > Usos |
-| 1985 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.20. Escamas de Brasal y Dracendra |
-| 1991 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.20. Escamas de Brasal y Dracendra > Propiedades |
-| 1997 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.20. Escamas de Brasal y Dracendra > Usos |
-| 2007 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.20. Escamas de Brasal y Dracendra > Límite |
-| 2015 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.21. Escamas de Valdrakar |
-| 2029 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.22. Garras de Nipto |
-| 2049 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.23. Garra de Palmatagma |
-| 2061 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.24. Material de Vetamur |
-| 2082 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina |
-| 2086 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.1. El papel es abundante; la encuadernación no |
-| 2110 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.2. Papel de fibra mixta |
-| 2126 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.3. Molino de papel |
-| 2142 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.4. Grados de papel |
-| 2144 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.4. Grados de papel > Papel basto |
-| 2150 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.4. Grados de papel > Papel de oficio |
-| 2156 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.4. Grados de papel > Papel de archivo |
-| 2164 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.4. Grados de papel > Papel secante |
-| 2172 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.5. Cuadernillos |
-| 2182 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.6. Cuadernos y libretas |
-| 2204 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.7. Libros |
-| 2212 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.8. Pluma ordinaria |
-| 2224 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.9. Pluma de Pirarín |
-| 2232 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.10. Pluma de Faresban |
-| 2240 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.11. Pluma de reserva |
-| 2269 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.12. Tinteros |
-| 2283 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.13. Tintas |
-| 2289 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.13. Tintas > Tinta prismática |
-| 2303 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.14. Carpetas y legajos |
-| 2321 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.15. Etiquetas |
-| 2337 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.16. Sobres y cartas |
-| 2345 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.17. Sellos |
-| 2362 | 26. Materiales y objetos de Somundar > 5. Óptica |
-| 2364 | 26. Materiales y objetos de Somundar > 5. Óptica > 5.1. La revolución de Vitrel |
-| 2379 | 26. Materiales y objetos de Somundar > 5. Óptica > 5.2. Gafas |
-| 2403 | 26. Materiales y objetos de Somundar > 5. Óptica > 5.3. Lupas |
-| 2418 | 26. Materiales y objetos de Somundar > 5. Óptica > 5.4. Catalejos |
-| 2436 | 26. Materiales y objetos de Somundar > 5. Óptica > 5.5. Catalejos y guerra |
-| 2453 | 26. Materiales y objetos de Somundar > 5. Óptica > 5.6. Agrimensura y arquitectura |
-| 2466 | 26. Materiales y objetos de Somundar > 5. Óptica > 5.7. Astronomía |
-| 2472 | 26. Materiales y objetos de Somundar > 5. Óptica > 5.8. Lo que no existe de forma ordinaria |
-| 2487 | 26. Materiales y objetos de Somundar > 6. Vida doméstica |
-| 2489 | 26. Materiales y objetos de Somundar > 6. Vida doméstica > 6.1. Colchones |
-| 2495 | 26. Materiales y objetos de Somundar > 6. Vida doméstica > 6.1. Colchones > Colchón de paja |
-| 2501 | 26. Materiales y objetos de Somundar > 6. Vida doméstica > 6.1. Colchones > Colchón de lana |
-| 2505 | 26. Materiales y objetos de Somundar > 6. Vida doméstica > 6.1. Colchones > Colchón mixto de Dalgoni |
-| 2513 | 26. Materiales y objetos de Somundar > 6. Vida doméstica > 6.1. Colchones > Colchón de Copolusa |
-| 2521 | 26. Materiales y objetos de Somundar > 6. Vida doméstica > 6.2. Almohadas |
-| 2534 | 26. Materiales y objetos de Somundar > 6. Vida doméstica > 6.3. Edredones y prendas acolchadas |
-| 2540 | 26. Materiales y objetos de Somundar > 6. Vida doméstica > 6.4. Cocina y hogar |
-| 2551 | 26. Materiales y objetos de Somundar > 6. Vida doméstica > 6.5. Iluminación |
-| 2570 | 26. Materiales y objetos de Somundar > 6. Vida doméstica > 6.6. Peceras luminosas |
-| 2584 | 26. Materiales y objetos de Somundar > 7. Talleres, metal y objetos de precisión |
-| 2586 | 26. Materiales y objetos de Somundar > 7. Talleres, metal y objetos de precisión > 7.1. El efecto de los Pirarines en la herrería |
-| 2602 | 26. Materiales y objetos de Somundar > 7. Talleres, metal y objetos de precisión > 7.2. Trabajo fino frente a trabajo pesado |
-| 2624 | 26. Materiales y objetos de Somundar > 7. Talleres, metal y objetos de precisión > 7.3. Placas de puerta |
-| 2643 | 26. Materiales y objetos de Somundar > 7. Talleres, metal y objetos de precisión > 7.4. Monedas |
-| 2657 | 26. Materiales y objetos de Somundar > 7. Talleres, metal y objetos de precisión > 7.5. Instrumentos graduados |
-| 2671 | 26. Materiales y objetos de Somundar > 7. Talleres, metal y objetos de precisión > 7.6. Joyería |
-| 2691 | 26. Materiales y objetos de Somundar > 8. Construcción y obra |
-| 2693 | 26. Materiales y objetos de Somundar > 8. Construcción y obra > 8.1. Gorim |
-| 2708 | 26. Materiales y objetos de Somundar > 8. Construcción y obra > 8.2. Targor |
-| 2722 | 26. Materiales y objetos de Somundar > 8. Construcción y obra > 8.3. Consecuencia arquitectónica |
-| 2740 | 26. Materiales y objetos de Somundar > 8. Construcción y obra > 8.4. Piedra extremadamente bien colocada |
-| 2748 | 26. Materiales y objetos de Somundar > 9. Agricultura, grano y procesamiento de alimentos |
-| 2750 | 26. Materiales y objetos de Somundar > 9. Agricultura, grano y procesamiento de alimentos > 9.1. Principio general |
-| 2769 | 26. Materiales y objetos de Somundar > 9. Agricultura, grano y procesamiento de alimentos > 9.2. Siega |
-| 2775 | 26. Materiales y objetos de Somundar > 9. Agricultura, grano y procesamiento de alimentos > 9.3. Trilla |
-| 2786 | 26. Materiales y objetos de Somundar > 9. Agricultura, grano y procesamiento de alimentos > 9.4. Aventado dirigido |
-| 2798 | 26. Materiales y objetos de Somundar > 9. Agricultura, grano y procesamiento de alimentos > 9.5. Graneros de aventado |
-| 2812 | 26. Materiales y objetos de Somundar > 9. Agricultura, grano y procesamiento de alimentos > 9.6. Secado de grano |
-| 2822 | 26. Materiales y objetos de Somundar > 9. Agricultura, grano y procesamiento de alimentos > 9.7. Secaderos inspirados en Pirarín |
-| 2828 | 26. Materiales y objetos de Somundar > 9. Agricultura, grano y procesamiento de alimentos > 9.8. Limpieza de canales |
-| 2844 | 26. Materiales y objetos de Somundar > 9. Agricultura, grano y procesamiento de alimentos > 9.9. Piedra y raíces |
-| 2852 | 26. Materiales y objetos de Somundar > 9. Agricultura, grano y procesamiento de alimentos > 9.10. Polinización |
-| 2866 | 26. Materiales y objetos de Somundar > 9. Agricultura, grano y procesamiento de alimentos > 9.11. Molinos |
-| 2881 | 26. Materiales y objetos de Somundar > 10. Transporte, embalaje y comercio |
-| 2883 | 26. Materiales y objetos de Somundar > 10. Transporte, embalaje y comercio > 10.1. Papel de embalaje |
-| 2895 | 26. Materiales y objetos de Somundar > 10. Transporte, embalaje y comercio > 10.2. Dalgoni como protección |
-| 2907 | 26. Materiales y objetos de Somundar > 10. Transporte, embalaje y comercio > 10.3. Etiquetado |
-| 2926 | 26. Materiales y objetos de Somundar > 11. Anacronismos permitidos |
-| 2930 | 26. Materiales y objetos de Somundar > 11. Anacronismos permitidos > 11.1. Comunes o relativamente comunes |
-| 2947 | 26. Materiales y objetos de Somundar > 11. Anacronismos permitidos > 11.2. Especializados |
-| 2958 | 26. Materiales y objetos de Somundar > 11. Anacronismos permitidos > 11.3. Excepcionales |
-| 2968 | 26. Materiales y objetos de Somundar > 12. Anacronismos que NO se conceden |
-| 2994 | 26. Materiales y objetos de Somundar > 13. Materiales sin aplicación útil o con utilidad decepcionante |
-| 2998 | 26. Materiales y objetos de Somundar > 13. Materiales sin aplicación útil o con utilidad decepcionante > 13.1. Noctargo |
-| 3004 | 26. Materiales y objetos de Somundar > 13. Materiales sin aplicación útil o con utilidad decepcionante > 13.2. Vetamur |
-| 3008 | 26. Materiales y objetos de Somundar > 13. Materiales sin aplicación útil o con utilidad decepcionante > 13.3. Gorim y Targor |
-| 3014 | 26. Materiales y objetos de Somundar > 13. Materiales sin aplicación útil o con utilidad decepcionante > 13.4. Nimburu y Nimbaro |
-| 3020 | 26. Materiales y objetos de Somundar > 13. Materiales sin aplicación útil o con utilidad decepcionante > 13.5. Bural |
-| 3026 | 26. Materiales y objetos de Somundar > 13. Materiales sin aplicación útil o con utilidad decepcionante > 13.6. Fulgocerno |
-| 3032 | 26. Materiales y objetos de Somundar > 14. Materiales y aplicaciones todavía no descubiertos |
-| 3038 | 26. Materiales y objetos de Somundar > 14. Materiales y aplicaciones todavía no descubiertos > 14.1. Fijación de sombra de Noctargo |
-| 3048 | 26. Materiales y objetos de Somundar > 14. Materiales y aplicaciones todavía no descubiertos > 14.2. Memoria luminosa de Talifano |
-| 3058 | 26. Materiales y objetos de Somundar > 14. Materiales y aplicaciones todavía no descubiertos > 14.3. Púas de Raigral y química eléctrica |
-| 3066 | 26. Materiales y objetos de Somundar > 14. Materiales y aplicaciones todavía no descubiertos > 14.4. Microestructura de Nimburu |
-| 3074 | 26. Materiales y objetos de Somundar > 14. Materiales y aplicaciones todavía no descubiertos > 14.5. Cristales de Zercual como selección mineral |
-| 3080 | 26. Materiales y objetos de Somundar > 14. Materiales y aplicaciones todavía no descubiertos > 14.6. Estructuras prismáticas de Irisela |
-| 3090 | 26. Materiales y objetos de Somundar > 15. Consecuencias culturales iniciales por región |
-| 3094 | 26. Materiales y objetos de Somundar > 15. Consecuencias culturales iniciales por región > 15.1. Solmer |
-| 3100 | 26. Materiales y objetos de Somundar > 15. Consecuencias culturales iniciales por región > 15.1. Solmer > Administración |
-| 3114 | 26. Materiales y objetos de Somundar > 15. Consecuencias culturales iniciales por región > 15.1. Solmer > Universidad |
-| 3130 | 26. Materiales y objetos de Somundar > 15. Consecuencias culturales iniciales por región > 15.1. Solmer > Fénix y oficios |
-| 3155 | 26. Materiales y objetos de Somundar > 15. Consecuencias culturales iniciales por región > 15.1. Solmer > Tarsia |
-| 3168 | 26. Materiales y objetos de Somundar > 15. Consecuencias culturales iniciales por región > 15.2. Liran |
-| 3172 | 26. Materiales y objetos de Somundar > 15. Consecuencias culturales iniciales por región > 15.2. Liran > Metalurgia y dragones |
-| 3185 | 26. Materiales y objetos de Somundar > 15. Consecuencias culturales iniciales por región > 15.2. Liran > Orfebrería |
-| 3198 | 26. Materiales y objetos de Somundar > 15. Consecuencias culturales iniciales por región > 15.2. Liran > Óptica |
-| 3210 | 26. Materiales y objetos de Somundar > 15. Consecuencias culturales iniciales por región > 15.3. Corona Azur |
-| 3214 | 26. Materiales y objetos de Somundar > 15. Consecuencias culturales iniciales por región > 15.3. Corona Azur > Umbrín |
-| 3228 | 26. Materiales y objetos de Somundar > 15. Consecuencias culturales iniciales por región > 15.3. Corona Azur > Noctargo |
-| 3236 | 26. Materiales y objetos de Somundar > 15. Consecuencias culturales iniciales por región > 15.3. Corona Azur > Documentos de casa |
-| 3244 | 26. Materiales y objetos de Somundar > 16. Objetos cotidianos de referencia rápida |
-| 3272 | 26. Materiales y objetos de Somundar > 17. Técnicas de oficio derivadas de criaturas |
-| 3276 | 26. Materiales y objetos de Somundar > 17. Técnicas de oficio derivadas de criaturas > 17.1. Aventado continuo |
-| 3280 | 26. Materiales y objetos de Somundar > 17. Técnicas de oficio derivadas de criaturas > 17.2. Secado templado |
-| 3284 | 26. Materiales y objetos de Somundar > 17. Técnicas de oficio derivadas de criaturas > 17.3. Encolado reversible |
-| 3288 | 26. Materiales y objetos de Somundar > 17. Técnicas de oficio derivadas de criaturas > 17.4. Pulido de escama |
-| 3292 | 26. Materiales y objetos de Somundar > 17. Técnicas de oficio derivadas de criaturas > 17.5. Ennegrecido de tubo |
-| 3296 | 26. Materiales y objetos de Somundar > 17. Técnicas de oficio derivadas de criaturas > 17.6. Grabado por fricción |
-| 3300 | 26. Materiales y objetos de Somundar > 17. Técnicas de oficio derivadas de criaturas > 17.7. Conducción de tormenta |
-| 3306 | 26. Materiales y objetos de Somundar > 17. Técnicas de oficio derivadas de criaturas > 17.8. Prensado de papel con fibra larga |
-| 3312 | 26. Materiales y objetos de Somundar > 18. Principio de diseño para futuras incorporaciones |
-| 3331 | 26. Materiales y objetos de Somundar > 19. Principio final |
-| 3359 | 26. Materiales y objetos de Somundar > 20. Materiales culturalmente importantes e industrias regionales |
-| 3361 | 26. Materiales y objetos de Somundar > 20. Materiales culturalmente importantes e industrias regionales > 20.1. Principio general: un material no crea una cultura por sí solo |
-| 3382 | 26. Materiales y objetos de Somundar > 20. Materiales culturalmente importantes e industrias regionales > 20.1. Principio general: un material no crea una cultura por sí solo > Material cultural |
-| 3392 | 26. Materiales y objetos de Somundar > 20. Materiales culturalmente importantes e industrias regionales > 20.1. Principio general: un material no crea una cultura por sí solo > Capacidad cultural |
-| 3404 | 26. Materiales y objetos de Somundar > 20. Materiales culturalmente importantes e industrias regionales > 20.1. Principio general: un material no crea una cultura por sí solo > Inspiración técnica |
-| 3418 | 26. Materiales y objetos de Somundar > 20. Materiales culturalmente importantes e industrias regionales > 20.2. La regla de la concentración histórica |
-| 3446 | 26. Materiales y objetos de Somundar > 20. Materiales culturalmente importantes e industrias regionales > 20.3. Tabla de especializaciones culturales |
-| 3466 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad |
-| 3468 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.1. La combinación que hizo posible el Imperio documental |
-| 3489 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.2. La matricería solariana |
-| 3524 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.3. La Cámara de Matrices |
-| 3557 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.4. El notariado solariano |
-| 3581 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.5. La marca prismática |
-| 3602 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.6. Placas de casa y cultura urbana |
-| 3627 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.7. Moneda, cecas y medidas |
-| 3646 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.8. Gremios y oficios asociados |
-| 3650 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.8. Gremios y oficios asociados > Matriceros |
-| 3654 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.8. Gremios y oficios asociados > Cortadores de sello |
-| 3658 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.8. Gremios y oficios asociados > Papeleros |
-| 3662 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.8. Gremios y oficios asociados > Encuadernadores |
-| 3666 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.8. Gremios y oficios asociados > Fabricantes de tintas |
-| 3670 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.8. Gremios y oficios asociados > Notarios y escribientes públicos |
-| 3674 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.8. Gremios y oficios asociados > Verificadores de ceca |
-| 3678 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.8. Gremios y oficios asociados > Ópticos |
-| 3686 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.9. El valor estratégico de una pluma de Fényrax |
-| 3709 | 26. Materiales y objetos de Somundar > 22. Liran: la industria de la custodia |
-| 3711 | 26. Materiales y objetos de Somundar > 22. Liran: la industria de la custodia > 22.1. Propiedad convertida en ingeniería |
-| 3735 | 26. Materiales y objetos de Somundar > 22. Liran: la industria de la custodia > 22.2. Las Casas de Custodia |
-| 3765 | 26. Materiales y objetos de Somundar > 22. Liran: la industria de la custodia > 22.3. Cerraduras lirenses |
-| 3784 | 26. Materiales y objetos de Somundar > 22. Liran: la industria de la custodia > 22.4. El templado asistido por criaturas |
-| 3809 | 26. Materiales y objetos de Somundar > 22. Liran: la industria de la custodia > 22.5. Escama dracónica como material de taller |
-| 3826 | 26. Materiales y objetos de Somundar > 22. Liran: la industria de la custodia > 22.6. Importación solariana y adaptación lirense |
-| 3852 | 26. Materiales y objetos de Somundar > 23. Corona Azur: la industria de la procedencia |
-| 3854 | 26. Materiales y objetos de Somundar > 23. Corona Azur: la industria de la procedencia > 23.1. La casa como unidad material |
-| 3872 | 26. Materiales y objetos de Somundar > 23. Corona Azur: la industria de la procedencia > 23.2. El hilo de casa |
-| 3903 | 26. Materiales y objetos de Somundar > 23. Corona Azur: la industria de la procedencia > 23.3. Talleres de librea |
-| 3928 | 26. Materiales y objetos de Somundar > 23. Corona Azur: la industria de la procedencia > 23.4. Lo que Noctargo no proporciona |
-| 3942 | 26. Materiales y objetos de Somundar > 23. Corona Azur: la industria de la procedencia > 23.5. Autenticidad azur frente a autenticidad solariana |
-| 3964 | 26. Materiales y objetos de Somundar > 24. Reinos del Viento: velas para una tierra sin mar |
-| 3966 | 26. Materiales y objetos de Somundar > 24. Reinos del Viento: velas para una tierra sin mar > 24.1. Pelo de corriente |
-| 3986 | 26. Materiales y objetos de Somundar > 24. Reinos del Viento: velas para una tierra sin mar > 24.2. Uso real de una cerda de Nimburai |
-| 4006 | 26. Materiales y objetos de Somundar > 24. Reinos del Viento: velas para una tierra sin mar > 24.3. Carros de vela |
-| 4036 | 26. Materiales y objetos de Somundar > 24. Reinos del Viento: velas para una tierra sin mar > 24.4. Caminos de viento |
-| 4063 | 26. Materiales y objetos de Somundar > 24. Reinos del Viento: velas para una tierra sin mar > 24.5. Las casas que viajan |
-| 4079 | 26. Materiales y objetos de Somundar > 24. Reinos del Viento: velas para una tierra sin mar > 24.6. Monasterios como archivos meteorológicos |
-| 4100 | 26. Materiales y objetos de Somundar > 25. Valmor: construir es responder |
-| 4102 | 26. Materiales y objetos de Somundar > 25. Valmor: construir es responder > 25.1. El material principal es la colocación |
-| 4123 | 26. Materiales y objetos de Somundar > 25. Valmor: construir es responder > 25.2. Piedra asentada |
-| 4143 | 26. Materiales y objetos de Somundar > 25. Valmor: construir es responder > 25.3. Cofradías de asiento |
-| 4170 | 26. Materiales y objetos de Somundar > 25. Valmor: construir es responder > 25.4. Numegor no es una cantera |
-| 4194 | 26. Materiales y objetos de Somundar > 26. Dominio de las Mareas: gobernar el agua |
-| 4196 | 26. Materiales y objetos de Somundar > 26. Dominio de las Mareas: gobernar el agua > 26.1. Una industria sin material milagroso |
-| 4219 | 26. Materiales y objetos de Somundar > 26. Dominio de las Mareas: gobernar el agua > 26.2. Casas de compuerta |
-| 4242 | 26. Materiales y objetos de Somundar > 26. Dominio de las Mareas: gobernar el agua > 26.3. Consejos del Agua y obligación material |
-| 4262 | 26. Materiales y objetos de Somundar > 26. Dominio de las Mareas: gobernar el agua > 26.4. Luz viva en canales y puertos |
-| 4281 | 26. Materiales y objetos de Somundar > 27. Aurelia: caminos que se ven |
-| 4283 | 26. Materiales y objetos de Somundar > 27. Aurelia: caminos que se ven > 27.1. La geografía convierte la luz en infraestructura |
-| 4293 | 26. Materiales y objetos de Somundar > 27. Aurelia: caminos que se ven > 27.2. Torres de señal |
-| 4325 | 26. Materiales y objetos de Somundar > 27. Aurelia: caminos que se ven > 27.3. Santuarios de camino |
-| 4347 | 26. Materiales y objetos de Somundar > 27. Aurelia: caminos que se ven > 27.4. Archelia como límite a la comercialización |
-| 4361 | 26. Materiales y objetos de Somundar > 28. Coralis: agricultura como red |
-| 4363 | 26. Materiales y objetos de Somundar > 28. Coralis: agricultura como red > 28.1. El valor de una criatura que no destruye nada |
-| 4371 | 26. Materiales y objetos de Somundar > 28. Coralis: agricultura como red > 28.2. Comunidades de canal |
-| 4390 | 26. Materiales y objetos de Somundar > 28. Coralis: agricultura como red > 28.3. Viveros de agua |
-| 4405 | 26. Materiales y objetos de Somundar > 28. Coralis: agricultura como red > 28.4. Mercado de semilla |
-| 4424 | 26. Materiales y objetos de Somundar > 29. Verdantis: materiales que obligan a pensar en generaciones |
-| 4426 | 26. Materiales y objetos de Somundar > 29. Verdantis: materiales que obligan a pensar en generaciones > 29.1. Madera de asta de Varemar |
-| 4457 | 26. Materiales y objetos de Somundar > 29. Verdantis: materiales que obligan a pensar en generaciones > 29.2. Savia áurea de Vercosalvi |
-| 4469 | 26. Materiales y objetos de Somundar > 29. Verdantis: materiales que obligan a pensar en generaciones > 29.2. Savia áurea de Vercosalvi > Propiedades |
-| 4492 | 26. Materiales y objetos de Somundar > 29. Verdantis: materiales que obligan a pensar en generaciones > 29.3. Monedas del Vercosalvi |
-| 4494 | 26. Materiales y objetos de Somundar > 29. Verdantis: materiales que obligan a pensar en generaciones > 29.3. Monedas del Vercosalvi > Origen y naturaleza — conocimiento de autor |
-| 4502 | 26. Materiales y objetos de Somundar > 29. Verdantis: materiales que obligan a pensar en generaciones > 29.3. Monedas del Vercosalvi > Reconocimiento y valor |
-| 4512 | 26. Materiales y objetos de Somundar > 29. Verdantis: materiales que obligan a pensar en generaciones > 29.4. Armas de savia áurea |
-| 4537 | 26. Materiales y objetos de Somundar > 29. Verdantis: materiales que obligan a pensar en generaciones > 29.5. Santuarios de continuidad |
-| 4557 | 26. Materiales y objetos de Somundar > 29. Verdantis: materiales que obligan a pensar en generaciones > 29.6. La tentación económica |
-| 4575 | 26. Materiales y objetos de Somundar > 30. Kelanor: una industria construida contra el robo y la montaña |
-| 4577 | 26. Materiales y objetos de Somundar > 30. Kelanor: una industria construida contra el robo y la montaña > 30.1. Grotín como problema de ingeniería |
-| 4600 | 26. Materiales y objetos de Somundar > 30. Kelanor: una industria construida contra el robo y la montaña > 30.2. El Grotín convertido en inspector |
-| 4619 | 26. Materiales y objetos de Somundar > 30. Kelanor: una industria construida contra el robo y la montaña > 30.3. Nipto y el diseño minero |
-| 4645 | 26. Materiales y objetos de Somundar > 30. Kelanor: una industria construida contra el robo y la montaña > 30.4. Hermandades de galería |
-| 4665 | 26. Materiales y objetos de Somundar > 30. Kelanor: una industria construida contra el robo y la montaña > 30.5. Corvexan y Gremorak no producen un supermetal |
-| 4692 | 26. Materiales y objetos de Somundar > 31. Navegantes de las Corrientes: tecnología sin separar a la criatura |
-| 4694 | 26. Materiales y objetos de Somundar > 31. Navegantes de las Corrientes: tecnología sin separar a la criatura > 31.1. Morante como prueba del principio |
-| 4719 | 26. Materiales y objetos de Somundar > 31. Navegantes de las Corrientes: tecnología sin separar a la criatura > 31.2. La óptica navegante |
-| 4741 | 26. Materiales y objetos de Somundar > 31. Navegantes de las Corrientes: tecnología sin separar a la criatura > 31.3. Talleres de aparejo |
-| 4769 | 26. Materiales y objetos de Somundar > 31. Navegantes de las Corrientes: tecnología sin separar a la criatura > 31.4. Autoridad funcional |
-| 4785 | 26. Materiales y objetos de Somundar > 32. Difusión: por qué una innovación no borra las diferencias culturales |
-| 4787 | 26. Materiales y objetos de Somundar > 32. Difusión: por qué una innovación no borra las diferencias culturales > 32.1. Comprar el material no equivale a comprar el conocimiento |
-| 4824 | 26. Materiales y objetos de Somundar > 32. Difusión: por qué una innovación no borra las diferencias culturales > 32.2. Objetos viajeros, industrias sedentarias |
-| 4849 | 26. Materiales y objetos de Somundar > 32. Difusión: por qué una innovación no borra las diferencias culturales > 32.3. El lujo es internacional; la costumbre es local |
-| 4879 | 26. Materiales y objetos de Somundar > 33. Criaturas míticas y su huella material |
-| 4902 | 26. Materiales y objetos de Somundar > 34. Imágenes culturales recurrentes para la narración |
-| 4906 | 26. Materiales y objetos de Somundar > 34. Imágenes culturales recurrentes para la narración > Solmer |
-| 4915 | 26. Materiales y objetos de Somundar > 34. Imágenes culturales recurrentes para la narración > Liran |
-| 4923 | 26. Materiales y objetos de Somundar > 34. Imágenes culturales recurrentes para la narración > Corona Azur |
-| 4929 | 26. Materiales y objetos de Somundar > 34. Imágenes culturales recurrentes para la narración > Reinos del Viento |
-| 4936 | 26. Materiales y objetos de Somundar > 34. Imágenes culturales recurrentes para la narración > Valmor |
-| 4942 | 26. Materiales y objetos de Somundar > 34. Imágenes culturales recurrentes para la narración > Mareas |
-| 4949 | 26. Materiales y objetos de Somundar > 34. Imágenes culturales recurrentes para la narración > Aurelia |
-| 4955 | 26. Materiales y objetos de Somundar > 34. Imágenes culturales recurrentes para la narración > Coralis |
-| 4961 | 26. Materiales y objetos de Somundar > 34. Imágenes culturales recurrentes para la narración > Verdantis |
-| 4967 | 26. Materiales y objetos de Somundar > 34. Imágenes culturales recurrentes para la narración > Kelanor |
-| 4974 | 26. Materiales y objetos de Somundar > 34. Imágenes culturales recurrentes para la narración > Navegantes |
-| 4983 | 26. Materiales y objetos de Somundar > 35. Principio de diseño regional |
-| 5008 | 27. Principio final |
+| 184 | 4. El Vínculo > 4.1. El Intermedio |
+| 194 | 4. El Vínculo > 4.1. El Intermedio > 4.1.1. Objetos integrados y tránsito al Intermedio |
+| 202 | 4. El Vínculo > 4.2. Una criatura, una línea, un Vínculo |
+| 212 | 4. El Vínculo > 4.3. Profundidad y comunicación |
+| 224 | 5. Estamento de Invocadores |
+| 232 | 5. Estamento de Invocadores > Despertado |
+| 238 | 5. Estamento de Invocadores > Iniciado |
+| 244 | 5. Estamento de Invocadores > Adepto |
+| 248 | 5. Estamento de Invocadores > Invocador |
+| 256 | 5. Estamento de Invocadores > Magíster |
+| 262 | 5. Estamento de Invocadores > Arconte |
+| 274 | 6. Límites operativos del Vínculo |
+| 278 | 6. Límites operativos del Vínculo > 6.1. Preparación |
+| 286 | 6. Límites operativos del Vínculo > 6.2. Simultaneidad |
+| 292 | 6. Límites operativos del Vínculo > 6.3. Técnicas |
+| 298 | 6. Límites operativos del Vínculo > 6.4. Manifestaciones |
+| 312 | 6. Límites operativos del Vínculo > 6.5. Problemas de estado |
+| 340 | 6. Límites operativos del Vínculo > 6.6. Capacidades del Vínculo |
+| 352 | 7. Criaturas |
+| 360 | 7. Criaturas > 7.1. Categorías de poder |
+| 372 | 7. Criaturas > 7.2. Tipos |
+| 392 | 7. Criaturas > 7.3. Transfiguración |
+| 410 | 7. Criaturas > 7.4. Criaturas como memoria histórica |
+| 432 | 7. Criaturas > 7.5. Contrapartes naturales y condición preprimordial |
+| 451 | 7. Criaturas > 7.6. Cosmología de los nueve Primordiales — conocimiento de autor |
+| 453 | 7. Criaturas > 7.6. Cosmología de los nueve Primordiales — conocimiento de autor > La creación y sus relaciones de origen |
+| 465 | 7. Criaturas > 7.6. Cosmología de los nueve Primordiales — conocimiento de autor > La asimetría original de la luz y la oscuridad |
+| 479 | 7. Criaturas > 7.6. Cosmología de los nueve Primordiales — conocimiento de autor > El cierre del círculo: Chronoboros |
+| 491 | 7. Criaturas > 7.6. Cosmología de los nueve Primordiales — conocimiento de autor > Principios y localizaciones — conocimiento de autor |
+| 508 | 7. Criaturas > 7.6. Cosmología de los nueve Primordiales — conocimiento de autor > Defensa del continente del fuego — conocimiento de autor |
+| 517 | 7. Criaturas > 7.6. Cosmología de los nueve Primordiales — conocimiento de autor > 7.6.1. Profecía del viajero — tradición reservada |
+| 525 | 7. Criaturas > 7.6. Cosmología de los nueve Primordiales — conocimiento de autor > 7.6.2. Bosque de los Arcontes — conocimiento reservado y de autor |
+| 535 | 7. Criaturas > 7.7. Dominio y Trascendencia |
+| 539 | 8. Muerte y liberación |
+| 564 | 9. Cómo las criaturas construyen sociedades |
+| 602 | 10. Imperio de Solmer |
+| 622 | 10. Imperio de Solmer > Lengua: solmerio |
+| 636 | 11. Liran |
+| 658 | 11. Liran > Hagen Veyr y los Jinetes de Dragón |
+| 662 | 11. Liran > Lengua: lirven |
+| 674 | 12. Corona Azur |
+| 688 | 12. Corona Azur > Corona y grandes casas |
+| 692 | 12. Corona Azur > Vigilia de las Candelas |
+| 696 | 12. Corona Azur > Aguja del Mediodía |
+| 702 | 12. Corona Azur > Versants |
+| 706 | 12. Corona Azur > Versants > Las peculiaridades de la Vigilia |
+| 712 | 12. Corona Azur > Versants > El Padre de las Candelas |
+| 724 | 12. Corona Azur > Versants > Chronoboros — conocimiento de autor |
+| 730 | 12. Corona Azur > Versants > Etienne de Versants y su relación con el pueblo |
+| 734 | 12. Corona Azur > Anesi |
+| 742 | 12. Corona Azur > Castillo de Mentón |
+| 750 | 12. Corona Azur > Lengua: azurés |
+| 760 | 13. Reinos del Viento |
+| 784 | 13. Reinos del Viento > Lenguas: khurai y shenzai |
+| 800 | 14. Valmor |
+| 830 | 14. Valmor > Lengua: valmorio |
+| 840 | 15. Dominio de las Mareas |
+| 866 | 15. Dominio de las Mareas > Lengua: maray |
+| 878 | 16. Dominio de Aurelia |
+| 902 | 16. Dominio de Aurelia > Lenguas: aurelí y sus dialectos |
+| 914 | 17. Tierras de Coralis |
+| 932 | 17. Tierras de Coralis > Lenguas: coralí y el continuo oriental |
+| 944 | 18. Corona de Verdantis |
+| 976 | 18. Corona de Verdantis > Lengua: verdari |
+| 988 | 19. Naciones de Kelanor |
+| 1022 | 19. Naciones de Kelanor > Lengua: kelárico |
+| 1034 | 20. Navegantes de las Corrientes |
+| 1068 | 20. Navegantes de las Corrientes > 20.1. Los tres Arcontes de Morante |
+| 1082 | 20. Navegantes de las Corrientes > 20.2. Economía de Morante |
+| 1107 | 20. Navegantes de las Corrientes > 20.3. Lenguas de Morante |
+| 1123 | 21. Lenguas de Somundar — tabla de referencia |
+| 1145 | 22. Religión |
+| 1181 | 22. Religión > 22.1. Tradición marítima y conocimiento de Skoterion |
+| 1187 | 22. Religión > 22.1. Tradición marítima y conocimiento de Skoterion > El que se comía el mundo |
+| 1195 | 22. Religión > 22.1. Tradición marítima y conocimiento de Skoterion > Conocimiento reservado sobre las nieblas |
+| 1199 | 23. Guerra |
+| 1233 | 24. Comercio, viaje e información |
+| 1263 | 24. Comercio, viaje e información > 24.1. Difusión cultural y saber especializado |
+| 1269 | 24. Comercio, viaje e información > 24.2. Vida sexual y autonomía |
+| 1275 | 24. Comercio, viaje e información > 24.3. Mundo de las Sombras — conocimiento reservado |
+| 1279 | 25. Relaciones entre culturas |
+| 1309 | 26. Materiales y objetos de Somundar |
+| 1310 | 26. Materiales y objetos de Somundar > Propósito y estado del documento |
+| 1332 | 26. Materiales y objetos de Somundar > 1. Principios generales |
+| 1334 | 26. Materiales y objetos de Somundar > 1. Principios generales > Objetos integrados en Transfiguraciones |
+| 1338 | 26. Materiales y objetos de Somundar > 1. Principios generales > 1.1. Un material no conserva una técnica |
+| 1352 | 26. Materiales y objetos de Somundar > 1. Principios generales > 1.2. La propiedad activa suele perderse |
+| 1364 | 26. Materiales y objetos de Somundar > 1. Principios generales > 1.3. Algunas propiedades sobreviven parcialmente |
+| 1378 | 26. Materiales y objetos de Somundar > 1. Principios generales > 1.4. Primera forma y formas transfiguradas |
+| 1392 | 26. Materiales y objetos de Somundar > 1. Principios generales > 1.5. No existe una industria moderna de criaturas |
+| 1410 | 26. Materiales y objetos de Somundar > 1. Principios generales > 1.6. La crueldad existe |
+| 1426 | 26. Materiales y objetos de Somundar > 2. Escala de disponibilidad comercial |
+| 1444 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas |
+| 1446 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.1. Pluma y plumón de Pirarín |
+| 1452 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.1. Pluma y plumón de Pirarín > Propiedades |
+| 1458 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.1. Pluma y plumón de Pirarín > Usos |
+| 1469 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.1. Pluma y plumón de Pirarín > Consecuencia cultural |
+| 1477 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.2. Pluma de Faresban |
+| 1483 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.2. Pluma de Faresban > Propiedades |
+| 1489 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.2. Pluma de Faresban > Usos |
+| 1498 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.2. Pluma de Faresban > Particularidad |
+| 1506 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.3. Pluma de Fényrax |
+| 1512 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.3. Pluma de Fényrax > Propiedad fundamental |
+| 1520 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.3. Pluma de Fényrax > La pluma de grabador |
+| 1533 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.3. Pluma de Fényrax > Usos |
+| 1545 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.3. Pluma de Fényrax > Límite esencial |
+| 1553 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.3. Pluma de Fényrax > Consecuencia cultural |
+| 1573 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.4. Fibra de Dalgoni |
+| 1579 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.4. Fibra de Dalgoni > Propiedades |
+| 1585 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.4. Fibra de Dalgoni > Usos |
+| 1598 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.4. Fibra de Dalgoni > Importancia |
+| 1606 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.5. Fibra y filamento de Copolusa |
+| 1612 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.5. Fibra y filamento de Copolusa > Propiedades |
+| 1616 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.5. Fibra y filamento de Copolusa > Usos |
+| 1627 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.5. Fibra y filamento de Copolusa > Límite |
+| 1635 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.6. Mucílago de Sonderir |
+| 1641 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.6. Mucílago de Sonderir > Propiedades |
+| 1647 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.6. Mucílago de Sonderir > Usos |
+| 1659 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.6. Mucílago de Sonderir > Consecuencia |
+| 1667 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.7. Escama de Vitrel |
+| 1673 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.7. Escama de Vitrel > Propiedades |
+| 1679 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.7. Escama de Vitrel > Usos |
+| 1691 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.7. Escama de Vitrel > Límite |
+| 1701 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.8. Placa de Talifano |
+| 1707 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.8. Placa de Talifano > Propiedades |
+| 1713 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.8. Placa de Talifano > Usos |
+| 1723 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.8. Placa de Talifano > Límite |
+| 1729 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.9. Escamas prismáticas de Irisela |
+| 1735 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.9. Escamas prismáticas de Irisela > Propiedades |
+| 1739 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.9. Escamas prismáticas de Irisela > Usos |
+| 1749 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.9. Escamas prismáticas de Irisela > Consecuencia |
+| 1755 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.10. Exuvia de Bráscajo |
+| 1761 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.10. Exuvia de Bráscajo > Propiedades |
+| 1765 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.10. Exuvia de Bráscajo > Usos |
+| 1775 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.10. Exuvia de Bráscajo > Límite |
+| 1781 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.11. Placa de Cervolasto |
+| 1787 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.11. Placa de Cervolasto > Propiedades |
+| 1793 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.11. Placa de Cervolasto > Usos |
+| 1803 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.12. Cuerno conductor de Pardochis |
+| 1809 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.12. Cuerno conductor de Pardochis > Propiedades |
+| 1815 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.12. Cuerno conductor de Pardochis > Usos directos |
+| 1823 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.12. Cuerno conductor de Pardochis > Consecuencia tecnológica mayor |
+| 1835 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.13. Cuerno mineralizado de Fulgurom |
+| 1841 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.13. Cuerno mineralizado de Fulgurom > Propiedades |
+| 1845 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.13. Cuerno mineralizado de Fulgurom > Usos |
+| 1853 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.13. Cuerno mineralizado de Fulgurom > Límite |
+| 1859 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.14. Púas de Raigral |
+| 1865 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.14. Púas de Raigral > Propiedades |
+| 1869 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.14. Púas de Raigral > Usos actuales |
+| 1880 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.15. Pelo de Nilloh |
+| 1886 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.15. Pelo de Nilloh > Propiedades |
+| 1890 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.15. Pelo de Nilloh > Usos |
+| 1900 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.15. Pelo de Nilloh > Consecuencia |
+| 1908 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.16. Pelo de Umbrín |
+| 1914 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.16. Pelo de Umbrín > Propiedades |
+| 1918 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.16. Pelo de Umbrín > Usos |
+| 1928 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.16. Pelo de Umbrín > Particularidad cultural |
+| 1936 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.17. «Pelaje» de Noctargo |
+| 1952 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.18. Cristales dorsales de Zercual |
+| 1958 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.18. Cristales dorsales de Zercual > Propiedades |
+| 1964 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.18. Cristales dorsales de Zercual > Usos |
+| 1973 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.18. Cristales dorsales de Zercual > Límite |
+| 1979 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.19. Cristal de Luminax |
+| 1985 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.19. Cristal de Luminax > Propiedades |
+| 1989 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.19. Cristal de Luminax > Usos |
+| 2001 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.20. Escamas de Brasal y Dracendra |
+| 2007 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.20. Escamas de Brasal y Dracendra > Propiedades |
+| 2013 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.20. Escamas de Brasal y Dracendra > Usos |
+| 2023 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.20. Escamas de Brasal y Dracendra > Límite |
+| 2031 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.21. Escamas de Valdrakar |
+| 2045 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.22. Garras de Nipto |
+| 2065 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.23. Garra de Palmatagma |
+| 2077 | 26. Materiales y objetos de Somundar > 3. Catálogo principal de materiales derivados de criaturas > 3.24. Material de Vetamur |
+| 2098 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina |
+| 2102 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.1. El papel es abundante; la encuadernación no |
+| 2126 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.2. Papel de fibra mixta |
+| 2142 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.3. Molino de papel |
+| 2158 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.4. Grados de papel |
+| 2160 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.4. Grados de papel > Papel basto |
+| 2166 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.4. Grados de papel > Papel de oficio |
+| 2172 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.4. Grados de papel > Papel de archivo |
+| 2180 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.4. Grados de papel > Papel secante |
+| 2188 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.5. Cuadernillos |
+| 2198 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.6. Cuadernos y libretas |
+| 2220 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.7. Libros |
+| 2228 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.8. Pluma ordinaria |
+| 2240 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.9. Pluma de Pirarín |
+| 2248 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.10. Pluma de Faresban |
+| 2256 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.11. Pluma de reserva |
+| 2285 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.12. Tinteros |
+| 2299 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.13. Tintas |
+| 2305 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.13. Tintas > Tinta prismática |
+| 2319 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.14. Carpetas y legajos |
+| 2337 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.15. Etiquetas |
+| 2353 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.16. Sobres y cartas |
+| 2361 | 26. Materiales y objetos de Somundar > 4. Papel, escritura y oficina > 4.17. Sellos |
+| 2378 | 26. Materiales y objetos de Somundar > 5. Óptica |
+| 2380 | 26. Materiales y objetos de Somundar > 5. Óptica > 5.1. La revolución de Vitrel |
+| 2395 | 26. Materiales y objetos de Somundar > 5. Óptica > 5.2. Gafas |
+| 2419 | 26. Materiales y objetos de Somundar > 5. Óptica > 5.3. Lupas |
+| 2434 | 26. Materiales y objetos de Somundar > 5. Óptica > 5.4. Catalejos |
+| 2452 | 26. Materiales y objetos de Somundar > 5. Óptica > 5.5. Catalejos y guerra |
+| 2469 | 26. Materiales y objetos de Somundar > 5. Óptica > 5.6. Agrimensura y arquitectura |
+| 2482 | 26. Materiales y objetos de Somundar > 5. Óptica > 5.7. Astronomía |
+| 2488 | 26. Materiales y objetos de Somundar > 5. Óptica > 5.8. Lo que no existe de forma ordinaria |
+| 2503 | 26. Materiales y objetos de Somundar > 6. Vida doméstica |
+| 2505 | 26. Materiales y objetos de Somundar > 6. Vida doméstica > 6.1. Colchones |
+| 2511 | 26. Materiales y objetos de Somundar > 6. Vida doméstica > 6.1. Colchones > Colchón de paja |
+| 2517 | 26. Materiales y objetos de Somundar > 6. Vida doméstica > 6.1. Colchones > Colchón de lana |
+| 2521 | 26. Materiales y objetos de Somundar > 6. Vida doméstica > 6.1. Colchones > Colchón mixto de Dalgoni |
+| 2529 | 26. Materiales y objetos de Somundar > 6. Vida doméstica > 6.1. Colchones > Colchón de Copolusa |
+| 2537 | 26. Materiales y objetos de Somundar > 6. Vida doméstica > 6.2. Almohadas |
+| 2550 | 26. Materiales y objetos de Somundar > 6. Vida doméstica > 6.3. Edredones y prendas acolchadas |
+| 2556 | 26. Materiales y objetos de Somundar > 6. Vida doméstica > 6.4. Cocina y hogar |
+| 2567 | 26. Materiales y objetos de Somundar > 6. Vida doméstica > 6.5. Iluminación |
+| 2586 | 26. Materiales y objetos de Somundar > 6. Vida doméstica > 6.6. Peceras luminosas |
+| 2600 | 26. Materiales y objetos de Somundar > 7. Talleres, metal y objetos de precisión |
+| 2602 | 26. Materiales y objetos de Somundar > 7. Talleres, metal y objetos de precisión > 7.1. El efecto de los Pirarines en la herrería |
+| 2618 | 26. Materiales y objetos de Somundar > 7. Talleres, metal y objetos de precisión > 7.2. Trabajo fino frente a trabajo pesado |
+| 2640 | 26. Materiales y objetos de Somundar > 7. Talleres, metal y objetos de precisión > 7.3. Placas de puerta |
+| 2659 | 26. Materiales y objetos de Somundar > 7. Talleres, metal y objetos de precisión > 7.4. Monedas |
+| 2673 | 26. Materiales y objetos de Somundar > 7. Talleres, metal y objetos de precisión > 7.5. Instrumentos graduados |
+| 2687 | 26. Materiales y objetos de Somundar > 7. Talleres, metal y objetos de precisión > 7.6. Joyería |
+| 2707 | 26. Materiales y objetos de Somundar > 8. Construcción y obra |
+| 2709 | 26. Materiales y objetos de Somundar > 8. Construcción y obra > 8.1. Gorim |
+| 2724 | 26. Materiales y objetos de Somundar > 8. Construcción y obra > 8.2. Targor |
+| 2738 | 26. Materiales y objetos de Somundar > 8. Construcción y obra > 8.3. Consecuencia arquitectónica |
+| 2756 | 26. Materiales y objetos de Somundar > 8. Construcción y obra > 8.4. Piedra extremadamente bien colocada |
+| 2764 | 26. Materiales y objetos de Somundar > 9. Agricultura, grano y procesamiento de alimentos |
+| 2766 | 26. Materiales y objetos de Somundar > 9. Agricultura, grano y procesamiento de alimentos > 9.1. Principio general |
+| 2785 | 26. Materiales y objetos de Somundar > 9. Agricultura, grano y procesamiento de alimentos > 9.2. Siega |
+| 2791 | 26. Materiales y objetos de Somundar > 9. Agricultura, grano y procesamiento de alimentos > 9.3. Trilla |
+| 2802 | 26. Materiales y objetos de Somundar > 9. Agricultura, grano y procesamiento de alimentos > 9.4. Aventado dirigido |
+| 2814 | 26. Materiales y objetos de Somundar > 9. Agricultura, grano y procesamiento de alimentos > 9.5. Graneros de aventado |
+| 2828 | 26. Materiales y objetos de Somundar > 9. Agricultura, grano y procesamiento de alimentos > 9.6. Secado de grano |
+| 2838 | 26. Materiales y objetos de Somundar > 9. Agricultura, grano y procesamiento de alimentos > 9.7. Secaderos inspirados en Pirarín |
+| 2844 | 26. Materiales y objetos de Somundar > 9. Agricultura, grano y procesamiento de alimentos > 9.8. Limpieza de canales |
+| 2860 | 26. Materiales y objetos de Somundar > 9. Agricultura, grano y procesamiento de alimentos > 9.9. Piedra y raíces |
+| 2868 | 26. Materiales y objetos de Somundar > 9. Agricultura, grano y procesamiento de alimentos > 9.10. Polinización |
+| 2882 | 26. Materiales y objetos de Somundar > 9. Agricultura, grano y procesamiento de alimentos > 9.11. Molinos |
+| 2897 | 26. Materiales y objetos de Somundar > 10. Transporte, embalaje y comercio |
+| 2899 | 26. Materiales y objetos de Somundar > 10. Transporte, embalaje y comercio > 10.1. Papel de embalaje |
+| 2911 | 26. Materiales y objetos de Somundar > 10. Transporte, embalaje y comercio > 10.2. Dalgoni como protección |
+| 2923 | 26. Materiales y objetos de Somundar > 10. Transporte, embalaje y comercio > 10.3. Etiquetado |
+| 2942 | 26. Materiales y objetos de Somundar > 11. Anacronismos permitidos |
+| 2946 | 26. Materiales y objetos de Somundar > 11. Anacronismos permitidos > 11.1. Comunes o relativamente comunes |
+| 2963 | 26. Materiales y objetos de Somundar > 11. Anacronismos permitidos > 11.2. Especializados |
+| 2974 | 26. Materiales y objetos de Somundar > 11. Anacronismos permitidos > 11.3. Excepcionales |
+| 2984 | 26. Materiales y objetos de Somundar > 12. Anacronismos que NO se conceden |
+| 3010 | 26. Materiales y objetos de Somundar > 13. Materiales sin aplicación útil o con utilidad decepcionante |
+| 3014 | 26. Materiales y objetos de Somundar > 13. Materiales sin aplicación útil o con utilidad decepcionante > 13.1. Noctargo |
+| 3020 | 26. Materiales y objetos de Somundar > 13. Materiales sin aplicación útil o con utilidad decepcionante > 13.2. Vetamur |
+| 3024 | 26. Materiales y objetos de Somundar > 13. Materiales sin aplicación útil o con utilidad decepcionante > 13.3. Gorim y Targor |
+| 3030 | 26. Materiales y objetos de Somundar > 13. Materiales sin aplicación útil o con utilidad decepcionante > 13.4. Nimburu y Nimbaro |
+| 3036 | 26. Materiales y objetos de Somundar > 13. Materiales sin aplicación útil o con utilidad decepcionante > 13.5. Bural |
+| 3042 | 26. Materiales y objetos de Somundar > 13. Materiales sin aplicación útil o con utilidad decepcionante > 13.6. Fulgocerno |
+| 3048 | 26. Materiales y objetos de Somundar > 14. Materiales y aplicaciones todavía no descubiertos |
+| 3054 | 26. Materiales y objetos de Somundar > 14. Materiales y aplicaciones todavía no descubiertos > 14.1. Fijación de sombra de Noctargo |
+| 3064 | 26. Materiales y objetos de Somundar > 14. Materiales y aplicaciones todavía no descubiertos > 14.2. Memoria luminosa de Talifano |
+| 3074 | 26. Materiales y objetos de Somundar > 14. Materiales y aplicaciones todavía no descubiertos > 14.3. Púas de Raigral y química eléctrica |
+| 3082 | 26. Materiales y objetos de Somundar > 14. Materiales y aplicaciones todavía no descubiertos > 14.4. Microestructura de Nimburu |
+| 3090 | 26. Materiales y objetos de Somundar > 14. Materiales y aplicaciones todavía no descubiertos > 14.5. Cristales de Zercual como selección mineral |
+| 3096 | 26. Materiales y objetos de Somundar > 14. Materiales y aplicaciones todavía no descubiertos > 14.6. Estructuras prismáticas de Irisela |
+| 3106 | 26. Materiales y objetos de Somundar > 15. Consecuencias culturales iniciales por región |
+| 3110 | 26. Materiales y objetos de Somundar > 15. Consecuencias culturales iniciales por región > 15.1. Solmer |
+| 3116 | 26. Materiales y objetos de Somundar > 15. Consecuencias culturales iniciales por región > 15.1. Solmer > Administración |
+| 3130 | 26. Materiales y objetos de Somundar > 15. Consecuencias culturales iniciales por región > 15.1. Solmer > Universidad |
+| 3146 | 26. Materiales y objetos de Somundar > 15. Consecuencias culturales iniciales por región > 15.1. Solmer > Fénix y oficios |
+| 3171 | 26. Materiales y objetos de Somundar > 15. Consecuencias culturales iniciales por región > 15.1. Solmer > Tarsia |
+| 3184 | 26. Materiales y objetos de Somundar > 15. Consecuencias culturales iniciales por región > 15.2. Liran |
+| 3188 | 26. Materiales y objetos de Somundar > 15. Consecuencias culturales iniciales por región > 15.2. Liran > Metalurgia y dragones |
+| 3201 | 26. Materiales y objetos de Somundar > 15. Consecuencias culturales iniciales por región > 15.2. Liran > Orfebrería |
+| 3214 | 26. Materiales y objetos de Somundar > 15. Consecuencias culturales iniciales por región > 15.2. Liran > Óptica |
+| 3226 | 26. Materiales y objetos de Somundar > 15. Consecuencias culturales iniciales por región > 15.3. Corona Azur |
+| 3230 | 26. Materiales y objetos de Somundar > 15. Consecuencias culturales iniciales por región > 15.3. Corona Azur > Umbrín |
+| 3244 | 26. Materiales y objetos de Somundar > 15. Consecuencias culturales iniciales por región > 15.3. Corona Azur > Noctargo |
+| 3252 | 26. Materiales y objetos de Somundar > 15. Consecuencias culturales iniciales por región > 15.3. Corona Azur > Documentos de casa |
+| 3260 | 26. Materiales y objetos de Somundar > 16. Objetos cotidianos de referencia rápida |
+| 3288 | 26. Materiales y objetos de Somundar > 17. Técnicas de oficio derivadas de criaturas |
+| 3292 | 26. Materiales y objetos de Somundar > 17. Técnicas de oficio derivadas de criaturas > 17.1. Aventado continuo |
+| 3296 | 26. Materiales y objetos de Somundar > 17. Técnicas de oficio derivadas de criaturas > 17.2. Secado templado |
+| 3300 | 26. Materiales y objetos de Somundar > 17. Técnicas de oficio derivadas de criaturas > 17.3. Encolado reversible |
+| 3304 | 26. Materiales y objetos de Somundar > 17. Técnicas de oficio derivadas de criaturas > 17.4. Pulido de escama |
+| 3308 | 26. Materiales y objetos de Somundar > 17. Técnicas de oficio derivadas de criaturas > 17.5. Ennegrecido de tubo |
+| 3312 | 26. Materiales y objetos de Somundar > 17. Técnicas de oficio derivadas de criaturas > 17.6. Grabado por fricción |
+| 3316 | 26. Materiales y objetos de Somundar > 17. Técnicas de oficio derivadas de criaturas > 17.7. Conducción de tormenta |
+| 3322 | 26. Materiales y objetos de Somundar > 17. Técnicas de oficio derivadas de criaturas > 17.8. Prensado de papel con fibra larga |
+| 3328 | 26. Materiales y objetos de Somundar > 18. Principio de diseño para futuras incorporaciones |
+| 3347 | 26. Materiales y objetos de Somundar > 19. Principio final |
+| 3375 | 26. Materiales y objetos de Somundar > 20. Materiales culturalmente importantes e industrias regionales |
+| 3377 | 26. Materiales y objetos de Somundar > 20. Materiales culturalmente importantes e industrias regionales > 20.1. Principio general: un material no crea una cultura por sí solo |
+| 3398 | 26. Materiales y objetos de Somundar > 20. Materiales culturalmente importantes e industrias regionales > 20.1. Principio general: un material no crea una cultura por sí solo > Material cultural |
+| 3408 | 26. Materiales y objetos de Somundar > 20. Materiales culturalmente importantes e industrias regionales > 20.1. Principio general: un material no crea una cultura por sí solo > Capacidad cultural |
+| 3420 | 26. Materiales y objetos de Somundar > 20. Materiales culturalmente importantes e industrias regionales > 20.1. Principio general: un material no crea una cultura por sí solo > Inspiración técnica |
+| 3434 | 26. Materiales y objetos de Somundar > 20. Materiales culturalmente importantes e industrias regionales > 20.2. La regla de la concentración histórica |
+| 3462 | 26. Materiales y objetos de Somundar > 20. Materiales culturalmente importantes e industrias regionales > 20.3. Tabla de especializaciones culturales |
+| 3482 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad |
+| 3484 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.1. La combinación que hizo posible el Imperio documental |
+| 3505 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.2. La matricería solariana |
+| 3540 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.3. La Cámara de Matrices |
+| 3573 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.4. El notariado solariano |
+| 3597 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.5. La marca prismática |
+| 3618 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.6. Placas de casa y cultura urbana |
+| 3643 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.7. Moneda, cecas y medidas |
+| 3662 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.8. Gremios y oficios asociados |
+| 3666 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.8. Gremios y oficios asociados > Matriceros |
+| 3670 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.8. Gremios y oficios asociados > Cortadores de sello |
+| 3674 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.8. Gremios y oficios asociados > Papeleros |
+| 3678 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.8. Gremios y oficios asociados > Encuadernadores |
+| 3682 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.8. Gremios y oficios asociados > Fabricantes de tintas |
+| 3686 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.8. Gremios y oficios asociados > Notarios y escribientes públicos |
+| 3690 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.8. Gremios y oficios asociados > Verificadores de ceca |
+| 3694 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.8. Gremios y oficios asociados > Ópticos |
+| 3702 | 26. Materiales y objetos de Somundar > 21. Solmer: la industria de la autenticidad > 21.9. El valor estratégico de una pluma de Fényrax |
+| 3725 | 26. Materiales y objetos de Somundar > 22. Liran: la industria de la custodia |
+| 3727 | 26. Materiales y objetos de Somundar > 22. Liran: la industria de la custodia > 22.1. Propiedad convertida en ingeniería |
+| 3751 | 26. Materiales y objetos de Somundar > 22. Liran: la industria de la custodia > 22.2. Las Casas de Custodia |
+| 3781 | 26. Materiales y objetos de Somundar > 22. Liran: la industria de la custodia > 22.3. Cerraduras lirenses |
+| 3800 | 26. Materiales y objetos de Somundar > 22. Liran: la industria de la custodia > 22.4. El templado asistido por criaturas |
+| 3825 | 26. Materiales y objetos de Somundar > 22. Liran: la industria de la custodia > 22.5. Escama dracónica como material de taller |
+| 3842 | 26. Materiales y objetos de Somundar > 22. Liran: la industria de la custodia > 22.6. Importación solariana y adaptación lirense |
+| 3868 | 26. Materiales y objetos de Somundar > 23. Corona Azur: la industria de la procedencia |
+| 3870 | 26. Materiales y objetos de Somundar > 23. Corona Azur: la industria de la procedencia > 23.1. La casa como unidad material |
+| 3888 | 26. Materiales y objetos de Somundar > 23. Corona Azur: la industria de la procedencia > 23.2. El hilo de casa |
+| 3919 | 26. Materiales y objetos de Somundar > 23. Corona Azur: la industria de la procedencia > 23.3. Talleres de librea |
+| 3944 | 26. Materiales y objetos de Somundar > 23. Corona Azur: la industria de la procedencia > 23.4. Lo que Noctargo no proporciona |
+| 3958 | 26. Materiales y objetos de Somundar > 23. Corona Azur: la industria de la procedencia > 23.5. Autenticidad azur frente a autenticidad solariana |
+| 3980 | 26. Materiales y objetos de Somundar > 24. Reinos del Viento: velas para una tierra sin mar |
+| 3982 | 26. Materiales y objetos de Somundar > 24. Reinos del Viento: velas para una tierra sin mar > 24.1. Pelo de corriente |
+| 4002 | 26. Materiales y objetos de Somundar > 24. Reinos del Viento: velas para una tierra sin mar > 24.2. Uso real de una cerda de Nimburai |
+| 4022 | 26. Materiales y objetos de Somundar > 24. Reinos del Viento: velas para una tierra sin mar > 24.3. Carros de vela |
+| 4052 | 26. Materiales y objetos de Somundar > 24. Reinos del Viento: velas para una tierra sin mar > 24.4. Caminos de viento |
+| 4079 | 26. Materiales y objetos de Somundar > 24. Reinos del Viento: velas para una tierra sin mar > 24.5. Las casas que viajan |
+| 4095 | 26. Materiales y objetos de Somundar > 24. Reinos del Viento: velas para una tierra sin mar > 24.6. Monasterios como archivos meteorológicos |
+| 4116 | 26. Materiales y objetos de Somundar > 25. Valmor: construir es responder |
+| 4118 | 26. Materiales y objetos de Somundar > 25. Valmor: construir es responder > 25.1. El material principal es la colocación |
+| 4139 | 26. Materiales y objetos de Somundar > 25. Valmor: construir es responder > 25.2. Piedra asentada |
+| 4159 | 26. Materiales y objetos de Somundar > 25. Valmor: construir es responder > 25.3. Cofradías de asiento |
+| 4186 | 26. Materiales y objetos de Somundar > 25. Valmor: construir es responder > 25.4. Numegor no es una cantera |
+| 4210 | 26. Materiales y objetos de Somundar > 26. Dominio de las Mareas: gobernar el agua |
+| 4212 | 26. Materiales y objetos de Somundar > 26. Dominio de las Mareas: gobernar el agua > 26.1. Una industria sin material milagroso |
+| 4235 | 26. Materiales y objetos de Somundar > 26. Dominio de las Mareas: gobernar el agua > 26.2. Casas de compuerta |
+| 4258 | 26. Materiales y objetos de Somundar > 26. Dominio de las Mareas: gobernar el agua > 26.3. Consejos del Agua y obligación material |
+| 4278 | 26. Materiales y objetos de Somundar > 26. Dominio de las Mareas: gobernar el agua > 26.4. Luz viva en canales y puertos |
+| 4297 | 26. Materiales y objetos de Somundar > 27. Aurelia: caminos que se ven |
+| 4299 | 26. Materiales y objetos de Somundar > 27. Aurelia: caminos que se ven > 27.1. La geografía convierte la luz en infraestructura |
+| 4309 | 26. Materiales y objetos de Somundar > 27. Aurelia: caminos que se ven > 27.2. Torres de señal |
+| 4341 | 26. Materiales y objetos de Somundar > 27. Aurelia: caminos que se ven > 27.3. Santuarios de camino |
+| 4363 | 26. Materiales y objetos de Somundar > 27. Aurelia: caminos que se ven > 27.4. Archelia como límite a la comercialización |
+| 4377 | 26. Materiales y objetos de Somundar > 28. Coralis: agricultura como red |
+| 4379 | 26. Materiales y objetos de Somundar > 28. Coralis: agricultura como red > 28.1. El valor de una criatura que no destruye nada |
+| 4387 | 26. Materiales y objetos de Somundar > 28. Coralis: agricultura como red > 28.2. Comunidades de canal |
+| 4406 | 26. Materiales y objetos de Somundar > 28. Coralis: agricultura como red > 28.3. Viveros de agua |
+| 4421 | 26. Materiales y objetos de Somundar > 28. Coralis: agricultura como red > 28.4. Mercado de semilla |
+| 4440 | 26. Materiales y objetos de Somundar > 29. Verdantis: materiales que obligan a pensar en generaciones |
+| 4442 | 26. Materiales y objetos de Somundar > 29. Verdantis: materiales que obligan a pensar en generaciones > 29.1. Madera de asta de Varemar |
+| 4473 | 26. Materiales y objetos de Somundar > 29. Verdantis: materiales que obligan a pensar en generaciones > 29.2. Savia áurea de Vercosalvi |
+| 4485 | 26. Materiales y objetos de Somundar > 29. Verdantis: materiales que obligan a pensar en generaciones > 29.2. Savia áurea de Vercosalvi > Propiedades |
+| 4508 | 26. Materiales y objetos de Somundar > 29. Verdantis: materiales que obligan a pensar en generaciones > 29.3. Monedas del Vercosalvi |
+| 4510 | 26. Materiales y objetos de Somundar > 29. Verdantis: materiales que obligan a pensar en generaciones > 29.3. Monedas del Vercosalvi > Origen y naturaleza — conocimiento de autor |
+| 4518 | 26. Materiales y objetos de Somundar > 29. Verdantis: materiales que obligan a pensar en generaciones > 29.3. Monedas del Vercosalvi > Reconocimiento y valor |
+| 4528 | 26. Materiales y objetos de Somundar > 29. Verdantis: materiales que obligan a pensar en generaciones > 29.4. Armas de savia áurea |
+| 4553 | 26. Materiales y objetos de Somundar > 29. Verdantis: materiales que obligan a pensar en generaciones > 29.5. Santuarios de continuidad |
+| 4573 | 26. Materiales y objetos de Somundar > 29. Verdantis: materiales que obligan a pensar en generaciones > 29.6. La tentación económica |
+| 4591 | 26. Materiales y objetos de Somundar > 30. Kelanor: una industria construida contra el robo y la montaña |
+| 4593 | 26. Materiales y objetos de Somundar > 30. Kelanor: una industria construida contra el robo y la montaña > 30.1. Grotín como problema de ingeniería |
+| 4616 | 26. Materiales y objetos de Somundar > 30. Kelanor: una industria construida contra el robo y la montaña > 30.2. El Grotín convertido en inspector |
+| 4635 | 26. Materiales y objetos de Somundar > 30. Kelanor: una industria construida contra el robo y la montaña > 30.3. Nipto y el diseño minero |
+| 4661 | 26. Materiales y objetos de Somundar > 30. Kelanor: una industria construida contra el robo y la montaña > 30.4. Hermandades de galería |
+| 4681 | 26. Materiales y objetos de Somundar > 30. Kelanor: una industria construida contra el robo y la montaña > 30.5. Corvexan y Gremorak no producen un supermetal |
+| 4708 | 26. Materiales y objetos de Somundar > 31. Navegantes de las Corrientes: tecnología sin separar a la criatura |
+| 4710 | 26. Materiales y objetos de Somundar > 31. Navegantes de las Corrientes: tecnología sin separar a la criatura > 31.1. Morante como prueba del principio |
+| 4735 | 26. Materiales y objetos de Somundar > 31. Navegantes de las Corrientes: tecnología sin separar a la criatura > 31.2. La óptica navegante |
+| 4757 | 26. Materiales y objetos de Somundar > 31. Navegantes de las Corrientes: tecnología sin separar a la criatura > 31.3. Talleres de aparejo |
+| 4785 | 26. Materiales y objetos de Somundar > 31. Navegantes de las Corrientes: tecnología sin separar a la criatura > 31.4. Autoridad funcional |
+| 4801 | 26. Materiales y objetos de Somundar > 32. Difusión: por qué una innovación no borra las diferencias culturales |
+| 4803 | 26. Materiales y objetos de Somundar > 32. Difusión: por qué una innovación no borra las diferencias culturales > 32.1. Comprar el material no equivale a comprar el conocimiento |
+| 4840 | 26. Materiales y objetos de Somundar > 32. Difusión: por qué una innovación no borra las diferencias culturales > 32.2. Objetos viajeros, industrias sedentarias |
+| 4865 | 26. Materiales y objetos de Somundar > 32. Difusión: por qué una innovación no borra las diferencias culturales > 32.3. El lujo es internacional; la costumbre es local |
+| 4895 | 26. Materiales y objetos de Somundar > 33. Criaturas míticas y su huella material |
+| 4918 | 26. Materiales y objetos de Somundar > 34. Imágenes culturales recurrentes para la narración |
+| 4922 | 26. Materiales y objetos de Somundar > 34. Imágenes culturales recurrentes para la narración > Solmer |
+| 4931 | 26. Materiales y objetos de Somundar > 34. Imágenes culturales recurrentes para la narración > Liran |
+| 4939 | 26. Materiales y objetos de Somundar > 34. Imágenes culturales recurrentes para la narración > Corona Azur |
+| 4945 | 26. Materiales y objetos de Somundar > 34. Imágenes culturales recurrentes para la narración > Reinos del Viento |
+| 4952 | 26. Materiales y objetos de Somundar > 34. Imágenes culturales recurrentes para la narración > Valmor |
+| 4958 | 26. Materiales y objetos de Somundar > 34. Imágenes culturales recurrentes para la narración > Mareas |
+| 4965 | 26. Materiales y objetos de Somundar > 34. Imágenes culturales recurrentes para la narración > Aurelia |
+| 4971 | 26. Materiales y objetos de Somundar > 34. Imágenes culturales recurrentes para la narración > Coralis |
+| 4977 | 26. Materiales y objetos de Somundar > 34. Imágenes culturales recurrentes para la narración > Verdantis |
+| 4983 | 26. Materiales y objetos de Somundar > 34. Imágenes culturales recurrentes para la narración > Kelanor |
+| 4990 | 26. Materiales y objetos de Somundar > 34. Imágenes culturales recurrentes para la narración > Navegantes |
+| 4999 | 26. Materiales y objetos de Somundar > 35. Principio de diseño regional |
+| 5024 | 27. Principio final |
+
+
+Localizador nuevo: §4.0. Simbiosis, esencia y manifestación mítica de la humanidad — línea 170 del cuerpo.
 
 INICIO_FUENTE: CANON-WORLD
 
@@ -622,11 +627,27 @@ Es una conexión metafísica estable entre un Invocador y una criatura individua
 
 Ambos continúan teniendo voluntad propia.
 
+## 4.0. Simbiosis, esencia y manifestación mítica de la humanidad
+
+**Verdad de autor.** El Vínculo es una relación simbiótica. La criatura presta al invocador su fuerza y capacidades; el invocador le ofrece comprensión del mundo humano. Cada criatura puede reducirse metafísicamente a una esencia fundamental, desde la cual experimenta la realidad y reacciona a ella. Su anatomía y conducta expresan esa esencia, sin agotar su identidad individual.
+
+La humanidad posee una facultad singular: comunicar experiencias y conocimientos a través del tiempo. Una persona puede aprender de alguien que murió siglos antes de que ella naciera, comprender sus descubrimientos, sus errores y su manera de interpretar el mundo, y transmitir lo aprendido a quienes aún no han nacido. El lenguaje, los relatos, la enseñanza y la escritura permiten que la experiencia individual trascienda la duración de una vida. Cada generación puede construir sobre lo que las anteriores comprendieron. Esta facultad constituye, en la metafísica de Somundar, una manifestación mítica de la humanidad; no es una Manifestación del Vínculo equipable ni una técnica.
+
+De esa esencia humana se alimentan las criaturas: de la comprensión de la realidad que el humano recibe, desarrolla y comparte. No se trata de consumir recuerdos, sustraer conocimiento, absorber una reserva ni reemplazar la alimentación física como práctica de Vitalidad. El intercambio es recíproco: el humano aprende a experimentar la existencia de la criatura, y la criatura aprende a experimentar la existencia humana. De esta unión nace el Intermedio.
+
+La Profundidad se construye por la comprensión de la propia esencia y la del otro, la filosofía y la meditación, la confianza, la convivencia, las decisiones, los desacuerdos y las vivencias compartidas. No hay un procedimiento que garantice una relación profunda ni una cifra de Profundidad perceptible por los personajes. Al profundizar, las esencias se desdibujan: en el extremo de la relación es difícil discernir dónde termina una y comienza la otra, aunque siguen siendo dos identidades y voluntades, no una misma entidad.
+
+Las Capacidades del Vínculo son una extensión de la simbiosis. La criatura confiere al invocador facultades que la naturaleza humana por sí sola no posee porque la separación entre ambas esencias se hace menos nítida. No son un préstamo independiente de la relación ni poderes universales: sus condiciones, alcance y efectos siguen los descritos en CANON-MECHANICS §38 y CANON-CREATURES. Una transformación no fusiona definitivamente las identidades.
+
+La explicación completa es verdad de autor, no saber automático de toda la sociedad. Los habitantes pueden formular teorías filosóficas, comprender aspectos de la reciprocidad o discrepar sobre la naturaleza del Intermedio. La formación filosófica se consulta en CANON-STUDIES, FUN; las prácticas de meditación y poderes personales en CANON-TRAINING, §§8 y 11.
+
 ## 4.1. El Intermedio
 
 Cuando una criatura vinculada no está materializada permanece en el **Intermedio**.
 
 Allí existe como Vínculo, memoria e identidad, pero no como cuerpo físico expuesto al mundo ordinario.
+
+Metafísicamente, el Intermedio es una singularidad en la que conviven todas las consciencias de criaturas e invocadores. No es una suma de habitaciones privadas ni un lugar físico ordinario. La coexistencia no implica que todos puedan comunicarse entre sí, leer pensamientos o recuerdos ajenos, acceder libremente a otros Vínculos ni conservar una consciencia individual después de la muerte por regla general. La materialización y el fin del Vínculo se rigen por las reglas existentes. Las capacidades específicas de tránsito o almacenamiento no se generalizan.
 
 El Intermedio no es una perrera, un establo ni una habitación invisible. Las criaturas no «viven en casa» cuando no están materializadas. Permanecen en un estado distinto de existencia vincular.
 
@@ -5490,7 +5511,7 @@ FIN_FUENTE: CANON-WORLD
 
 SOURCE_ID: CANON-SOLMER
 REVISION_IMPORTACION: r1
-REVISION_ACTIVA: r7
+REVISION_ACTIVA: r6
 CAMBIO_R2: Corrección explícita del nombre de Ciro: Lurigan es su criatura, no su apellido (DEC-009).
 NOMBRE_FISICO_OBSERVADO: Imperio_de_Solmer(2).md
 TIPO: Canon especializado territorial
@@ -5506,13 +5527,11 @@ CAMBIO_R5: DEC-046–050 según alcance, localizadores regenerados.
 
 CAMBIO_R6: DEC-061–064: Postas, cabaña, consulta de Lurena y sucesión. (26/12/2026). Localizadores regenerados.
 
-CAMBIO_R7: DEC-070; atribuciones confirmadas de Relevo Protector y Arsenal ligero en el estudio especializado de Lurena.
-
 ### Navegación local de CANON-SOLMER
 
-Índice de encabezados del cuerpo íntegro en **revisión activa r7**. Línea 1 = primera línea de contenido del cuerpo tras INICIO_FUENTE (sin las líneas en blanco iniciales). No son líneas del contenedor. Los encabezados sólo localizan; consultar el pasaje original.
+Índice de encabezados del cuerpo íntegro en **revisión activa r6**. Línea 1 = primera línea de contenido del cuerpo tras INICIO_FUENTE (sin las líneas en blanco iniciales). No son líneas del contenedor. Los encabezados sólo localizan; consultar el pasaje original.
 
-| Línea de la fuente r7 | Ruta / encabezado literal |
+| Línea de la fuente r6 | Ruta / encabezado literal |
 |---:|---|
 | 1 | Imperio de Solmer |
 | 3 | Imperio de Solmer > Propósito y estado temporal |
@@ -5767,7 +5786,7 @@ Un alumno de segundo que reúna umbral y capacidades de Invocador es excepcional
 
 La **Biblioteca de Invocadores de Lurena** es el mayor fondo sobre invocación de Solmer. En consecuencia, la Universidad Imperial posee una biblioteca extraordinaria, pero no el mayor fondo de invocación del país. También alberga ingeniería civil, agronomía, minería, administración, derecho y otros saberes. Segundo piso completo reservado a invocación. Edificio monumental de piedra, vidrieras, galerías en torno a sucesivos patios de lectura; inspiración arquitectónica de Burgos sin uso religioso ni cúpula. Plaza del Emperador enfrente y posadas cercanas. Consultas en salas y patios interiores, conversación en voz baja; los lectores no retiran ejemplares. La Universidad Imperial obtiene libros periódicamente mediante préstamo/intercambio institucional, procedimiento compatible con esa prohibición individual. 
 
-La primera jornada Adriano consulta un estudio de las Manifestaciones raras del Vínculo que contiene Mundano; descubre la Proyección de patrón y estudia Oportunista, Oleaje Purificador, Relevo Protector, Arsenal ligero y Horno Blanco. No identifica usuarios de Mundano ni de Oportunista. Al día siguiente vuelve buscando conocedores: Orsen figura en Oleaje Purificador, Aster y Hagen en Horno Blanco. Darian Nerio figura en Relevo Protector y Sarah Ordan en Arsenal ligero, por DEC-070. Son conocedores públicamente documentados en el estudio especializado; no se les asigna una criatura ni se modifica su Preparación, y no consta que acepten enseñar a Adriano. Pregunta por Hagen al bibliotecario, quien le entrega el Tratado de los Arcontes. La entrada de Hagen revela Valdrakar; reconoce el apellido de Brenn y recuerda la profecía y su reacción en Verdalrin, sin confirmar parentesco. Lee también las breves biografías de Aster, Sarah, Orsen, Darian y Etienne en la edición de 330 EI, más de veinte años anterior. Sarah recibe el tratamiento más extenso. La crónica se limita a trayectorias públicas y criaturas emblemáticas; no incluye Manifestaciones, hechos posteriores a la edición, nombre individual del Umbrafen de Etienne, Morante, Cassaro como Arconte, poderes personales del Vínculo ni secretos. La noticia pública de la muerte de Lucerio III y sucesión de Lucerio IV puede constar. La participación previa de Aster en Arvensa y las noticias de Hagen al frente de los Jinetes de Dragón antes de 330 EI son concreciones editoriales; no fechar campañas ni divulgar recuerdos privados. Después busca la Transfiguración de Dracendra en un compendio: encuentra dimensiones y anatomía de Valdrakar, no el procedimiento. Regresa con notas y posibles maestros; no aprende patrones ni capacidades ni resuelve la profecía. Los textos de lectura de 90.1–90.2 (guion v3.4, volúmenes I–III) quedan como referencia de planificación; no se instala el registro histórico del Viajero de v2.4. Oleaje Purificador puede interesarle para una futura combinación con Marea Reparadora desde NV50, sin adquisición actual. El Tratado recoge los cuatro Arcontes conocidos y registrados de Solmer, Aster, Sarah, Orsen y Darian, y las figuras extranjeras documentadas Etienne y Hagen; no es un catálogo mundial exhaustivo. Darian conserva los aproximadamente 261 años y Hagen los 178 años de sus fichas al presente; no implica que la edición de 330 EI indique esas cifras. Hagen aparece como jefe de los Jinetes de Dragón y poseedor de Valdrakar. No divulga genealogía completa, asesinatos reservados, dominios ocultos, método de Apoteosis ni Preparación íntegra.
+La primera jornada Adriano consulta un estudio de las Manifestaciones raras del Vínculo que contiene Mundano; descubre la Proyección de patrón y estudia Oportunista, Oleaje Purificador, Relevo Protector, Arsenal ligero y Horno Blanco. No identifica usuarios de Mundano ni de Oportunista. Al día siguiente vuelve buscando conocedores: Orsen figura en Oleaje Purificador, Aster y Hagen en Horno Blanco. Las atribuciones propuestas de Relevo Protector a Darian y Arsenal ligero a Sarah quedan pendientes de aceptación, no se registran como conocimiento confirmado. Pregunta por Hagen al bibliotecario, quien le entrega el Tratado de los Arcontes. La entrada de Hagen revela Valdrakar; reconoce el apellido de Brenn y recuerda la profecía y su reacción en Verdalrin, sin confirmar parentesco. Lee también las breves biografías de Aster, Sarah, Orsen, Darian y Etienne en la edición de 330 EI, más de veinte años anterior. Sarah recibe el tratamiento más extenso. La crónica se limita a trayectorias públicas y criaturas emblemáticas; no incluye Manifestaciones, hechos posteriores a la edición, nombre individual del Umbrafen de Etienne, Morante, Cassaro como Arconte, poderes personales del Vínculo ni secretos. La noticia pública de la muerte de Lucerio III y sucesión de Lucerio IV puede constar. La participación previa de Aster en Arvensa y las noticias de Hagen al frente de los Jinetes de Dragón antes de 330 EI son concreciones editoriales; no fechar campañas ni divulgar recuerdos privados. Después busca la Transfiguración de Dracendra en un compendio: encuentra dimensiones y anatomía de Valdrakar, no el procedimiento. Regresa con notas y posibles maestros; no aprende patrones ni capacidades ni resuelve la profecía. Los textos de lectura de 90.1–90.2 (guion v3.4, volúmenes I–III) quedan como referencia de planificación; no se instala el registro histórico del Viajero de v2.4. Oleaje Purificador puede interesarle para una futura combinación con Marea Reparadora desde NV50, sin adquisición actual. El Tratado recoge los cuatro Arcontes conocidos y registrados de Solmer, Aster, Sarah, Orsen y Darian, y las figuras extranjeras documentadas Etienne y Hagen; no es un catálogo mundial exhaustivo. Darian conserva los aproximadamente 261 años y Hagen los 178 años de sus fichas al presente; no implica que la edición de 330 EI indique esas cifras. Hagen aparece como jefe de los Jinetes de Dragón y poseedor de Valdrakar. No divulga genealogía completa, asesinatos reservados, dominios ocultos, método de Apoteosis ni Preparación íntegra.
 
 ### Cultura material universitaria
 
